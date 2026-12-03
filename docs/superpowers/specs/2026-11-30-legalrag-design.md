@@ -1,6 +1,6 @@
 # LegalRAG v1: Design
 
-Ngày: 2026-11-30, **sửa lần 2 ngày 2026-12-02** (giai đoạn 0, sau debate 5–6). Trạng thái: **bản nháp, chờ người dùng duyệt**. Các thay đổi so với bản đầu được liệt kê ở §12.
+Ngày: 2026-11-30, **sửa lần 2 ngày 2026-12-02** (giai đoạn 0, sau debate 5–6), **sửa lần 3 ngày 2026-12-03** (chỉnh theo code đã đo, thêm chế độ demo và số đo spike, §13). Trạng thái: **người dùng cho phép sửa và lập plan không cần duyệt lại (2026-12-03)**; chưa viết code app. Các thay đổi so với bản đầu được liệt kê ở §12.
 
 Nguồn quyết định và số đo:
 - `docs/research/01`, `03`, `05`–`13`
@@ -121,6 +121,15 @@ Cron Worker ──RSS Công báo──> Queue ──> Container Python   Browser
 - **Ingest viết bằng Python** trong Cloudflare Container (scale-to-zero). Lý do: tái dùng parser và pipeline đã kiểm chứng (`experiments/H/vendor/f_tree.py`, `g_pipeline.py`, `h_core.py`), và dùng chung code với bộ eval.
 - **Query viết bằng TypeScript** trên Worker. Port logic M2 từ `h_core.py`, đối chiếu bằng test vector (§11).
 
+## 4b. Chế độ demo (gói Cloudflare Free), người dùng chọn 2026-12-03
+
+Bản đầu tiên chạy trên **gói Free**. Phần còn lại của spec giữ nguyên làm đích v1; ở chế độ demo thì các điểm dưới đây thay thế:
+- **Không dùng Containers.** Ingest (GĐ2) chạy bằng Python trên máy dev, rồi đẩy lên D1 và Vectorize bằng `wrangler`.
+- **Không dùng R2, Queues, Cron** (đề xuất của tôi). Cây văn bản và nguyên văn nằm trong bảng `nodes` của D1.
+- **GĐ5 (tự phát hiện văn bản mới) hoãn lại.** Thêm văn bản bằng cách chạy tay script ingest. Mục tiêu "≤ 15 phút sau khi RSS có" không áp dụng.
+- **Giới hạn phải giữ:** 10 ms CPU mỗi request; D1 100.000 dòng ghi/ngày.
+- **Khi nào trả gói Paid (5 USD/tháng):** có lỗi `exceededCpu`, hoặc p95 CPU của `/ask` > 8 ms (đề xuất của tôi), sau khi đã chuyển phần tính được sang lúc ingest.
+
 ## 5. Các thành phần theo giai đoạn
 
 ### GĐ1. Spike trên Cloudflare (làm trước, có gate)
@@ -145,11 +154,21 @@ Mục tiêu: thay các số [ƯT] quan trọng bằng số đo thật trước k
   - p95 đầu-cuối > 10 s với prompt 500 từ. Khi đó hạ giới hạn từ hoặc tách câu trả lời.
 - **Nếu Jev từ Worker có p95 > 2 s:** S-J60 không còn lợi về p95, nên tắt gate và chạy như K1. Không cần sửa spec.
 
+**Kết quả đo 2026-12-03** (`spike/`, gói Free, 108 văn bản, 50 câu dev, gọi từ VN, LLM giả lập):
+
+| Mục | Kết quả [ĐO] | Trạng thái |
+|---|---|---|
+| S1 | Phần tất định p50 440 ms, p95 745 ms (embed p50 169 ms; Vectorize + D1 song song 246 ms; ghép ngữ cảnh 35 ms) | Qua gate (≤ 1 s). Chưa tách riêng Vectorize và D1 |
+| S2 | Cosine Workers AI so với Ollama, n = 60: min 0,9997 | Đạt, dùng lại vector cũ |
+| CPU | `/full` p50 4, p95 6, max 7 ms; không có `exceededCpu`; log chỉ bắt được 28/50 request | Đạt có điều kiện: chưa gồm cổng từ chối, dẫn chiếu, chú thích, verify theo node, lượt 2, stream thật |
+| S3, S4, S6, S7 | Chưa đo | S4, S6, S7 cần nạp OpenRouter |
+| S5 | Không áp dụng ở chế độ demo | |
+
 ### GĐ2. Ingest (Python, Container)
 
 - **Tải:** HTML trang văn bản Công báo (ưu tiên), docx/PDF nếu có. PDF scan dùng OCR (`02_ocr_evaluation.md`). Bản gốc lưu R2 `raw/{source}/{source_id}`.
 - **Parse:** cây Văn bản > [Phần] > [Chương] > [Mục] > Điều > Khoản > Điểm. Gồm văn bản kèm theo (Điều trùng số, xem `01` §3), phụ lục, dòng bảng (kèm dòng tiêu đề, STT), chú thích VBHN `[n]`, và văn xuôi không có Điều (TB/CĐ/CT/KH). Chuẩn hóa NFC, NBSP, ký tự Cyrillic lẫn vào số hiệu. Lưu cây JSON vào R2 `trees/{doc_id}/{content_hash}.json`.
-- **Chunk:** mỗi Điều là một chunk, Điều dài thì chia cửa sổ ≤1.500 ký tự, giữ nguyên cách của `HWorld().texts`. **Slice** là một Khoản, một dòng bảng, hoặc một chú thích (`make_slices`).
+- **Chunk:** mỗi Điều là một chunk. Điều dài được cắt tại **ranh giới Khoản sau khi cửa sổ đã vượt 1.500 ký tự**, nên chunk có thể dài hơn 1.500; khi embed cắt ở 6.000 ký tự (đúng `exp1_bm25.parse_doc` và `HWorld().texts`). Văn bản ngắn cũng được chunk như mọi văn bản. **Slice** là một Khoản, một dòng bảng, hoặc một chú thích (`make_slices`).
 - **Embed:** bge-m3 (Workers AI `@cf/baai/bge-m3`), 1.024 chiều, chuẩn hóa. Dòng bảng **không embed**, vì FTS slice đã bắt được (`F_round2` §2.4).
 - **Gate chất lượng parser:** các cờ sanity (`F_round2` §2.2). Văn bản bị cờ **vẫn tìm được**, nhưng mang nhãn "chưa kiểm cấu trúc" trên thẻ trích dẫn và trang văn bản. Lý do: không có người duyệt, nên chặn thì văn bản sẽ bị chặn mãi. Admin xem danh sách cờ để sửa parser.
 - **Idempotent:** khóa là số hiệu chuẩn hóa cộng `content_hash`. Trùng hash thì bỏ qua. Hash đổi (đính chính) thì tạo phiên bản mới.
@@ -186,20 +205,19 @@ Ngưỡng s1 ban đầu được chỉnh cho qwen3-0.6b. Debate 5–7 dùng nguy
 | `JEV` | `typesafe/jev-1.14`; khóa `miss_en`/`suff_en`/`cov_en`; state = câu hỏi + nhãn + 160 ký tự đầu mỗi khối (tối đa 12 khối); τ = 0,6; bắt đầu t = 0,2 s; timeout 3 s | nếu `miss_en` ≥ τ và prompt lượt 2 khác prompt lượt 1 thì bắt đầu lượt 2 ngay |
 
 **Luồng xử lý:**
-1. **Câu có số hiệu:** regex tra D1, giới hạn tìm trong văn bản đó. Câu có số hiệu **không bị từ chối chỉ vì s1 thấp**.
+1. **Câu có số hiệu:** regex tra D1, giới hạn tìm trong văn bản đó. Cổng s1 vẫn áp dụng.
 2. **Tìm song song:**
    - embed (Workers AI, timeout 1 s) → Vectorize top-50;
-   - FTS5 trên chunk.
+   - FTS5 trên chunk. Lưu ý: BM25 đã đo dùng thêm cặp âm tiết liền nhau, tokenizer `unicode61` của FTS5 không có. Phải đo lại độ đủ ngữ cảnh trước khi chốt (plan, M2).
 
    Nếu embed timeout: chạy chỉ với FTS và hạ một mức tin cậy.
 3. **Chọn văn bản:** RRF giữa hạng dense-max và BM25-max ở cấp văn bản. **Chọn Điều:** theo dense.
-4. **Slice:** FTS5 slice trong các văn bản đã chọn, lấy 2 slice cho mỗi văn bản.
-5. **Ghép ngữ cảnh:** header, Điều ban hành/hiệu lực, top Điều, Điều dẫn chiếu, chú thích VBHN, slice; đọc nguyên văn nếu văn bản ngắn.
-   - **Trần ngữ cảnh khoảng 12k token** (đề xuất của tôi, theo `F_round2` §2.6).
-   - Khi vượt trần, cắt theo thứ tự: slice, rồi Điều dẫn chiếu, rồi top-N của văn bản phụ.
+4. **Slice:** FTS5 slice trong các văn bản đã chọn, lấy 2 slice cho mỗi văn bản **không được đọc nguyên văn**.
+5. **Ghép ngữ cảnh:** văn bản ≤ 12.000 ký tự đọc nguyên văn. Văn bản dài hơn lấy header, Điều ban hành/hiệu lực, top Điều, Điều dẫn chiếu, chú thích VBHN, slice. Văn bản sửa đổi thêm khối danh sách thao tác sửa đổi/bổ sung/bãi bỏ (≤ 4.000 ký tự).
+   - **Không có trần token tổng.** Bản đã đo không cài trần; chỉ có trần từng khối. (Ngưỡng 12.000 ở trên là **ký tự** của một văn bản.)
    - Token trung bình mục tiêu khoảng 6–8k [ĐO 09: bge-m3 7,7k trên holdout3].
 6. **Cổng từ chối tất định:**
-   - s1 < `S1_HARD` → từ chối;
+   - s1 < `S1_HARD` → từ chối, kể cả câu có nêu số hiệu (đúng hàm `gate` đã đo);
    - lệch tỉnh → từ chối;
    - vùng thấp và thiếu neo → từ chối.
 
@@ -214,7 +232,7 @@ Ngưỡng s1 ban đầu được chỉnh cho qwen3-0.6b. Debate 5–7 dùng nguy
    - Nhãn và Khoản/STT lấy từ node của cây.
    - Claim sai bị loại.
 9. **Quyết định (R + P2):**
-   - Nếu lượt 1 có `insufficient` hoặc không còn quote nào kiểm được, thì dùng **lượt 2**. Lượt 2 dùng ngữ cảnh rộng hơn: K20 cộng mở rộng theo từng vế câu hỏi.
+   - Nếu lượt 1 có `insufficient` hoặc không còn quote nào kiểm được, thì chạy **lượt 2**. Lượt 2 dùng ngữ cảnh rộng hơn: K20 cộng mở rộng theo từng vế câu hỏi. Dùng kết quả lượt 2, trừ khi lượt 2 không đạt P2 mà lượt 1 đạt.
      - Nếu Jev đã khởi động lượt 2 sớm thì dùng kết quả đó.
      - Nếu chưa thì chạy lượt 2 lúc này. Trong lúc chờ, UI hiện "đang tìm thêm căn cứ…".
    - **P2:** câu trả lời bị gắn `insufficient` nhưng có ≥ 2 trích dẫn đã kiểm thì vẫn hiện, kèm ghi chú phần chưa đủ căn cứ. Ngược lại thì từ chối.
@@ -394,7 +412,7 @@ Ví dụ phụ lục: `số hiệu › Phụ lục I › STT 4`, với `article`
 
 ## 10. Quyết định tôi tự chốt (người dùng nên soát)
 
-1. Trần ngữ cảnh khoảng 12k token, cùng thứ tự cắt khi vượt trần. Chỉ áp dụng cho lượt 1; lượt 2 (R) không có trần token, theo kết quả đã đo.
+1. ~~Trần ngữ cảnh khoảng 12k token~~ Đã bỏ ngày 2026-12-03 vì bản đã đo không có trần.
 2. Ngưỡng độ trễ ở §8. Trần chi phí 0,005 USD do người dùng chốt.
 3. Bỏ "retry 1 lần khi verify thất bại", vì lượt 2 (R) đã thay thế.
 4. Không có đăng nhập, không có email (người dùng chốt). Hỏi đáp dùng Turnstile + rate-limit.
@@ -444,3 +462,17 @@ Ví dụ phụ lục: `số hiệu › Phụ lục I › STT 4`, với `article`
 | Đăng nhập | Đã bỏ (2026-12-01) | Giữ nguyên | – |
 | Email | Double opt-in, digest | **Bỏ hẳn**: chỉ có trang "Văn bản mới" công khai | Người dùng chốt 2026-12-03 |
 | Chữ đầu tiên p50 | ≤ 2,5 s | ≤ 3,0 s | Người dùng chốt 2026-12-03 |
+
+## 13. Thay đổi ngày 2026-12-03 (lần 3)
+
+| Mục | Trước | Sau | Căn cứ |
+|---|---|---|---|
+| Slice | 2 slice cho mỗi văn bản đã chọn | Chỉ văn bản không đọc nguyên văn | `h_core.assemble` |
+| Cổng s1 với câu có số hiệu | Không từ chối chỉ vì s1 thấp | Vẫn từ chối khi s1 < 0,40 | `g_pipeline.gate` |
+| Trần ngữ cảnh 12k token | Có | Bỏ | Không có trong code đã đo |
+| Độ dài chunk | ≤ 1.500 ký tự | Cắt ở ranh giới Khoản sau 1.500 ký tự | `exp1_bm25.parse_doc` |
+| Khối thao tác sửa đổi | Không nêu | Nêu ở bước 5 | `h_core.assemble` |
+| Lượt 2 | Luôn dùng lượt 2 | Giữ lượt 1 nếu lượt 2 không đạt P2 mà lượt 1 đạt | `final_core.run_set` |
+| Hạ tầng bản đầu | Paid, Containers | Chế độ demo gói Free (§4b) | Người dùng chọn |
+| Spike | Chưa đo | S1, S2, CPU đã đo | `spike/`, RESULTS_LOG |
+
