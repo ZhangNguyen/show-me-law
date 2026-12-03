@@ -1,0 +1,165 @@
+{
+ "F_P5_repro(TOP1=3)": {
+  "cx": {
+   "all_in": "25/27",
+   "tok_mean": 4226,
+   "tok_p90": 6449,
+   "fails": [
+    "cx_md_04",
+    "cx_mh_02"
+   ]
+  },
+  "v2": {
+   "all_in": "68/68",
+   "tok_mean": 3669,
+   "tok_p90": 6530,
+   "fails": []
+  }
+ },
+ "P5+P0_union_xref": {
+  "cx": {
+   "all_in": "26/27",
+   "tok_mean": 5640,
+   "tok_p90": 8202,
+   "fails": [
+    "cx_md_04"
+   ]
+  },
+  "v2": {
+   "all_in": "68/68",
+   "tok_mean": 4827,
+   "tok_p90": 7839,
+   "fails": []
+  }
+ },
+ "union_units_only": {
+  "cx": {
+   "all_in": "26/27",
+   "tok_mean": 5498,
+   "tok_p90": 7503,
+   "fails": [
+    "cx_md_04"
+   ]
+  },
+  "v2": {
+   "all_in": "68/68",
+   "tok_mean": 4819,
+   "tok_p90": 7839,
+   "fails": []
+  }
+ },
+ "delta0.02": {
+  "cx": {
+   "all_in": "26/27",
+   "tok_mean": 4851,
+   "tok_p90": 7503,
+   "fails": [
+    "cx_md_04"
+   ]
+  },
+  "v2": {
+   "all_in": "68/68",
+   "tok_mean": 4433,
+   "tok_p90": 7839,
+   "fails": []
+  }
+ },
+ "G_final(P5,TOP1=5)": {
+  "cx": {
+   "all_in": "26/27",
+   "tok_mean": 4851,
+   "tok_p90": 7503,
+   "fails": [
+    "cx_md_04"
+   ]
+  },
+  "v2": {
+   "all_in": "68/68",
+   "tok_mean": 4459,
+   "tok_p90": 7839,
+   "fails": []
+  }
+ },
+ "gate": {
+  "unanswerable_abstained": "3/4",
+  "answerable_abstained": "0/95",
+  "reasons_unans": {
+   "cx_un_01": "anchor not in selected docs: ['Quân y 103'] (s1=0.510)",
+   "cx_un_02": "",
+   "cx_un_03": "anchor not in selected docs: ['flycam'] (s1=0.539)",
+   "cx_un_04": "province ['Hà Nội'] vs selected local docs ['Hồ Chí Minh']"
+  },
+  "false_abstain": {},
+  "s1_answerable_min_p5_p50": [
+   0.514,
+   0.638,
+   0.775
+  ],
+  "s1_unanswerable": [
+   0.5095,
+   0.4991,
+   0.5393,
+   0.6822
+  ]
+ },
+ "score_py_context_only": {
+  "multi_doc": {
+   "n": 6,
+   "recall@10_doc": 1.0,
+   "recall@5_doc_art": 0.653,
+   "recall@10_doc_art": 0.917
+  },
+  "ALL": {
+   "n": 95,
+   "recall@10_doc": 1.0,
+   "recall@5_doc_art": 0.964,
+   "recall@10_doc_art": 0.981
+  },
+  "multi_hop": {
+   "n": 6,
+   "recall@10_doc": 1.0,
+   "recall@5_doc_art": 1.0,
+   "recall@10_doc_art": 1.0
+  },
+  "table_appendix": {
+   "n": 5,
+   "recall@10_doc": 1.0,
+   "recall@5_doc_art": 0.8,
+   "recall@10_doc_art": 0.8
+  },
+  "paraphrase": {
+   "n": 5,
+   "recall@10_doc": 1.0,
+   "recall@5_doc_art": 1.0,
+   "recall@10_doc_art": 1.0
+  },
+  "validity_reasoning": {
+   "n": 5,
+   "recall@10_doc": 1.0,
+   "recall@5_doc_art": 0.933,
+   "recall@10_doc_art": 0.933
+  },
+  "unanswerable": {
+   "n": 4,
+   "abstain_no_cite": 0.75
+  },
+  "no_doc_number": {
+   "n": 41,
+   "recall@10_doc": 1.0,
+   "recall@5_doc_art": 1.0,
+   "recall@10_doc_art": 1.0
+  },
+  "validity": {
+   "n": 27,
+   "recall@10_doc": 1.0,
+   "recall@5_doc_art": 1.0,
+   "recall@10_doc_art": 1.0
+  }
+ },
+ "ctx_ms_p50_p95": [
+  29.1,
+  49.78999999999998
+ ],
+ "world_build_s": 7.22,
+ "embed_cost_usd": 0.0
+}

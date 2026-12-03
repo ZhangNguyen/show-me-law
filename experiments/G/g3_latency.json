@@ -1,0 +1,25 @@
+{
+ "fts_build_s": 0.54,
+ "per_doc_insert_ms_p50_max": [
+  4.3,
+  18.0
+ ],
+ "db_mb": 7.5,
+ "n_nodes": 2060,
+ "fts_query_ms_p50_p95": [
+  15.31,
+  25.5
+ ],
+ "recall@5_unit_(v2+complex answerable, n=88)": {
+  "fts5": 0.814,
+  "dense1024": 0.961,
+  "union_fts_dense": 0.944
+ },
+ "embed_single_s": {
+  "n": 12,
+  "p50": 2.98,
+  "p95": 26.69,
+  "max": 29.05
+ },
+ "embed_cost_usd_this_run": 6.479999999999999e-06
+}

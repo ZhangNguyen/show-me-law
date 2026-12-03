@@ -1,0 +1,65 @@
+﻿{"frozen": "C:\\LegalRAG\\experiments\\H\\runs\\FROZEN_d4.json", "files_hashed": 18, "changed": [], "core_files_not_hashed": [], "configs": ["M2-A-final", "M4f", "M4g"]}
+GEN C:\LegalRAG\experiments\H\h_core.py --method M2 --set holdout3 --tag e06final_s0 --cfg <frozen+NONCE>
+{"out": "C:\\LegalRAG\\experiments\\H\\runs\\e06final_s0_M2_holdout3.jsonl", "n": 48, "errors": 0, "abstained": 9, "world_build_s": 3.3, "slice_build_s": 1.3, "n_slices": 7749, "qembed_local_s_p50": 0.259, "cfg": {"EMB": "06b", "S1_HARD": 0.4, "S1_LOW": 0.57, "TOP1": 5, "TOPN": 1, "NDOC": 3, "CANDS": 12, "PICK_SL": 2, "ROUTER_MAX": 3, "GEN_EFFORT": "low", "UNIT_CAP": 6000, "SHORT": 12000, "SHORT2": 12000, "HEADER_CAP": 800, "SPECIAL_CAP": 1500, "SLICE_CAP": 1500, "SL_NB": 0, "PROMPT": "v2", "CLAUSE_FROM_QUOTE": false, "SLICE_ALL": false, "VERIFY": "v3", "PARSE": "v2", "QUOTE": "v2", "UNITS": "dense", "NONCE": 0}}
+GEN C:\LegalRAG\experiments\H\h_core.py --method M2 --set holdout3 --tag e06final_s1 --cfg <frozen+NONCE>
+{"out": "C:\\LegalRAG\\experiments\\H\\runs\\e06final_s1_M2_holdout3.jsonl", "n": 48, "errors": 0, "abstained": 9, "world_build_s": 3.3, "slice_build_s": 1.2, "n_slices": 7749, "qembed_local_s_p50": "cached", "cfg": {"EMB": "06b", "S1_HARD": 0.4, "S1_LOW": 0.57, "TOP1": 5, "TOPN": 1, "NDOC": 3, "CANDS": 12, "PICK_SL": 2, "ROUTER_MAX": 3, "GEN_EFFORT": "low", "UNIT_CAP": 6000, "SHORT": 12000, "SHORT2": 12000, "HEADER_CAP": 800, "SPECIAL_CAP": 1500, "SLICE_CAP": 1500, "SL_NB": 0, "PROMPT": "v2", "CLAUSE_FROM_QUOTE": false, "SLICE_ALL": false, "VERIFY": "v3", "PARSE": "v2", "QUOTE": "v2", "UNITS": "dense", "NONCE": 1}}
+GEN C:\LegalRAG\experiments\H\h_core.py --method M2 --set holdout3 --tag e06m4f_s0 --cfg <frozen+NONCE>
+{"out": "C:\\LegalRAG\\experiments\\H\\runs\\e06m4f_s0_M2_holdout3.jsonl", "n": 48, "errors": 0, "abstained": 9, "world_build_s": 3.3, "slice_build_s": 1.2, "n_slices": 7749, "qembed_local_s_p50": "cached", "cfg": {"EMB": "06b", "S1_HARD": 0.4, "S1_LOW": 0.57, "TOP1": 5, "TOPN": 1, "NDOC": 3, "CANDS": 12, "PICK_SL": 2, "ROUTER_MAX": 3, "GEN_EFFORT": "low", "UNIT_CAP": 6000, "SHORT": 12000, "SHORT2": 12000, "HEADER_CAP": 800, "SPECIAL_CAP": 1500, "SLICE_CAP": 1500, "SL_NB": 0, "PROMPT": "v2", "CLAUSE_FROM_QUOTE": false, "SLICE_ALL": false, "VERIFY": "v3", "PARSE": "v2", "QUOTE": "v2", "UNITS": "dense", "EFFECT2": true, "XREF2": true, "XREF_MAX": 2, "XREF_CAP": 1500, "EXP_BUDGET": 4500, "XREF_RANK": true, "XREF_FULL": true, "WHOLE_LOW": true, "NONCE": 0}}
+GEN C:\LegalRAG\experiments\H\h_core.py --method M2 --set holdout3 --tag e06m4f_s1 --cfg <frozen+NONCE>
+{"out": "C:\\LegalRAG\\experiments\\H\\runs\\e06m4f_s1_M2_holdout3.jsonl", "n": 48, "errors": 0, "abstained": 9, "world_build_s": 3.3, "slice_build_s": 1.2, "n_slices": 7749, "qembed_local_s_p50": "cached", "cfg": {"EMB": "06b", "S1_HARD": 0.4, "S1_LOW": 0.57, "TOP1": 5, "TOPN": 1, "NDOC": 3, "CANDS": 12, "PICK_SL": 2, "ROUTER_MAX": 3, "GEN_EFFORT": "low", "UNIT_CAP": 6000, "SHORT": 12000, "SHORT2": 12000, "HEADER_CAP": 800, "SPECIAL_CAP": 1500, "SLICE_CAP": 1500, "SL_NB": 0, "PROMPT": "v2", "CLAUSE_FROM_QUOTE": false, "SLICE_ALL": false, "VERIFY": "v3", "PARSE": "v2", "QUOTE": "v2", "UNITS": "dense", "EFFECT2": true, "XREF2": true, "XREF_MAX": 2, "XREF_CAP": 1500, "EXP_BUDGET": 4500, "XREF_RANK": true, "XREF_FULL": true, "WHOLE_LOW": true, "NONCE": 1}}
+GEN C:\LegalRAG\experiments\H\h_core.py --method M2 --set holdout3 --tag e06m4g_s0 --cfg <frozen+NONCE>
+{"out": "C:\\LegalRAG\\experiments\\H\\runs\\e06m4g_s0_M2_holdout3.jsonl", "n": 48, "errors": 14, "abstained": 24, "world_build_s": 3.3, "slice_build_s": 1.2, "n_slices": 7749, "qembed_local_s_p50": "cached", "cfg": {"EMB": "06b", "S1_HARD": 0.4, "S1_LOW": 0.57, "TOP1": 5, "TOPN": 1, "NDOC": 3, "CANDS": 12, "PICK_SL": 2, "ROUTER_MAX": 3, "GEN_EFFORT": "low", "UNIT_CAP": 6000, "SHORT": 12000, "SHORT2": 12000, "HEADER_CAP": 800, "SPECIAL_CAP": 1500, "SLICE_CAP": 1500, "SL_NB": 0, "PROMPT": "v2", "CLAUSE_FROM_QUOTE": false, "SLICE_ALL": false, "VERIFY": "v3", "PARSE": "v2", "QUOTE": "v2", "UNITS": "dense", "EFFECT2": true, "XREF2": true, "XREF_MAX": 2, "XREF_CAP": 1500, "EXP_BUDGET": 4500, "XREF_RANK": true, "XREF_FULL": true, "WHOLE_LOW": true, "SUBQ": true, "SUBQ_CAP": 9000, "SUBQ_MAXDOCS": 5, "NONCE": 0}}
+GEN C:\LegalRAG\experiments\H\h_core.py --method M2 --set holdout3 --tag e06m4g_s1 --cfg <frozen+NONCE>
+python.exe : Traceback (most recent call last):
+At line:1 char:398
++ ... TECODE="1"; & C:\LegalRAG\experiments\C\.venv\Scripts\python.exe run_ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\LegalRAG\experiments\H\h_core.py", line 520, in <module>
+    main()
+    ~~~~^^
+  File "C:\LegalRAG\experiments\H\h_core.py", line 506, in main
+    W = HWorld(); Q, lat = qembed([x["question"] for x in qs])
+                           ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\LegalRAG\experiments\H\h_core.py", line 57, in qembed
+    cache = dict(np.load(QCACHE)) if os.path.exists(QCACHE) else {}
+                 ~~~~~~~^^^^^^^^
+  File "C:\LegalRAG\experiments\C\.venv\Lib\site-packages\numpy\lib\_npyio_impl.py", line 471, in load
+    ret = NpzFile(fid, own_fid=own_fid, allow_pickle=allow_pickle,
+                  pickle_kwargs=pickle_kwargs,
+                  max_header_size=max_header_size)
+  File "C:\LegalRAG\experiments\C\.venv\Lib\site-packages\numpy\lib\_npyio_impl.py", line 197, in __init__
+    _zip = zipfile_factory(fid)
+  File "C:\LegalRAG\experiments\C\.venv\Lib\site-packages\numpy\lib\_npyio_impl.py", line 112, in zipfile_factory
+    return zipfile.ZipFile(file, *args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\zipfile\__init__.py", line 1480, 
+in __init__
+    self._RealGetContents()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\zipfile\__init__.py", line 1570, 
+in _RealGetContents
+    raise BadZipFile("Bad magic number for central directory")
+zipfile.BadZipFile: Bad magic number for central directory
+Traceback (most recent call last):
+  File "C:\LegalRAG\experiments\H2\run_final_h3.py", line 209, in <module>
+    main()
+    ~~~~^^
+  File "C:\LegalRAG\experiments\H2\run_final_h3.py", line 204, in main
+    if a.run: generate(fz, setname, dry=False)
+              ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\LegalRAG\experiments\H2\run_final_h3.py", line 84, in generate
+    if not dry: subprocess.run(c, cwd=HDIR, env=env(), check=True)
+                ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['C:\\LegalRAG\\experiments\\C\\.venv\\Scripts\\python.exe', 
+'C:\\LegalRAG\\experiments\\H\\h_core.py', '--method', 'M2', '--set', 'holdout3', '--tag', 'e06m4g_s1', '--cfg', 
+'{"EMB": "06b", "S1_HARD": 0.4, "S1_LOW": 0.57, "VERIFY": "v3", "PARSE": "v2", "QUOTE": "v2", "UNITS": "dense", 
+"HEADER_CAP": 800, "SPECIAL_CAP": 1500, "SL_NB": 0, "SLICE_CAP": 1500, "TOPN": 1, "PICK_SL": 2, "PROMPT": "v2", 
+"EFFECT2": true, "XREF2": true, "XREF_MAX": 2, "XREF_CAP": 1500, "EXP_BUDGET": 4500, "XREF_RANK": true, "XREF_FULL": 
+true, "WHOLE_LOW": true, "SUBQ": true, "SUBQ_CAP": 9000, "SUBQ_MAXDOCS": 5, "NONCE": 1}']' returned non-zero exit 
+status 1.

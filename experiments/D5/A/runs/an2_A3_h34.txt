@@ -1,0 +1,16 @@
+{'h34': 2} samples
+cand            vs base           : dPerf +0.230 ± 0.120 [tie]  ans +0.230±0.120 (n=116, +23/-19)  unans +0.000±0.000 (n=12, +0/-0)
+candP           vs base           : dPerf +0.343 ± 0.136 [better]  ans +0.374±0.132 (n=116, +27/-19)  unans -0.031±0.031 (n=12, +0/-1)
+candP           vs baseP          : dPerf +0.181 ± 0.113 [tie]  ans +0.212±0.109 (n=116, +23/-20)  unans -0.031±0.031 (n=12, +0/-1)
+baseP           vs base           : dPerf +0.162 ± 0.067 [better]  ans +0.162±0.067 (n=116, +6/-0)  unans +0.000±0.000 (n=12, +0/-0)
+cand_blockrefs  vs base_blockrefs : dPerf +0.230 ± 0.120 [tie]  ans +0.230±0.120 (n=116, +23/-19)  unans +0.000±0.000 (n=12, +0/-0)
+  cand vs base [soi] ans-part +1.895 ± 0.688 n=15 +9/-2
+  cand vs base [rest] ans-part -0.017 ± 0.067 n=101 +14/-17
+  candP vs base [soi] ans-part +2.737 ± 0.660 n=15 +12/-2
+  candP vs base [rest] ans-part +0.024 ± 0.066 n=101 +15/-17
+  candP vs baseP [soi] ans-part +1.642 ± 0.626 n=15 +9/-2
+  candP vs baseP [rest] ans-part -0.000 ± 0.063 n=101 +14/-18
+  by cat cand vs base: multi_doc +0.26 (+6/-10); multi_hop +0.18 (+8/-3); paraphrase +0.29 (+5/-3); single +0.53 (+1/-1); table_appendix -0.02 (+1/-1); unanswerable +0.00 (+0/-0); validity_reasoning +0.06 (+2/-1)
+  by cat candP vs base: multi_doc +0.54 (+7/-10); multi_hop +0.28 (+9/-3); paraphrase +0.57 (+7/-3); single +0.53 (+1/-1); table_appendix -0.02 (+1/-1); unanswerable -0.03 (+0/-1); validity_reasoning +0.06 (+2/-1)
+[ƯT] base {'usd': 0.0022, 'wall_p50': 3.69819, 'wall_p95': 4.79042, 'ttft_p50': 2.57796, 'in_tok': 7762.56667}
+[ƯT] cand {'usd': 0.0026, 'wall_p50': 3.79958, 'wall_p95': 5.054, 'ttft_p50': 2.68167, 'in_tok': 9387.796}

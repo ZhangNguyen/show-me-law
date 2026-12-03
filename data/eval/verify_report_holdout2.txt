@@ -1,0 +1,180 @@
+verify_holdout2: 40 items, 40 pass, 0 fail
+excerpt segments found: 85/85; article check ok/zone-skipped: 85/85 (23 zone-skipped)
+reuse vs old benchmarks (same doc): 0 segments reused; questions checked against 158 old questions
+categories: {"paraphrase": 12, "validity_reasoning": 8, "multi_doc": 6, "table_appendix": 5, "multi_hop": 5, "unanswerable": 4}
+
+[h2_pa_01] paraphrase
+   RESULT: PASS
+   found 33/VBHN-VPQH         Điều 50   OK | Chậm nhất là 15 ngày kể từ ngày quy hoạch đô thị và nông thô
+   found 33/VBHN-VPQH         Điều 50   OK | Quy định quản lý theo quy hoạch đô thị và nông thôn.
+[h2_pa_02] paraphrase
+   RESULT: PASS
+   found 74/2026/NĐ-CP        Điều 26   OK | Tài sản kết cấu hạ tầng thủy lợi bị hư hỏng không thể sử dụn
+   found 74/2026/NĐ-CP        Điều 26   OK | Chủ tịch Ủy ban nhân dân cấp xã quyết định thanh lý đối với 
+   found 74/2026/NĐ-CP        Điều 26   OK | Tài sản kết cấu hạ tầng thủy lợi được thanh lý theo hình thứ
+[h2_pa_03] paraphrase
+   RESULT: PASS
+   found 49/VBHN-VPQH         Điều 51   OK | Kịp thời dừng sử dụng đường cao tốc, trong thời hạn không qu
+[h2_pa_04] paraphrase
+   RESULT: PASS
+   found 12/VBHN-BXD          Điều 16   OK | Chậm nhất bảy (07) ngày làm việc trước ngày dự kiến thực hiệ
+   found 12/VBHN-BXD          Điều 16   OK | a) Chuyến bay thử nghiệm, biểu diễn, thao diễn, huấn luyện;
+[h2_pa_05] paraphrase
+   RESULT: PASS
+   found 11/VBHN-BXD          Điều 21   OK | công dân Việt Nam thường trú tại Việt Nam
+   found 11/VBHN-BXD          Điều 21   OK | c) Có cơ sở bảo dưỡng tàu bay hoặc có hợp đồng dịch vụ với c
+   found 11/VBHN-BXD          Điều 21   OK | d) Thành viên tổ lái được cấp Giấy phép, chứng chỉ phù hợp;
+   found 11/VBHN-BXD          Điều 21   OK | Người đề nghị cấp Giấy chứng nhận đăng ký hoạt động hàng khô
+[h2_pa_06] paraphrase
+   RESULT: PASS
+   found 795/QĐ-UBND          Điều 1    OK | Ít nhất 80% xã, phường, đặc khu có Quỹ chăm sóc và phát huy 
+   found 795/QĐ-UBND          Điều 1    OK | Ít nhất 50% bệnh viện đa khoa, bệnh viện y học cổ truyền có 
+[h2_pa_07] paraphrase
+   RESULT: PASS
+   found 422/QĐ-TTg           Điều 3    zone(appendix/attached/footnote) - skipped | c) Đến hết năm 2027: Triển khai trên phạm vi toàn quốc, bảo 
+   found 422/QĐ-TTg           Điều 3    zone(appendix/attached/footnote) - skipped | 100% tài liệu, hồ sơ vụ án hình sự đủ điều kiện được số hóa 
+   found 422/QĐ-TTg           Điều 3    zone(appendix/attached/footnote) - skipped | b) Đến hết Quý IV năm 2026: Hoàn thành xây dựng và đưa vào v
+[h2_pa_08] paraphrase
+   RESULT: PASS
+   found 48/VBHN-VPQH         Điều 16   OK | chức sắc, chức việc tôn giáo, già làng, trưởng họ tộc, nhà h
+   found 48/VBHN-VPQH         Điều 16   OK | chủ trì, phối hợp với Mặt trận Tổ quốc Việt Nam cùng cấp, cơ
+[h2_pa_09] paraphrase
+   RESULT: PASS
+   found 26/2026/QĐ-UBND      Điều 15   OK | Chu kỳ sao lưu: đối với máy chủ thực hiện sao lưu đầy đủ ít 
+   found 26/2026/QĐ-UBND      Điều 15   OK | Đối với dữ liệu quan trọng sẽ được lưu tại Trung tâm dữ liệu
+[h2_pa_10] paraphrase
+   RESULT: PASS
+   found 1709/QĐ-BKHCN        Điều 3    zone(appendix/attached/footnote) - skipped | chỉ được tư vấn đặt hàng hoặc tư vấn xét tài trợ sau khi có 
+[h2_pa_11] paraphrase
+   RESULT: PASS
+   found 108/TB-VPCP          Điều -    OK | Năm 2026, quyết liệt chỉ đạo giải quyết giám định khoảng 10.
+[h2_pa_12] paraphrase
+   RESULT: PASS
+   found 42/NQ-CP             Điều 1    OK | Thực hiện thẩm quyền của người quyết định đầu tư, tổ chức lậ
+   found 42/NQ-CP             Điều 1    OK | Chủ đầu tư được áp dụng hình thức chỉ định thầu đối với các 
+[h2_vr_01] validity_reasoning
+   RESULT: PASS
+   found 71/2026/NĐ-CP        Điều 55   OK | Nghị định này có hiệu lực thi hành từ ngày 01 tháng 5 năm 20
+   found 71/2026/NĐ-CP        Điều 55   OK | Nghị định số 107/2013/NĐ-CP ngày 20 tháng 9 năm 2013 của Chí
+   found 71/2026/NĐ-CP        Điều 56   OK | xảy ra và kết thúc trước ngày Nghị định này có hiệu lực thi 
+[h2_vr_02] validity_reasoning
+   RESULT: PASS
+   found 33/VBHN-VPQH         Điều 58   OK | Luật này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2025
+   found 33/VBHN-VPQH         Điều 58   OK | Luật Quy hoạch đô thị số 30/2009/QH12 đã được sửa đổi, bổ su
+[h2_vr_03] validity_reasoning
+   RESULT: PASS
+   found 382/QĐ-CHQ           Điều 2    OK | Quyết định này có hiệu lực từ ngày ký và thay thế Quyết định
+[h2_vr_04] validity_reasoning
+   RESULT: PASS
+   found 658/QĐ-BYT           Điều 2    OK | Quyết định này có hiệu lực thi hành kể từ ngày 25/3/2026.
+   found 658/QĐ-BYT           Điều 3    OK | tại Quyết định số 3740/QĐ-BYT ngày 05/12/2025 của Bộ trưởng 
+   found 658/QĐ-BYT           Điều 4    zone(appendix/attached/footnote) - skipped | Trường hợp thay đổi thời gian làm việc hoặc thay đổi tên, đị
+   found 658/QĐ-BYT           Điều 4    zone(appendix/attached/footnote) - skipped | b) Cơ sở khám bệnh, chữa bệnh tư nhân trên địa bàn quản lý (
+[h2_vr_05] validity_reasoning
+   RESULT: PASS
+   found 582/QĐ-BYT           Điều 2    OK | Quyết định này có hiệu lực kể từ ngày ký ban hành và thay th
+[h2_vr_06] validity_reasoning
+   RESULT: PASS
+   found 846/QĐ-BNNMT         Điều 2    OK | Bãi bỏ các nội dung công bố tại Phụ lục II Quyết định số 230
+   found 846/QĐ-BNNMT         Điều 2    OK | tại số thứ tự 9 mục A phần I và nội dung cụ thể tương ứng củ
+[h2_vr_07] validity_reasoning
+   RESULT: PASS
+   found 1176/QĐ-BQP          Điều 2    OK | Sửa đổi, bổ sung 02 (hai) thủ tục hành chính lĩnh vực công n
+   found 1176/QĐ-BQP          Điều 3    OK | Quyết định này có hiệu lực thi hành kể từ ngày ký ban hành.
+   found 1176/QĐ-BQP          Điều 4    zone(appendix/attached/footnote) - skipped | Nghị định số 60/2026/NĐ-CP ngày 13/02/2026 của Chính phủ
+[h2_vr_08] validity_reasoning
+   RESULT: PASS
+   found 26/2026/QĐ-UBND      Điều 2    OK | Quyết định này có hiệu lực thi hành từ ngày 16 tháng 3 năm 2
+   found 26/2026/QĐ-UBND      Điều 2    OK | Quyết định số 12/2015/QĐ-UBND ngày 10 tháng 3 năm 2015 của Ủ
+[h2_md_01] multi_doc
+   RESULT: PASS
+   found 99/TB-VPCP           Điều -    OK | Phối hợp chặt chẽ với các cấp chính quyền địa phương xử lý d
+   found 110/TB-VPCP          Điều -    OK | phải hoàn thành đồng bộ với Dự án Cảng hàng không quốc tế Gi
+   found 110/TB-VPCP          Điều -    zone(appendix/attached/footnote) - skipped | Hoàn thành các công trình thiết yếu để phục vụ Hội nghị APEC
+[h2_md_02] multi_doc
+   RESULT: PASS
+   found 33/NQ-CP             Điều -    OK | Chính phủ thống nhất dự án Luật Hộ tịch (sửa đổi) do Bộ Tư p
+   found 33/NQ-CP             Điều -    OK | Phân công Phó Thủ tướng Chính phủ Hồ Quốc Dũng trực tiếp chỉ
+   found 47/NQ-CP             Điều 2    OK | Giao Bộ trưởng Bộ Nội vụ thừa ủy quyền Thủ tướng Chính phủ, 
+[h2_md_03] multi_doc
+   RESULT: PASS
+   found 124/TB-VPCP          Điều -    OK | Tỉnh cần huy động lực lượng thanh niên tham gia hướng dẫn ng
+   found 1563/HD-UBTVQH15     Điều -    OK | Chậm nhất là 10 ngày kể từ ngày bế mạc kỳ họp, Thường trực H
+[h2_md_04] multi_doc
+   RESULT: PASS
+   found 580/QĐ-BYT           Điều 2    OK | Rà soát, cập nhật quy trình nội bộ giải quyết TTHC bảo đảm p
+   found 207/QĐ-BHXH          Điều 2    OK | Giao Văn phòng Bảo hiểm xã hội Việt Nam theo dõi, đôn đốc cá
+[h2_md_05] multi_doc
+   RESULT: PASS
+   found 422/QĐ-TTg           Điều 3    OK | Bộ Công an chịu trách nhiệm chủ trì, theo dõi, kiểm tra, đôn
+   found 437/QĐ-TTg           Điều 3    zone(appendix/attached/footnote) - skipped | e) Xây dựng Nghị định của Chính phủ về hoạt động mật mã dân 
+   found 437/QĐ-TTg           Điều 3    zone(appendix/attached/footnote) - skipped | Cơ quan chủ trì: Bộ Quốc phòng.
+   found 437/QĐ-TTg           Điều 3    zone(appendix/attached/footnote) - skipped | Cơ quan phối hợp: Văn phòng Chính phủ, Bộ Công an, Bộ Tư phá
+[h2_md_06] multi_doc
+   RESULT: PASS
+   found 41/NQ-CP             Điều -    zone(appendix/attached/footnote) - skipped | Tốc độ tăng trưởng GDP bình quân/năm (%) ≥ 10,0 Bộ Tài chính
+   found 41/NQ-CP             Điều -    zone(appendix/attached/footnote) - skipped | GDP bình quân đầu người (USD) 8.500
+   found 97/TB-VPCP           Điều -    OK | tăng trưởng kinh tế (GRDP) đạt từ 11% trở lên trong năm 2026
+[h2_ta_01] table_appendix
+   RESULT: PASS
+   found 382/QĐ-CHQ           Điều 3    zone(appendix/attached/footnote) - skipped | Cà phê 1901 Tấn - Chương 09: nhóm 0901 - Chương 21: các phân
+[h2_ta_02] table_appendix
+   RESULT: PASS
+   found 1176/QĐ-BQP          Điều 4    zone(appendix/attached/footnote) - skipped | Bước 2: Tổ chức, doanh nghiệp nộp hồ sơ cho các cơ quan, đơn
+   found 1176/QĐ-BQP          Điều 4    zone(appendix/attached/footnote) - skipped | Bước 3: Trong thời hạn 20 ngày, kể từ ngày nhận đủ hồ sơ hợp
+   found 1176/QĐ-BQP          Điều 4    zone(appendix/attached/footnote) - skipped | * Số lượng hồ sơ: 01 bộ.
+   found 1176/QĐ-BQP          Điều 4    zone(appendix/attached/footnote) - skipped | Thời hạn giải quyết: 32 ngày kể từ ngày nhận đủ hồ sơ hợp lệ
+[h2_ta_03] table_appendix
+   RESULT: PASS
+   found 846/QĐ-BNNMT         Điều 3    zone(appendix/attached/footnote) - skipped | Bước 1: Ủy ban nhân dân cấp tỉnh gửi 01 bộ hồ sơ đề nghị chấ
+   found 846/QĐ-BNNMT         Điều 3    zone(appendix/attached/footnote) - skipped | trong thời hạn 03 ngày làm việc, kể từ ngày nhận hồ sơ
+   found 846/QĐ-BNNMT         Điều 3    zone(appendix/attached/footnote) - skipped | Bước 3: Trong thời hạn 10 ngày làm việc, kể từ ngày nhận đầy
+[h2_ta_04] table_appendix
+   RESULT: PASS
+   found 501/QĐ-BGDĐT         Điều 3    zone(appendix/attached/footnote) - skipped | Kết quả huy động trẻ Vụ Giáo dục Mầm non 1 Tỷ lệ huy động tr
+[h2_ta_05] table_appendix
+   RESULT: PASS
+   found 563/QĐ-BYT           Điều 3    zone(appendix/attached/footnote) - skipped | Danh mục dịch vụ do Quỹ BHYT thanh toán Danh mục dịch vụ do 
+[h2_mh_01] multi_hop
+   RESULT: PASS
+   found 71/2026/NĐ-CP        Điều 15   OK | Phạt tiền từ 15.000.000 đồng đến 25.000.000 đồng đối với hàn
+   found 71/2026/NĐ-CP        Điều 15   OK | g) Chụp ảnh phóng xạ công nghiệp.
+   found 71/2026/NĐ-CP        Điều 4    OK | Đối với tổ chức có cùng hành vi vi phạm hành chính, mức phạt
+[h2_mh_02] multi_hop
+   RESULT: PASS
+   found 74/2026/NĐ-CP        Điều 18   OK | b) Tài sản kết cấu hạ tầng thủy lợi thuộc trường hợp quy địn
+   found 74/2026/NĐ-CP        Điều 18   OK | Chủ tịch Ủy ban nhân dân cấp tỉnh phê duyệt hoặc phân cấp th
+   found 74/2026/NĐ-CP        Điều 18   OK | Trong thời hạn 15 ngày, kể từ ngày nhận được đầy đủ hồ sơ th
+   found 74/2026/NĐ-CP        Điều 19   OK | hiện có đã được cơ quan, người có thẩm quyền phê duyệt dự án
+[h2_mh_03] multi_hop
+   RESULT: PASS
+   found 13/VBHN-BXD          Điều 40   OK | Bên bán đã có Giấy chứng nhận quyền sử dụng đất, quyền sở hữ
+   found 13/VBHN-BXD          Điều 42   OK | bên bán phải nộp 50% tiền sử dụng đất theo quy định của pháp
+[h2_mh_04] multi_hop
+   RESULT: PASS
+   found 33/VBHN-VPQH         Điều 43   OK | Thời hạn rà soát định kỳ quy hoạch đô thị và nông thôn là 05
+   found 33/VBHN-VPQH         Điều 43   OK | theo định kỳ hoặc khi xuất hiện nhu cầu điều chỉnh quy hoạch
+   found 33/VBHN-VPQH         Điều 45   OK | Có sự điều chỉnh về địa giới đơn vị hành chính
+[h2_mh_05] multi_hop
+   RESULT: PASS
+   found 17/2026/TT-BQP       Điều 2    OK | h) Sĩ quan cấp Trung tá, Thiếu tá; sĩ quan trước khi nghỉ hư
+   found 17/2026/TT-BQP       Điều 3    OK | Số lượng phiếu mời an điều dưỡng đối với đối tượng quy định 
+   found 17/2026/TT-BQP       Điều 3    OK | Thời gian an điều dưỡng tại Đoàn an điều dưỡng là 05 ngày/đợ
+[h2_un_01] unanswerable
+   RESULT: PASS
+   absent  'Quân y 103': 0 files []
+   near    'Quân y 110': 1 files ['563_QD-BYT_696825.docx']
+   near    'Lọc màng bụng chu kỳ': 1 files ['563_QD-BYT_696825.docx']
+[h2_un_02] unanswerable
+   RESULT: PASS
+   absent  'thiên tai thành phố Đà Nẵng': 0 files []
+   near    'Quỹ phòng, chống thiên tai thành phố Hà Nội': 1 files ['972_QD-UBND_696841.docx']
+[h2_un_03] unanswerable
+   RESULT: PASS
+   absent  'Người cao tuổi trên địa bàn tỉnh Quảng Ngãi': 0 files []
+   near    'Người cao tuổi trên địa bàn tỉnh Quảng Trị': 1 files ['795_QD-UBND_697080.docx']
+   near    'câu lạc bộ Liên thế hệ': 1 files ['795_QD-UBND_697080.docx']
+[h2_un_04] unanswerable
+   RESULT: PASS
+   absent  'Trung tâm dữ liệu thành phố Huế': 0 files []
+   near    'Trung tâm dữ liệu thành phố Cần Thơ': 1 files ['26_2026_QD-UBND_697648.docx']

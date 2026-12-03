@@ -1,0 +1,167 @@
+{
+ "r3": {
+  "cfg": {},
+  "suff": "94/95",
+  "tok_mean": 7084,
+  "tok_p50": 6066,
+  "tok_p90": 13489,
+  "reproduce_mismatch": 0
+ },
+ "unit3000": {
+  "cfg": {
+   "UNIT_CAP": 3000
+  },
+  "suff": "93/95",
+  "tok_mean": 6039,
+  "tok_p50": 5542,
+  "tok_p90": 10864
+ },
+ "short2_6k": {
+  "cfg": {
+   "SHORT2": 6000
+  },
+  "suff": "94/95",
+  "tok_mean": 7076,
+  "tok_p50": 6066,
+  "tok_p90": 13489
+ },
+ "hdr800": {
+  "cfg": {
+   "HEADER_CAP": 800,
+   "SPECIAL_CAP": 1500
+  },
+  "suff": "94/95",
+  "tok_mean": 6869,
+  "tok_p50": 5923,
+  "tok_p90": 12898
+ },
+ "slice_nb0": {
+  "cfg": {
+   "SL_NB": 0,
+   "SLICE_CAP": 1500
+  },
+  "suff": "94/95",
+  "tok_mean": 6360,
+  "tok_p50": 5336,
+  "tok_p90": 11840
+ },
+ "topn1": {
+  "cfg": {
+   "TOPN": 1
+  },
+  "suff": "94/95",
+  "tok_mean": 6813,
+  "tok_p50": 5709,
+  "tok_p90": 12611
+ },
+ "pick2": {
+  "cfg": {
+   "PICK_SL": 2
+  },
+  "suff": "94/95",
+  "tok_mean": 6550,
+  "tok_p50": 5580,
+  "tok_p90": 12280
+ },
+ "B1": {
+  "cfg": {
+   "UNIT_CAP": 3000,
+   "SHORT2": 6000,
+   "HEADER_CAP": 800,
+   "SPECIAL_CAP": 1500
+  },
+  "suff": "93/95",
+  "tok_mean": 5813,
+  "tok_p50": 5423,
+  "tok_p90": 10280
+ },
+ "B2": {
+  "cfg": {
+   "UNIT_CAP": 3000,
+   "SHORT2": 6000,
+   "HEADER_CAP": 800,
+   "SPECIAL_CAP": 1500,
+   "SL_NB": 0,
+   "SLICE_CAP": 1500
+  },
+  "suff": "93/95",
+  "tok_mean": 5075,
+  "tok_p50": 4593,
+  "tok_p90": 8734
+ },
+ "C1": {
+  "cfg": {
+   "HEADER_CAP": 800,
+   "SPECIAL_CAP": 1500,
+   "SL_NB": 0,
+   "SLICE_CAP": 1500,
+   "TOPN": 1,
+   "PICK_SL": 2
+  },
+  "suff": "94/95",
+  "tok_mean": 5590,
+  "tok_p50": 4638,
+  "tok_p90": 10273
+ },
+ "C2": {
+  "cfg": {
+   "HEADER_CAP": 800,
+   "SPECIAL_CAP": 1500,
+   "SL_NB": 0,
+   "SLICE_CAP": 1500,
+   "TOPN": 1,
+   "PICK_SL": 2,
+   "UNIT_CAP": 4000
+  },
+  "suff": "93/95",
+  "tok_mean": 4961,
+  "tok_p50": 4260,
+  "tok_p90": 8564
+ },
+ "C3": {
+  "cfg": {
+   "HEADER_CAP": 800,
+   "SPECIAL_CAP": 1500,
+   "SL_NB": 0,
+   "SLICE_CAP": 1500,
+   "TOPN": 1,
+   "PICK_SL": 2,
+   "SHORT2": 6000,
+   "SHORT": 9000
+  },
+  "suff": "94/95",
+  "tok_mean": 5561,
+  "tok_p50": 4638,
+  "tok_p90": 10273
+ },
+ "C4": {
+  "cfg": {
+   "HEADER_CAP": 800,
+   "SPECIAL_CAP": 1500,
+   "SL_NB": 0,
+   "SLICE_CAP": 1500,
+   "TOPN": 1,
+   "PICK_SL": 2,
+   "MAXDOCS": 3
+  },
+  "suff": "94/95",
+  "tok_mean": 5590,
+  "tok_p50": 4638,
+  "tok_p90": 10273
+ },
+ "B3": {
+  "cfg": {
+   "UNIT_CAP": 2500,
+   "SHORT": 9000,
+   "SHORT2": 5000,
+   "HEADER_CAP": 800,
+   "SPECIAL_CAP": 1200,
+   "SL_NB": 0,
+   "SLICE_CAP": 1500
+  },
+  "suff": "92/95",
+  "tok_mean": 4829,
+  "tok_p50": 4415,
+  "tok_p90": 8203
+ }
+}

@@ -1,0 +1,16 @@
+# moi truong va file tam, tao lai duoc
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+.wrangler/
+*.corrupt*
+*.bak
+*.tmp.npz
+
+# bi mat
+.env
+.env.*
+.dev.vars
+*.pem
+*.key

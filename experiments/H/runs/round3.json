@@ -1,0 +1,211 @@
+{
+ "configs": {
+  "base": {
+   "name": "r3+v3 (mốc)",
+   "A": 0.756,
+   "B": 0.722,
+   "R": 0.894,
+   "U_unans": 1.0,
+   "false_abs": 0.111,
+   "J": 0.771,
+   "usd_q": 0.002,
+   "T_p50": 3.695,
+   "T_p90": 4.85,
+   "Perf": 7.979,
+   "Cost": 7.411,
+   "Time": 7.815,
+   "Total": 7.796,
+   "Total_samples": [
+    7.806,
+    7.786
+   ],
+   "t_det_ms_p50_retimed": 20.5,
+   "Total_fixed": 7.796,
+   "se_Total_abs": 0.223
+  },
+  "final": {
+   "name": "M2-A-final",
+   "A": 0.746,
+   "B": 0.704,
+   "R": 0.894,
+   "U_unans": 1.0,
+   "false_abs": 0.125,
+   "J": 0.764,
+   "usd_q": 0.002,
+   "T_p50": 3.375,
+   "T_p90": 4.26,
+   "Perf": 7.892,
+   "Cost": 8.126,
+   "Time": 8.282,
+   "Total": 8.048,
+   "Total_samples": [
+    7.982,
+    8.114
+   ],
+   "t_det_ms_p50_retimed": 20.7,
+   "R1_pass": true,
+   "Total_fixed": 8.048,
+   "se_Total_abs": 0.227
+  },
+  "finalc1": {
+   "name": "M2-A-final+C1",
+   "A": 0.756,
+   "B": 0.712,
+   "R": 0.894,
+   "U_unans": 1.0,
+   "false_abs": 0.125,
+   "J": 0.75,
+   "usd_q": 0.002,
+   "T_p50": 3.375,
+   "T_p90": 3.99,
+   "Perf": 7.882,
+   "Cost": 8.1,
+   "Time": 8.367,
+   "Total": 8.058,
+   "Total_samples": [
+    7.995,
+    8.121
+   ],
+   "t_det_ms_p50_retimed": 20.9,
+   "R1_pass": true,
+   "Total_fixed": 8.058,
+   "se_Total_abs": 0.228
+  }
+ },
+ "paired_vs_base": {
+  "final": {
+   "dPerf": -0.087,
+   "se_Perf": 0.161,
+   "dPerf_answerable": -0.087,
+   "q_changed_ans": 9,
+   "dPerf_unans": 0.0,
+   "q_changed_unans": 0,
+   "dCostTime_in_Total": 0.296,
+   "dTotal": 0.252,
+   "se_Total": 0.08,
+   "verdict_Perf": "tie (|d|<=2SE)",
+   "verdict_Total": "better"
+  },
+  "finalc1": {
+   "dPerf": -0.097,
+   "se_Perf": 0.158,
+   "dPerf_answerable": -0.097,
+   "q_changed_ans": 10,
+   "dPerf_unans": 0.0,
+   "q_changed_unans": 0,
+   "dCostTime_in_Total": 0.31,
+   "dTotal": 0.262,
+   "se_Total": 0.079,
+   "verdict_Perf": "tie (|d|<=2SE)",
+   "verdict_Total": "better"
+  }
+ },
+ "by_cat": {
+  "base": {
+   "paraphrase": {
+    "A": 0.917,
+    "J": 0.792,
+    "n": 12
+   },
+   "validity_reasoning": {
+    "A": 0.833,
+    "J": 0.969,
+    "n": 8
+   },
+   "multi_doc": {
+    "A": 0.583,
+    "J": 0.583,
+    "n": 6
+   },
+   "table_appendix": {
+    "A": 0.6,
+    "J": 1.0,
+    "n": 5
+   },
+   "multi_hop": {
+    "A": 0.608,
+    "J": 0.4,
+    "n": 5
+   },
+   "unanswerable": {
+    "abstain_ok": 1.0,
+    "n": 4
+   }
+  },
+  "final": {
+   "paraphrase": {
+    "A": 0.875,
+    "J": 0.729,
+    "n": 12
+   },
+   "validity_reasoning": {
+    "A": 0.833,
+    "J": 0.969,
+    "n": 8
+   },
+   "multi_doc": {
+    "A": 0.583,
+    "J": 0.583,
+    "n": 6
+   },
+   "table_appendix": {
+    "A": 0.6,
+    "J": 1.0,
+    "n": 5
+   },
+   "multi_hop": {
+    "A": 0.633,
+    "J": 0.5,
+    "n": 5
+   },
+   "unanswerable": {
+    "abstain_ok": 1.0,
+    "n": 4
+   }
+  },
+  "finalc1": {
+   "paraphrase": {
+    "A": 0.875,
+    "J": 0.729,
+    "n": 12
+   },
+   "validity_reasoning": {
+    "A": 0.833,
+    "J": 0.969,
+    "n": 8
+   },
+   "multi_doc": {
+    "A": 0.667,
+    "J": 0.583,
+    "n": 6
+   },
+   "table_appendix": {
+    "A": 0.6,
+    "J": 1.0,
+    "n": 5
+   },
+   "multi_hop": {
+    "A": 0.608,
+    "J": 0.4,
+    "n": 5
+   },
+   "unanswerable": {
+    "abstain_ok": 1.0,
+    "n": 4
+   }
+  }
+ },
+ "paired_final_vs_c1": {
+  "dPerf": -0.01,
+  "se_Perf": 0.084,
+  "dPerf_answerable": -0.01,
+  "q_changed_ans": 7,
+  "dPerf_unans": 0.0,
+  "q_changed_unans": 0,
+  "dCostTime_in_Total": 0.015,
+  "dTotal": 0.009,
+  "se_Total": 0.042,
+  "verdict_Perf": "tie (|d|<=2SE)",
+  "verdict_Total": "tie (|d|<=2SE)"
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "sec": 78.2,
+ "usage": {
+  "prompt_tokens": 17450,
+  "completion_tokens": 4566
+ },
+ "res": {
+  "nodoc_020": {
+   "cite_doc_art_any": 1.0,
+   "cite_doc_art_cl_any": 0.0,
+   "cited": [
+    {
+     "doc_number": "13/VBHN-BXD",
+     "article": "Điều 37",
+     "clause": "Khoản 3"
+    },
+    {
+     "doc_number": "13/VBHN-BXD",
+     "article": "Điều 30",
+     "clause": "Khoản 1"
+    },
+    {
+     "doc_number": "13/VBHN-BXD",
+     "article": "Điều 67",
+     "clause": ""
+    }
+   ]
+  },
+  "nodoc_031": {
+   "cite_doc_art_any": 1.0,
+   "cite_doc_art_cl_any": 1.0,
+   "cited": [
+    {
+     "doc_number": "75/2026/NĐ-CP",
+     "article": "Điều 4",
+     "clause": "Khoản 2"
+    },
+    {
+     "doc_number": "75/2026/NĐ-CP",
+     "article": "Điều 8",
+     "clause": "Khoản 1"
+    },
+    {
+     "doc_number": "75/2026/NĐ-CP",
+     "article": "Điều 8",
+     "clause": "Khoản 2"
+    }
+   ]
+  },
+  "valid_025": {
+   "cite_doc_art_any": 1.0,
+   "cite_doc_art_cl_any": 1.0,
+   "cited": [
+    {
+     "doc_number": "20/2026/TT-BTC",
+     "article": "Điều 10",
+     "clause": "Khoản 1"
+    },
+    {
+     "doc_number": "20/2026/TT-BTC",
+     "article": "Điều 10",
+     "clause": "Khoản 6"
+    }
+   ]
+  },
+  "valid_026": {
+   "cite_doc_art_any": 1.0,
+   "cite_doc_art_cl_any": 1.0,
+   "cited": [
+    {
+     "doc_number": "11/VBHN-BXD",
+     "article": "Điều 5",
+     "clause": ""
+    },
+    {
+     "doc_number": "11/VBHN-BXD",
+     "article": "Điều 5",
+     "clause": "Chú thích [3]"
+    }
+   ]
+  }
+ }
+}

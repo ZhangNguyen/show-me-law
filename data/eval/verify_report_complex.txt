@@ -1,0 +1,171 @@
+verify_complex: 31 items, 31 pass, 0 fail
+excerpt segments found: 91/91; article check ok/zone-skipped: 91/91
+categories: {"multi_doc": 6, "multi_hop": 6, "table_appendix": 5, "paraphrase": 5, "validity_reasoning": 5, "unanswerable": 4}
+
+[cx_md_01] multi_doc
+   RESULT: PASS
+   found 590/QĐ-BYT           Điều 1    OK | Công bố kèm theo Quyết định này 04 (bốn) thủ tục hành chính 
+   found 590/QĐ-BYT           Điều 2    OK | Quyết định này có hiệu lực thi hành kể từ ngày 15 tháng 02 n
+   found 1552/QĐ-UBND         Điều 1    OK | Công bố kèm theo Quyết định này 04 (bốn) thủ tục hành chính 
+   found 1552/QĐ-UBND         Điều 2    OK | Quyết định có hiệu lực thi hành kể từ ngày ký ban hành và bã
+   found 590/QĐ-BYT           Điều 2    OK | Cấp giấy xác nhận nội dung quảng cáo mỹ phẩm
+[cx_md_02] multi_doc
+   RESULT: PASS
+   found 33/2026/QĐ-UBND      Điều 1    OK | Quyết định số 06/2025/QĐ-UBND ngày 01 tháng 7 năm 2025 của Ủ
+   found 33/2026/QĐ-UBND      Điều 1    OK | Quyết định số 91/2025/QĐ-UBND ngày 01 tháng 9 năm 2025 của Ủ
+   found 33/2026/QĐ-UBND      Điều 1    OK | Trung tâm Nuôi dưỡng thương bệnh binh nặng và Điều dưỡng Ngư
+   found 33/2026/QĐ-UBND      Điều 1    OK | Trung tâm Điều dưỡng Người có công Nam Định
+   found 34/2026/QĐ-UBND      Điều 1    OK | Bãi bỏ toàn bộ Quyết định số 08/2025/QĐ-UBND ngày 01 tháng 7
+   found 33/2026/QĐ-UBND      Điều 2    OK | Quyết định này có hiệu lực thi hành kể từ ngày 12 tháng 3 nă
+[cx_md_03] multi_doc
+   RESULT: PASS
+   found 78/KH-UBND           Điều -    OK | Thời hạn kiểm tra không quá 10 ngày, trường hợp phức tạp hoặ
+   found 78/KH-UBND           Điều -    OK | không được quá 01 lần trong năm, trừ trường hợp có dấu hiệu 
+   found 20/2026/QĐ-UBND      Điều 6    OK | Cuộc kiểm tra nội dung về đăng ký kinh doanh đối với hộ kinh
+   found 20/2026/QĐ-UBND      Điều 7    OK | Số lần kiểm tra tại doanh nghiệp, đơn vị trực thuộc doanh ng
+[cx_md_04] multi_doc
+   RESULT: PASS
+   found 438/QĐ-TTg           Điều 1    OK | Hoàn thành xây dựng và đưa vào vận hành an toàn 2 nhà máy đi
+   found 46/NQ-CP             Điều 1    OK | Bộ Tài chính tiếp tục thực hiện nhiệm vụ chủ trì tổ chức thẩ
+   found 46/NQ-CP             Điều 2    OK | tổ chức thẩm định để trình Chính phủ xem xét, quyết định tro
+[cx_md_05] multi_doc
+   RESULT: PASS
+   found 17/2026/TT-BNNMT     Điều 1    OK | Tổ chức, cá nhân gửi 01 bộ hồ sơ đến Cục Thủy sản và Kiểm ng
+   found 17/2026/TT-BNNMT     Điều 3    OK | Thay thế cụm từ “30 ngày” bằng cụm từ “28 ngày” tại điểm d k
+   found 17/2026/TT-BNNMT     Điều 4    OK | Thông tư này có hiệu lực thi hành kể từ ngày 10 tháng 3 năm 
+   found 814/QĐ-BNNMT         Điều 3    zone(appendix/footnote) - skipped | Trường hợp cấp mới: trong thời hạn 28 ngày kể từ khi nhận đủ
+[cx_md_06] multi_doc
+   RESULT: PASS
+   found 367/QĐ-UBND          Điều 1    OK | Công bố kèm theo Quyết định này Danh mục 04 thủ tục hành chí
+   found 367/QĐ-UBND          Điều 2    OK | Quyết định này có hiệu lực thi hành từ ngày 15/02/2026.
+   found 367/QĐ-UBND          Điều 3    zone(appendix/footnote) - skipped | Cấp giấy xác nhận nội dung quảng cáo hóa chất, chế phẩm diệt
+   found 569/QĐ-BYT           Điều 1    OK | Công bố kèm theo Quyết định này 05 (năm) thủ tục hành chính 
+   found 569/QĐ-BYT           Điều 3    zone(appendix/footnote) - skipped | Cấp lại giấy xác nhận nội dung quảng cáo do Cục Quản lý Môi 
+   found 569/QĐ-BYT           Điều 2    OK | Quyết định này có hiệu lực kể từ ngày Thông tư số 03/2026/TT
+[cx_mh_01] multi_hop
+   RESULT: PASS
+   found 11/2026/QĐ-UBND      Điều 20   OK | Trường hợp người bị thu hồi một phần nhà ở nhưng phần cấu tr
+   found 11/2026/QĐ-UBND      Điều 20   OK | b) Mức hỗ trợ tạm cư theo quy định tại điểm b khoản 1 Điều 2
+   found 11/2026/QĐ-UBND      Điều 20   OK | Thời gian hỗ trợ tiền tạm cư là 06 tháng.
+   found 11/2026/QĐ-UBND      Điều 21   OK | An Nhơn, Gò Vấp, An Hội Đông
+   found 11/2026/QĐ-UBND      Điều 21   OK | Đối với hộ có từ 04 nhân khẩu trở xuống: 7.000.000 đồng/hộ/t
+[cx_mh_02] multi_hop
+   RESULT: PASS
+   found 11/2026/QĐ-UBND      Điều 20   OK | Hỗ trợ thêm 01 lần chi phí di chuyển với mức hỗ trợ theo quy
+   found 11/2026/QĐ-UBND      Điều 9    OK | Đối với hộ gia đình, cá nhân di chuyển chỗ ở cũ đến chỗ ở mớ
+[cx_mh_03] multi_hop
+   RESULT: PASS
+   found 19/2026/QĐ-UBND      Điều 16   OK | trừ những trường hợp được miễn trừ đấu nối theo quy định tại
+   found 19/2026/QĐ-UBND      Điều 19   OK | Gần nguồn tiếp nhận mà chất lượng nước thải bảo đảm yêu cầu 
+   found 19/2026/QĐ-UBND      Điều 19   OK | Việc miễn trừ đấu nối trong trường hợp này phải được chủ sở 
+   found 19/2026/QĐ-UBND      Điều 19   OK | Tại địa bàn chưa có mạng lưới thu gom của hệ thống thoát nướ
+[cx_mh_04] multi_hop
+   RESULT: PASS
+   found 29/VBHN-VPQH         Điều 38   OK | Trường hợp quá thời hạn quy định tại Điều 30 của Luật này mà
+   found 29/VBHN-VPQH         Điều 38   OK | Trong thời hạn 05 ngày làm việc kể từ ngày nhận được tố cáo 
+   found 29/VBHN-VPQH         Điều 30   OK | Thời hạn giải quyết tố cáo là không quá 30 ngày kể từ ngày t
+   found 29/VBHN-VPQH         Điều 30   OK | Đối với vụ việc phức tạp thì có thể gia hạn giải quyết tố cá
+   found 29/VBHN-VPQH         Điều 30   OK | Người giải quyết tố cáo quyết định bằng văn bản việc gia hạn
+[cx_mh_05] multi_hop
+   RESULT: PASS
+   found 48/VBHN-VPQH         Điều 18   OK | Đối tượng quy định tại khoản 2 Điều 14 của Luật này khi bồi 
+   found 48/VBHN-VPQH         Điều 14   OK | Trưởng thôn, làng, ấp, bản, buôn, phum, sóc, tổ dân phố (sau
+[cx_mh_06] multi_hop
+   RESULT: PASS
+   found 1784/QĐ-BKHCN        Điều 13   OK | Hội nghị được tổ chức bất thường khi có đề xuất của các đối 
+   found 1784/QĐ-BKHCN        Điều 12   OK | trên cơ sở đề xuất của người đứng đầu cơ quan, đơn vị hoặc k
+   found 1784/QĐ-BKHCN        Điều 13   OK | Hội nghị được tổ chức hợp lệ khi có ít nhất là hai phần ba (
+[cx_ta_01] table_appendix
+   RESULT: PASS
+   found 563/QĐ-BYT           Điều 3    zone(appendix/footnote) - skipped | Phẫu thuật tạo thông động - tĩnh mạch để chạy thận nhân tạo
+   found 563/QĐ-BYT           Điều 3    zone(appendix/footnote) - skipped | 3.996.300
+   found 563/QĐ-BYT           Điều 3    zone(appendix/footnote) - skipped | Chưa bao gồm mạch máu nhân tạo, động mạch chủ nhân tạo.
+[cx_ta_02] table_appendix
+   RESULT: PASS
+   found 785/QĐ-VP            Điều 3    zone(appendix/footnote) - skipped | Thủ tục cấp giấy phép thành lập và công nhận điều lệ quỹ.
+   found 785/QĐ-VP            Điều 3    zone(appendix/footnote) - skipped | (1.014936.H56)
+   found 785/QĐ-VP            Điều 3    zone(appendix/footnote) - skipped | 45 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ
+   found 785/QĐ-VP            Điều 3    zone(appendix/footnote) - skipped | Thủ tục quỹ tự giải thể.
+   found 785/QĐ-VP            Điều 3    zone(appendix/footnote) - skipped | (1.014941.H56)
+   found 785/QĐ-VP            Điều 3    zone(appendix/footnote) - skipped | 30 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ
+[cx_ta_03] table_appendix
+   RESULT: PASS
+   found 780/QĐ-UBND          Điều 4    zone(appendix/footnote) - skipped | Trong ngày làm việc nhận được hồ sơ hợp lệ; nếu thời điểm nh
+   found 780/QĐ-UBND          Điều 4    zone(appendix/footnote) - skipped | thời hạn giải quyết hồ sơ không quá 03 ngày làm việc kể từ n
+   found 780/QĐ-UBND          Điều 4    zone(appendix/footnote) - skipped | Trường hợp đăng ký trực tuyến: 128.000 đồng/hồ sơ/ thửa/GCN
+[cx_ta_04] table_appendix
+   RESULT: PASS
+   found 478/QĐ-BTC           Điều 3    zone(appendix/footnote) - skipped | Đối tượng thực hiện báo cáo: các tổ chức tín dụng do Nhà nướ
+   found 478/QĐ-BTC           Điều 3    zone(appendix/footnote) - skipped | 1.2. Cơ quan nhận báo cáo: Bộ Tài chính, Ngân hàng Nhà nước 
+   found 478/QĐ-BTC           Điều 3    zone(appendix/footnote) - skipped | 1.3. Tần suất thực hiện báo cáo: hàng năm;
+[cx_ta_05] table_appendix
+   RESULT: PASS
+   found 72/2026/NĐ-CP        Điều 2    zone(appendix/footnote) - skipped | 2710.19.71
+   found 72/2026/NĐ-CP        Điều 2    zone(appendix/footnote) - skipped | - - - - Nhiên liệu diesel cho ô tô
+   found 72/2026/NĐ-CP        Điều 2    OK | Nghị định này có hiệu lực kể từ ngày ký đến ngày 30 tháng 4 
+[cx_pp_01] paraphrase
+   RESULT: PASS
+   found 19/2026/QĐ-UBND      Điều 22   OK | Trường hợp các hộ thoát nước không sử dụng nước sạch từ hệ t
+   found 19/2026/QĐ-UBND      Điều 23   OK | Đối với các hộ thoát nước không sử dụng nước sạch từ hệ thốn
+[cx_pp_02] paraphrase
+   RESULT: PASS
+   found 1563/HD-UBTVQH15     Điều -    OK | Kỳ họp thứ nhất của Hội đồng nhân dân khóa mới được tổ chức 
+   found 1563/HD-UBTVQH15     Điều -    OK | Kỳ họp thứ nhất của Hội đồng nhân dân các cấp do Thường trực
+   found 1563/HD-UBTVQH15     Điều -    OK | Chủ tịch Hội đồng nhân dân khóa trước chủ tọa kỳ họp, trường
+[cx_pp_03] paraphrase
+   RESULT: PASS
+   found 49/VBHN-VPQH         Điều 70   OK | Trường hợp cơ sở giáo dục tự tổ chức hoạt động đưa đón trẻ e
+   found 49/VBHN-VPQH         Điều 70   OK | Trường hợp đơn vị kinh doanh vận tải thực hiện đưa đón trẻ e
+   found 49/VBHN-VPQH         Điều 70   OK | Hoạt động vận tải đưa đón trẻ em mầm non, học sinh bằng xe ô
+[cx_pp_04] paraphrase
+   RESULT: PASS
+   found 1314/QĐ-UBND         Điều 11   OK | Thành viên tham gia Đội kiểm tra liên ngành 178 Thành phố đư
+[cx_pp_05] paraphrase
+   RESULT: PASS
+   found 423/QĐ-TTg           Điều 1    OK | Dự kiến đến năm 2050: Tổng quy mô dân số toàn thành phố là k
+[cx_vr_01] validity_reasoning
+   RESULT: PASS
+   found 10/2026/QĐ-TTg       Điều 2    OK | Thay thế Phụ lục I - Tiêu chuẩn, định mức sử dụng máy móc, t
+   found 10/2026/QĐ-TTg       Điều 3    OK | Quyết định này có hiệu lực thi hành kể từ ngày 09 tháng 3 nă
+   found 10/2026/QĐ-TTg       Điều 3    OK | Trường hợp đã trang bị máy móc, thiết bị trước ngày Quyết đị
+[cx_vr_02] validity_reasoning
+   RESULT: PASS
+   found 21/2026/TT-BTC       Điều 1    OK | Thay thế Mẫu số 05/TNDN ban hành kèm theo Thông tư số 80/202
+   found 21/2026/TT-BTC       Điều 2    OK | có hợp đồng chuyển nhượng vốn đã ký trước ngày Nghị định số 
+   found 21/2026/TT-BTC       Điều 3    OK | Thông tư này có hiệu lực thi hành kể từ ngày 17 tháng 3 năm 
+[cx_vr_03] validity_reasoning
+   RESULT: PASS
+   found 18/2026/QĐ-UBND      Điều 1    OK | Quyết định số 39/2017/QĐ-UBND ngày 24 tháng 8 năm 2017 của U
+   found 18/2026/QĐ-UBND      Điều 1    OK | Bãi bỏ toàn bộ 17 văn bản quy phạm pháp luật của Ủy ban nhân
+   found 18/2026/QĐ-UBND      Điều 2    OK | Quyết định này có hiệu lực từ ngày 13 tháng 3 năm 2026.
+[cx_vr_04] validity_reasoning
+   RESULT: PASS
+   found 48/VBHN-VPQH         Điều 8    OK | Quy hoạch hệ thống trung tâm giáo dục quốc phòng và an ninh 
+   found 48/VBHN-VPQH         Điều 47   zone(appendix/footnote) - skipped | Cụm từ “quy hoạch mạng lưới cơ sở giáo dục đại học và sư phạ
+[cx_vr_05] validity_reasoning
+   RESULT: PASS
+   found 732/QĐ-UBND          Điều 1    OK | Bãi bỏ khoản 3 Điều 4 của Quy định chi tiết về quản lý chất 
+   found 732/QĐ-UBND          Điều 1    OK | Bãi bỏ gạch đầu dòng thứ 5 khoản 2 Điều 5 của Quy định chi t
+   found 732/QĐ-UBND          Điều 2    OK | Quyết định này có hiệu lực thi hành kể từ ngày ký.
+[cx_un_01] unanswerable
+   RESULT: PASS
+   absent  'Quân y 103': 0 files []
+   absent  'Bệnh viện 103': 0 files []
+   near    'Quân y 110': 1 files ['563_QD-BYT_696825.docx']
+   near    'tạo thông động - tĩnh mạch': 1 files ['563_QD-BYT_696825.docx']
+[cx_un_02] unanswerable
+   RESULT: PASS
+   absent  'đồng/người/ngày': 0 files []
+   absent  'mức bồi dưỡng': 0 files []
+   near    'chế độ bồi dưỡng đối với người làm nhiệm vụ tiếp công dân': 1 files ['18_2026_QD-UBND_697601.docx']
+[cx_un_03] unanswerable
+   RESULT: PASS
+   absent  'flycam': 0 files []
+   absent  'phép bay cho tàu bay không người lái': 0 files []
+   near    'tàu bay không người lái': 3 files ['10_VBHN-BXD_697639.docx', '11_VBHN-BXD_697808.docx', '12_VBHN-BXD_697641.docx']
+[cx_un_04] unanswerable
+   RESULT: PASS
+   absent  'thu hồi đất trên địa bàn thành phố Hà Nội': 0 files []
+   absent  'tạm cư trên địa bàn thành phố Hà Nội': 0 files []
+   near    'tạm cư': 1 files ['11_2026_QD-UBND_697188.docx']
+   near    'hỗ trợ tiền thuê nhà ở': 1 files ['11_2026_QD-UBND_697188.docx']

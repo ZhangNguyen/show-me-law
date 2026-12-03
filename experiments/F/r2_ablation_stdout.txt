@@ -1,0 +1,13 @@
+() {'all_in': '95/95', 'tok_p50': 6786, 'tok_p90': 10426, 'lost': []}
+('link',) {'all_in': '94/95', 'tok_p50': 6786, 'tok_p90': 10426, 'lost': ['cx_md_06']}
+('short',) {'all_in': '95/95', 'tok_p50': 6693, 'tok_p90': 10503, 'lost': []}
+('header',) {'all_in': '95/95', 'tok_p50': 6477, 'tok_p90': 10039, 'lost': []}
+('special',) {'all_in': '94/95', 'tok_p50': 6344, 'tok_p90': 9706, 'lost': ['cx_md_05']}
+('perdoc',) {'all_in': '95/95', 'tok_p50': 6786, 'tok_p90': 10426, 'lost': []}
+('ops',) {'all_in': '94/95', 'tok_p50': 6786, 'tok_p90': 10296, 'lost': ['cx_md_05']}
+('xref',) {'all_in': '95/95', 'tok_p50': 6632, 'tok_p90': 9600, 'lost': []}
+('fn',) {'all_in': '95/95', 'tok_p50': 6595, 'tok_p90': 10426, 'lost': []}
+('nodezoom',) {'all_in': '95/95', 'tok_p50': 5087, 'tok_p90': 8672, 'lost': []}
+('linezoom',) {'all_in': '94/95', 'tok_p50': 5888, 'tok_p90': 9392, 'lost': ['cx_md_04']}
+('nodezoom', 'linezoom') {'all_in': '94/95', 'tok_p50': 4155, 'tok_p90': 7805, 'lost': ['cx_md_04']}
+('link', 'short', 'header', 'special', 'perdoc', 'ops', 'xref', 'fn', 'nodezoom', 'linezoom') {'all_in': '89/95', 'tok_p50': 3050, 'tok_p90': 5455, 'lost': ['valid_026', 'cx_md_01', 'cx_md_04', 'cx_md_05', 'cx_md_06', 'cx_vr_02']}

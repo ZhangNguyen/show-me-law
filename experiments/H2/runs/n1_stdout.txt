@@ -1,0 +1,2 @@
+{"out": "C:\\LegalRAG\\experiments\\H2\\runs\\e06r3n1_M2_dev.jsonl", "n": 99, "errors": 0, "abstained": 6, "world_build_s": 3.5, "slice_build_s": 1.7, "n_slices": 7749, "qembed_local_s_p50": "cached", "cfg": {"EMB": "06b", "S1_HARD": 0.4, "S1_LOW": 0.57, "TOP1": 5, "TOPN": 2, "NDOC": 3, "CANDS": 12, "PICK_SL": 3, "ROUTER_MAX": 3, "GEN_EFFORT": "low", "CLAUSE_FROM_QUOTE": false, "SLICE_ALL": false, "VERIFY": "v2", "PARSE": "v2", "QUOTE": "v2", "UNITS": "dense", "NONCE": 1}}
+runs/e06r3n1_M2_dev.jsonl judged 95 mean 1.863 missing []

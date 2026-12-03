@@ -1,0 +1,3 @@
+{"out": "C:\\LegalRAG\\experiments\\D5\\C\\runs\\v5_s0_holdout4.jsonl", "n": 80, "errors": 0, "abstain": 11, "cached": 0, "min": 5.5}
+v5_s0_holdout4.jsonl judged 74 mean 1.554 missing []
+{"out": "C:\\LegalRAG\\experiments\\D5\\C\\runs\\v5P_s0_holdout4.jsonl", "n": 80, "errors": 0, "abstain": 7, "cached": 79, "min": 0.1}

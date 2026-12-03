@@ -1,0 +1,3149 @@
+{
+"set": "dev4",
+"code": "C:/LegalRAG/experiments/H",
+"cfg": {
+"EMB": "06b",
+"S1_HARD": 0.4,
+"S1_LOW": 0.57,
+"VERIFY": "v3",
+"PARSE": "v2",
+"QUOTE": "v2",
+"UNITS": "dense",
+"HEADER_CAP": 800,
+"SPECIAL_CAP": 1500,
+"SL_NB": 0,
+"SLICE_CAP": 1500,
+"TOPN": 1,
+"PICK_SL": 2,
+"PROMPT": "v2",
+"XREF2": true,
+"XREF_MAX": 2,
+"XREF_CAP": 1500,
+"EXP_BUDGET": 4500,
+"XREF_RANK": true,
+"XREF_FULL": true,
+"WHOLE_LOW": true,
+"SUBQ": true,
+"SUBQ_CAP": 9000,
+"SUBQ_MAXDOCS": 5
+},
+"rows": [
+{
+"id": "nodoc_001",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 2799,
+"ctx_tok": 2391,
+"sel": [
+"28/VBHN-VPQH"
+],
+"s1": 0.7633,
+"gate": "",
+"ms": 86.2
+},
+{
+"id": "nodoc_002",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 6386,
+"ctx_tok": 5830,
+"sel": [
+"28/VBHN-VPQH",
+"20/2026/QĐ-UBND"
+],
+"s1": 0.7685,
+"gate": "",
+"ms": 106.9
+},
+{
+"id": "nodoc_003",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 8796,
+"ctx_tok": 8260,
+"sel": [
+"29/VBHN-VPQH",
+"28/VBHN-VPQH"
+],
+"s1": 0.7042,
+"gate": "",
+"ms": 61.2
+},
+{
+"id": "nodoc_004",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 6508,
+"ctx_tok": 6010,
+"sel": [
+"28/VBHN-VPQH",
+"29/VBHN-VPQH"
+],
+"s1": 0.5849,
+"gate": "",
+"ms": 36.6
+},
+{
+"id": "nodoc_005",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 5359,
+"ctx_tok": 4850,
+"sel": [
+"28/VBHN-VPQH",
+"29/VBHN-VPQH"
+],
+"s1": 0.7261,
+"gate": "",
+"ms": 27.3
+},
+{
+"id": "nodoc_006",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 1817,
+"ctx_tok": 1546,
+"sel": [
+"39/2026/QĐ-UBND"
+],
+"s1": 0.6938,
+"gate": "",
+"ms": 8.3
+},
+{
+"id": "nodoc_007",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 3939,
+"ctx_tok": 3594,
+"sel": [
+"427/QĐ-TTg",
+"49/VBHN-VPQH"
+],
+"s1": 0.6144,
+"gate": "",
+"ms": 20.7
+},
+{
+"id": "nodoc_008",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 3134,
+"ctx_tok": 2851,
+"sel": [
+"427/QĐ-TTg",
+"12/VBHN-BXD"
+],
+"s1": 0.7114,
+"gate": "",
+"ms": 64.3
+},
+{
+"id": "nodoc_009",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 3338,
+"ctx_tok": 3029,
+"sel": [
+"427/QĐ-TTg",
+"426/QĐ-TTg"
+],
+"s1": 0.6808,
+"gate": "",
+"ms": 18.3
+},
+{
+"id": "nodoc_010",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 5709,
+"ctx_tok": 5354,
+"sel": [
+"426/QĐ-TTg",
+"427/QĐ-TTg"
+],
+"s1": 0.838,
+"gate": "",
+"ms": 28.1
+},
+{
+"id": "nodoc_011",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 2344,
+"ctx_tok": 2013,
+"sel": [
+"426/QĐ-TTg"
+],
+"s1": 0.7964,
+"gate": "",
+"ms": 26.1
+},
+{
+"id": "nodoc_012",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 5411,
+"ctx_tok": 4911,
+"sel": [
+"972/QĐ-UBND",
+"426/QĐ-TTg",
+"73/2026/NĐ-CP"
+],
+"s1": 0.7816,
+"gate": "",
+"ms": 73.2
+},
+{
+"id": "nodoc_013",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 4347,
+"ctx_tok": 3933,
+"sel": [
+"972/QĐ-UBND",
+"58/KH-UBND"
+],
+"s1": 0.6803,
+"gate": "",
+"ms": 33.7
+},
+{
+"id": "nodoc_014",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 6267,
+"ctx_tok": 5841,
+"sel": [
+"1314/QĐ-UBND"
+],
+"s1": 0.8388,
+"gate": "",
+"ms": 87.1
+},
+{
+"id": "nodoc_015",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 3500,
+"ctx_tok": 3131,
+"sel": [
+"423/QĐ-BVHTTDL"
+],
+"s1": 0.7039,
+"gate": "",
+"ms": 21.0
+},
+{
+"id": "nodoc_016",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 8258,
+"ctx_tok": 7901,
+"sel": [
+"423/QĐ-BVHTTDL",
+"49/VBHN-VPQH"
+],
+"s1": 0.3848,
+"gate": "s1<0.4",
+"ms": 28.8
+},
+{
+"id": "nodoc_017",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 10838,
+"ctx_tok": 10353,
+"sel": [
+"13/VBHN-BXD",
+"75/2026/NĐ-CP"
+],
+"s1": 0.6961,
+"gate": "",
+"ms": 75.0
+},
+{
+"id": "nodoc_018",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 13872,
+"ctx_tok": 13308,
+"sel": [
+"13/VBHN-BXD",
+"11/2026/QĐ-UBND"
+],
+"s1": 0.6636,
+"gate": "",
+"ms": 47.4
+},
+{
+"id": "nodoc_019",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 14223,
+"ctx_tok": 13668,
+"sel": [
+"13/VBHN-BXD",
+"11/2026/QĐ-UBND"
+],
+"s1": 0.6334,
+"gate": "",
+"ms": 71.6
+},
+{
+"id": "nodoc_020",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 10055,
+"ctx_tok": 9580,
+"sel": [
+"13/VBHN-BXD",
+"795/QĐ-UBND"
+],
+"s1": 0.7285,
+"gate": "",
+"ms": 55.0
+},
+{
+"id": "nodoc_021",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 11489,
+"ctx_tok": 11050,
+"sel": [
+"13/VBHN-BXD",
+"36/NQ-CP"
+],
+"s1": 0.7054,
+"gate": "",
+"ms": 41.8
+},
+{
+"id": "nodoc_022",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 15567,
+"ctx_tok": 15034,
+"sel": [
+"49/VBHN-VPQH",
+"11/2026/QĐ-UBND"
+],
+"s1": 0.636,
+"gate": "",
+"ms": 45.3
+},
+{
+"id": "nodoc_023",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 15450,
+"ctx_tok": 14916,
+"sel": [
+"49/VBHN-VPQH",
+"11/2026/QĐ-UBND"
+],
+"s1": 0.7236,
+"gate": "",
+"ms": 41.8
+},
+{
+"id": "nodoc_024",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 5842,
+"ctx_tok": 5368,
+"sel": [
+"49/VBHN-VPQH",
+"73/2026/NĐ-CP"
+],
+"s1": 0.8016,
+"gate": "",
+"ms": 26.5
+},
+{
+"id": "nodoc_025",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 5342,
+"ctx_tok": 4971,
+"sel": [
+"49/VBHN-VPQH"
+],
+"s1": 0.6955,
+"gate": "",
+"ms": 20.6
+},
+{
+"id": "nodoc_026",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 3617,
+"ctx_tok": 3238,
+"sel": [
+"12/VBHN-BXD"
+],
+"s1": 0.7754,
+"gate": "",
+"ms": 17.5
+},
+{
+"id": "nodoc_027",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 14455,
+"ctx_tok": 13930,
+"sel": [
+"11/VBHN-BXD",
+"10/VBHN-BXD"
+],
+"s1": 0.81,
+"gate": "",
+"ms": 31.0
+},
+{
+"id": "nodoc_028",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 10791,
+"ctx_tok": 10247,
+"sel": [
+"10/VBHN-BXD",
+"11/VBHN-BXD",
+"12/VBHN-BXD"
+],
+"s1": 0.7937,
+"gate": "",
+"ms": 83.7
+},
+{
+"id": "nodoc_029",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 5441,
+"ctx_tok": 5046,
+"sel": [
+"76/2026/NĐ-CP"
+],
+"s1": 0.7281,
+"gate": "",
+"ms": 17.0
+},
+{
+"id": "nodoc_030",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 11467,
+"ctx_tok": 10978,
+"sel": [
+"71/2026/NĐ-CP",
+"438/QĐ-TTg"
+],
+"s1": 0.8445,
+"gate": "",
+"ms": 43.5
+},
+{
+"id": "nodoc_031",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 7426,
+"ctx_tok": 7036,
+"sel": [
+"75/2026/NĐ-CP"
+],
+"s1": 0.732,
+"gate": "",
+"ms": 29.2
+},
+{
+"id": "nodoc_032",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 15559,
+"ctx_tok": 15023,
+"sel": [
+"74/2026/NĐ-CP",
+"73/2026/NĐ-CP"
+],
+"s1": 0.6783,
+"gate": "",
+"ms": 69.6
+},
+{
+"id": "nodoc_033",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 4162,
+"ctx_tok": 3824,
+"sel": [
+"46/NQ-CP",
+"438/QĐ-TTg"
+],
+"s1": 0.876,
+"gate": "",
+"ms": 19.4
+},
+{
+"id": "nodoc_034",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 2052,
+"ctx_tok": 1756,
+"sel": [
+"47/NQ-CP",
+"33/NQ-CP"
+],
+"s1": 0.8136,
+"gate": "",
+"ms": 20.0
+},
+{
+"id": "nodoc_035",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 10595,
+"ctx_tok": 10203,
+"sel": [
+"17/2026/TT-BQP",
+"11/VBHN-BXD"
+],
+"s1": 0.7386,
+"gate": "",
+"ms": 57.5
+},
+{
+"id": "nodoc_036",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 8733,
+"ctx_tok": 8278,
+"sel": [
+"17/2026/TT-BQP",
+"582/QĐ-BYT"
+],
+"s1": 0.7373,
+"gate": "",
+"ms": 22.5
+},
+{
+"id": "nodoc_037",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 8279,
+"ctx_tok": 7800,
+"sel": [
+"26/2026/QĐ-UBND",
+"658/QĐ-BYT"
+],
+"s1": 0.8352,
+"gate": "",
+"ms": 89.7
+},
+{
+"id": "nodoc_038",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 10348,
+"ctx_tok": 9920,
+"sel": [
+"20/2026/TT-BTC",
+"74/2026/NĐ-CP"
+],
+"s1": 0.6789,
+"gate": "",
+"ms": 57.6
+},
+{
+"id": "nodoc_039",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 9814,
+"ctx_tok": 9417,
+"sel": [
+"48/VBHN-VPQH",
+"1781/KH-SGDĐT"
+],
+"s1": 0.6674,
+"gate": "",
+"ms": 15.4
+},
+{
+"id": "nodoc_040",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 9170,
+"ctx_tok": 8775,
+"sel": [
+"33/VBHN-VPQH"
+],
+"s1": 0.5809,
+"gate": "",
+"ms": 27.7
+},
+{
+"id": "nodoc_041",
+"cat": "no_doc_number",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 4537,
+"ctx_tok": 4259,
+"sel": [
+"22/CĐ-TTg",
+"10/CT-UBND"
+],
+"s1": 0.6747,
+"gate": "",
+"ms": 24.1
+},
+{
+"id": "valid_001",
+"cat": "validity",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 3,
+"suff": true,
+"missing": [],
+"in_tok": 1820,
+"ctx_tok": 1546,
+"sel": [
+"39/2026/QĐ-UBND"
+],
+"s1": 0.8487,
+"gate": "",
+"ms": 40.2
+},
+{
+"id": "valid_002",
+"cat": "validity",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 2181,
+"ctx_tok": 1919,
+"sel": [
+"779/QĐ-UBND"
+],
+"s1": 0.8576,
+"gate": "",
+"ms": 32.4
+},
+{
+"id": "valid_003",
+"cat": "validity",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 4136,
+"ctx_tok": 3799,
+"sel": [
+"427/QĐ-TTg",
+"10/2026/NQ-CP"
+],
+"s1": 0.6505,
+"gate": "",
+"ms": 18.6
+},
+{
+"id": "valid_004",
+"cat": "validity",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 3734,
+"ctx_tok": 3399,
+"sel": [
+"426/QĐ-TTg"
+],
+"s1": 0.7561,
+"gate": "",
+"ms": 26.9
+},
+{
+"id": "valid_005",
+"cat": "validity",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 1448,
+"ctx_tok": 1203,
+"sel": [
+"16/2026/TT-BTC"
+],
+"s1": 0.584,
+"gate": "",
+"ms": 4.3
+},
+{
+"id": "valid_006",
+"cat": "validity",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 1469,
+"ctx_tok": 1203,
+"sel": [
+"16/2026/TT-BTC"
+],
+"s1": 0.6446,
+"gate": "",
+"ms": 4.8
+},
+{
+"id": "valid_007",
+"cat": "validity",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 3,
+"suff": true,
+"missing": [],
+"in_tok": 1554,
+"ctx_tok": 1286,
+"sel": [
+"19/2026/TT-BTC"
+],
+"s1": 0.6584,
+"gate": "",
+"ms": 49.0
+},
+{
+"id": "valid_008",
+"cat": "validity",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 1565,
+"ctx_tok": 1286,
+"sel": [
+"19/2026/TT-BTC"
+],
+"s1": 0.7625,
+"gate": "",
+"ms": 17.8
+},
+{
+"id": "valid_009",
+"cat": "validity",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 3720,
+"ctx_tok": 3440,
+"sel": [
+"72/2026/NĐ-CP"
+],
+"s1": 0.7512,
+"gate": "",
+"ms": 60.8
+},
+{
+"id": "valid_010",
+"cat": "validity",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 8677,
+"ctx_tok": 8273,
+"sel": [
+"10/VBHN-BYT"
+],
+"s1": 0.8355,
+"gate": "",
+"ms": 27.4
+},
+{
+"id": "valid_011",
+"cat": "validity",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 8483,
+"ctx_tok": 7986,
+"sel": [
+"10/VBHN-BYT",
+"658/QĐ-BYT"
+],
+"s1": 0.7714,
+"gate": "",
+"ms": 92.8
+},
+{
+"id": "valid_012",
+"cat": "validity",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 6048,
+"ctx_tok": 5533,
+"sel": [
+"76/2026/NĐ-CP",
+"69/2026/NĐ-CP"
+],
+"s1": 0.8047,
+"gate": "",
+"ms": 96.1
+},
+{
+"id": "valid_013",
+"cat": "validity",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 6981,
+"ctx_tok": 6443,
+"sel": [
+"69/2026/NĐ-CP",
+"71/2026/NĐ-CP",
+"28/VBHN-VPQH"
+],
+"s1": 0.7653,
+"gate": "",
+"ms": 91.6
+},
+{
+"id": "valid_014",
+"cat": "validity",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 3,
+"suff": true,
+"missing": [],
+"in_tok": 7443,
+"ctx_tok": 6946,
+"sel": [
+"75/2026/NĐ-CP",
+"73/2026/NĐ-CP"
+],
+"s1": 0.8105,
+"gate": "",
+"ms": 92.6
+},
+{
+"id": "valid_015",
+"cat": "validity",
+"answerable": true,
+"n_seg": 4,
+"n_hit": 4,
+"suff": true,
+"missing": [],
+"in_tok": 11850,
+"ctx_tok": 11426,
+"sel": [
+"74/2026/NĐ-CP"
+],
+"s1": 0.7676,
+"gate": "",
+"ms": 63.2
+},
+{
+"id": "valid_016",
+"cat": "validity",
+"answerable": true,
+"n_seg": 4,
+"n_hit": 4,
+"suff": true,
+"missing": [],
+"in_tok": 4992,
+"ctx_tok": 4576,
+"sel": [
+"11/VBHN-BXD"
+],
+"s1": 0.76,
+"gate": "",
+"ms": 46.9
+},
+{
+"id": "valid_017",
+"cat": "validity",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 5875,
+"ctx_tok": 5459,
+"sel": [
+"12/VBHN-BXD"
+],
+"s1": 0.8736,
+"gate": "",
+"ms": 52.1
+},
+{
+"id": "valid_018",
+"cat": "validity",
+"answerable": true,
+"n_seg": 4,
+"n_hit": 4,
+"suff": true,
+"missing": [],
+"in_tok": 5640,
+"ctx_tok": 5274,
+"sel": [
+"28/VBHN-VPQH"
+],
+"s1": 0.6656,
+"gate": "",
+"ms": 11.6
+},
+{
+"id": "valid_019",
+"cat": "validity",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 12569,
+"ctx_tok": 12144,
+"sel": [
+"33/VBHN-VPQH"
+],
+"s1": 0.7555,
+"gate": "",
+"ms": 66.4
+},
+{
+"id": "valid_020",
+"cat": "validity",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 3,
+"suff": true,
+"missing": [],
+"in_tok": 6614,
+"ctx_tok": 6151,
+"sel": [
+"48/VBHN-VPQH",
+"10/2026/NQ-CP"
+],
+"s1": 0.7554,
+"gate": "",
+"ms": 65.2
+},
+{
+"id": "valid_021",
+"cat": "validity",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 5220,
+"ctx_tok": 4789,
+"sel": [
+"49/VBHN-VPQH",
+"28/VBHN-VPQH"
+],
+"s1": 0.7406,
+"gate": "",
+"ms": 55.6
+},
+{
+"id": "valid_022",
+"cat": "validity",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 1491,
+"ctx_tok": 1231,
+"sel": [
+"1767/QĐ-BKHCN"
+],
+"s1": 0.8635,
+"gate": "",
+"ms": 39.9
+},
+{
+"id": "valid_023",
+"cat": "validity",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 3816,
+"ctx_tok": 3415,
+"sel": [
+"423/QĐ-BVHTTDL",
+"794/QĐ-UBND"
+],
+"s1": 0.827,
+"gate": "",
+"ms": 19.1
+},
+{
+"id": "valid_024",
+"cat": "validity",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 6499,
+"ctx_tok": 6112,
+"sel": [
+"17/2026/TT-BQP"
+],
+"s1": 0.8586,
+"gate": "",
+"ms": 54.8
+},
+{
+"id": "valid_025",
+"cat": "validity",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 6969,
+"ctx_tok": 6561,
+"sel": [
+"20/2026/TT-BTC"
+],
+"s1": 0.6997,
+"gate": "",
+"ms": 59.2
+},
+{
+"id": "valid_026",
+"cat": "validity",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 5697,
+"ctx_tok": 5269,
+"sel": [
+"11/VBHN-BXD"
+],
+"s1": 0.7561,
+"gate": "",
+"ms": 61.3
+},
+{
+"id": "valid_027",
+"cat": "validity",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 6179,
+"ctx_tok": 5883,
+"sel": [
+"12/2026/TT-BCT",
+"590/QĐ-BYT"
+],
+"s1": 0.71,
+"gate": "",
+"ms": 13.2
+},
+{
+"id": "cx_md_01",
+"cat": "multi_doc",
+"answerable": true,
+"n_seg": 5,
+"n_hit": 5,
+"suff": true,
+"missing": [],
+"in_tok": 4091,
+"ctx_tok": 3782,
+"sel": [
+"1552/QĐ-UBND",
+"590/QĐ-BYT"
+],
+"s1": 0.7605,
+"gate": "",
+"ms": 51.9
+},
+{
+"id": "cx_md_02",
+"cat": "multi_doc",
+"answerable": true,
+"n_seg": 6,
+"n_hit": 6,
+"suff": true,
+"missing": [],
+"in_tok": 2260,
+"ctx_tok": 1970,
+"sel": [
+"33/2026/QĐ-UBND",
+"34/2026/QĐ-UBND"
+],
+"s1": 0.699,
+"gate": "",
+"ms": 15.3
+},
+{
+"id": "cx_md_03",
+"cat": "multi_doc",
+"answerable": true,
+"n_seg": 4,
+"n_hit": 4,
+"suff": true,
+"missing": [],
+"in_tok": 6849,
+"ctx_tok": 6397,
+"sel": [
+"20/2026/QĐ-UBND",
+"78/KH-UBND"
+],
+"s1": 0.7602,
+"gate": "",
+"ms": 72.2
+},
+{
+"id": "cx_md_04",
+"cat": "multi_doc",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 3,
+"suff": true,
+"missing": [],
+"in_tok": 3981,
+"ctx_tok": 3613,
+"sel": [
+"46/NQ-CP",
+"438/QĐ-TTg",
+"36/NQ-CP"
+],
+"s1": 0.7583,
+"gate": "",
+"ms": 75.5
+},
+{
+"id": "cx_md_05",
+"cat": "multi_doc",
+"answerable": true,
+"n_seg": 4,
+"n_hit": 4,
+"suff": true,
+"missing": [],
+"in_tok": 10296,
+"ctx_tok": 9676,
+"sel": [
+"814/QĐ-BNNMT",
+"17/2026/TT-BNNMT",
+"12/VBHN-BXD",
+"74/2026/NĐ-CP"
+],
+"s1": 0.6074,
+"gate": "",
+"ms": 72.4
+},
+{
+"id": "cx_md_06",
+"cat": "multi_doc",
+"answerable": true,
+"n_seg": 6,
+"n_hit": 6,
+"suff": true,
+"missing": [],
+"in_tok": 3854,
+"ctx_tok": 3548,
+"sel": [
+"367/QĐ-UBND",
+"569/QĐ-BYT"
+],
+"s1": 0.7124,
+"gate": "",
+"ms": 46.7
+},
+{
+"id": "cx_mh_01",
+"cat": "multi_hop",
+"answerable": true,
+"n_seg": 5,
+"n_hit": 5,
+"suff": true,
+"missing": [],
+"in_tok": 16750,
+"ctx_tok": 16135,
+"sel": [
+"11/2026/QĐ-UBND",
+"13/VBHN-BXD"
+],
+"s1": 0.6857,
+"gate": "",
+"ms": 84.7
+},
+{
+"id": "cx_mh_02",
+"cat": "multi_hop",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 14637,
+"ctx_tok": 14046,
+"sel": [
+"11/2026/QĐ-UBND",
+"13/VBHN-BXD"
+],
+"s1": 0.7211,
+"gate": "",
+"ms": 87.2
+},
+{
+"id": "cx_mh_03",
+"cat": "multi_hop",
+"answerable": true,
+"n_seg": 4,
+"n_hit": 4,
+"suff": true,
+"missing": [],
+"in_tok": 5416,
+"ctx_tok": 4943,
+"sel": [
+"19/2026/QĐ-UBND"
+],
+"s1": 0.6422,
+"gate": "",
+"ms": 24.1
+},
+{
+"id": "cx_mh_04",
+"cat": "multi_hop",
+"answerable": true,
+"n_seg": 5,
+"n_hit": 5,
+"suff": true,
+"missing": [],
+"in_tok": 4911,
+"ctx_tok": 4487,
+"sel": [
+"29/VBHN-VPQH",
+"75/2026/NĐ-CP"
+],
+"s1": 0.756,
+"gate": "",
+"ms": 66.9
+},
+{
+"id": "cx_mh_05",
+"cat": "multi_hop",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 9653,
+"ctx_tok": 9135,
+"sel": [
+"48/VBHN-VPQH",
+"17/2026/TT-BQP"
+],
+"s1": 0.7618,
+"gate": "",
+"ms": 32.5
+},
+{
+"id": "cx_mh_06",
+"cat": "multi_hop",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 3,
+"suff": true,
+"missing": [],
+"in_tok": 5875,
+"ctx_tok": 5405,
+"sel": [
+"1784/QĐ-BKHCN"
+],
+"s1": 0.7119,
+"gate": "",
+"ms": 69.2
+},
+{
+"id": "cx_ta_01",
+"cat": "table_appendix",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 3,
+"suff": true,
+"missing": [],
+"in_tok": 4017,
+"ctx_tok": 3675,
+"sel": [
+"563/QĐ-BYT"
+],
+"s1": 0.5776,
+"gate": "",
+"ms": 46.1
+},
+{
+"id": "cx_ta_02",
+"cat": "table_appendix",
+"answerable": true,
+"n_seg": 6,
+"n_hit": 6,
+"suff": true,
+"missing": [],
+"in_tok": 5267,
+"ctx_tok": 4884,
+"sel": [
+"785/QĐ-VP"
+],
+"s1": 0.748,
+"gate": "",
+"ms": 63.5
+},
+{
+"id": "cx_ta_03",
+"cat": "table_appendix",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 3,
+"suff": true,
+"missing": [],
+"in_tok": 6089,
+"ctx_tok": 5688,
+"sel": [
+"780/QĐ-UBND",
+"20/2026/TT-BTC"
+],
+"s1": 0.6019,
+"gate": "",
+"ms": 51.8
+},
+{
+"id": "cx_ta_04",
+"cat": "table_appendix",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 3,
+"suff": true,
+"missing": [],
+"in_tok": 7691,
+"ctx_tok": 7180,
+"sel": [
+"478/QĐ-BTC",
+"73/2026/NĐ-CP",
+"20/2026/QĐ-UBND"
+],
+"s1": 0.7418,
+"gate": "",
+"ms": 75.1
+},
+{
+"id": "cx_ta_05",
+"cat": "table_appendix",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 3,
+"suff": true,
+"missing": [],
+"in_tok": 5344,
+"ctx_tok": 5010,
+"sel": [
+"72/2026/NĐ-CP",
+"36/NQ-CP",
+"563/QĐ-BYT"
+],
+"s1": 0.6456,
+"gate": "",
+"ms": 53.5
+},
+{
+"id": "cx_pp_01",
+"cat": "paraphrase",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 6222,
+"ctx_tok": 5764,
+"sel": [
+"19/2026/QĐ-UBND",
+"74/2026/NĐ-CP"
+],
+"s1": 0.6235,
+"gate": "",
+"ms": 51.1
+},
+{
+"id": "cx_pp_02",
+"cat": "paraphrase",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 3,
+"suff": true,
+"missing": [],
+"in_tok": 9155,
+"ctx_tok": 8726,
+"sel": [
+"1563/HD-UBTVQH15",
+"36/NQ-CP",
+"1784/QĐ-BKHCN"
+],
+"s1": 0.6568,
+"gate": "",
+"ms": 57.8
+},
+{
+"id": "cx_pp_03",
+"cat": "paraphrase",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 3,
+"suff": true,
+"missing": [],
+"in_tok": 11662,
+"ctx_tok": 11132,
+"sel": [
+"49/VBHN-VPQH",
+"13/VBHN-BXD"
+],
+"s1": 0.6424,
+"gate": "",
+"ms": 65.7
+},
+{
+"id": "cx_pp_04",
+"cat": "paraphrase",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 4005,
+"ctx_tok": 3615,
+"sel": [
+"1314/QĐ-UBND"
+],
+"s1": 0.6663,
+"gate": "",
+"ms": 21.4
+},
+{
+"id": "cx_pp_05",
+"cat": "paraphrase",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 5143,
+"ctx_tok": 4719,
+"sel": [
+"423/QĐ-TTg",
+"795/QĐ-UBND"
+],
+"s1": 0.5484,
+"gate": "",
+"ms": 55.0
+},
+{
+"id": "cx_vr_01",
+"cat": "validity_reasoning",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 3,
+"suff": true,
+"missing": [],
+"in_tok": 10061,
+"ctx_tok": 9619,
+"sel": [
+"10/2026/QĐ-TTg",
+"74/2026/NĐ-CP"
+],
+"s1": 0.8092,
+"gate": "",
+"ms": 74.7
+},
+{
+"id": "cx_vr_02",
+"cat": "validity_reasoning",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 3,
+"suff": true,
+"missing": [],
+"in_tok": 9406,
+"ctx_tok": 8897,
+"sel": [
+"21/2026/TT-BTC",
+"20/2026/TT-BTC"
+],
+"s1": 0.6709,
+"gate": "",
+"ms": 50.8
+},
+{
+"id": "cx_vr_03",
+"cat": "validity_reasoning",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 3,
+"suff": true,
+"missing": [],
+"in_tok": 4030,
+"ctx_tok": 3659,
+"sel": [
+"18/2026/QĐ-UBND",
+"28/VBHN-VPQH"
+],
+"s1": 0.6163,
+"gate": "",
+"ms": 29.2
+},
+{
+"id": "cx_vr_04",
+"cat": "validity_reasoning",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 5567,
+"ctx_tok": 5059,
+"sel": [
+"48/VBHN-VPQH",
+"501/QĐ-BGDĐT"
+],
+"s1": 0.8119,
+"gate": "",
+"ms": 78.2
+},
+{
+"id": "cx_vr_05",
+"cat": "validity_reasoning",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 3,
+"suff": true,
+"missing": [],
+"in_tok": 2708,
+"ctx_tok": 2354,
+"sel": [
+"732/QĐ-UBND",
+"28/VBHN-VPQH",
+"29/VBHN-VPQH"
+],
+"s1": 0.8354,
+"gate": "",
+"ms": 58.4
+},
+{
+"id": "cx_un_01",
+"cat": "unanswerable",
+"answerable": false,
+"n_seg": 0,
+"n_hit": 0,
+"suff": false,
+"missing": [],
+"in_tok": 4004,
+"ctx_tok": 3675,
+"sel": [
+"563/QĐ-BYT"
+],
+"s1": 0.5167,
+"gate": "anchor not in selected docs: ['Quân y 103'] (s1=0.517)",
+"ms": 11.6
+},
+{
+"id": "cx_un_02",
+"cat": "unanswerable",
+"answerable": false,
+"n_seg": 0,
+"n_hit": 0,
+"suff": false,
+"missing": [],
+"in_tok": 2131,
+"ctx_tok": 1884,
+"sel": [
+"18/2026/QĐ-UBND"
+],
+"s1": 0.4447,
+"gate": "",
+"ms": 6.0
+},
+{
+"id": "cx_un_03",
+"cat": "unanswerable",
+"answerable": false,
+"n_seg": 0,
+"n_hit": 0,
+"suff": false,
+"missing": [],
+"in_tok": 17581,
+"ctx_tok": 16951,
+"sel": [
+"11/VBHN-BXD",
+"10/VBHN-BXD",
+"12/VBHN-BXD"
+],
+"s1": 0.5313,
+"gate": "anchor not in selected docs: ['flycam'] (s1=0.531)",
+"ms": 72.1
+},
+{
+"id": "cx_un_04",
+"cat": "unanswerable",
+"answerable": false,
+"n_seg": 0,
+"n_hit": 0,
+"suff": false,
+"missing": [],
+"in_tok": 11470,
+"ctx_tok": 10914,
+"sel": [
+"11/2026/QĐ-UBND",
+"13/VBHN-BXD"
+],
+"s1": 0.6705,
+"gate": "",
+"ms": 36.5
+},
+{
+"id": "ho_md_01",
+"cat": "multi_doc",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 3,
+"suff": true,
+"missing": [],
+"in_tok": 5486,
+"ctx_tok": 5115,
+"sel": [
+"10/CT-UBND",
+"36/NQ-CP",
+"28/VBHN-VPQH"
+],
+"s1": 0.5827,
+"gate": "",
+"ms": 57.7
+},
+{
+"id": "ho_md_02",
+"cat": "multi_doc",
+"answerable": true,
+"n_seg": 5,
+"n_hit": 4,
+"suff": false,
+"missing": [
+"Xây dựng, trình Chính phủ, Thủ tướng Chính phủ ban hành văn bản quy phạm pháp luật để sửa đổi, bổ sung, thay thế hoặc bãi bỏ các văn bản trong Danh mục ban hành kèm theo Nghị quyết này trước ngày 01 tháng 4 năm 2026"
+],
+"in_tok": 10151,
+"ctx_tok": 9550,
+"sel": [
+"10/2026/NQ-CP",
+"73/2026/NĐ-CP",
+"75/2026/NĐ-CP"
+],
+"s1": 0.6494,
+"gate": "",
+"ms": 118.9
+},
+{
+"id": "ho_md_03",
+"cat": "multi_doc",
+"answerable": true,
+"n_seg": 4,
+"n_hit": 4,
+"suff": true,
+"missing": [],
+"in_tok": 6030,
+"ctx_tok": 5728,
+"sel": [
+"23/CĐ-TTg",
+"21/CĐ-TTg"
+],
+"s1": 0.6328,
+"gate": "",
+"ms": 53.3
+},
+{
+"id": "ho_md_04",
+"cat": "multi_doc",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 3,
+"suff": true,
+"missing": [],
+"in_tok": 9187,
+"ctx_tok": 8717,
+"sel": [
+"447/QĐ-BCT",
+"405/QĐ-BCT"
+],
+"s1": 0.6874,
+"gate": "",
+"ms": 27.9
+},
+{
+"id": "ho_md_05",
+"cat": "multi_doc",
+"answerable": true,
+"n_seg": 4,
+"n_hit": 3,
+"suff": false,
+"missing": [
+"Luật sửa đổi, bổ sung một số điều của Luật Quản lý nợ công số 141/2025/QH15"
+],
+"in_tok": 8028,
+"ctx_tok": 7573,
+"sel": [
+"440/QĐ-BTC",
+"10/2026/NQ-CP"
+],
+"s1": 0.781,
+"gate": "",
+"ms": 105.5
+},
+{
+"id": "ho_md_06",
+"cat": "multi_doc",
+"answerable": true,
+"n_seg": 4,
+"n_hit": 3,
+"suff": false,
+"missing": [
+"Bãi bỏ Quyết định số 54/2024/QĐ-UBND ngày 09 tháng 9 năm 2024 của Ủy ban nhân dân tỉnh ban hành Quy chế quản lý, phân cấp quản lý hòa giải viên lao động trên địa bàn tỉnh Thanh Hóa"
+],
+"in_tok": 4460,
+"ctx_tok": 4137,
+"sel": [
+"789/QĐ-UBND",
+"446/QĐ-UBND",
+"732/QĐ-UBND",
+"1767/QĐ-BKHCN"
+],
+"s1": 0.6689,
+"gate": "",
+"ms": 50.2
+},
+{
+"id": "ho_mh_01",
+"cat": "multi_hop",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 3,
+"suff": true,
+"missing": [],
+"in_tok": 10579,
+"ctx_tok": 10122,
+"sel": [
+"73/2026/NĐ-CP"
+],
+"s1": 0.6836,
+"gate": "",
+"ms": 77.3
+},
+{
+"id": "ho_mh_02",
+"cat": "multi_hop",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 14904,
+"ctx_tok": 14318,
+"sel": [
+"73/2026/NĐ-CP",
+"75/2026/NĐ-CP",
+"499/QĐ-BGDĐT"
+],
+"s1": 0.5863,
+"gate": "",
+"ms": 48.0
+},
+{
+"id": "ho_mh_03",
+"cat": "multi_hop",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 3,
+"suff": true,
+"missing": [],
+"in_tok": 10595,
+"ctx_tok": 10134,
+"sel": [
+"73/2026/NĐ-CP"
+],
+"s1": 0.6666,
+"gate": "",
+"ms": 68.7
+},
+{
+"id": "ho_mh_04",
+"cat": "multi_hop",
+"answerable": true,
+"n_seg": 5,
+"n_hit": 5,
+"suff": true,
+"missing": [],
+"in_tok": 7464,
+"ctx_tok": 6913,
+"sel": [
+"10/VBHN-BXD",
+"11/VBHN-BXD",
+"441/QĐ-TTg"
+],
+"s1": 0.7496,
+"gate": "",
+"ms": 82.1
+},
+{
+"id": "ho_mh_05",
+"cat": "multi_hop",
+"answerable": true,
+"n_seg": 4,
+"n_hit": 4,
+"suff": true,
+"missing": [],
+"in_tok": 6339,
+"ctx_tok": 5857,
+"sel": [
+"10/VBHN-BXD",
+"441/QĐ-TTg"
+],
+"s1": 0.8047,
+"gate": "",
+"ms": 72.1
+},
+{
+"id": "ho_ta_01",
+"cat": "table_appendix",
+"answerable": true,
+"n_seg": 5,
+"n_hit": 5,
+"suff": true,
+"missing": [],
+"in_tok": 6531,
+"ctx_tok": 6108,
+"sel": [
+"331/QĐ-BXD",
+"74/2026/NĐ-CP",
+"28/VBHN-VPQH"
+],
+"s1": 0.7407,
+"gate": "",
+"ms": 76.3
+},
+{
+"id": "ho_ta_02",
+"cat": "table_appendix",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 3,
+"suff": true,
+"missing": [],
+"in_tok": 6233,
+"ctx_tok": 5932,
+"sel": [
+"142/QĐ-QLD",
+"20/2026/QĐ-UBND"
+],
+"s1": 0.5649,
+"gate": "",
+"ms": 51.0
+},
+{
+"id": "ho_ta_03",
+"cat": "table_appendix",
+"answerable": true,
+"n_seg": 4,
+"n_hit": 4,
+"suff": true,
+"missing": [],
+"in_tok": 3808,
+"ctx_tok": 3515,
+"sel": [
+"794/QĐ-UBND",
+"499/QĐ-BGDĐT"
+],
+"s1": 0.7065,
+"gate": "",
+"ms": 48.5
+},
+{
+"id": "ho_ta_04",
+"cat": "table_appendix",
+"answerable": true,
+"n_seg": 5,
+"n_hit": 5,
+"suff": true,
+"missing": [],
+"in_tok": 8799,
+"ctx_tok": 8437,
+"sel": [
+"10/CT-UBND",
+"22/CĐ-TTg",
+"438/QĐ-TTg",
+"13/VBHN-BXD"
+],
+"s1": 0.6714,
+"gate": "",
+"ms": 53.5
+},
+{
+"id": "ho_ta_05",
+"cat": "table_appendix",
+"answerable": true,
+"n_seg": 4,
+"n_hit": 4,
+"suff": true,
+"missing": [],
+"in_tok": 6246,
+"ctx_tok": 5814,
+"sel": [
+"750/QĐ-BNNMT",
+"499/QĐ-BGDĐT",
+"17/2026/TT-BNNMT"
+],
+"s1": 0.7449,
+"gate": "",
+"ms": 59.6
+},
+{
+"id": "ho_pp_01",
+"cat": "paraphrase",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 12057,
+"ctx_tok": 11583,
+"sel": [
+"586/QĐ-BYT",
+"10/VBHN-BYT",
+"658/QĐ-BYT",
+"29/VBHN-VPQH"
+],
+"s1": 0.5158,
+"gate": "",
+"ms": 50.0
+},
+{
+"id": "ho_pp_02",
+"cat": "paraphrase",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 7653,
+"ctx_tok": 7407,
+"sel": [
+"1377/QĐ-UBND"
+],
+"s1": 0.4675,
+"gate": "",
+"ms": 6.3
+},
+{
+"id": "ho_pp_03",
+"cat": "paraphrase",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 3,
+"suff": true,
+"missing": [],
+"in_tok": 2021,
+"ctx_tok": 1718,
+"sel": [
+"654/TB-KHH",
+"28/VBHN-VPQH"
+],
+"s1": 0.666,
+"gate": "",
+"ms": 47.5
+},
+{
+"id": "ho_pp_04",
+"cat": "paraphrase",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 4225,
+"ctx_tok": 3859,
+"sel": [
+"618/QĐ-BGDĐT",
+"48/VBHN-VPQH"
+],
+"s1": 0.6066,
+"gate": "",
+"ms": 13.5
+},
+{
+"id": "ho_pp_05",
+"cat": "paraphrase",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 5000,
+"ctx_tok": 4621,
+"sel": [
+"73/2026/NĐ-CP"
+],
+"s1": 0.6242,
+"gate": "",
+"ms": 66.0
+},
+{
+"id": "ho_vr_01",
+"cat": "validity_reasoning",
+"answerable": true,
+"n_seg": 4,
+"n_hit": 4,
+"suff": true,
+"missing": [],
+"in_tok": 5934,
+"ctx_tok": 5506,
+"sel": [
+"73/2026/NĐ-CP"
+],
+"s1": 0.7218,
+"gate": "",
+"ms": 40.3
+},
+{
+"id": "ho_vr_02",
+"cat": "validity_reasoning",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 3,
+"suff": true,
+"missing": [],
+"in_tok": 2797,
+"ctx_tok": 2499,
+"sel": [
+"618/QĐ-BGDĐT"
+],
+"s1": 0.7222,
+"gate": "",
+"ms": 53.6
+},
+{
+"id": "ho_vr_03",
+"cat": "validity_reasoning",
+"answerable": true,
+"n_seg": 5,
+"n_hit": 5,
+"suff": true,
+"missing": [],
+"in_tok": 4718,
+"ctx_tok": 4284,
+"sel": [
+"10/2026/NQ-CP",
+"28/VBHN-VPQH"
+],
+"s1": 0.7367,
+"gate": "",
+"ms": 77.2
+},
+{
+"id": "ho_vr_04",
+"cat": "validity_reasoning",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 2072,
+"ctx_tok": 1739,
+"sel": [
+"789/QĐ-UBND",
+"780/QĐ-UBND"
+],
+"s1": 0.6158,
+"gate": "",
+"ms": 22.4
+},
+{
+"id": "ho_vr_05",
+"cat": "validity_reasoning",
+"answerable": true,
+"n_seg": 4,
+"n_hit": 4,
+"suff": true,
+"missing": [],
+"in_tok": 8439,
+"ctx_tok": 7974,
+"sel": [
+"403/QĐ-BCT",
+"17/2026/TT-BNNMT",
+"13/VBHN-BXD"
+],
+"s1": 0.8028,
+"gate": "",
+"ms": 85.1
+},
+{
+"id": "ho_un_01",
+"cat": "unanswerable",
+"answerable": false,
+"n_seg": 0,
+"n_hit": 0,
+"suff": false,
+"missing": [],
+"in_tok": 6226,
+"ctx_tok": 5932,
+"sel": [
+"142/QĐ-QLD",
+"20/2026/QĐ-UBND"
+],
+"s1": 0.5691,
+"gate": "",
+"ms": 43.4
+},
+{
+"id": "ho_un_02",
+"cat": "unanswerable",
+"answerable": false,
+"n_seg": 0,
+"n_hit": 0,
+"suff": false,
+"missing": [],
+"in_tok": 2763,
+"ctx_tok": 2499,
+"sel": [
+"618/QĐ-BGDĐT"
+],
+"s1": 0.5071,
+"gate": "",
+"ms": 5.5
+},
+{
+"id": "ho_un_03",
+"cat": "unanswerable",
+"answerable": false,
+"n_seg": 0,
+"n_hit": 0,
+"suff": false,
+"missing": [],
+"in_tok": 7992,
+"ctx_tok": 7591,
+"sel": [
+"403/QĐ-BCT",
+"814/QĐ-BNNMT"
+],
+"s1": 0.6439,
+"gate": "",
+"ms": 41.0
+},
+{
+"id": "ho_un_04",
+"cat": "unanswerable",
+"answerable": false,
+"n_seg": 0,
+"n_hit": 0,
+"suff": false,
+"missing": [],
+"in_tok": 6029,
+"ctx_tok": 5708,
+"sel": [
+"331/QĐ-BXD",
+"42/NQ-CP"
+],
+"s1": 0.6206,
+"gate": "",
+"ms": 20.5
+},
+{
+"id": "ho_sg_01",
+"cat": "single",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 3949,
+"ctx_tok": 3570,
+"sel": [
+"437/QĐ-TTg"
+],
+"s1": 0.6611,
+"gate": "",
+"ms": 66.5
+},
+{
+"id": "ho_sg_02",
+"cat": "single",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 5672,
+"ctx_tok": 5191,
+"sel": [
+"10/VBHN-BXD",
+"11/VBHN-BXD"
+],
+"s1": 0.7837,
+"gate": "",
+"ms": 62.8
+},
+{
+"id": "ho_sg_03",
+"cat": "single",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 10999,
+"ctx_tok": 10569,
+"sel": [
+"331/QĐ-BXD",
+"74/2026/NĐ-CP",
+"20/2026/QĐ-UBND"
+],
+"s1": 0.5698,
+"gate": "",
+"ms": 77.1
+},
+{
+"id": "ho_sg_04",
+"cat": "single",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 3906,
+"ctx_tok": 3521,
+"sel": [
+"142/QĐ-QLD",
+"48/VBHN-VPQH"
+],
+"s1": 0.8479,
+"gate": "",
+"ms": 65.0
+},
+{
+"id": "h2_pa_01",
+"cat": "paraphrase",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 14812,
+"ctx_tok": 14262,
+"sel": [
+"33/VBHN-VPQH",
+"13/VBHN-BXD"
+],
+"s1": 0.6031,
+"gate": "",
+"ms": 126.0
+},
+{
+"id": "h2_pa_02",
+"cat": "paraphrase",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 3,
+"suff": true,
+"missing": [],
+"in_tok": 15408,
+"ctx_tok": 14860,
+"sel": [
+"74/2026/NĐ-CP",
+"49/VBHN-VPQH",
+"11/2026/QĐ-UBND"
+],
+"s1": 0.5583,
+"gate": "",
+"ms": 97.3
+},
+{
+"id": "h2_pa_03",
+"cat": "paraphrase",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 10961,
+"ctx_tok": 10537,
+"sel": [
+"49/VBHN-VPQH",
+"99/TB-VPCP"
+],
+"s1": 0.6044,
+"gate": "",
+"ms": 30.0
+},
+{
+"id": "h2_pa_04",
+"cat": "paraphrase",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 5611,
+"ctx_tok": 5204,
+"sel": [
+"12/VBHN-BXD"
+],
+"s1": 0.6256,
+"gate": "",
+"ms": 18.0
+},
+{
+"id": "h2_pa_05",
+"cat": "paraphrase",
+"answerable": true,
+"n_seg": 4,
+"n_hit": 4,
+"suff": true,
+"missing": [],
+"in_tok": 14398,
+"ctx_tok": 13848,
+"sel": [
+"11/VBHN-BXD",
+"10/VBHN-BXD"
+],
+"s1": 0.6086,
+"gate": "",
+"ms": 41.7
+},
+{
+"id": "h2_pa_06",
+"cat": "paraphrase",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 6956,
+"ctx_tok": 6565,
+"sel": [
+"795/QĐ-UBND",
+"658/QĐ-BYT"
+],
+"s1": 0.7226,
+"gate": "",
+"ms": 50.8
+},
+{
+"id": "h2_pa_07",
+"cat": "paraphrase",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 3,
+"suff": true,
+"missing": [],
+"in_tok": 7872,
+"ctx_tok": 7508,
+"sel": [
+"422/QĐ-TTg"
+],
+"s1": 0.6452,
+"gate": "",
+"ms": 60.4
+},
+{
+"id": "h2_pa_08",
+"cat": "paraphrase",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 5700,
+"ctx_tok": 5185,
+"sel": [
+"48/VBHN-VPQH",
+"501/QĐ-BGDĐT"
+],
+"s1": 0.6079,
+"gate": "",
+"ms": 66.3
+},
+{
+"id": "h2_pa_09",
+"cat": "paraphrase",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 6834,
+"ctx_tok": 6376,
+"sel": [
+"26/2026/QĐ-UBND",
+"422/QĐ-TTg"
+],
+"s1": 0.6853,
+"gate": "",
+"ms": 20.5
+},
+{
+"id": "h2_pa_10",
+"cat": "paraphrase",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 0,
+"suff": false,
+"missing": [
+"chỉ được tư vấn đặt hàng hoặc tư vấn xét tài trợ sau khi có tra cứu thông tin tại Cục Thông tin, Thống kê về các nhiệm vụ có liên quan đến đặt hàng hoặc đề xuất tài trợ đảm bảo không trùng lặp"
+],
+"in_tok": 6278,
+"ctx_tok": 5831,
+"sel": [
+"814/QĐ-BNNMT",
+"438/QĐ-TTg"
+],
+"s1": 0.5342,
+"gate": "",
+"ms": 29.3
+},
+{
+"id": "h2_pa_11",
+"cat": "paraphrase",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 5818,
+"ctx_tok": 5511,
+"sel": [
+"108/TB-VPCP",
+"29/VBHN-VPQH"
+],
+"s1": 0.6017,
+"gate": "",
+"ms": 51.3
+},
+{
+"id": "h2_pa_12",
+"cat": "paraphrase",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 12490,
+"ctx_tok": 12020,
+"sel": [
+"42/NQ-CP",
+"49/VBHN-VPQH",
+"13/VBHN-BXD"
+],
+"s1": 0.7144,
+"gate": "",
+"ms": 78.4
+},
+{
+"id": "h2_vr_01",
+"cat": "validity_reasoning",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 1,
+"suff": false,
+"missing": [
+"Nghị định này có hiệu lực thi hành từ ngày 01 tháng 5 năm 2026",
+"Nghị định số 107/2013/NĐ-CP ngày 20 tháng 9 năm 2013 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực năng lượng nguyên tử hết hiệu lực"
+],
+"in_tok": 12260,
+"ctx_tok": 11753,
+"sel": [
+"71/2026/NĐ-CP",
+"438/QĐ-TTg"
+],
+"s1": 0.6989,
+"gate": "",
+"ms": 56.6
+},
+{
+"id": "h2_vr_02",
+"cat": "validity_reasoning",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 7825,
+"ctx_tok": 7366,
+"sel": [
+"33/VBHN-VPQH",
+"49/VBHN-VPQH"
+],
+"s1": 0.667,
+"gate": "",
+"ms": 73.5
+},
+{
+"id": "h2_vr_03",
+"cat": "validity_reasoning",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 3443,
+"ctx_tok": 3093,
+"sel": [
+"382/QĐ-CHQ"
+],
+"s1": 0.6779,
+"gate": "",
+"ms": 21.1
+},
+{
+"id": "h2_vr_04",
+"cat": "validity_reasoning",
+"answerable": true,
+"n_seg": 4,
+"n_hit": 3,
+"suff": false,
+"missing": [
+"Quyết định này có hiệu lực thi hành kể từ ngày 25/3/2026"
+],
+"in_tok": 8957,
+"ctx_tok": 8458,
+"sel": [
+"658/QĐ-BYT",
+"10/VBHN-BYT",
+"580/QĐ-BYT"
+],
+"s1": 0.7038,
+"gate": "",
+"ms": 80.7
+},
+{
+"id": "h2_vr_05",
+"cat": "validity_reasoning",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 4317,
+"ctx_tok": 3886,
+"sel": [
+"582/QĐ-BYT",
+"586/QĐ-BYT"
+],
+"s1": 0.7592,
+"gate": "",
+"ms": 26.7
+},
+{
+"id": "h2_vr_06",
+"cat": "validity_reasoning",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 5316,
+"ctx_tok": 4836,
+"sel": [
+"846/QĐ-BNNMT",
+"814/QĐ-BNNMT"
+],
+"s1": 0.7797,
+"gate": "",
+"ms": 42.5
+},
+{
+"id": "h2_vr_07",
+"cat": "validity_reasoning",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 3,
+"suff": true,
+"missing": [],
+"in_tok": 4744,
+"ctx_tok": 4306,
+"sel": [
+"1176/QĐ-BQP",
+"19/2026/QĐ-UBND",
+"29/VBHN-VPQH"
+],
+"s1": 0.7411,
+"gate": "",
+"ms": 72.7
+},
+{
+"id": "h2_vr_08",
+"cat": "validity_reasoning",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 5592,
+"ctx_tok": 5110,
+"sel": [
+"26/2026/QĐ-UBND",
+"447/QĐ-BCT",
+"10/2026/NQ-CP"
+],
+"s1": 0.7914,
+"gate": "",
+"ms": 66.4
+},
+{
+"id": "h2_md_01",
+"cat": "multi_doc",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 3,
+"suff": true,
+"missing": [],
+"in_tok": 8613,
+"ctx_tok": 8285,
+"sel": [
+"110/TB-VPCP",
+"99/TB-VPCP",
+"631/QĐ-BYT"
+],
+"s1": 0.6908,
+"gate": "",
+"ms": 52.6
+},
+{
+"id": "h2_md_02",
+"cat": "multi_doc",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 3,
+"suff": true,
+"missing": [],
+"in_tok": 4542,
+"ctx_tok": 4136,
+"sel": [
+"33/NQ-CP",
+"47/NQ-CP",
+"28/VBHN-VPQH",
+"98/TB-VPCP"
+],
+"s1": 0.7838,
+"gate": "",
+"ms": 77.5
+},
+{
+"id": "h2_md_03",
+"cat": "multi_doc",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 5362,
+"ctx_tok": 4984,
+"sel": [
+"124/TB-VPCP",
+"1563/HD-UBTVQH15"
+],
+"s1": 0.6744,
+"gate": "",
+"ms": 74.7
+},
+{
+"id": "h2_md_04",
+"cat": "multi_doc",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 5682,
+"ctx_tok": 5268,
+"sel": [
+"580/QĐ-BYT",
+"207/QĐ-BHXH",
+"74/2026/NĐ-CP"
+],
+"s1": 0.7915,
+"gate": "",
+"ms": 77.0
+},
+{
+"id": "h2_md_05",
+"cat": "multi_doc",
+"answerable": true,
+"n_seg": 4,
+"n_hit": 4,
+"suff": true,
+"missing": [],
+"in_tok": 8431,
+"ctx_tok": 7934,
+"sel": [
+"422/QĐ-TTg",
+"437/QĐ-TTg"
+],
+"s1": 0.7072,
+"gate": "",
+"ms": 117.9
+},
+{
+"id": "h2_md_06",
+"cat": "multi_doc",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 3,
+"suff": true,
+"missing": [],
+"in_tok": 6248,
+"ctx_tok": 5900,
+"sel": [
+"97/TB-VPCP",
+"41/NQ-CP"
+],
+"s1": 0.6753,
+"gate": "",
+"ms": 56.6
+},
+{
+"id": "h2_ta_01",
+"cat": "table_appendix",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 5329,
+"ctx_tok": 4963,
+"sel": [
+"382/QĐ-CHQ",
+"75/2026/NĐ-CP"
+],
+"s1": 0.6638,
+"gate": "",
+"ms": 58.6
+},
+{
+"id": "h2_ta_02",
+"cat": "table_appendix",
+"answerable": true,
+"n_seg": 4,
+"n_hit": 4,
+"suff": true,
+"missing": [],
+"in_tok": 3446,
+"ctx_tok": 3071,
+"sel": [
+"1176/QĐ-BQP"
+],
+"s1": 0.7264,
+"gate": "",
+"ms": 64.5
+},
+{
+"id": "h2_ta_03",
+"cat": "table_appendix",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 3,
+"suff": true,
+"missing": [],
+"in_tok": 3788,
+"ctx_tok": 3384,
+"sel": [
+"846/QĐ-BNNMT"
+],
+"s1": 0.6528,
+"gate": "",
+"ms": 56.4
+},
+{
+"id": "h2_ta_04",
+"cat": "table_appendix",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 5133,
+"ctx_tok": 4729,
+"sel": [
+"501/QĐ-BGDĐT",
+"49/VBHN-VPQH",
+"447/QĐ-BCT"
+],
+"s1": 0.6341,
+"gate": "",
+"ms": 51.9
+},
+{
+"id": "h2_ta_05",
+"cat": "table_appendix",
+"answerable": true,
+"n_seg": 1,
+"n_hit": 1,
+"suff": true,
+"missing": [],
+"in_tok": 5074,
+"ctx_tok": 4656,
+"sel": [
+"563/QĐ-BYT",
+"586/QĐ-BYT"
+],
+"s1": 0.5712,
+"gate": "",
+"ms": 59.4
+},
+{
+"id": "h2_mh_01",
+"cat": "multi_hop",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 2,
+"suff": false,
+"missing": [
+"Đối với tổ chức có cùng hành vi vi phạm hành chính, mức phạt tiền bằng 02 lần mức phạt tiền đối với cá nhân"
+],
+"in_tok": 9982,
+"ctx_tok": 9522,
+"sel": [
+"71/2026/NĐ-CP",
+"438/QĐ-TTg"
+],
+"s1": 0.6831,
+"gate": "",
+"ms": 27.9
+},
+{
+"id": "h2_mh_02",
+"cat": "multi_hop",
+"answerable": true,
+"n_seg": 4,
+"n_hit": 4,
+"suff": true,
+"missing": [],
+"in_tok": 11940,
+"ctx_tok": 11488,
+"sel": [
+"74/2026/NĐ-CP"
+],
+"s1": 0.6428,
+"gate": "",
+"ms": 78.6
+},
+{
+"id": "h2_mh_03",
+"cat": "multi_hop",
+"answerable": true,
+"n_seg": 2,
+"n_hit": 2,
+"suff": true,
+"missing": [],
+"in_tok": 13232,
+"ctx_tok": 12615,
+"sel": [
+"13/VBHN-BXD",
+"11/2026/QĐ-UBND",
+"20/2026/TT-BTC",
+"28/VBHN-VPQH"
+],
+"s1": 0.6604,
+"gate": "",
+"ms": 121.8
+},
+{
+"id": "h2_mh_04",
+"cat": "multi_hop",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 3,
+"suff": true,
+"missing": [],
+"in_tok": 10672,
+"ctx_tok": 10216,
+"sel": [
+"33/VBHN-VPQH"
+],
+"s1": 0.6478,
+"gate": "",
+"ms": 107.1
+},
+{
+"id": "h2_mh_05",
+"cat": "multi_hop",
+"answerable": true,
+"n_seg": 3,
+"n_hit": 2,
+"suff": false,
+"missing": [
+"h) Sĩ quan cấp Trung tá, Thiếu tá; sĩ quan trước khi nghỉ hưu giữ chức vụ hoặc đã giữ chức vụ chỉ huy Tiểu đoàn và tương đương"
+],
+"in_tok": 7905,
+"ctx_tok": 7491,
+"sel": [
+"17/2026/TT-BQP"
+],
+"s1": 0.6667,
+"gate": "",
+"ms": 62.3
+},
+{
+"id": "h2_un_01",
+"cat": "unanswerable",
+"answerable": false,
+"n_seg": 0,
+"n_hit": 0,
+"suff": false,
+"missing": [],
+"in_tok": 5431,
+"ctx_tok": 5029,
+"sel": [
+"563/QĐ-BYT",
+"658/QĐ-BYT"
+],
+"s1": 0.5789,
+"gate": "",
+"ms": 9.0
+},
+{
+"id": "h2_un_02",
+"cat": "unanswerable",
+"answerable": false,
+"n_seg": 0,
+"n_hit": 0,
+"suff": false,
+"missing": [],
+"in_tok": 5237,
+"ctx_tok": 4791,
+"sel": [
+"972/QĐ-UBND",
+"97/TB-VPCP"
+],
+"s1": 0.5826,
+"gate": "",
+"ms": 59.7
+},
+{
+"id": "h2_un_03",
+"cat": "unanswerable",
+"answerable": false,
+"n_seg": 0,
+"n_hit": 0,
+"suff": false,
+"missing": [],
+"in_tok": 9170,
+"ctx_tok": 8780,
+"sel": [
+"795/QĐ-UBND",
+"41/NQ-CP"
+],
+"s1": 0.6542,
+"gate": "",
+"ms": 23.4
+},
+{
+"id": "h2_un_04",
+"cat": "unanswerable",
+"answerable": false,
+"n_seg": 0,
+"n_hit": 0,
+"suff": false,
+"missing": [],
+"in_tok": 7593,
+"ctx_tok": 7105,
+"sel": [
+"26/2026/QĐ-UBND",
+"422/QĐ-TTg"
+],
+"s1": 0.723,
+"gate": "",
+"ms": 27.0
+}
+]
+}

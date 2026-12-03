@@ -1,0 +1,148 @@
+start Wed Dec  2 20:26:05 SEAST 2026
+{"out": "C:\\LegalRAG\\experiments\\D7\\prompt\\runs\\K1P_s0_holdout5.jsonl", "n": 100, "pass2": 4, "abstain": 7, "new_llm_calls": 101, "spec": 0, "jev_err": 0, "min": 6.6}
+{"out": "C:\\LegalRAG\\experiments\\D7\\prompt\\runs\\K1P_s1_holdout5.jsonl", "n": 100, "pass2": 4, "abstain": 7, "new_llm_calls": 101, "spec": 0, "jev_err": 0, "min": 6.5}
+Traceback (most recent call last):
+  File "C:\LegalRAG\experiments\D7\prompt\run_final.py", line 49, in <module>
+    main()
+    ~~~~^^
+  File "C:\LegalRAG\experiments\D7\prompt\run_final.py", line 41, in main
+    t0 = time.time(); res = F.run_set(W, qs, a.cfg, n, a.threads)
+                            ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\LegalRAG\experiments\D7\prompt\final_core.py", line 288, in run_set
+    with ThreadPoolExecutor(threads) as ex: G1 = dict(zip([x["id"] for x in todo], ex.map(lambda x: gen(x["question"], P1[x["id"]][1], W), todo)))
+                                                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 645, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 312, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 454, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 396, in __get_result
+    raise self._exception
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\concurrent\futures\thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\concurrent\futures\thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "C:\LegalRAG\experiments\D7\prompt\final_core.py", line 288, in <lambda>
+    with ThreadPoolExecutor(threads) as ex: G1 = dict(zip([x["id"] for x in todo], ex.map(lambda x: gen(x["question"], P1[x["id"]][1], W), todo)))
+                                                                                                    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\LegalRAG\experiments\D7\prompt\final_core.py", line 173, in gen
+    txt, sec, cached = llm.call(p, effort=H.CFG["GEN_EFFORT"])
+                       ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\LegalRAG\experiments\D7\prompt\llm.py", line 59, in call
+    raise RuntimeError(f"codex failed: {last}")
+RuntimeError: codex failed: , visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 3rd, 2026 12:31 AM.
+ERROR: You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 3rd, 2026 12:31 AM.
+
+retry K1PS 1 Wed Dec  2 20:46:54 SEAST 2026
+Traceback (most recent call last):
+  File "C:\LegalRAG\experiments\D7\prompt\run_final.py", line 49, in <module>
+    main()
+    ~~~~^^
+  File "C:\LegalRAG\experiments\D7\prompt\run_final.py", line 41, in main
+    t0 = time.time(); res = F.run_set(W, qs, a.cfg, n, a.threads)
+                            ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\LegalRAG\experiments\D7\prompt\final_core.py", line 288, in run_set
+    with ThreadPoolExecutor(threads) as ex: G1 = dict(zip([x["id"] for x in todo], ex.map(lambda x: gen(x["question"], P1[x["id"]][1], W), todo)))
+                                                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 645, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 312, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 454, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 396, in __get_result
+    raise self._exception
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\concurrent\futures\thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\concurrent\futures\thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "C:\LegalRAG\experiments\D7\prompt\final_core.py", line 288, in <lambda>
+    with ThreadPoolExecutor(threads) as ex: G1 = dict(zip([x["id"] for x in todo], ex.map(lambda x: gen(x["question"], P1[x["id"]][1], W), todo)))
+                                                                                                    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\LegalRAG\experiments\D7\prompt\final_core.py", line 173, in gen
+    txt, sec, cached = llm.call(p, effort=H.CFG["GEN_EFFORT"])
+                       ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\LegalRAG\experiments\D7\prompt\llm.py", line 59, in call
+    raise RuntimeError(f"codex failed: {last}")
+RuntimeError: codex failed: , visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 3rd, 2026 12:31 AM.
+ERROR: You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 3rd, 2026 12:31 AM.
+
+retry K1PS 2 Wed Dec  2 20:52:38 SEAST 2026
+Traceback (most recent call last):
+  File "C:\LegalRAG\experiments\D7\prompt\run_final.py", line 49, in <module>
+    main()
+    ~~~~^^
+  File "C:\LegalRAG\experiments\D7\prompt\run_final.py", line 41, in main
+    t0 = time.time(); res = F.run_set(W, qs, a.cfg, n, a.threads)
+                            ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\LegalRAG\experiments\D7\prompt\final_core.py", line 288, in run_set
+    with ThreadPoolExecutor(threads) as ex: G1 = dict(zip([x["id"] for x in todo], ex.map(lambda x: gen(x["question"], P1[x["id"]][1], W), todo)))
+                                                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 645, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 312, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 454, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 396, in __get_result
+    raise self._exception
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\concurrent\futures\thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\concurrent\futures\thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "C:\LegalRAG\experiments\D7\prompt\final_core.py", line 288, in <lambda>
+    with ThreadPoolExecutor(threads) as ex: G1 = dict(zip([x["id"] for x in todo], ex.map(lambda x: gen(x["question"], P1[x["id"]][1], W), todo)))
+                                                                                                    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\LegalRAG\experiments\D7\prompt\final_core.py", line 173, in gen
+    txt, sec, cached = llm.call(p, effort=H.CFG["GEN_EFFORT"])
+                       ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\LegalRAG\experiments\D7\prompt\llm.py", line 59, in call
+    raise RuntimeError(f"codex failed: {last}")
+RuntimeError: codex failed: , visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 3rd, 2026 12:31 AM.
+ERROR: You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 3rd, 2026 12:31 AM.
+
+retry K1PS 3 Wed Dec  2 20:58:23 SEAST 2026
+Traceback (most recent call last):
+  File "C:\LegalRAG\experiments\D7\prompt\score_final.py", line 105, in <module>
+    rows = [compare(a.set, gold, fb, judged(cn, a.set, pool), a.base, cn) for cn in a.cands]
+                                     ~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\LegalRAG\experiments\D7\prompt\score_final.py", line 23, in judged
+    _, miss = judge.judge_file(f, workers=3); assert not miss, (f, miss)
+              ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\LegalRAG\experiments\H\judge.py", line 36, in judge_file
+    for got in ex.map(one, batches): out.update({k: max(0, min(2, v)) for k, v in got.items() if k in out})
+               ~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 645, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 312, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 454, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 396, in __get_result
+    raise self._exception
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\concurrent\futures\thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\concurrent\futures\thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "C:\LegalRAG\experiments\H\judge.py", line 29, in one
+    txt, _, _ = llm.call(PROMPT + "\n" + items + ("\n" * attempt), model=JUDGE_MODEL)
+                ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\LegalRAG\experiments\D7\prompt\llm.py", line 59, in call
+    raise RuntimeError(f"codex failed: {last}")
+RuntimeError: codex failed: , visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 3rd, 2026 12:31 AM.
+ERROR: You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Dec 3rd, 2026 12:31 AM.
+
+DONE Wed Dec  2 21:04:59 SEAST 2026

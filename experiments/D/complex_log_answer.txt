@@ -1,0 +1,18 @@
+11 q 398275 chars {'s': 123.9, 'in': 139439, 'out': 4489, 'reasoning': 2360, 'raw_len': 5710} parsed 11
+13 q 398956 chars {'s': 394.0, 'in': 123659, 'out': 13796, 'reasoning': 9782, 'raw_len': 11616} parsed 13
+retry after 20 s: 429 b'{"error":{"message":"Rate limit exceeded: free-models-per-day. Add 5 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit","code":429,"metadata":{"headers":{"X-RateLimit-Limit":"50","X-RateLimit-Remaining":"0","X-Rate'
+retry after 60 s: 429 b'{"error":{"message":"Rate limit exceeded: free-models-per-day. Add 5 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit","code":429,"metadata":{"headers":{"X-RateLimit-Limit":"50","X-RateLimit-Remaining":"0","X-Rate'
+retry after 120 s: 429 b'{"error":{"message":"Rate limit exceeded: free-models-per-day. Add 5 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit","code":429,"metadata":{"headers":{"X-RateLimit-Limit":"50","X-RateLimit-Remaining":"0","X-Rate'
+Traceback (most recent call last):
+  File "C:\AI\LegalRAG\experiments\D\complex.py", line 34, in <module>
+    {"route": lambda: nav2.route(1), "answer": lambda: nav2.answer(budget=int(sys.argv[2]) if len(sys.argv) > 2 else 170_000),
+  File "C:\AI\LegalRAG\experiments\D\complex.py", line 34, in <lambda>
+    {"route": lambda: nav2.route(1), "answer": lambda: nav2.answer(budget=int(sys.argv[2]) if len(sys.argv) > 2 else 170_000),
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\AI\LegalRAG\experiments\D\nav2.py", line 120, in answer
+    js, c = llm(ANS_P.format(docs=docs, qs=qs), 40000)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\AI\LegalRAG\experiments\D\nav2.py", line 71, in llm
+    if wait is None: raise RuntimeError(err)
+                     ^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: 429 b'{"error":{"message":"Rate limit exceeded: free-models-per-day. Add 5 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit","code":429,"metadata":{"headers":{"X-RateLimit-Limit":"50","X-RateLimit-Remaining":"0","X-Rate'

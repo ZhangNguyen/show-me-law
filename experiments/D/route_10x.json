@@ -1,0 +1,226 @@
+{
+ "mult": 10,
+ "catalog_entries": 1080,
+ "catalog_chars": 368329,
+ "usage": {
+  "s": 364.0,
+  "in": 223112,
+  "out": 19079,
+  "reasoning": 17254,
+  "raw_len": 2670
+ },
+ "routes": {
+  "nodoc_001": [
+   "28/VBHN-VPQH",
+   "2840/VBHN-VPQH"
+  ],
+  "nodoc_002": [
+   "28/VBHN-VPQH",
+   "2840/VBHN-VPQH"
+  ],
+  "nodoc_003": [
+   "29/VBHN-VPQH",
+   "1478/VBHN-VPQH"
+  ],
+  "nodoc_004": [
+   "29/VBHN-VPQH",
+   "1478/VBHN-VPQH"
+  ],
+  "nodoc_005": [
+   "28/VBHN-VPQH",
+   "29/VBHN-VPQH"
+  ],
+  "nodoc_006": [
+   "39/2026/QĐ-UBND",
+   "2740/2026/QĐ-UBND"
+  ],
+  "nodoc_007": [
+   "427/QĐ-TTg",
+   "1260/QĐ-TTg"
+  ],
+  "nodoc_008": [
+   "427/QĐ-TTg",
+   "1260/QĐ-TTg"
+  ],
+  "nodoc_009": [
+   "427/QĐ-TTg",
+   "1260/QĐ-TTg"
+  ],
+  "nodoc_010": [
+   "426/QĐ-TTg",
+   "1012/QĐ-TTg"
+  ],
+  "nodoc_011": [
+   "426/QĐ-TTg",
+   "1012/QĐ-TTg"
+  ],
+  "nodoc_012": [
+   "972/QĐ-UBND",
+   "2434/QĐ-UBND"
+  ],
+  "nodoc_013": [
+   "972/QĐ-UBND",
+   "2434/QĐ-UBND"
+  ],
+  "nodoc_014": [
+   "1314/QĐ-UBND",
+   "1404/QĐ-UBND"
+  ],
+  "nodoc_015": [
+   "423/QĐ-BVHTTDL",
+   "2929/QĐ-BVHTTDL"
+  ],
+  "nodoc_016": [
+   "423/QĐ-BVHTTDL",
+   "2929/QĐ-BVHTTDL"
+  ],
+  "nodoc_017": [
+   "13/VBHN-BXD",
+   "2060/VBHN-BXD"
+  ],
+  "nodoc_018": [
+   "13/VBHN-BXD",
+   "2060/VBHN-BXD"
+  ],
+  "nodoc_019": [
+   "13/VBHN-BXD",
+   "2060/VBHN-BXD"
+  ],
+  "nodoc_020": [
+   "13/VBHN-BXD",
+   "2060/VBHN-BXD"
+  ],
+  "nodoc_021": [
+   "13/VBHN-BXD",
+   "2060/VBHN-BXD"
+  ],
+  "nodoc_022": [
+   "49/VBHN-VPQH",
+   "2442/VBHN-VPQH"
+  ],
+  "nodoc_023": [
+   "49/VBHN-VPQH",
+   "2442/VBHN-VPQH"
+  ],
+  "nodoc_024": [
+   "49/VBHN-VPQH",
+   "2442/VBHN-VPQH"
+  ],
+  "nodoc_025": [
+   "49/VBHN-VPQH",
+   "2442/VBHN-VPQH"
+  ],
+  "nodoc_026": [
+   "12/VBHN-BXD",
+   "11/VBHN-BXD"
+  ],
+  "nodoc_027": [
+   "12/VBHN-BXD",
+   "11/VBHN-BXD"
+  ],
+  "nodoc_028": [
+   "10/VBHN-BXD",
+   "300/VBHN-BXD"
+  ],
+  "nodoc_029": [
+   "76/2026/NĐ-CP",
+   "2269/2025/NĐ-CP"
+  ],
+  "nodoc_030": [
+   "71/2026/NĐ-CP",
+   "2719/2024/NĐ-CP"
+  ],
+  "nodoc_031": [
+   "75/2026/NĐ-CP",
+   "1787/2025/NĐ-CP"
+  ],
+  "nodoc_032": [
+   "74/2026/NĐ-CP",
+   "808/2025/NĐ-CP"
+  ],
+  "nodoc_033": [
+   "46/NQ-CP",
+   "139/NQ-CP"
+  ],
+  "nodoc_034": [
+   "33/NQ-CP",
+   "1170/NQ-CP"
+  ],
+  "nodoc_035": [
+   "17/2026/TT-BQP",
+   "2705/2025/TT-BQP"
+  ],
+  "nodoc_036": [
+   "17/2026/TT-BQP",
+   "2705/2025/TT-BQP"
+  ],
+  "nodoc_037": [
+   "2929/2026/QĐ-UBND",
+   "2535/2026/QĐ-UBND"
+  ],
+  "nodoc_038": [
+   "20/2026/TT-BTC",
+   "2072/2026/TT-BTC"
+  ],
+  "nodoc_039": [
+   "48/VBHN-VPQH",
+   "1901/VBHN-VPQH"
+  ],
+  "nodoc_040": [
+   "33/VBHN-VPQH",
+   "817/VBHN-VPQH"
+  ],
+  "nodoc_041": [
+   "22/CĐ-TTg",
+   "1461/CĐ-TTg"
+  ],
+  "valid_003": [
+   "427/QĐ-TTg",
+   "1260/QĐ-TTg"
+  ],
+  "valid_004": [
+   "426/QĐ-TTg",
+   "1012/QĐ-TTg"
+  ],
+  "valid_008": [
+   "19/2026/TT-BTC",
+   "2026/2024/TT-BTC"
+  ],
+  "valid_011": [
+   "10/VBHN-BYT",
+   "1286/VBHN-BYT"
+  ],
+  "valid_012": [
+   "76/2026/NĐ-CP",
+   "2269/2025/NĐ-CP"
+  ],
+  "valid_013": [
+   "2822/2024/NĐ-CP",
+   "2580/2023/NĐ-CP"
+  ],
+  "valid_014": [
+   "75/2026/NĐ-CP",
+   "1787/2025/NĐ-CP"
+  ],
+  "valid_019": [
+   "33/VBHN-VPQH",
+   "817/VBHN-VPQH"
+  ],
+  "valid_020": [
+   "48/VBHN-VPQH",
+   "1901/VBHN-VPQH"
+  ],
+  "valid_021": [
+   "49/VBHN-VPQH",
+   "2442/VBHN-VPQH"
+  ],
+  "valid_023": [
+   "423/QĐ-BVHTTDL",
+   "2929/QĐ-BVHTTDL"
+  ],
+  "valid_027": [
+   "12/2026/TT-BCT",
+   "1641/2025/TT-BCT"
+  ]
+ }
+}

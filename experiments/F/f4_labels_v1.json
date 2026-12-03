@@ -1,0 +1,9 @@
+{"note": "Manual labels by Agent F (an LLM reading the source line + surrounding Điều when needed; no human reviewer yet) on the 40-edge seeded sample (random.Random(7)) of strict extractor v1. C=correct type/direction/object (whole doc or node-level), P=direction+object right but only part of the object is affected (scope needed), W=wrong.",
+ "labels": {"0": "P", "1": "C", "2": "C", "3": "W", "4": "C", "5": "W", "6": "C", "7": "P", "8": "P", "9": "C",
+            "10": "C", "11": "C", "12": "C", "13": "C", "14": "C", "15": "W", "16": "C", "17": "C", "18": "C", "19": "W",
+            "20": "P", "21": "C", "22": "C", "23": "P", "24": "C", "25": "C", "26": "P", "27": "C", "28": "C", "29": "C",
+            "30": "C", "31": "C", "32": "C", "33": "W", "34": "C", "35": "P", "36": "C", "37": "W", "38": "C", "39": "P"},
+ "why_wrong": {"3": "R4 took 2nd ref of the title (126/NĐ-CP describes the amended TT)", "5": "item of a 'bãi bỏ' list read as 'thay thế' (numbered intro level bug)",
+               "15": "amendment-history sentence in a VBHN", "19": "QĐ công bố TTHC bị bãi bỏ is not a doc repeal", "33": "same as 5",
+               "37": "same as 19 (object is the repealing TT)"},
+ "summary": "C 26, P 8, W 6 -> type/direction/object right 34/40 = 0.85; exact incl. scope 26/40 (v1 had no scope field)"}

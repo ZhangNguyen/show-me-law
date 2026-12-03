@@ -1,0 +1,31 @@
+{
+ "greedy_drop_order": [
+  [
+   "xref",
+   4494,
+   7194
+  ],
+  [
+   "header",
+   4253,
+   7030
+  ],
+  [
+   "fn",
+   4144,
+   7030
+  ],
+  [
+   "short",
+   4041,
+   6230
+  ]
+ ],
+ "final_off": [
+  "fn",
+  "header",
+  "nodezoom",
+  "short",
+  "xref"
+ ]
+}

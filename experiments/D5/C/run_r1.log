@@ -1,0 +1,2 @@
+{"out": "C:\\LegalRAG\\experiments\\D5\\C\\runs\\base_s0_dev4.jsonl", "n": 173, "errors": 0, "abstain": 18, "cached": 28, "min": 8.9}
+{"out": "C:\\LegalRAG\\experiments\\D5\\C\\runs\\base_s0_holdout3.jsonl", "n": 48, "errors": 0, "abstain": 8, "cached": 4, "min": 2.7}

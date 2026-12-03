@@ -1,0 +1,84 @@
+{
+ "files": {
+  "experiments\\D5\\final\\final_core.py": "77b63b25eaf72307801626a5c77895187757cd58fbf3efdd1180158850b7f8e8",
+  "experiments\\D5\\final\\run_final.py": "2a2967b443590703562290b431f3395b65403107795f789de5b51c00ec5bec50",
+  "experiments\\D5\\final\\score_final.py": "d76f912fc76f77b41ba7c88aecaec9f7ea35fc75ea121c80eded69bf0ee00914",
+  "experiments\\D5\\final\\freeze.py": "a4d4fdde21b42fc3d3f078171e67038c13027705912bafd54f70298519f92082",
+  "experiments\\D5\\final\\llm.py": "1812e732978cc7aec7f260ea8f6921a29503e056873cf0d275155c2596b29903",
+  "experiments\\D5\\final\\cfg_A3.json": "7b3d8ad90fca9e0e503e2f2237f04a3962ee8e8fd7678798e317aba247df3012",
+  "experiments\\H\\h_core.py": "31c8ea2d1709cdc99a6baf9faa6ff74962b37c3dfd6fb0858897fa1ddfb0757b",
+  "experiments\\H\\runs\\FROZEN_d4.json": "0ecaa6682b6237e70b4455878f194aacb4005b97bcdd5ef82540e8182a02e14f",
+  "experiments\\H\\vendor\\exp1_bm25.py": "4b8c479705843795422aefd85d57229fa64e029b72553e878e9de199db24f979",
+  "experiments\\H\\vendor\\exp2_hybrid.py": "c91e7bc138b6c65228700b551232cc3f726fcca9762e5970b8f6616c4c7f4ae3",
+  "experiments\\H\\vendor\\exp3_v2.py": "b431063ff4b4b0838f723df5f7be6609097c72bdc6cba84258ddb43681f91e44",
+  "experiments\\H\\vendor\\exp9_context.py": "2210363048ea7940b1feddf9c380ad028b8269efb55d273162e2d7412b35c2c3",
+  "experiments\\H\\vendor\\f_tree.py": "152d20fff3bb775ce6fa1e885dd670edb9a27e1b58589025d069cee7042b7228",
+  "experiments\\H\\vendor\\g_pipeline.py": "71ff3739b6353acf91a2a0742b1fa010754673ce144bb9f76c4bd2d4cf23d37a",
+  "experiments\\H2\\judge.py": "5bb56eaef5c364089a8ad4c21919451ccac50135f9c2c2a2ee2ab4f86d236dc4",
+  "experiments\\H2\\protocol.py": "aae36e47dee58895e3a891d2e3e450ae87f5fcfdff876bd436a02468d68a7de7",
+  "experiments\\H2\\rubric.py": "052912ad48eb23a996609612529bc688c93315cf5fdfe74da4bb6895b1413658",
+  "scripts\\eval\\score.py": "d2d0001af23a533e8dd95e59d84a40d893670c1bb000dc448b580e04657f0aaa",
+  "data\\index\\bge-m3\\vectors.npy": "f404e1d1658ca8e5757bdc2257b9bec20ea96c70ef6c4b9796ef08e10ff8da98"
+ },
+ "configs": {
+  "base": {
+   "ret": {},
+   "policy": "strict",
+   "rescue": false
+  },
+  "K1": {
+   "ret": {},
+   "policy": "P2",
+   "rescue": true
+  },
+  "K2": {
+   "ret": {
+    "A_EFF": true,
+    "A_TRANS": true,
+    "XREF2": true,
+    "XREF_MAX": 2,
+    "XREF_CAP": 1500,
+    "EXP_BUDGET": 4500,
+    "XREF_RANK": true,
+    "XREF_FULL": true,
+    "A_DENSE1": true,
+    "A_DEEP2": true,
+    "DEEP_CAP": 1500,
+    "A_TOPN2B": true,
+    "TOPN2_CAP": 1500,
+    "A_DOC2": true,
+    "DOC2_D": 0.07,
+    "DOC2_NSUB": 2,
+    "HEADER_CAP": 500,
+    "SLICE_CAP": 1000
+   },
+   "policy": "P2",
+   "rescue": true
+  }
+ },
+ "configs_sha256": "8ee34f2f93bb4b61ec0c44285eadbf1509c24c3924e240eed5f3ae10bff2378a",
+ "frozen_M2_A_final_cfg": {
+  "EMB": "06b",
+  "S1_HARD": 0.4,
+  "S1_LOW": 0.57,
+  "VERIFY": "v3",
+  "PARSE": "v2",
+  "QUOTE": "v2",
+  "UNITS": "dense",
+  "HEADER_CAP": 800,
+  "SPECIAL_CAP": 1500,
+  "SL_NB": 0,
+  "SLICE_CAP": 1500,
+  "TOPN": 1,
+  "PICK_SL": 2,
+  "PROMPT": "v2"
+ },
+ "models": {
+  "gen": "gpt-6-luna (codex, effort low)",
+  "judge": "gpt-6.1-sol (codex)",
+  "embedding": "bge-m3 (Ollama)"
+ },
+ "samples": 2,
+ "refs": "expand",
+ "threads_max": 3
+}

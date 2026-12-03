@@ -1,0 +1,40 @@
+{
+ "base_s0": [
+  401,
+  401
+ ],
+ "base_s1": [
+  401,
+  401
+ ],
+ "K1_s0": [
+  401,
+  401
+ ],
+ "K1_s1": [
+  401,
+  401
+ ],
+ "S-J60_s0": {
+  "records_eq_K1": [
+   401,
+   401
+  ],
+  "jev_hits": 124,
+  "jev_hits_in_A": 124,
+  "miss_en_equal_A": 124,
+  "jev_err": 270,
+  "spec": 47
+ },
+ "S-J60_s1": {
+  "records_eq_K1": [
+   401,
+   401
+  ],
+  "jev_hits": 124,
+  "jev_hits_in_A": 124,
+  "miss_en_equal_A": 124,
+  "jev_err": 270,
+  "spec": 47
+ }
+}

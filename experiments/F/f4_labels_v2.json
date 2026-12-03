@@ -1,0 +1,8 @@
+{"note": "Manual labels by Agent F (LLM, no human reviewer yet) on a FRESH 30-edge sample (random.Random(11), excluding v1-sample lines) of strict extractor v2 (after fixing the 4 bug classes found in v1). C = type+direction+object+scope right, P = right except scope, W = wrong, '?' = plausible but source line truncated (counted C).",
+ "labels": {"0": "C", "1": "C", "2": "C", "3": "C", "4": "?", "5": "C", "6": "C", "7": "C", "8": "C", "9": "C",
+            "10": "C", "11": "C", "12": "C", "13": "C", "14": "C", "15": "C", "16": "C", "17": "C", "18": "C", "19": "C",
+            "20": "C", "21": "C", "22": "C", "23": "P", "24": "C", "25": "C", "26": "C", "27": "C", "28": "C", "29": "C"},
+ "remarks": {"23": "'hết hiệu lực ... trừ khoản 1 và 3 Điều 64' -> should be partial; also sentence sits in a VBHN, so 'subject' should be the base/amending law, not the VBHN",
+             "24,27": "object status right, but inside a VBHN the repealing subject is the original law/decree, not the VBHN number (subject attribution rule needed)"},
+ "by_rule": {"R5": "14/14", "R1": "2/2", "R2+R3": "13/14 exact (1 scope)"},
+ "summary": "exact 29/30 (0.97; 95% Wilson CI ~0.83-0.99), type/direction/object 30/30; sample dominated by VBHN footnotes (R5)."}

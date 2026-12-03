@@ -1,0 +1,35 @@
+== base s0 holdout4 20:28
+{"out": "C:\\LegalRAG\\experiments\\D5\\A\\k2\\runs\\base_s0_holdout4.jsonl", "n": 80, "pass2": 0, "abstain": 11, "min": 0.0}
+== base s1 holdout4 20:28
+{"out": "C:\\LegalRAG\\experiments\\D5\\A\\k2\\runs\\base_s1_holdout4.jsonl", "n": 80, "pass2": 0, "abstain": 11, "min": 0.0}
+== base s0 holdout3 20:28
+{"out": "C:\\LegalRAG\\experiments\\D5\\A\\k2\\runs\\base_s0_holdout3.jsonl", "n": 48, "pass2": 0, "abstain": 8, "min": 0.0}
+== base s1 holdout3 20:29
+{"out": "C:\\LegalRAG\\experiments\\D5\\A\\k2\\runs\\base_s1_holdout3.jsonl", "n": 48, "pass2": 0, "abstain": 9, "min": 0.0}
+== base s0 dev4 20:29
+{"out": "C:\\LegalRAG\\experiments\\D5\\A\\k2\\runs\\base_s0_dev4.jsonl", "n": 173, "pass2": 0, "abstain": 17, "min": 0.0}
+== base s1 dev4 20:29
+{"out": "C:\\LegalRAG\\experiments\\D5\\A\\k2\\runs\\base_s1_dev4.jsonl", "n": 173, "pass2": 0, "abstain": 17, "min": 0.0}
+== P2R s0 holdout4 20:29
+{"out": "C:\\LegalRAG\\experiments\\D5\\A\\k2\\runs\\P2R_s0_holdout4.jsonl", "n": 80, "pass2": 9, "abstain": 6, "min": 0.7}
+== P2R s1 holdout4 20:30
+{"out": "C:\\LegalRAG\\experiments\\D5\\A\\k2\\runs\\P2R_s1_holdout4.jsonl", "n": 80, "pass2": 9, "abstain": 6, "min": 0.5}
+== P2R s0 holdout3 20:31
+{"out": "C:\\LegalRAG\\experiments\\D5\\A\\k2\\runs\\P2R_s0_holdout3.jsonl", "n": 48, "pass2": 5, "abstain": 7, "min": 0.4}
+== P2R s1 holdout3 20:32
+{"out": "C:\\LegalRAG\\experiments\\D5\\A\\k2\\runs\\P2R_s1_holdout3.jsonl", "n": 48, "pass2": 5, "abstain": 9, "min": 0.3}
+== P2R s0 dev4 20:32
+{"out": "C:\\LegalRAG\\experiments\\D5\\A\\k2\\runs\\P2R_s0_dev4.jsonl", "n": 173, "pass2": 12, "abstain": 15, "min": 0.6}
+== P2R s1 dev4 20:33
+{"out": "C:\\LegalRAG\\experiments\\D5\\A\\k2\\runs\\P2R_s1_dev4.jsonl", "n": 173, "pass2": 12, "abstain": 14, "min": 0.6}
+== A3 s0 holdout4 20:34
+{"out": "C:\\LegalRAG\\experiments\\D5\\A\\k2\\runs\\A3_s0_holdout4.jsonl", "n": 80, "pass2": 0, "abstain": 10, "min": 0.0}
+== A3 s1 holdout4 20:34
+{"out": "C:\\LegalRAG\\experiments\\D5\\A\\k2\\runs\\A3_s1_holdout4.jsonl", "n": 80, "pass2": 0, "abstain": 10, "min": 0.0}
+== A3 s0 holdout3 20:35
+{"out": "C:\\LegalRAG\\experiments\\D5\\A\\k2\\runs\\A3_s0_holdout3.jsonl", "n": 48, "pass2": 0, "abstain": 7, "min": 0.0}
+== A3 s1 holdout3 20:35
+{"out": "C:\\LegalRAG\\experiments\\D5\\A\\k2\\runs\\A3_s1_holdout3.jsonl", "n": 48, "pass2": 0, "abstain": 8, "min": 0.0}
+== A3 s0 dev4 20:35
+{"out": "C:\\LegalRAG\\experiments\\D5\\A\\k2\\runs\\A3_s0_dev4.jsonl", "n": 173, "pass2": 0, "abstain": 16, "min": 0.0}
+== A3 s1 dev4 20:35

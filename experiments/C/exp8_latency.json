@@ -1,0 +1,12 @@
+{
+ "n": 68,
+ "embed_s_p50": 3.345,
+ "embed_s_p95": 8.017,
+ "embed_s_max": 10.876,
+ "search_ms_p50": 8.904,
+ "search_ms_p95": 14.991,
+ "ctx_chars_p50": 5455,
+ "ctx_chars_p90": 10188,
+ "ctx_tokens_p50_est": 1818,
+ "embed_cost_usd": 2.757000000000001e-05
+}

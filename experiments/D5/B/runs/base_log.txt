@@ -1,0 +1,50 @@
+{"out": "C:\\LegalRAG\\experiments\\D5\\B\\runs\\base_s0_holdout3.jsonl", "n": 48, "errors": 0, "pass2": 0, "abstain": 8, "min": 2.8}
+{"out": "C:\\LegalRAG\\experiments\\D5\\B\\runs\\base_s1_holdout3.jsonl", "n": 48, "errors": 0, "pass2": 0, "abstain": 8, "min": 2.8}
+Traceback (most recent call last):
+  File "C:\LegalRAG\experiments\D5\B\run.py", line 11, in <module>
+    import common as C
+  File "C:\LegalRAG\experiments\D5\B\common.py", line 7, in <module>
+    import llm  # noqa: E402  own copy -> sys.modules["llm"], so h_core / H2 judge use OUR cache, never H's or H2's
+    ^^^^^^^^^^
+  File "C:\LegalRAG\experiments\D5\B\llm.py", line 12, in <module>
+    _cache = json.load(open(CACHE_P, encoding="utf-8")) if os.path.exists(CACHE_P) else {}
+             ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\json\__init__.py", line 298, in load
+    return loads(fp.read(),
+        cls=cls, object_hook=object_hook,
+        parse_float=parse_float, parse_int=parse_int,
+        parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\json\__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\json\decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+Traceback (most recent call last):
+  File "C:\LegalRAG\experiments\D5\B\run.py", line 11, in <module>
+    import common as C
+  File "C:\LegalRAG\experiments\D5\B\common.py", line 7, in <module>
+    import llm  # noqa: E402  own copy -> sys.modules["llm"], so h_core / H2 judge use OUR cache, never H's or H2's
+    ^^^^^^^^^^
+  File "C:\LegalRAG\experiments\D5\B\llm.py", line 12, in <module>
+    _cache = json.load(open(CACHE_P, encoding="utf-8")) if os.path.exists(CACHE_P) else {}
+             ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\json\__init__.py", line 298, in load
+    return loads(fp.read(),
+        cls=cls, object_hook=object_hook,
+        parse_float=parse_float, parse_int=parse_int,
+        parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\json\__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ADMIN\AppData\Roaming\uv\python\cpython-3.14-windows-x86_64-none\Lib\json\decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+{"out": "C:\\LegalRAG\\experiments\\D5\\B\\runs\\base_s0_dev4.jsonl", "n": 173, "errors": 0, "pass2": 0, "abstain": 17, "min": 15.5}
+{"out": "C:\\LegalRAG\\experiments\\D5\\B\\runs\\base_s1_dev4.jsonl", "n": 173, "errors": 0, "pass2": 0, "abstain": 17, "min": 15.3}

@@ -1,0 +1,6 @@
+﻿A-only cx dev {'cite_doc_art_any': 0.933, 'cite_doc_art_cov': 0.778, 'cite_doc_art_cl_cov': 0.722, 'precision_doc_art': (0.893, 28)}
+A-only cx holdout {'cite_doc_art_any': 0.833, 'cite_doc_art_cov': 0.764, 'cite_doc_art_cl_cov': 0.653, 'precision_doc_art': (0.926, 27)}
+A-only cx all {'cite_doc_art_any': 0.889, 'cite_doc_art_cov': 0.772, 'cite_doc_art_cl_cov': 0.691, 'precision_doc_art': (0.909, 55)}
+A-only v2 dev {'cite_doc_art_any': 0.971, 'cite_doc_art_cov': 0.957, 'cite_doc_art_cl_cov': 0.919, 'precision_doc_art': (0.891, 55)}
+A-only v2 holdout {'cite_doc_art_any': 1.0, 'cite_doc_art_cov': 1.0, 'cite_doc_art_cl_cov': 0.985, 'precision_doc_art': (1.0, 51)}
+A-only v2 all {'cite_doc_art_any': 0.985, 'cite_doc_art_cov': 0.978, 'cite_doc_art_cl_cov': 0.951, 'precision_doc_art': (0.943, 106)}

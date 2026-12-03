@@ -1,0 +1,79 @@
+{
+ "qwen3-8b@1024 (OpenRouter)": {
+  "recall@5_unit": 0.961,
+  "recall@10_unit": 0.976,
+  "P0_all_in": "90/95",
+  "P5_all_in": "93/95",
+  "P5_tok_mean": 3814,
+  "s1_answerable_p5_p50": [
+   0.643,
+   0.775
+  ],
+  "s1_unanswerable": [
+   0.51,
+   0.499,
+   0.539,
+   0.682
+  ]
+ },
+ "bge-m3": {
+  "recall@5_unit": 0.92,
+  "recall@10_unit": 0.952,
+  "P0_all_in": "87/95",
+  "P5_all_in": "89/95",
+  "P5_tok_mean": 4221,
+  "s1_answerable_p5_p50": [
+   0.614,
+   0.717
+  ],
+  "s1_unanswerable": [
+   0.557,
+   0.488,
+   0.578,
+   0.711
+  ],
+  "dims": 1024,
+  "corpus_embed_s_local_cpu": 636.2,
+  "query_embed_local_cpu_s_p50": 0.437
+ },
+ "qwen3-embedding:0.6b": {
+  "recall@5_unit": 0.923,
+  "recall@10_unit": 0.958,
+  "P0_all_in": "87/95",
+  "P5_all_in": "92/95",
+  "P5_tok_mean": 4176,
+  "s1_answerable_p5_p50": [
+   0.596,
+   0.728
+  ],
+  "s1_unanswerable": [
+   0.517,
+   0.445,
+   0.532,
+   0.67
+  ],
+  "dims": 1024,
+  "corpus_embed_s_local_cpu": 900.0,
+  "query_embed_local_cpu_s_p50": 0.332
+ },
+ "qwen3-embedding:0.6b +instruct": {
+  "recall@5_unit": 0.878,
+  "recall@10_unit": 0.938,
+  "P0_all_in": "83/95",
+  "P5_all_in": "91/95",
+  "P5_tok_mean": 4102,
+  "s1_answerable_p5_p50": [
+   0.648,
+   0.778
+  ],
+  "s1_unanswerable": [
+   0.605,
+   0.552,
+   0.531,
+   0.727
+  ],
+  "dims": 1024,
+  "corpus_embed_s_local_cpu": "cached",
+  "query_embed_local_cpu_s_p50": 0.289
+ }
+}

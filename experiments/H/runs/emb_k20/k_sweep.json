@@ -1,0 +1,110 @@
+{
+ "dev4 | base(TOP1=5,TOPN=1)": {
+  "suff": "145/161",
+  "tok_mean": 5982,
+  "tok_p90": 10214,
+  "by_cat": {
+   "multi_doc": "13/18",
+   "multi_hop": "12/16",
+   "no_doc_number": "40/41",
+   "paraphrase": "20/22",
+   "single": "4/4",
+   "table_appendix": "13/15",
+   "validity": "27/27",
+   "validity_reasoning": "16/18"
+  }
+ },
+ "dev4 | K10": {
+  "suff": "149/161",
+  "tok_mean": 8408,
+  "tok_p90": 15179,
+  "by_cat": {
+   "multi_doc": "15/18",
+   "multi_hop": "14/16",
+   "no_doc_number": "40/41",
+   "paraphrase": "20/22",
+   "single": "4/4",
+   "table_appendix": "13/15",
+   "validity": "27/27",
+   "validity_reasoning": "16/18"
+  }
+ },
+ "dev4 | K20": {
+  "suff": "152/161",
+  "tok_mean": 11387,
+  "tok_p90": 23508,
+  "by_cat": {
+   "multi_doc": "15/18",
+   "multi_hop": "15/16",
+   "no_doc_number": "40/41",
+   "paraphrase": "21/22",
+   "single": "4/4",
+   "table_appendix": "13/15",
+   "validity": "27/27",
+   "validity_reasoning": "17/18"
+  }
+ },
+ "dev4 | K20+NDOC5": {
+  "suff": "153/161",
+  "tok_mean": 11813,
+  "tok_p90": 23508,
+  "by_cat": {
+   "multi_doc": "15/18",
+   "multi_hop": "15/16",
+   "no_doc_number": "40/41",
+   "paraphrase": "22/22",
+   "single": "4/4",
+   "table_appendix": "13/15",
+   "validity": "27/27",
+   "validity_reasoning": "17/18"
+  }
+ },
+ "holdout3 | base(TOP1=5,TOPN=1)": {
+  "suff": "36/42",
+  "tok_mean": 7048,
+  "tok_p90": 10891,
+  "by_cat": {
+   "multi_doc": "9/10",
+   "multi_hop": "10/12",
+   "paraphrase": "5/8",
+   "table_appendix": "6/6",
+   "validity_reasoning": "6/6"
+  }
+ },
+ "holdout3 | K10": {
+  "suff": "41/42",
+  "tok_mean": 9790,
+  "tok_p90": 14832,
+  "by_cat": {
+   "multi_doc": "10/10",
+   "multi_hop": "11/12",
+   "paraphrase": "8/8",
+   "table_appendix": "6/6",
+   "validity_reasoning": "6/6"
+  }
+ },
+ "holdout3 | K20": {
+  "suff": "42/42",
+  "tok_mean": 13184,
+  "tok_p90": 21937,
+  "by_cat": {
+   "multi_doc": "10/10",
+   "multi_hop": "12/12",
+   "paraphrase": "8/8",
+   "table_appendix": "6/6",
+   "validity_reasoning": "6/6"
+  }
+ },
+ "holdout3 | K20+NDOC5": {
+  "suff": "42/42",
+  "tok_mean": 13571,
+  "tok_p90": 21937,
+  "by_cat": {
+   "multi_doc": "10/10",
+   "multi_hop": "12/12",
+   "paraphrase": "8/8",
+   "table_appendix": "6/6",
+   "validity_reasoning": "6/6"
+  }
+ }
+}

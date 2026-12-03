@@ -1,0 +1,70 @@
+{
+ "variants": {
+  "M2-A-final": {
+   "tag": "e06final",
+   "cfg": {
+    "EMB": "06b",
+    "S1_HARD": 0.4,
+    "S1_LOW": 0.57,
+    "VERIFY": "v3",
+    "PARSE": "v2",
+    "QUOTE": "v2",
+    "UNITS": "dense",
+    "HEADER_CAP": 800,
+    "SPECIAL_CAP": 1500,
+    "SL_NB": 0,
+    "SLICE_CAP": 1500,
+    "TOPN": 1,
+    "PICK_SL": 2,
+    "PROMPT": "v2"
+   }
+  },
+  "M2-A-final+C1": {
+   "tag": "e06finalc1",
+   "cfg": {
+    "EMB": "06b",
+    "S1_HARD": 0.4,
+    "S1_LOW": 0.57,
+    "VERIFY": "v3",
+    "PARSE": "v2",
+    "QUOTE": "v2",
+    "UNITS": "dense",
+    "HEADER_CAP": 800,
+    "SPECIAL_CAP": 1500,
+    "SL_NB": 0,
+    "SLICE_CAP": 1500,
+    "TOPN": 1,
+    "PICK_SL": 2,
+    "PROMPT": "v2",
+    "CHECKLIST": true
+   }
+  },
+  "r3+v3 (mốc)": {
+   "tag": "e06base",
+   "cfg": {
+    "EMB": "06b",
+    "S1_HARD": 0.4,
+    "S1_LOW": 0.57,
+    "VERIFY": "v3",
+    "PARSE": "v2",
+    "QUOTE": "v2",
+    "UNITS": "dense"
+   }
+  }
+ },
+ "sha256": {
+  "h_core.py": "a869dc7316340fed4cbb806e6eadae434eb3f3bb38cf2b902f93d2f5d0986cab",
+  "llm.py": "888a567b43e14391cbd6dac4547bb7d8f18bda26bd331abd22beaf62daa83d45",
+  "judge.py": "9dfedf944023615249ef5fe5626cb0463ed9e4ea481be68d78a8c4c94596a969",
+  "rubric.py": "ef52f7ba0c8165f655f8b3cc5c1d5b707323a947a335f53cdbfabd1f99c12de8",
+  "protocol.py": "adae59dcc6225a94b83dc1a00538689cf71f8c8af05aa962f915c5880c184b21",
+  "suff.py": "d216a4dd8a1ebf0a45caf1c1d3755ab24e4f4eca92e84d8fe277a44ddf38a653",
+  "vendor\\exp1_bm25.py": "4b8c479705843795422aefd85d57229fa64e029b72553e878e9de199db24f979",
+  "vendor\\exp2_hybrid.py": "c91e7bc138b6c65228700b551232cc3f726fcca9762e5970b8f6616c4c7f4ae3",
+  "vendor\\exp3_v2.py": "b431063ff4b4b0838f723df5f7be6609097c72bdc6cba84258ddb43681f91e44",
+  "vendor\\exp9_context.py": "2210363048ea7940b1feddf9c380ad028b8269efb55d273162e2d7412b35c2c3",
+  "vendor\\f_tree.py": "152d20fff3bb775ce6fa1e885dd670edb9a27e1b58589025d069cee7042b7228",
+  "vendor\\g_pipeline.py": "71ff3739b6353acf91a2a0742b1fa010754673ce144bb9f76c4bd2d4cf23d37a"
+ },
+ "note": "C1 added after the round-2 freeze with CHECKLIST off by default; e06eqchk reproduced M2-A-final dev 99/99"
+}

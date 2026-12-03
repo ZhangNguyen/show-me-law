@@ -1,0 +1,184 @@
+verify_holdout: 34 items, 34 pass, 0 fail
+excerpt segments found: 97/97; article check ok/zone-skipped: 97/97 (40 zone-skipped)
+reuse vs complex/v2: 0 segments reused; questions checked against 99 old questions
+categories: {"multi_doc": 6, "multi_hop": 5, "table_appendix": 5, "paraphrase": 5, "validity_reasoning": 5, "unanswerable": 4, "single": 4}
+
+[ho_md_01] multi_doc
+   RESULT: PASS
+   found 36/NQ-CP             Điều -    OK | việc điều chỉnh giá xăng dầu khi giá cơ sở xăng dầu của một 
+   found 36/NQ-CP             Điều -    OK | Khi giá cơ sở xăng dầu tăng dưới 7% so với giá cơ sở công bố
+   found 10/CT-UBND           Điều -    OK | Thực hiện nghiêm túc việc đăng ký và niêm yết giờ bán hàng, 
+[ho_md_02] multi_doc
+   RESULT: PASS
+   found 73/2026/NĐ-CP        Điều 51   OK | Nghị định này có hiệu lực thi hành từ năm ngân sách 2026
+   found 73/2026/NĐ-CP        Điều 51   OK | Nghị định số 163/2016/NĐ-CP ngày 21 tháng 12 năm 2016 của Ch
+   found 10/2026/NQ-CP        Điều 4    zone(appendix/attached/footnote) - skipped | 10. Nghị định số 117/2017/NĐ-CP quy định về quản lý, sử dụng
+   found 10/2026/NQ-CP        Điều 4    zone(appendix/attached/footnote) - skipped | Luật Ngân sách nhà nước số 83/2015/QH13 được sửa đổi, bổ sun
+   found 10/2026/NQ-CP        Điều 3    OK | Xây dựng, trình Chính phủ, Thủ tướng Chính phủ ban hành văn 
+[ho_md_03] multi_doc
+   RESULT: PASS
+   found 21/CĐ-TTg            Điều -    OK | Giao Phó Thủ tướng Chính phủ Trần Hồng Hà tiếp tục theo dõi,
+   found 21/CĐ-TTg            Điều -    OK | Chỉ đạo các tổ chức tín dụng bố trí nguồn vốn với lãi suất h
+   found 23/CĐ-TTg            Điều -    OK | Giao Phó Thủ tướng Chính phủ Bùi Thanh Sơn trực tiếp chỉ đạo
+   found 23/CĐ-TTg            Điều -    OK | Ngân hàng Nhà nước Việt Nam chủ trì, phối hợp với các cơ qua
+[ho_md_04] multi_doc
+   RESULT: PASS
+   found 447/QĐ-BCT           Điều 3    zone(appendix/attached/footnote) - skipped | Tối thiểu 90% người dân và doanh nghiệp hài lòng với việc gi
+   found 405/QĐ-BCT           Điều 3    zone(appendix/attached/footnote) - skipped | 95% người dân, doanh nghiệp đánh giá hài lòng khi sử dụng dị
+   found 405/QĐ-BCT           Điều 3    zone(appendix/attached/footnote) - skipped | 99% người dân, doanh nghiệp đánh giá hài lòng khi sử dụng dị
+[ho_md_05] multi_doc
+   RESULT: PASS
+   found 440/QĐ-BTC           Điều 3    zone(appendix/attached/footnote) - skipped | Trong vòng ba mươi (30) ngày làm việc kể từ ngày nhận được đ
+   found 440/QĐ-BTC           Điều 3    zone(appendix/attached/footnote) - skipped | (i) Đối với UBND cấp tỉnh: 02 bộ gồm:
+   found 10/2026/NQ-CP        Điều 4    zone(appendix/attached/footnote) - skipped | 7. Nghị định số 97/2018/NĐ-CP về cho vay lại vốn vay ODA, va
+   found 10/2026/NQ-CP        Điều 4    zone(appendix/attached/footnote) - skipped | Luật sửa đổi, bổ sung một số điều của Luật Quản lý nợ công s
+[ho_md_06] multi_doc
+   RESULT: PASS
+   found 446/QĐ-UBND          Điều 1    OK | Bãi bỏ toàn bộ Quyết định số 393/2014/QĐ-UBND ngày 09 tháng 
+   found 446/QĐ-UBND          Điều 2    OK | Quyết định này có hiệu lực kể từ ngày ký.
+   found 733/QĐ-UBND          Điều 1    OK | Bãi bỏ Quyết định số 54/2024/QĐ-UBND ngày 09 tháng 9 năm 202
+   found 733/QĐ-UBND          Điều 2    OK | Quyết định này có hiệu lực thi hành kể từ ngày ký ban hành.
+[ho_mh_01] multi_hop
+   RESULT: PASS
+   found 73/2026/NĐ-CP        Điều 25   OK | Đối với dự phòng ngân sách các cấp được sử dụng, phân bổ vốn
+   found 73/2026/NĐ-CP        Điều 25   OK | b) Đối với dự phòng ngân sách các cấp ở địa phương, căn cứ đ
+   found 73/2026/NĐ-CP        Điều 27   OK | cơ quan tài chính địa phương tổng hợp trình Ủy ban nhân dân 
+[ho_mh_02] multi_hop
+   RESULT: PASS
+   found 73/2026/NĐ-CP        Điều 30   OK | Hết thời gian chỉnh lý quyết toán ngân sách, các khoản dự to
+   found 73/2026/NĐ-CP        Điều 31   OK | a) Các khoản dự toán được Thủ tướng Chính phủ, Ủy ban nhân d
+[ho_mh_03] multi_hop
+   RESULT: PASS
+   found 73/2026/NĐ-CP        Điều 26   OK | Trình tự, thủ tục phân bổ vốn cho các chương trình, nhiệm vụ
+   found 73/2026/NĐ-CP        Điều 26   OK | Trước ngày 28 tháng 02 hằng năm, Bộ Tài chính chủ trì, phối 
+   found 73/2026/NĐ-CP        Điều 27   OK | Căn cứ quyết định của Chính phủ về phương án sử dụng số tăng
+[ho_mh_04] multi_hop
+   RESULT: PASS
+   found 10/VBHN-BXD          Điều 5    OK | Đáp ứng các điều kiện về phương án bảo đảm có tàu bay khai t
+   found 10/VBHN-BXD          Điều 6    OK | Số lượng tàu bay duy trì trong suốt quá trình kinh doanh vận
+   found 10/VBHN-BXD          Điều 7    OK | số thành viên là người nước ngoài không được vượt quá một ph
+   found 10/VBHN-BXD          Điều 8    OK | a) Khai thác đến 10 tàu bay: 300 tỷ đồng Việt Nam;
+   found 10/VBHN-BXD          Điều 8    OK | a) Nhà đầu tư nước ngoài chiếm không quá 34% vốn điều lệ;
+[ho_mh_05] multi_hop
+   RESULT: PASS
+   found 10/VBHN-BXD          Điều 15   OK | Doanh nghiệp được phép thực hiện kinh doanh các dịch vụ quy 
+   found 10/VBHN-BXD          Điều 16   OK | b) Cung cấp dịch vụ khai thác nhà ga, kho hàng hóa: 30 tỷ đồ
+   found 10/VBHN-BXD          Điều 16   OK | Doanh nghiệp cảng hàng không cung cấp dịch vụ khai thác nhà 
+   found 10/VBHN-BXD          Điều 16   OK | tỷ lệ vốn góp của cá nhân, tổ chức nước ngoài không được quá
+[ho_ta_01] table_appendix
+   RESULT: PASS
+   found 331/QĐ-BXD           Điều 5    zone(appendix/attached/footnote) - skipped | Nạo vét kết hợp thu hồi sản phẩm luồng hàng hải Cửa Việt
+   found 331/QĐ-BXD           Điều 5    zone(appendix/attached/footnote) - skipped | Luồng hàng hải Cửa Việt, tỉnh Quảng Trị
+   found 331/QĐ-BXD           Điều 5    zone(appendix/attached/footnote) - skipped | 2021-2030
+   found 331/QĐ-BXD           Điều 5    zone(appendix/attached/footnote) - skipped | Nạo vét kết hợp thu hồi sản phẩm luồng hàng hải Định An - Sô
+   found 331/QĐ-BXD           Điều 5    zone(appendix/attached/footnote) - skipped | Kết thúc; đưa dự án ra khỏi danh mục
+[ho_ta_02] table_appendix
+   RESULT: PASS
+   found 142/QĐ-QLD           Điều 3    zone(appendix/attached/footnote) - skipped | Humalog Mix50 Kwikpen
+   found 142/QĐ-QLD           Điều 3    zone(appendix/attached/footnote) - skipped | 800410091823 (QLSP-1083-18)
+   found 142/QĐ-QLD           Điều 3    zone(appendix/attached/footnote) - skipped | 19/05/2026
+[ho_ta_03] table_appendix
+   RESULT: PASS
+   found 794/QĐ-UBND          Điều 4    zone(appendix/attached/footnote) - skipped | Thủ tục sửa đổi, bổ sung nội dung Giấy phép sản xuất kênh ch
+   found 794/QĐ-UBND          Điều 4    zone(appendix/attached/footnote) - skipped | 10 ngày làm việc kể từ ngày nhận được hồ sơ hợp lệ
+   found 794/QĐ-UBND          Điều 4    zone(appendix/attached/footnote) - skipped | Trung tâm Phục vụ hành chính công tỉnh/cấp xã
+   found 794/QĐ-UBND          Điều 4    zone(appendix/attached/footnote) - skipped | Không quy định
+[ho_ta_04] table_appendix
+   RESULT: PASS
+   found 10/CT-UBND           Điều -    zone(appendix/attached/footnote) - skipped | Các dự án trọng điểm ưu tiên cung ứng xăng dầu trong trường 
+   found 10/CT-UBND           Điều -    zone(appendix/attached/footnote) - skipped | Dự án đầu tư xây dựng tuyến đường bộ cao tốc Hòa Bình - Mộc 
+   found 10/CT-UBND           Điều -    zone(appendix/attached/footnote) - skipped | Trạm biến áp 500 kV Sơn La 1 và đường dây 500 kV đấu nối
+   found 10/CT-UBND           Điều -    zone(appendix/attached/footnote) - skipped | Tổng Công ty Truyền tải điện Quốc gia
+   found 10/CT-UBND           Điều -    OK | cam kết ưu tiên việc cung ứng xăng dầu
+[ho_ta_05] table_appendix
+   RESULT: PASS
+   found 750/QĐ-BNNMT         Điều 3    zone(appendix/attached/footnote) - skipped | Hủy đăng ký tín chỉ các-bon tự nguyện
+   found 750/QĐ-BNNMT         Điều 3    zone(appendix/attached/footnote) - skipped | 1.4. Thời hạn giải quyết: 02 ngày làm việc.
+   found 750/QĐ-BNNMT         Điều 3    zone(appendix/attached/footnote) - skipped | 1.8. Phí, lệ phí: Không quy định.
+   found 750/QĐ-BNNMT         Điều 2    OK | Quyết định này có hiệu lực thi hành kể từ ngày 30 tháng 3 nă
+[ho_pp_01] paraphrase
+   RESULT: PASS
+   found 586/QĐ-BYT           Điều 3    zone(appendix/attached/footnote) - skipped | Bảo đảm 100% các cơ sở khám bệnh, chữa bệnh trên toàn quốc h
+   found 586/QĐ-BYT           Điều 3    zone(appendix/attached/footnote) - skipped | tất cả các bệnh viện (bao gồm bệnh viện công lập, bệnh viện 
+[ho_pp_02] paraphrase
+   RESULT: PASS
+   found 1377/QĐ-UBND         Điều 4    zone(appendix/attached/footnote) - skipped | Khi phát hiện động vật thủy sản có dấu hiệu bất thường, nghi
+[ho_pp_03] paraphrase
+   RESULT: PASS
+   found 654/TB-KHH           Điều -    OK | Bắt đầu từ ngày 01/3/2026, hoàn thành trước ngày 28/4/2026.
+   found 654/TB-KHH           Điều -    OK | Tài khoản đăng nhập: Mã số thuế của doanh nghiệp
+   found 654/TB-KHH           Điều -    OK | xác nhận hoàn thành và gửi kèm Báo cáo tài chính năm 2025 tr
+[ho_pp_04] paraphrase
+   RESULT: PASS
+   found 618/QĐ-BGDĐT         Điều 3    zone(appendix/attached/footnote) - skipped | Thí sinh được đăng ký tối đa 15 nguyện vọng vào các chương t
+   found 618/QĐ-BGDĐT         Điều 3    zone(appendix/attached/footnote) - skipped | Các chương trình đào tạo giáo viên chỉ xét tuyển thí sinh đă
+[ho_pp_05] paraphrase
+   RESULT: PASS
+   found 73/2026/NĐ-CP        Điều 37   OK | Văn bản về chính sách, chế độ hỗ trợ trực tiếp của Nhà nước 
+   found 73/2026/NĐ-CP        Điều 37   OK | kết quả xét duyệt, chi trả chính thức cho các đối tượng được
+[ho_vr_01] validity_reasoning
+   RESULT: PASS
+   found 73/2026/NĐ-CP        Điều 50   OK | Đối với quyết toán ngân sách năm 2024 và quy trình, yêu cầu 
+   found 73/2026/NĐ-CP        Điều 50   OK | Riêng đối với phạm vi xác định các khoản thu phân chia để là
+   found 73/2026/NĐ-CP        Điều 50   OK | Đối với quyết toán ngân sách năm 2025, bao gồm cả việc xử lý
+   found 73/2026/NĐ-CP        Điều 51   OK | hết hiệu lực kể từ ngày Nghị định này có hiệu lực thi hành.
+[ho_vr_02] validity_reasoning
+   RESULT: PASS
+   found 618/QĐ-BGDĐT         Điều 2    OK | Quyết định này có hiệu lực thi hành kể từ ngày 15/2/2026.
+   found 618/QĐ-BGDĐT         Điều 2    OK | Bãi bỏ các nội dung liên quan đến các thủ tục: Đăng ký xét t
+   found 618/QĐ-BGDĐT         Điều 3    zone(appendix/attached/footnote) - skipped | Thông tư số 06/2026/TT- BGDĐT ngày 15 tháng 2 năm 2026
+[ho_vr_03] validity_reasoning
+   RESULT: PASS
+   found 10/2026/NQ-CP        Điều 4    zone(appendix/attached/footnote) - skipped | 1. Nghị định số 84/2020/NĐ-CP quy định chi tiết một số điều 
+   found 10/2026/NQ-CP        Điều 4    zone(appendix/attached/footnote) - skipped | Toàn bộ văn bản trừ quy định liên quan đến Hội đồng trường c
+   found 10/2026/NQ-CP        Điều 2    OK | Việc áp dụng các nghị định, quyết định tại Điều 1 của Nghị q
+   found 10/2026/NQ-CP        Điều 3    OK | Xây dựng, trình Chính phủ, Thủ tướng Chính phủ ban hành văn 
+   found 10/2026/NQ-CP        Điều 4    OK | Nghị quyết này có hiệu lực thi hành kể từ ngày 10 tháng 3 nă
+[ho_vr_04] validity_reasoning
+   RESULT: PASS
+   found 789/QĐ-UBND          Điều 1    OK | 2. Quyết định số 60/2002/QĐ-UB ngày 05/9/2002 của UBND tỉnh 
+   found 789/QĐ-UBND          Điều 2    OK | Quyết định này có hiệu lực thi hành kể từ ngày ký ban hành.
+[ho_vr_05] validity_reasoning
+   RESULT: PASS
+   found 403/QĐ-BCT           Điều 2    OK | Quyết định này có hiệu lực thi hành kể từ ngày 10 tháng 4 nă
+   found 403/QĐ-BCT           Điều 2    OK | (Mã TTHC: 1.000363) được công bố tại Quyết định số 1781/QĐ-B
+   found 403/QĐ-BCT           Điều 3    zone(appendix/attached/footnote) - skipped | Trong 5 (năm) ngày làm việc kể từ khi nhận được hồ sơ đầy đủ
+   found 403/QĐ-BCT           Điều 3    zone(appendix/attached/footnote) - skipped | Thương nhân có Giấy phép sản xuất sản phẩm thuốc lá phải trự
+[ho_un_01] unanswerable
+   RESULT: PASS
+   absent  'Mix25': 0 files []
+   near    'Humalog Mix50 Kwikpen': 1 files ['142_QD-QLD_697598.docx']
+   near    'Humalog Kwikpen': 1 files ['142_QD-QLD_697598.docx']
+[ho_un_02] unanswerable
+   RESULT: PASS
+   absent  'tuyển sinh thạc sĩ': 0 files []
+   absent  'tuyển sinh trình độ thạc sĩ': 0 files []
+   absent  'đào tạo thạc sĩ': 0 files []
+   near    '15 nguyện vọng': 1 files ['618_QD-BGDDT_697998.docx']
+   near    'thạc sĩ': 1 files ['1563_HD-UBTVQH15_697507.docx']
+[ho_un_03] unanswerable
+   RESULT: PASS
+   absent  'thuốc lá điện tử': 0 files []
+   absent  'thuốc lá nung nóng': 0 files []
+   near    'nhập khẩu tự động thuốc lá điếu': 1 files ['403_QD-BCT_696991.docx']
+[ho_un_04] unanswerable
+   RESULT: PASS
+   absent  'Cửa Lò': 0 files []
+   near    'Cửa Hội - Bến Thủy': 1 files ['331_QD-BXD_697550.docx']
+   near    'Cửa Việt': 1 files ['331_QD-BXD_697550.docx']
+[ho_sg_01] single
+   RESULT: PASS
+   found 437/QĐ-TTg           Điều 3    zone(appendix/attached/footnote) - skipped | có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026
+   found 437/QĐ-TTg           Điều 3    zone(appendix/attached/footnote) - skipped | gửi kết quả rà soát về Bộ Công an trước ngày 01 tháng 4 năm 
+[ho_sg_02] single
+   RESULT: PASS
+   found 10/VBHN-BXD          Điều 14   OK | a) Mức vốn tối thiểu để thành lập và duy trì doanh nghiệp cả
+   found 10/VBHN-BXD          Điều 14   OK | b) Tỷ lệ vốn của nhà đầu tư nước ngoài chiếm không quá 30% v
+[ho_sg_03] single
+   RESULT: PASS
+   found 331/QĐ-BXD           Điều 2    OK | định kỳ hàng quý, đột xuất báo cáo Cục Hàng hải và Đường thủ
+   found 331/QĐ-BXD           Điều 2    OK | Đăng tải danh mục dự án trên trang Thông tin điện tử Ủy ban 
+[ho_sg_04] single
+   RESULT: PASS
+   found 142/QĐ-QLD           Điều 1    OK | Danh mục thuốc biệt dược gốc có điều chỉnh, cập nhật thay đổ
+   found 142/QĐ-QLD           Điều 2    OK | Quyết định này có hiệu lực kể từ ngày ký ban hành.

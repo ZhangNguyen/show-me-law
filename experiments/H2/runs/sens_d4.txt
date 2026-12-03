@@ -1,0 +1,44 @@
+﻿{"cfg": "M4f", "suff_all": "153/161", "suff_devgoc": "95/95", "suff_ho_h2": "58/66", "suff_v2": "68/68", "suff_complex": "27/27", "suff_holdout": "27/30", "suff_holdout2": "31/36", "tok_all": [6687, 12208], "tok_devgoc": [6720, 12539], "tok_ho_h2": [6642, 11313]}
+{"cfg": "WHOLE_S1=0.47", "suff_all": "152/161", "suff_devgoc": "95/95", "suff_ho_h2": "57/66", "suff_v2": "68/68", "suff_complex": "27/27", "suff_holdout": "26/30", "suff_holdout2": "31/36", "tok_all": [6667, 12208], "tok_devgoc": [6720, 12539], "tok_ho_h2": [6596, 11084]}
+{"cfg": "WHOLE_S1=0.52", "suff_all": "152/161", "suff_devgoc": "95/95", "suff_ho_h2": "57/66", "suff_v2": "68/68", "suff_complex": "27/27", "suff_holdout": "26/30", "suff_holdout2": "31/36", "tok_all": [6677, 12208], "tok_devgoc": [6720, 12539], "tok_ho_h2": [6620, 11313]}
+{"cfg": "WHOLE_S1=0.62", "suff_all": "153/161", "suff_devgoc": "95/95", "suff_ho_h2": "58/66", "suff_v2": "68/68", "suff_complex": "27/27", "suff_holdout": "27/30", "suff_holdout2": "31/36", "tok_all": [6739, 12208], "tok_devgoc": [6753, 12539], "tok_ho_h2": [6721, 11313]}
+{"cfg": "WHOLE_S1=0.67", "suff_all": "154/161", "suff_devgoc": "95/95", "suff_ho_h2": "59/66", "suff_v2": "68/68", "suff_complex": "27/27", "suff_holdout": "28/30", "suff_holdout2": "31/36", "tok_all": [6851, 12208], "tok_devgoc": [6830, 12539], "tok_ho_h2": [6879, 11375]}
+{"cfg": "WHOLE_MAX=15000", "suff_all": "153/161", "suff_devgoc": "95/95", "suff_ho_h2": "58/66", "suff_v2": "68/68", "suff_complex": "27/27", "suff_holdout": "27/30", "suff_holdout2": "31/36", "tok_all": [6665, 12208], "tok_devgoc": [6710, 12539], "tok_ho_h2": [6604, 11084]}
+{"cfg": "WHOLE_MAX=20000", "suff_all": "153/161", "suff_devgoc": "95/95", "suff_ho_h2": "58/66", "suff_v2": "68/68", "suff_complex": "27/27", "suff_holdout": "27/30", "suff_holdout2": "31/36", "tok_all": [6681, 12208], "tok_devgoc": [6720, 12539], "tok_ho_h2": [6628, 11313]}
+{"cfg": "WHOLE_MAX=40000", "suff_all": "153/161", "suff_devgoc": "95/95", "suff_ho_h2": "58/66", "suff_v2": "68/68", "suff_complex": "27/27", "suff_holdout": "27/30", "suff_holdout2": "31/36", "tok_all": [6687, 12208], "tok_devgoc": [6720, 12539], "tok_ho_h2": [6642, 11313]}
+{"cfg": "WHOLE_MAX=60000", "suff_all": "153/161", "suff_devgoc": "95/95", "suff_ho_h2": "58/66", "suff_v2": "68/68", "suff_complex": "27/27", "suff_holdout": "27/30", "suff_holdout2": "31/36", "tok_all": [6857, 12374], "tok_devgoc": [7019, 13221], "tok_ho_h2": [6642, 11313]}
+{"cfg": "XREF_MAX=1", "suff_all": "152/161", "suff_devgoc": "95/95", "suff_ho_h2": "57/66", "suff_v2": "68/68", "suff_complex": "27/27", "suff_holdout": "26/30", "suff_holdout2": "31/36", "tok_all": [6510, 11764], "tok_devgoc": [6532, 12067], "tok_ho_h2": [6481, 10831]}
+{"cfg": "XREF_MAX=3", "suff_all": "153/161", "suff_devgoc": "95/95", "suff_ho_h2": "58/66", "suff_v2": "68/68", "suff_complex": "27/27", "suff_holdout": "27/30", "suff_holdout2": "31/36", "tok_all": [6766, 12394], "tok_devgoc": [6796, 12683], "tok_ho_h2": [6725, 11395]}
+{"cfg": "XREF_CAP=1000", "suff_all": "152/161", "suff_devgoc": "94/95", "suff_ho_h2": "58/66", "suff_v2": "67/68", "suff_complex": "27/27", "suff_holdout": "27/30", "suff_holdout2": "31/36", "tok_all": [6594, 11875], "tok_devgoc": [6618, 12383], "tok_ho_h2": [6561, 11087]}
+{"cfg": "XREF_CAP=2000", "suff_all": "153/161", "suff_devgoc": "95/95", "suff_ho_h2": "58/66", "suff_v2": "68/68", "suff_complex": "27/27", "suff_holdout": "27/30", "suff_holdout2": "31/36", "tok_all": [6787, 12208], "tok_devgoc": [6817, 12551], "tok_ho_h2": [6747, 11365]}
+{"cfg": "EXP_BUDGET=3000", "suff_all": "153/161", "suff_devgoc": "95/95", "suff_ho_h2": "58/66", "suff_v2": "68/68", "suff_complex": "27/27", "suff_holdout": "27/30", "suff_holdout2": "31/36", "tok_all": [6624, 11932], "tok_devgoc": [6635, 12177], "tok_ho_h2": [6608, 11084]}
+{"cfg": "EXP_BUDGET=6000", "suff_all": "153/161", "suff_devgoc": "95/95", "suff_ho_h2": "58/66", "suff_v2": "68/68", "suff_complex": "27/27", "suff_holdout": "27/30", "suff_holdout2": "31/36", "tok_all": [6733, 12208], "tok_devgoc": [6778, 12930], "tok_ho_h2": [6673, 11313]}
+{"cfg": "XREF_RANK=False", "suff_all": "153/161", "suff_devgoc": "95/95", "suff_ho_h2": "58/66", "suff_v2": "68/68", "suff_complex": "27/27", "suff_holdout": "27/30", "suff_holdout2": "31/36", "tok_all": [6647, 12053], "tok_devgoc": [6679, 12357], "tok_ho_h2": [6605, 11140]}
+{"cfg": "XREF_FULL=False", "suff_all": "152/161", "suff_devgoc": "95/95", "suff_ho_h2": "57/66", "suff_v2": "68/68", "suff_complex": "27/27", "suff_holdout": "27/30", "suff_holdout2": "30/36", "tok_all": [6671, 12208], "tok_devgoc": [6696, 12539], "tok_ho_h2": [6637, 11367]}
+{"cfg": "EFFECT2=False", "suff_all": "150/161", "suff_devgoc": "95/95", "suff_ho_h2": "55/66", "suff_v2": "68/68", "suff_complex": "27/27", "suff_holdout": "26/30", "suff_holdout2": "29/36", "tok_all": [6539, 11485], "tok_devgoc": [6550, 11843], "tok_ho_h2": [6523, 10873]}
+{"cfg": "XREF2=False", "suff_all": "149/161", "suff_devgoc": "94/95", "suff_ho_h2": "55/66", "suff_v2": "67/68", "suff_complex": "27/27", "suff_holdout": "26/30", "suff_holdout2": "29/36", "tok_all": [6204, 10902], "tok_devgoc": [6173, 11191], "tok_ho_h2": [6246, 10200]}
+{"cfg": "WHOLE_LOW=False", "suff_all": "152/161", "suff_devgoc": "95/95", "suff_ho_h2": "57/66", "suff_v2": "68/68", "suff_complex": "27/27", "suff_holdout": "26/30", "suff_holdout2": "31/36", "tok_all": [6656, 12208], "tok_devgoc": [6710, 12539], "tok_ho_h2": [6582, 11084]}
+{"cfg": "M4f+SUBQ", "suff_all": "155/161", "suff_devgoc": "95/95", "suff_ho_h2": "60/66", "suff_v2": "68/68", "suff_complex": "27/27", "suff_holdout": "27/30", "suff_holdout2": "33/36", "tok_all": [7177, 12445], "tok_devgoc": [7054, 12539], "tok_ho_h2": [7342, 12166]}
+{"cfg": "M2-A-final", "suff_all": "145/161", "suff_devgoc": "94/95", "suff_ho_h2": "51/66", "suff_v2": "67/68", "suff_complex": "27/27", "suff_holdout": "24/30", "suff_holdout2": "27/36", "tok_all": [6014, 10209], "tok_devgoc": [5980, 10678], "tok_ho_h2": [6060, 9505]}
+M4f vs M4f: + []  - []
+WHOLE_S1=0.47 vs M4f: + []  - ['ho_ta_02']
+WHOLE_S1=0.52 vs M4f: + []  - ['ho_ta_02']
+WHOLE_S1=0.62 vs M4f: + []  - []
+WHOLE_S1=0.67 vs M4f: + ['ho_md_02']  - []
+WHOLE_MAX=15000 vs M4f: + []  - []
+WHOLE_MAX=20000 vs M4f: + []  - []
+WHOLE_MAX=40000 vs M4f: + []  - []
+WHOLE_MAX=60000 vs M4f: + []  - []
+XREF_MAX=1 vs M4f: + []  - ['ho_mh_04']
+XREF_MAX=3 vs M4f: + []  - []
+XREF_CAP=1000 vs M4f: + []  - ['nodoc_035']
+XREF_CAP=2000 vs M4f: + []  - []
+EXP_BUDGET=3000 vs M4f: + []  - []
+EXP_BUDGET=6000 vs M4f: + []  - []
+XREF_RANK=False vs M4f: + []  - []
+XREF_FULL=False vs M4f: + []  - ['h2_pa_08']
+EFFECT2=False vs M4f: + []  - ['h2_vr_01', 'h2_vr_04', 'ho_ta_05']
+XREF2=False vs M4f: + []  - ['h2_mh_04', 'h2_pa_08', 'ho_mh_04', 'nodoc_035']
+WHOLE_LOW=False vs M4f: + []  - ['ho_ta_02']
+M4f+SUBQ vs M4f: + ['h2_md_04', 'h2_md_06']  - []
+M2-A-final vs M4f: + []  - ['h2_mh_04', 'h2_pa_08', 'h2_vr_01', 'h2_vr_04', 'ho_mh_04', 'ho_ta_02', 'ho_ta_05', 'nodoc_035']

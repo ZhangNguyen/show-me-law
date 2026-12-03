@@ -1,0 +1,7240 @@
+[
+{
+"id": "nodoc_001",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4122
+},
+"K20": {
+"suff": true,
+"tok": 12788
+},
+"call": {
+"in_chars": 1609,
+"out_chars": 8,
+"luna_s": 7.2
+},
+"q": []
+},
+{
+"id": "nodoc_002",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4554
+},
+"K20": {
+"suff": true,
+"tok": 13175
+},
+"call": {
+"in_chars": 1858,
+"out_chars": 9,
+"luna_s": 8.2
+},
+"q": []
+},
+{
+"id": "nodoc_003",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 8221
+},
+"K20": {
+"suff": true,
+"tok": 15198
+},
+"call": {
+"in_chars": 1918,
+"out_chars": 8,
+"luna_s": 10.4
+},
+"q": []
+},
+{
+"id": "nodoc_004",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 7309
+},
+"K20": {
+"suff": true,
+"tok": 15728
+},
+"call": {
+"in_chars": 2082,
+"out_chars": 8,
+"luna_s": 7.7
+},
+"q": []
+},
+{
+"id": "nodoc_005",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 5163
+},
+"K20": {
+"suff": true,
+"tok": 12140
+},
+"call": {
+"in_chars": 1600,
+"out_chars": 8,
+"luna_s": 7.6
+},
+"q": []
+},
+{
+"id": "nodoc_006",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 1817
+},
+"K20": {
+"suff": true,
+"tok": 1817
+},
+"call": {
+"in_chars": 1002,
+"out_chars": 8,
+"luna_s": 7.4
+},
+"q": []
+},
+{
+"id": "nodoc_007",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 1996
+},
+"K20": {
+"suff": true,
+"tok": 1996
+},
+"call": {
+"in_chars": 875,
+"out_chars": 8,
+"luna_s": 7.9
+},
+"q": []
+},
+{
+"id": "nodoc_008",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 2005
+},
+"K20": {
+"suff": true,
+"tok": 2005
+},
+"call": {
+"in_chars": 901,
+"out_chars": 8,
+"luna_s": 7.9
+},
+"q": []
+},
+{
+"id": "nodoc_009",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 2883
+},
+"K20": {
+"suff": true,
+"tok": 3380
+},
+"call": {
+"in_chars": 1144,
+"out_chars": 8,
+"luna_s": 8.1
+},
+"q": []
+},
+{
+"id": "nodoc_010",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 5709
+},
+"K20": {
+"suff": true,
+"tok": 6459
+},
+"call": {
+"in_chars": 1422,
+"out_chars": 107,
+"luna_s": 9.1
+},
+"q": [
+"quyết định thành lập Ủy ban phối hợp liên ngành về sông Mê Công Chủ tịch Phó Chủ tịch Thường trực"
+],
+"P": {
+"suff": true,
+"tok": 5709
+},
+"PK": {
+"suff": true,
+"tok": 6459
+}
+},
+{
+"id": "nodoc_011",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 3926
+},
+"K20": {
+"suff": true,
+"tok": 9183
+},
+"call": {
+"in_chars": 1633,
+"out_chars": 83,
+"luna_s": 8.7
+},
+"q": [
+"426/QĐ-TTg Điều quy chế tổ chức và hoạt động Ủy ban sông Mê Công Việt Nam"
+],
+"P": {
+"suff": true,
+"tok": 3926
+},
+"PK": {
+"suff": true,
+"tok": 9183
+}
+},
+{
+"id": "nodoc_012",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 3570
+},
+"K20": {
+"suff": true,
+"tok": 7261
+},
+"call": {
+"in_chars": 1547,
+"out_chars": 8,
+"luna_s": 7.8
+},
+"q": []
+},
+{
+"id": "nodoc_013",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 3569
+},
+"K20": {
+"suff": true,
+"tok": 7132
+},
+"call": {
+"in_chars": 1526,
+"out_chars": 8,
+"luna_s": 7.4
+},
+"q": []
+},
+{
+"id": "nodoc_014",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 3777
+},
+"K20": {
+"suff": true,
+"tok": 8879
+},
+"call": {
+"in_chars": 1521,
+"out_chars": 8,
+"luna_s": 7.1
+},
+"q": []
+},
+{
+"id": "nodoc_015",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 3776
+},
+"K20": {
+"suff": true,
+"tok": 6175
+},
+"call": {
+"in_chars": 1488,
+"out_chars": 8,
+"luna_s": 9.1
+},
+"q": []
+},
+{
+"id": "nodoc_016",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4472
+},
+"K20": {
+"suff": true,
+"tok": 5791
+},
+"call": {
+"in_chars": 1557,
+"out_chars": 87,
+"luna_s": 8.2
+},
+"q": [
+"người có ảnh hưởng thông báo nội dung quảng cáo được tài trợ trên mạng xã hội"
+],
+"P": {
+"suff": true,
+"tok": 4472
+},
+"PK": {
+"suff": true,
+"tok": 5791
+}
+},
+{
+"id": "nodoc_017",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 10979
+},
+"K20": {
+"suff": true,
+"tok": 27157
+},
+"call": {
+"in_chars": 1824,
+"out_chars": 8,
+"luna_s": 7.8
+},
+"q": []
+},
+{
+"id": "nodoc_018",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 11729
+},
+"K20": {
+"suff": true,
+"tok": 27461
+},
+"call": {
+"in_chars": 2599,
+"out_chars": 8,
+"luna_s": 10.7
+},
+"q": []
+},
+{
+"id": "nodoc_019",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 11415
+},
+"K20": {
+"suff": true,
+"tok": 32021
+},
+"call": {
+"in_chars": 2639,
+"out_chars": 8,
+"luna_s": 7.3
+},
+"q": []
+},
+{
+"id": "nodoc_020",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 10068
+},
+"K20": {
+"suff": true,
+"tok": 20833
+},
+"call": {
+"in_chars": 2290,
+"out_chars": 8,
+"luna_s": 8.0
+},
+"q": []
+},
+{
+"id": "nodoc_021",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 8141
+},
+"K20": {
+"suff": true,
+"tok": 22131
+},
+"call": {
+"in_chars": 1705,
+"out_chars": 8,
+"luna_s": 10.6
+},
+"q": []
+},
+{
+"id": "nodoc_022",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 13207
+},
+"K20": {
+"suff": true,
+"tok": 25781
+},
+"call": {
+"in_chars": 1871,
+"out_chars": 8,
+"luna_s": 7.7
+},
+"q": []
+},
+{
+"id": "nodoc_023",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 13428
+},
+"K20": {
+"suff": true,
+"tok": 24496
+},
+"call": {
+"in_chars": 1889,
+"out_chars": 59,
+"luna_s": 8.3
+},
+"q": [
+"đường đi chung với đê hành lang bảo vệ đê ưu tiên"
+],
+"P": {
+"suff": true,
+"tok": 13428
+},
+"PK": {
+"suff": true,
+"tok": 24496
+}
+},
+{
+"id": "nodoc_024",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4111
+},
+"K20": {
+"suff": true,
+"tok": 17510
+},
+"call": {
+"in_chars": 1224,
+"out_chars": 8,
+"luna_s": 8.7
+},
+"q": []
+},
+{
+"id": "nodoc_025",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 8587
+},
+"K20": {
+"suff": true,
+"tok": 17969
+},
+"call": {
+"in_chars": 1236,
+"out_chars": 8,
+"luna_s": 7.3
+},
+"q": []
+},
+{
+"id": "nodoc_026",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 5413
+},
+"K20": {
+"suff": true,
+"tok": 13253
+},
+"call": {
+"in_chars": 1303,
+"out_chars": 8,
+"luna_s": 7.7
+},
+"q": []
+},
+{
+"id": "nodoc_027",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 10887
+},
+"K20": {
+"suff": true,
+"tok": 27073
+},
+"call": {
+"in_chars": 1863,
+"out_chars": 214,
+"luna_s": 10.2
+},
+"q": [
+"Điều kiện cấp Giấy phép kinh doanh vận chuyển hàng không",
+"Hồ sơ đề nghị cấp Giấy phép kinh doanh vận chuyển hàng không",
+"Giấy chứng nhận đăng ký đầu tư thay thế Giấy phép kinh doanh vận chuyển hàng không"
+],
+"P": {
+"suff": true,
+"tok": 12058
+},
+"PK": {
+"suff": true,
+"tok": 27073
+}
+},
+{
+"id": "nodoc_028",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 9106
+},
+"K20": {
+"suff": true,
+"tok": 22665
+},
+"call": {
+"in_chars": 1965,
+"out_chars": 154,
+"luna_s": 8.6
+},
+"q": [
+"các ngành nghề kinh doanh có điều kiện trong lĩnh vực hàng không dân dụng",
+"phạm vi áp dụng quy định kinh doanh có điều kiện sân bay chuyên dùng"
+],
+"P": {
+"suff": true,
+"tok": 9106
+},
+"PK": {
+"suff": true,
+"tok": 22665
+}
+},
+{
+"id": "nodoc_029",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 5926
+},
+"K20": {
+"suff": true,
+"tok": 9947
+},
+"call": {
+"in_chars": 1630,
+"out_chars": 86,
+"luna_s": 9.6
+},
+"q": [
+"xúc phạm danh dự người ứng cử đại biểu Quốc hội định kiến giới mức phạt tiền"
+],
+"P": {
+"suff": true,
+"tok": 5926
+},
+"PK": {
+"suff": true,
+"tok": 9947
+}
+},
+{
+"id": "nodoc_030",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 11002
+},
+"K20": {
+"suff": true,
+"tok": 22564
+},
+"call": {
+"in_chars": 2303,
+"out_chars": 70,
+"luna_s": 7.9
+},
+"q": [
+"Nghị định 71/2026/NĐ-CP mức phạt tiền tối đa cá nhân tổ chức"
+],
+"P": {
+"suff": true,
+"tok": 11485
+},
+"PK": {
+"suff": true,
+"tok": 22564
+}
+},
+{
+"id": "nodoc_031",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4861
+},
+"K20": {
+"suff": true,
+"tok": 13635
+},
+"call": {
+"in_chars": 1401,
+"out_chars": 8,
+"luna_s": 7.4
+},
+"q": []
+},
+{
+"id": "nodoc_032",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 10271
+},
+"K20": {
+"suff": true,
+"tok": 22891
+},
+"call": {
+"in_chars": 1963,
+"out_chars": 8,
+"luna_s": 7.9
+},
+"q": []
+},
+{
+"id": "nodoc_033",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4593
+},
+"K20": {
+"suff": true,
+"tok": 9197
+},
+"call": {
+"in_chars": 1407,
+"out_chars": 8,
+"luna_s": 7.4
+},
+"q": []
+},
+{
+"id": "nodoc_034",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 3207
+},
+"K20": {
+"suff": true,
+"tok": 8145
+},
+"call": {
+"in_chars": 1099,
+"out_chars": 9,
+"luna_s": 6.9
+},
+"q": []
+},
+{
+"id": "nodoc_035",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6693
+},
+"K20": {
+"suff": true,
+"tok": 9876
+},
+"call": {
+"in_chars": 1242,
+"out_chars": 8,
+"luna_s": 7.2
+},
+"q": []
+},
+{
+"id": "nodoc_036",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 7134
+},
+"K20": {
+"suff": true,
+"tok": 12358
+},
+"call": {
+"in_chars": 1746,
+"out_chars": 87,
+"luna_s": 7.6
+},
+"q": [
+"17/2026/TT-BQP chi phí khám giám định y khoa Hội đồng giám định ai thanh toán"
+],
+"P": {
+"suff": true,
+"tok": 7236
+},
+"PK": {
+"suff": true,
+"tok": 12358
+}
+},
+{
+"id": "nodoc_037",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 11464
+},
+"K20": {
+"suff": true,
+"tok": 21840
+},
+"call": {
+"in_chars": 1894,
+"out_chars": 8,
+"luna_s": 7.3
+},
+"q": []
+},
+{
+"id": "nodoc_038",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 7972
+},
+"K20": {
+"suff": true,
+"tok": 9073
+},
+"call": {
+"in_chars": 1752,
+"out_chars": 8,
+"luna_s": 8.2
+},
+"q": []
+},
+{
+"id": "nodoc_039",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6985
+},
+"K20": {
+"suff": true,
+"tok": 11243
+},
+"call": {
+"in_chars": 1475,
+"out_chars": 128,
+"luna_s": 7.5
+},
+"q": [
+"Giáo dục quốc phòng và an ninh trong trường tiểu học",
+"Giáo dục quốc phòng và an ninh trong trường trung học phổ thông"
+],
+"P": {
+"suff": true,
+"tok": 6985
+},
+"PK": {
+"suff": true,
+"tok": 11243
+}
+},
+{
+"id": "nodoc_040",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 7725
+},
+"K20": {
+"suff": true,
+"tok": 22383
+},
+"call": {
+"in_chars": 1385,
+"out_chars": 8,
+"luna_s": 7.9
+},
+"q": []
+},
+{
+"id": "nodoc_041",
+"cat": "no_doc_number",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4537
+},
+"K20": {
+"suff": true,
+"tok": 6377
+},
+"call": {
+"in_chars": 1117,
+"out_chars": 8,
+"luna_s": 8.2
+},
+"q": []
+},
+{
+"id": "valid_001",
+"cat": "validity",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 1820
+},
+"K20": {
+"suff": true,
+"tok": 1820
+},
+"call": {
+"in_chars": 1012,
+"out_chars": 8,
+"luna_s": 8.2
+},
+"q": []
+},
+{
+"id": "valid_002",
+"cat": "validity",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 2181
+},
+"K20": {
+"suff": true,
+"tok": 2181
+},
+"call": {
+"in_chars": 997,
+"out_chars": 8,
+"luna_s": 7.7
+},
+"q": []
+},
+{
+"id": "valid_003",
+"cat": "validity",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 2005
+},
+"K20": {
+"suff": true,
+"tok": 2005
+},
+"call": {
+"in_chars": 900,
+"out_chars": 8,
+"luna_s": 8.2
+},
+"q": []
+},
+{
+"id": "valid_004",
+"cat": "validity",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 3856
+},
+"K20": {
+"suff": true,
+"tok": 4800
+},
+"call": {
+"in_chars": 1221,
+"out_chars": 71,
+"luna_s": 7.2
+},
+"q": [
+"Quyết định chức năng Ủy ban sông Mê Công Việt Nam bị thay thế"
+],
+"P": {
+"suff": true,
+"tok": 3856
+},
+"PK": {
+"suff": true,
+"tok": 4800
+}
+},
+{
+"id": "valid_005",
+"cat": "validity",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 1448
+},
+"K20": {
+"suff": true,
+"tok": 1448
+},
+"call": {
+"in_chars": 945,
+"out_chars": 8,
+"luna_s": 7.6
+},
+"q": []
+},
+{
+"id": "valid_006",
+"cat": "validity",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 1469
+},
+"K20": {
+"suff": true,
+"tok": 1469
+},
+"call": {
+"in_chars": 1007,
+"out_chars": 77,
+"luna_s": 7.5
+},
+"q": [
+"17/2024/TT-BTC khoản chi thường xuyên năm 2025 áp dụng đến khi nào"
+],
+"P": {
+"suff": true,
+"tok": 1469
+},
+"PK": {
+"suff": true,
+"tok": 1469
+}
+},
+{
+"id": "valid_007",
+"cat": "validity",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 1554
+},
+"K20": {
+"suff": true,
+"tok": 1554
+},
+"call": {
+"in_chars": 1014,
+"out_chars": 8,
+"luna_s": 7.8
+},
+"q": []
+},
+{
+"id": "valid_008",
+"cat": "validity",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 2780
+},
+"K20": {
+"suff": true,
+"tok": 2780
+},
+"call": {
+"in_chars": 1215,
+"out_chars": 120,
+"luna_s": 7.2
+},
+"q": [
+"điều khoản chuyển tiếp thanh toán quyết toán kinh phí xây dựng văn bản quy phạm pháp luật trước ngày 01/7/2025"
+],
+"P": {
+"suff": true,
+"tok": 2780
+},
+"PK": {
+"suff": true,
+"tok": 2780
+}
+},
+{
+"id": "valid_009",
+"cat": "validity",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 3720
+},
+"K20": {
+"suff": true,
+"tok": 3720
+},
+"call": {
+"in_chars": 1008,
+"out_chars": 8,
+"luna_s": 7.6
+},
+"q": []
+},
+{
+"id": "valid_010",
+"cat": "validity",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 7990
+},
+"K20": {
+"suff": true,
+"tok": 9206
+},
+"call": {
+"in_chars": 1682,
+"out_chars": 195,
+"luna_s": 8.6
+},
+"q": [
+"Thông tư sửa đổi bổ sung Thông tư 57/2024/TT-BYT",
+"Thông tư 02/2026/TT-BYT Thông tư 57/2024/TT-BYT",
+"Thông tư sửa đổi Thông tư phân cấp giải quyết thủ tục hành chính khám bệnh chữa bệnh"
+],
+"P": {
+"suff": true,
+"tok": 8397
+},
+"PK": {
+"suff": true,
+"tok": 9206
+}
+},
+{
+"id": "valid_011",
+"cat": "validity",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": false,
+"tok": 9773
+},
+"K20": {
+"suff": true,
+"tok": 12392
+},
+"call": {
+"in_chars": 2279,
+"out_chars": 161,
+"luna_s": 7.8
+},
+"q": [
+"Thông tư phân cấp giải quyết thủ tục hành chính khám bệnh chữa bệnh ngày có hiệu lực",
+"hồ sơ đã nộp trước ngày Thông tư có hiệu lực tiếp tục giải quyết"
+],
+"P": {
+"suff": false,
+"tok": 9812
+},
+"PK": {
+"suff": true,
+"tok": 12392
+}
+},
+{
+"id": "valid_012",
+"cat": "validity",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 5906
+},
+"K20": {
+"suff": true,
+"tok": 12614
+},
+"call": {
+"in_chars": 1579,
+"out_chars": 8,
+"luna_s": 6.8
+},
+"q": []
+},
+{
+"id": "valid_013",
+"cat": "validity",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 5146
+},
+"K20": {
+"suff": true,
+"tok": 16075
+},
+"call": {
+"in_chars": 1572,
+"out_chars": 8,
+"luna_s": 7.8
+},
+"q": []
+},
+{
+"id": "valid_014",
+"cat": "validity",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6014
+},
+"K20": {
+"suff": true,
+"tok": 15645
+},
+"call": {
+"in_chars": 1577,
+"out_chars": 8,
+"luna_s": 9.9
+},
+"q": []
+},
+{
+"id": "valid_015",
+"cat": "validity",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6051
+},
+"K20": {
+"suff": true,
+"tok": 23996
+},
+"call": {
+"in_chars": 1507,
+"out_chars": 68,
+"luna_s": 7.7
+},
+"q": [
+"74/2026/NĐ-CP ngày có hiệu lực bãi bỏ văn bản quy định nào"
+],
+"P": {
+"suff": true,
+"tok": 6051
+},
+"PK": {
+"suff": true,
+"tok": 23996
+}
+},
+{
+"id": "valid_016",
+"cat": "validity",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6723
+},
+"K20": {
+"suff": true,
+"tok": 10536
+},
+"call": {
+"in_chars": 1630,
+"out_chars": 84,
+"luna_s": 7.8
+},
+"q": [
+"nghị định sửa đổi Nghị định 92/2016/NĐ-CP kinh doanh vận chuyển hàng không"
+],
+"P": {
+"suff": true,
+"tok": 6723
+},
+"PK": {
+"suff": true,
+"tok": 10536
+}
+},
+{
+"id": "valid_017",
+"cat": "validity",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6026
+},
+"K20": {
+"suff": true,
+"tok": 14426
+},
+"call": {
+"in_chars": 1473,
+"out_chars": 8,
+"luna_s": 8.7
+},
+"q": []
+},
+{
+"id": "valid_018",
+"cat": "validity",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 5741
+},
+"K20": {
+"suff": true,
+"tok": 10696
+},
+"call": {
+"in_chars": 1235,
+"out_chars": 8,
+"luna_s": 8.0
+},
+"q": []
+},
+{
+"id": "valid_019",
+"cat": "validity",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 15850
+},
+"K20": {
+"suff": true,
+"tok": 30801
+},
+"call": {
+"in_chars": 2048,
+"out_chars": 88,
+"luna_s": 10.5
+},
+"q": [
+"Luật sửa đổi Luật Quy hoạch đô thị và nông thôn 47/2024/QH14 hiệu lực thi hành"
+],
+"P": {
+"suff": true,
+"tok": 15850
+},
+"PK": {
+"suff": true,
+"tok": 30801
+}
+},
+{
+"id": "valid_020",
+"cat": "validity",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": false,
+"tok": 6391
+},
+"K20": {
+"suff": true,
+"tok": 13674
+},
+"call": {
+"in_chars": 1514,
+"out_chars": 8,
+"luna_s": 6.6
+},
+"q": []
+},
+{
+"id": "valid_021",
+"cat": "validity",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 8083
+},
+"K20": {
+"suff": true,
+"tok": 11184
+},
+"call": {
+"in_chars": 1252,
+"out_chars": 8,
+"luna_s": 8.1
+},
+"q": []
+},
+{
+"id": "valid_022",
+"cat": "validity",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 1491
+},
+"K20": {
+"suff": true,
+"tok": 1491
+},
+"call": {
+"in_chars": 967,
+"out_chars": 8,
+"luna_s": 8.1
+},
+"q": []
+},
+{
+"id": "valid_023",
+"cat": "validity",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 3756
+},
+"K20": {
+"suff": true,
+"tok": 7500
+},
+"call": {
+"in_chars": 1529,
+"out_chars": 8,
+"luna_s": 6.9
+},
+"q": []
+},
+{
+"id": "valid_024",
+"cat": "validity",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4546
+},
+"K20": {
+"suff": true,
+"tok": 9542
+},
+"call": {
+"in_chars": 1324,
+"out_chars": 69,
+"luna_s": 8.4
+},
+"q": [
+"17/2026/TT-BQP Điều 8 ngày có hiệu lực thay thế văn bản nào"
+],
+"P": {
+"suff": true,
+"tok": 4546
+},
+"PK": {
+"suff": true,
+"tok": 9542
+}
+},
+{
+"id": "valid_025",
+"cat": "validity",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 8363
+},
+"K20": {
+"suff": true,
+"tok": 9255
+},
+"call": {
+"in_chars": 1594,
+"out_chars": 123,
+"luna_s": 8.1
+},
+"q": [
+"20/2026/TT-BTC áp dụng từ kỳ tính thuế nào",
+"thay thế thông tư hướng dẫn Luật thuế thu nhập doanh nghiệp năm 2013"
+],
+"P": {
+"suff": true,
+"tok": 8363
+},
+"PK": {
+"suff": true,
+"tok": 9255
+}
+},
+{
+"id": "valid_026",
+"cat": "validity",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 5290
+},
+"K20": {
+"suff": true,
+"tok": 10007
+},
+"call": {
+"in_chars": 1477,
+"out_chars": 8,
+"luna_s": 7.9
+},
+"q": []
+},
+{
+"id": "valid_027",
+"cat": "validity",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6179
+},
+"K20": {
+"suff": true,
+"tok": 6179
+},
+"call": {
+"in_chars": 1105,
+"out_chars": 8,
+"luna_s": 7.5
+},
+"q": []
+},
+{
+"id": "cx_md_01",
+"cat": "multi_doc",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4091
+},
+"K20": {
+"suff": true,
+"tok": 4091
+},
+"call": {
+"in_chars": 1228,
+"out_chars": 8,
+"luna_s": 7.6
+},
+"q": []
+},
+{
+"id": "cx_md_02",
+"cat": "multi_doc",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 2260
+},
+"K20": {
+"suff": true,
+"tok": 2260
+},
+"call": {
+"in_chars": 1101,
+"out_chars": 8,
+"luna_s": 7.2
+},
+"q": []
+},
+{
+"id": "cx_md_03",
+"cat": "multi_doc",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6423
+},
+"K20": {
+"suff": true,
+"tok": 13934
+},
+"call": {
+"in_chars": 1579,
+"out_chars": 86,
+"luna_s": 9.3
+},
+"q": [
+"TP.HCM quy trình kiểm tra đăng ký kinh doanh hộ kinh doanh thời hạn tần suất"
+],
+"P": {
+"suff": true,
+"tok": 6423
+},
+"PK": {
+"suff": true,
+"tok": 13934
+}
+},
+{
+"id": "cx_md_04",
+"cat": "multi_doc",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4721
+},
+"K20": {
+"suff": true,
+"tok": 8940
+},
+"call": {
+"in_chars": 1424,
+"out_chars": 8,
+"luna_s": 8.0
+},
+"q": []
+},
+{
+"id": "cx_md_05",
+"cat": "multi_doc",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6726
+},
+"K20": {
+"suff": true,
+"tok": 8724
+},
+"call": {
+"in_chars": 2092,
+"out_chars": 200,
+"luna_s": 8.7
+},
+"q": [
+"Thành phần hồ sơ, nơi nộp và phương thức thực hiện cấp Giấy phép nhập khẩu thủy sản sống phải đánh giá rủi ro",
+"Thời hạn giải quyết cấp Giấy phép nhập khẩu thủy sản sống phải đánh giá rủi ro"
+],
+"P": {
+"suff": true,
+"tok": 8499
+},
+"PK": {
+"suff": true,
+"tok": 8724
+}
+},
+{
+"id": "cx_md_06",
+"cat": "multi_doc",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 3854
+},
+"K20": {
+"suff": true,
+"tok": 3854
+},
+"call": {
+"in_chars": 1219,
+"out_chars": 8,
+"luna_s": 6.9
+},
+"q": []
+},
+{
+"id": "cx_mh_01",
+"cat": "multi_hop",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 15709
+},
+"K20": {
+"suff": true,
+"tok": 26812
+},
+"call": {
+"in_chars": 2868,
+"out_chars": 146,
+"luna_s": 7.9
+},
+"q": [
+"mức hỗ trợ tiền thuê nhà tạm cư theo số nhân khẩu",
+"thời gian hỗ trợ thuê nhà khi nhà còn lại không bảo đảm kỹ thuật phải xây dựng lại"
+],
+"P": {
+"suff": true,
+"tok": 15903
+},
+"PK": {
+"suff": true,
+"tok": 26812
+}
+},
+{
+"id": "cx_mh_02",
+"cat": "multi_hop",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 13727
+},
+"K20": {
+"suff": true,
+"tok": 26933
+},
+"call": {
+"in_chars": 2885,
+"out_chars": 151,
+"luna_s": 7.9
+},
+"q": [
+"11/2026/QĐ-UBND mức hỗ trợ tiền di chuyển tái định cư sang tỉnh khác",
+"11/2026/QĐ-UBND hỗ trợ tiền di chuyển tài sản khi Nhà nước thu hồi đất"
+],
+"P": {
+"suff": true,
+"tok": 13727
+},
+"PK": {
+"suff": true,
+"tok": 26933
+}
+},
+{
+"id": "cx_mh_03",
+"cat": "multi_hop",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 5093
+},
+"K20": {
+"suff": true,
+"tok": 10706
+},
+"call": {
+"in_chars": 1618,
+"out_chars": 8,
+"luna_s": 7.4
+},
+"q": []
+},
+{
+"id": "cx_mh_04",
+"cat": "multi_hop",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 2869
+},
+"K20": {
+"suff": true,
+"tok": 11054
+},
+"call": {
+"in_chars": 1263,
+"out_chars": 8,
+"luna_s": 7.6
+},
+"q": []
+},
+{
+"id": "cx_mh_05",
+"cat": "multi_hop",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 9034
+},
+"K20": {
+"suff": true,
+"tok": 14424
+},
+"call": {
+"in_chars": 1911,
+"out_chars": 8,
+"luna_s": 7.3
+},
+"q": []
+},
+{
+"id": "cx_mh_06",
+"cat": "multi_hop",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6691
+},
+"K20": {
+"suff": true,
+"tok": 16246
+},
+"call": {
+"in_chars": 2457,
+"out_chars": 82,
+"luna_s": 7.6
+},
+"q": [
+"1784/QĐ-BKHCN Điều 13 hội nghị bất thường số người đề nghị tỷ lệ tham dự"
+],
+"P": {
+"suff": true,
+"tok": 6691
+},
+"PK": {
+"suff": true,
+"tok": 16246
+}
+},
+{
+"id": "cx_ta_01",
+"cat": "table_appendix",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4017
+},
+"K20": {
+"suff": true,
+"tok": 4017
+},
+"call": {
+"in_chars": 1123,
+"out_chars": 8,
+"luna_s": 7.6
+},
+"q": []
+},
+{
+"id": "cx_ta_02",
+"cat": "table_appendix",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4940
+},
+"K20": {
+"suff": true,
+"tok": 5530
+},
+"call": {
+"in_chars": 1389,
+"out_chars": 99,
+"luna_s": 7.6
+},
+"q": [
+"thời hạn cấp phép thành lập quỹ từ thiện phạm vi tỉnh",
+"thời hạn giải thể quỹ tự giải thể"
+],
+"P": {
+"suff": true,
+"tok": 4940
+},
+"PK": {
+"suff": true,
+"tok": 5530
+}
+},
+{
+"id": "cx_ta_03",
+"cat": "table_appendix",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 3937
+},
+"K20": {
+"suff": true,
+"tok": 3937
+},
+"call": {
+"in_chars": 1440,
+"out_chars": 125,
+"luna_s": 7.7
+},
+"q": [
+"Thời hạn đăng ký thế chấp quyền sử dụng đất Quảng Trị",
+"Phí đăng ký thế chấp trực tuyến quyền sử dụng đất Quảng Trị"
+],
+"P": {
+"suff": true,
+"tok": 3937
+},
+"PK": {
+"suff": true,
+"tok": 3937
+}
+},
+{
+"id": "cx_ta_04",
+"cat": "table_appendix",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6896
+},
+"K20": {
+"suff": true,
+"tok": 11145
+},
+"call": {
+"in_chars": 2198,
+"out_chars": 8,
+"luna_s": 7.7
+},
+"q": []
+},
+{
+"id": "cx_ta_05",
+"cat": "table_appendix",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4849
+},
+"K20": {
+"suff": true,
+"tok": 8211
+},
+"call": {
+"in_chars": 1098,
+"out_chars": 8,
+"luna_s": 7.4
+},
+"q": []
+},
+{
+"id": "cx_pp_01",
+"cat": "paraphrase",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 11767
+},
+"K20": {
+"suff": true,
+"tok": 18407
+},
+"call": {
+"in_chars": 2116,
+"out_chars": 9,
+"luna_s": 6.9
+},
+"q": []
+},
+{
+"id": "cx_pp_02",
+"cat": "paraphrase",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6501
+},
+"K20": {
+"suff": true,
+"tok": 9328
+},
+"call": {
+"in_chars": 970,
+"out_chars": 8,
+"luna_s": 7.1
+},
+"q": []
+},
+{
+"id": "cx_pp_03",
+"cat": "paraphrase",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 12919
+},
+"K20": {
+"suff": true,
+"tok": 27023
+},
+"call": {
+"in_chars": 2137,
+"out_chars": 9,
+"luna_s": 6.8
+},
+"q": []
+},
+{
+"id": "cx_pp_04",
+"cat": "paraphrase",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4005
+},
+"K20": {
+"suff": true,
+"tok": 9159
+},
+"call": {
+"in_chars": 1508,
+"out_chars": 156,
+"luna_s": 7.7
+},
+"q": [
+"chế độ nghỉ bù làm việc ban đêm sau 1 giờ sáng",
+"thời giờ nghỉ ngơi giữa hai ca làm việc ban đêm",
+"chế độ làm thêm giờ ban đêm công chức viên chức"
+],
+"P": {
+"suff": true,
+"tok": 6640
+},
+"PK": {
+"suff": true,
+"tok": 11795
+}
+},
+{
+"id": "cx_pp_05",
+"cat": "paraphrase",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6936
+},
+"K20": {
+"suff": true,
+"tok": 10046
+},
+"call": {
+"in_chars": 1664,
+"out_chars": 8,
+"luna_s": 7.0
+},
+"q": []
+},
+{
+"id": "cx_vr_01",
+"cat": "validity_reasoning",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 7148
+},
+"K20": {
+"suff": true,
+"tok": 7148
+},
+"call": {
+"in_chars": 1514,
+"out_chars": 8,
+"luna_s": 7.4
+},
+"q": []
+},
+{
+"id": "cx_vr_02",
+"cat": "validity_reasoning",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 10730
+},
+"K20": {
+"suff": true,
+"tok": 11715
+},
+"call": {
+"in_chars": 2109,
+"out_chars": 8,
+"luna_s": 7.6
+},
+"q": []
+},
+{
+"id": "cx_vr_03",
+"cat": "validity_reasoning",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 8121
+},
+"K20": {
+"suff": true,
+"tok": 10638
+},
+"call": {
+"in_chars": 1665,
+"out_chars": 156,
+"luna_s": 8.6
+},
+"q": [
+"quy định chế độ bồi dưỡng tiếp công dân xử lý đơn khiếu nại tố cáo Lai Châu năm 2017",
+"văn bản bị bãi bỏ chế độ bồi dưỡng tiếp công dân Lai Châu"
+],
+"P": {
+"suff": true,
+"tok": 8140
+},
+"PK": {
+"suff": true,
+"tok": 10658
+}
+},
+{
+"id": "cx_vr_04",
+"cat": "validity_reasoning",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6783
+},
+"K20": {
+"suff": true,
+"tok": 14298
+},
+"call": {
+"in_chars": 1910,
+"out_chars": 8,
+"luna_s": 7.2
+},
+"q": []
+},
+{
+"id": "cx_vr_05",
+"cat": "validity_reasoning",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 1462
+},
+"K20": {
+"suff": true,
+"tok": 1462
+},
+"call": {
+"in_chars": 1036,
+"out_chars": 8,
+"luna_s": 7.1
+},
+"q": []
+},
+{
+"id": "cx_un_01",
+"cat": "unanswerable",
+"sub": "dev4",
+"answerable": false,
+"base": {
+"suff": false,
+"tok": 6117
+},
+"K20": {
+"suff": false,
+"tok": 7500
+},
+"call": null,
+"q": []
+},
+{
+"id": "cx_un_02",
+"cat": "unanswerable",
+"sub": "dev4",
+"answerable": false,
+"base": {
+"suff": false,
+"tok": 14559
+},
+"K20": {
+"suff": false,
+"tok": 15170
+},
+"call": {
+"in_chars": 1798,
+"out_chars": 74,
+"luna_s": 7.3
+},
+"q": [
+"Lai Châu chế độ bồi dưỡng cán bộ tiếp công dân mức tiền một ngày"
+],
+"P": {
+"suff": false,
+"tok": 14912
+},
+"PK": {
+"suff": false,
+"tok": 15170
+}
+},
+{
+"id": "cx_un_03",
+"cat": "unanswerable",
+"sub": "dev4",
+"answerable": false,
+"base": {
+"suff": false,
+"tok": 26022
+},
+"K20": {
+"suff": false,
+"tok": 33388
+},
+"call": {
+"in_chars": 3169,
+"out_chars": 130,
+"luna_s": 8.3
+},
+"q": [
+"cấp phép bay phương tiện bay không người lái cơ quan có thẩm quyền",
+"hồ sơ đề nghị cấp phép bay nộp trước bao nhiêu ngày"
+],
+"P": {
+"suff": false,
+"tok": 28791
+},
+"PK": {
+"suff": false,
+"tok": 36157
+}
+},
+{
+"id": "cx_un_04",
+"cat": "unanswerable",
+"sub": "dev4",
+"answerable": false,
+"base": {
+"suff": false,
+"tok": 11370
+},
+"K20": {
+"suff": false,
+"tok": 23479
+},
+"call": {
+"in_chars": 2580,
+"out_chars": 93,
+"luna_s": 7.3
+},
+"q": [
+"Hà Nội hỗ trợ tiền thuê nhà ở tạm cư khi Nhà nước thu hồi đất mức hỗ trợ hàng tháng"
+],
+"P": {
+"suff": false,
+"tok": 11370
+},
+"PK": {
+"suff": false,
+"tok": 23479
+}
+},
+{
+"id": "ho_md_01",
+"cat": "multi_doc",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4579
+},
+"K20": {
+"suff": true,
+"tok": 6263
+},
+"call": {
+"in_chars": 1058,
+"out_chars": 153,
+"luna_s": 7.8
+},
+"q": [
+"thời gian điều hành giá xăng dầu ngày thứ Năm",
+"thủ tục tạm ngừng bán xăng dầu cửa hàng bán lẻ",
+"Sơn La thông báo tạm ngừng kinh doanh xăng dầu"
+],
+"P": {
+"suff": true,
+"tok": 4579
+},
+"PK": {
+"suff": true,
+"tok": 6263
+}
+},
+{
+"id": "ho_md_02",
+"cat": "multi_doc",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": false,
+"tok": 7475
+},
+"K20": {
+"suff": false,
+"tok": 15622
+},
+"call": {
+"in_chars": 2113,
+"out_chars": 157,
+"luna_s": 9.4
+},
+"q": [
+"Nghị định 163/2016/NĐ-CP hướng dẫn Luật Ngân sách nhà nước còn hiệu lực",
+"nghị định quản lý ngân sách nhà nước cho hoạt động đối ngoại còn hiệu lực"
+],
+"P": {
+"suff": false,
+"tok": 7475
+},
+"PK": {
+"suff": false,
+"tok": 15622
+}
+},
+{
+"id": "ho_md_03",
+"cat": "multi_doc",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6030
+},
+"K20": {
+"suff": true,
+"tok": 6030
+},
+"call": {
+"in_chars": 1125,
+"out_chars": 8,
+"luna_s": 7.0
+},
+"q": []
+},
+{
+"id": "ho_md_04",
+"cat": "multi_doc",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 9490
+},
+"K20": {
+"suff": true,
+"tok": 16893
+},
+"call": {
+"in_chars": 1744,
+"out_chars": 8,
+"luna_s": 6.6
+},
+"q": []
+},
+{
+"id": "ho_md_05",
+"cat": "multi_doc",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": false,
+"tok": 8028
+},
+"K20": {
+"suff": true,
+"tok": 10346
+},
+"call": {
+"in_chars": 1731,
+"out_chars": 199,
+"luna_s": 9.9
+},
+"q": [
+"thẩm định cho vay lại vốn vay ODA của địa phương hồ sơ gửi cơ quan nào số lượng bộ thời hạn thẩm định",
+"Nghị định 97/2018/NĐ-CP cho vay lại vốn ODA hiệu lực sau Luật Quản lý nợ công sửa đổi"
+],
+"P": {
+"suff": false,
+"tok": 8028
+},
+"PK": {
+"suff": true,
+"tok": 10346
+}
+},
+{
+"id": "ho_md_06",
+"cat": "multi_doc",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": false,
+"tok": 3186
+},
+"K20": {
+"suff": false,
+"tok": 6513
+},
+"call": {
+"in_chars": 1615,
+"out_chars": 154,
+"luna_s": 8.5
+},
+"q": [
+"Quyết định 446/QĐ-UBND Bắc Ninh bãi bỏ Quyết định 393/2014/QĐ-UBND hiệu lực",
+"Quyết định 732/QĐ-UBND Thanh Hóa bãi bỏ một phần nội dung hiệu lực"
+],
+"P": {
+"suff": false,
+"tok": 3186
+},
+"PK": {
+"suff": false,
+"tok": 6513
+}
+},
+{
+"id": "ho_mh_01",
+"cat": "multi_hop",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 8174
+},
+"K20": {
+"suff": true,
+"tok": 17873
+},
+"call": {
+"in_chars": 1772,
+"out_chars": 8,
+"luna_s": 7.9
+},
+"q": []
+},
+{
+"id": "ho_mh_02",
+"cat": "multi_hop",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 10423
+},
+"K20": {
+"suff": true,
+"tok": 20625
+},
+"call": {
+"in_chars": 2148,
+"out_chars": 8,
+"luna_s": 7.1
+},
+"q": []
+},
+{
+"id": "ho_mh_03",
+"cat": "multi_hop",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 7932
+},
+"K20": {
+"suff": true,
+"tok": 20279
+},
+"call": {
+"in_chars": 1637,
+"out_chars": 8,
+"luna_s": 7.0
+},
+"q": []
+},
+{
+"id": "ho_mh_04",
+"cat": "multi_hop",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": false,
+"tok": 5718
+},
+"K20": {
+"suff": true,
+"tok": 17626
+},
+"call": {
+"in_chars": 1718,
+"out_chars": 8,
+"luna_s": 8.4
+},
+"q": []
+},
+{
+"id": "ho_mh_05",
+"cat": "multi_hop",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 10239
+},
+"K20": {
+"suff": true,
+"tok": 19705
+},
+"call": {
+"in_chars": 2063,
+"out_chars": 178,
+"luna_s": 9.0
+},
+"q": [
+"điều kiện kinh doanh dịch vụ khai thác nhà ga kho hàng hóa tỷ lệ vốn góp nước ngoài",
+"doanh nghiệp cảng hàng không khai thác nhà ga kho hàng hóa điều kiện vốn pháp định"
+],
+"P": {
+"suff": true,
+"tok": 10239
+},
+"PK": {
+"suff": true,
+"tok": 19705
+}
+},
+{
+"id": "ho_ta_01",
+"cat": "table_appendix",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 2554
+},
+"K20": {
+"suff": true,
+"tok": 2554
+},
+"call": {
+"in_chars": 1068,
+"out_chars": 9,
+"luna_s": 7.8
+},
+"q": []
+},
+{
+"id": "ho_ta_02",
+"cat": "table_appendix",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": false,
+"tok": 3488
+},
+"K20": {
+"suff": false,
+"tok": 3488
+},
+"call": {
+"in_chars": 1314,
+"out_chars": 75,
+"luna_s": 10.4
+},
+"q": [
+"Danh mục biệt dược gốc Humalog Mix50 Kwikpen số đăng ký hạn dùng"
+],
+"P": {
+"suff": false,
+"tok": 3488
+},
+"PK": {
+"suff": false,
+"tok": 3488
+}
+},
+{
+"id": "ho_ta_03",
+"cat": "table_appendix",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 1616
+},
+"K20": {
+"suff": true,
+"tok": 1616
+},
+"call": {
+"in_chars": 1026,
+"out_chars": 8,
+"luna_s": 7.3
+},
+"q": []
+},
+{
+"id": "ho_ta_04",
+"cat": "table_appendix",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6182
+},
+"K20": {
+"suff": true,
+"tok": 8823
+},
+"call": {
+"in_chars": 1159,
+"out_chars": 8,
+"luna_s": 7.6
+},
+"q": []
+},
+{
+"id": "ho_ta_05",
+"cat": "table_appendix",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": false,
+"tok": 3379
+},
+"K20": {
+"suff": false,
+"tok": 3379
+},
+"call": {
+"in_chars": 1404,
+"out_chars": 8,
+"luna_s": 7.7
+},
+"q": []
+},
+{
+"id": "ho_pp_01",
+"cat": "paraphrase",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6839
+},
+"K20": {
+"suff": true,
+"tok": 13517
+},
+"call": {
+"in_chars": 1674,
+"out_chars": 180,
+"luna_s": 8.4
+},
+"q": [
+"lộ trình bắt buộc sử dụng hồ sơ bệnh án điện tử bệnh viện tư thời hạn bệnh án giấy",
+"Thông tư 46/2018/TT-BYT hồ sơ bệnh án điện tử thay thế bệnh án giấy thời điểm áp dụng"
+],
+"P": {
+"suff": true,
+"tok": 6839
+},
+"PK": {
+"suff": true,
+"tok": 13517
+}
+},
+{
+"id": "ho_pp_02",
+"cat": "paraphrase",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6456
+},
+"K20": {
+"suff": true,
+"tok": 8943
+},
+"call": {
+"in_chars": 1321,
+"out_chars": 68,
+"luna_s": 9.1
+},
+"q": [
+"Thủy sản chết bất thường chủ nuôi phải báo cho cơ quan nào"
+],
+"P": {
+"suff": true,
+"tok": 6456
+},
+"PK": {
+"suff": true,
+"tok": 8943
+}
+},
+{
+"id": "ho_pp_03",
+"cat": "paraphrase",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 1369
+},
+"K20": {
+"suff": true,
+"tok": 1369
+},
+"call": {
+"in_chars": 976,
+"out_chars": 8,
+"luna_s": 7.8
+},
+"q": []
+},
+{
+"id": "ho_pp_04",
+"cat": "paraphrase",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 3850
+},
+"K20": {
+"suff": true,
+"tok": 7156
+},
+"call": {
+"in_chars": 1363,
+"out_chars": 130,
+"luna_s": 8.4
+},
+"q": [
+"quy chế tuyển sinh đại học số lượng nguyện vọng xét tuyển",
+"ưu tiên xét tuyển ngành đào tạo giáo viên thứ tự nguyện vọng"
+],
+"P": {
+"suff": true,
+"tok": 4641
+},
+"PK": {
+"suff": true,
+"tok": 7947
+}
+},
+{
+"id": "ho_pp_05",
+"cat": "paraphrase",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 16547
+},
+"K20": {
+"suff": true,
+"tok": 30656
+},
+"call": {
+"in_chars": 2834,
+"out_chars": 149,
+"luna_s": 8.2
+},
+"q": [
+"Thời hạn niêm yết công khai văn bản hỗ trợ tiền trực tiếp cho dân cấp xã",
+"Thời hạn công khai danh sách đối tượng và số tiền hỗ trợ chi trả"
+],
+"P": {
+"suff": true,
+"tok": 16547
+},
+"PK": {
+"suff": true,
+"tok": 30656
+}
+},
+{
+"id": "ho_vr_01",
+"cat": "validity_reasoning",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4008
+},
+"K20": {
+"suff": true,
+"tok": 16844
+},
+"call": {
+"in_chars": 1426,
+"out_chars": 142,
+"luna_s": 7.9
+},
+"q": [
+"Nghị định hướng dẫn lập dự toán ngân sách nhà nước năm 2026",
+"quyết toán ngân sách nhà nước năm 2024 năm 2025 điều khoản chuyển tiếp"
+],
+"P": {
+"suff": true,
+"tok": 4008
+},
+"PK": {
+"suff": true,
+"tok": 16844
+}
+},
+{
+"id": "ho_vr_02",
+"cat": "validity_reasoning",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 2797
+},
+"K20": {
+"suff": true,
+"tok": 2797
+},
+"call": {
+"in_chars": 1062,
+"out_chars": 9,
+"luna_s": 7.7
+},
+"q": []
+},
+{
+"id": "ho_vr_03",
+"cat": "validity_reasoning",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 3922
+},
+"K20": {
+"suff": true,
+"tok": 6193
+},
+"call": {
+"in_chars": 1381,
+"out_chars": 87,
+"luna_s": 8.7
+},
+"q": [
+"Nghị định quy định chi tiết Luật Giáo dục năm 2020 tiếp tục áp dụng một phần"
+],
+"P": {
+"suff": true,
+"tok": 3922
+},
+"PK": {
+"suff": true,
+"tok": 6193
+}
+},
+{
+"id": "ho_vr_04",
+"cat": "validity_reasoning",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 3834
+},
+"K20": {
+"suff": true,
+"tok": 4858
+},
+"call": {
+"in_chars": 1531,
+"out_chars": 98,
+"luna_s": 9.2
+},
+"q": [
+"Quyết định thành lập Trung tâm Dịch vụ bán đấu giá tài sản Quảng Bình năm 2002 hiệu lực"
+],
+"P": {
+"suff": true,
+"tok": 3834
+},
+"PK": {
+"suff": true,
+"tok": 4858
+}
+},
+{
+"id": "ho_vr_05",
+"cat": "validity_reasoning",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 3848
+},
+"K20": {
+"suff": true,
+"tok": 3848
+},
+"call": {
+"in_chars": 1131,
+"out_chars": 8,
+"luna_s": 8.2
+},
+"q": []
+},
+{
+"id": "ho_un_01",
+"cat": "unanswerable",
+"sub": "dev4",
+"answerable": false,
+"base": {
+"suff": false,
+"tok": 3508
+},
+"K20": {
+"suff": false,
+"tok": 3508
+},
+"call": {
+"in_chars": 1293,
+"out_chars": 124,
+"luna_s": 7.1
+},
+"q": [
+"Humalog Mix25 Kwikpen giấy đăng ký lưu hành thời hạn hiệu lực",
+"Humalog Mix25 Kwikpen danh mục thuốc biệt dược gốc"
+],
+"P": {
+"suff": false,
+"tok": 3508
+},
+"PK": {
+"suff": false,
+"tok": 3508
+}
+},
+{
+"id": "ho_un_02",
+"cat": "unanswerable",
+"sub": "dev4",
+"answerable": false,
+"base": {
+"suff": false,
+"tok": 13056
+},
+"K20": {
+"suff": false,
+"tok": 19458
+},
+"call": {
+"in_chars": 2006,
+"out_chars": 83,
+"luna_s": 7.9
+},
+"q": [
+"quy chế tuyển sinh trình độ thạc sĩ năm 2026 số lượng nguyện vọng đăng ký"
+],
+"P": {
+"suff": false,
+"tok": 13056
+},
+"PK": {
+"suff": false,
+"tok": 19458
+}
+},
+{
+"id": "ho_un_03",
+"cat": "unanswerable",
+"sub": "dev4",
+"answerable": false,
+"base": {
+"suff": false,
+"tok": 5591
+},
+"K20": {
+"suff": false,
+"tok": 5591
+},
+"call": {
+"in_chars": 1591,
+"out_chars": 167,
+"luna_s": 8.7
+},
+"q": [
+"thủ tục cấp giấy phép nhập khẩu thuốc lá điện tử thuốc lá nung nóng cơ quan giải quyết",
+"thời hạn cấp giấy phép nhập khẩu thuốc lá điện tử thuốc lá nung nóng"
+],
+"P": {
+"suff": false,
+"tok": 5679
+},
+"PK": {
+"suff": false,
+"tok": 5679
+}
+},
+{
+"id": "ho_un_04",
+"cat": "unanswerable",
+"sub": "dev4",
+"answerable": false,
+"base": {
+"suff": false,
+"tok": 5095
+},
+"K20": {
+"suff": false,
+"tok": 6029
+},
+"call": {
+"in_chars": 1281,
+"out_chars": 8,
+"luna_s": 8.8
+},
+"q": []
+},
+{
+"id": "ho_sg_01",
+"cat": "single",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 3917
+},
+"K20": {
+"suff": true,
+"tok": 4653
+},
+"call": {
+"in_chars": 1281,
+"out_chars": 147,
+"luna_s": 8.1
+},
+"q": [
+"Luật An ninh mạng số 116/2025/QH15 ngày có hiệu lực thi hành",
+"Rà soát văn bản quy phạm pháp luật gửi kết quả Bộ Công an trước ngày nào"
+],
+"P": {
+"suff": true,
+"tok": 3917
+},
+"PK": {
+"suff": true,
+"tok": 4653
+}
+},
+{
+"id": "ho_sg_02",
+"cat": "single",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 5164
+},
+"K20": {
+"suff": true,
+"tok": 19982
+},
+"call": {
+"in_chars": 1601,
+"out_chars": 8,
+"luna_s": 6.7
+},
+"q": []
+},
+{
+"id": "ho_sg_03",
+"cat": "single",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 2538
+},
+"K20": {
+"suff": true,
+"tok": 2538
+},
+"call": {
+"in_chars": 1019,
+"out_chars": 8,
+"luna_s": 7.5
+},
+"q": []
+},
+{
+"id": "ho_sg_04",
+"cat": "single",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 3154
+},
+"K20": {
+"suff": true,
+"tok": 3154
+},
+"call": {
+"in_chars": 1318,
+"out_chars": 8,
+"luna_s": 7.2
+},
+"q": []
+},
+{
+"id": "h2_pa_01",
+"cat": "paraphrase",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 15710
+},
+"K20": {
+"suff": true,
+"tok": 31143
+},
+"call": {
+"in_chars": 2659,
+"out_chars": 8,
+"luna_s": 7.0
+},
+"q": []
+},
+{
+"id": "h2_pa_02",
+"cat": "paraphrase",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 16899
+},
+"K20": {
+"suff": true,
+"tok": 32373
+},
+"call": {
+"in_chars": 2551,
+"out_chars": 189,
+"luna_s": 8.2
+},
+"q": [
+"Thẩm quyền quyết định thanh lý tài sản kết cấu hạ tầng thủy lợi",
+"Trình tự thủ tục thanh lý tài sản kết cấu hạ tầng thủy lợi",
+"Phá dỡ tài sản kết cấu hạ tầng thủy lợi sau thanh lý"
+],
+"P": {
+"suff": true,
+"tok": 18188
+},
+"PK": {
+"suff": true,
+"tok": 32478
+}
+},
+{
+"id": "h2_pa_03",
+"cat": "paraphrase",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 10561
+},
+"K20": {
+"suff": true,
+"tok": 23292
+},
+"call": {
+"in_chars": 1613,
+"out_chars": 8,
+"luna_s": 8.8
+},
+"q": []
+},
+{
+"id": "h2_pa_04",
+"cat": "paraphrase",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4453
+},
+"K20": {
+"suff": true,
+"tok": 13844
+},
+"call": {
+"in_chars": 1393,
+"out_chars": 8,
+"luna_s": 7.0
+},
+"q": []
+},
+{
+"id": "h2_pa_05",
+"cat": "paraphrase",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 11142
+},
+"K20": {
+"suff": true,
+"tok": 19074
+},
+"call": {
+"in_chars": 2205,
+"out_chars": 8,
+"luna_s": 7.2
+},
+"q": []
+},
+{
+"id": "h2_pa_06",
+"cat": "paraphrase",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 5507
+},
+"K20": {
+"suff": true,
+"tok": 9967
+},
+"call": {
+"in_chars": 1265,
+"out_chars": 8,
+"luna_s": 6.8
+},
+"q": []
+},
+{
+"id": "h2_pa_07",
+"cat": "paraphrase",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 7872
+},
+"K20": {
+"suff": true,
+"tok": 16217
+},
+"call": {
+"in_chars": 1316,
+"out_chars": 76,
+"luna_s": 7.1
+},
+"q": [
+"lộ trình triển khai trên toàn quốc số hóa hồ sơ giấy vụ án hình sự"
+],
+"P": {
+"suff": true,
+"tok": 7872
+},
+"PK": {
+"suff": true,
+"tok": 16217
+}
+},
+{
+"id": "h2_pa_08",
+"cat": "paraphrase",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 2838
+},
+"K20": {
+"suff": true,
+"tok": 6888
+},
+"call": {
+"in_chars": 1401,
+"out_chars": 8,
+"luna_s": 11.2
+},
+"q": []
+},
+{
+"id": "h2_pa_09",
+"cat": "paraphrase",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 8432
+},
+"K20": {
+"suff": true,
+"tok": 21509
+},
+"call": {
+"in_chars": 1741,
+"out_chars": 8,
+"luna_s": 7.4
+},
+"q": []
+},
+{
+"id": "h2_pa_10",
+"cat": "paraphrase",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": false,
+"tok": 16449
+},
+"K20": {
+"suff": false,
+"tok": 27020
+},
+"call": {
+"in_chars": 2387,
+"out_chars": 237,
+"luna_s": 9.2
+},
+"q": [
+"trùng lặp nhiệm vụ khoa học công nghệ trước khi giao trực tiếp tuyển chọn",
+"điều kiện xét giao kinh phí đề tài nghiên cứu khoa học không trùng lặp",
+"Bộ Khoa học và Công nghệ thẩm định nhiệm vụ khoa học công nghệ tránh trùng lặp"
+],
+"P": {
+"suff": false,
+"tok": 18299
+},
+"PK": {
+"suff": false,
+"tok": 28869
+}
+},
+{
+"id": "h2_pa_11",
+"cat": "paraphrase",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4099
+},
+"K20": {
+"suff": true,
+"tok": 4099
+},
+"call": {
+"in_chars": 1034,
+"out_chars": 8,
+"luna_s": 8.6
+},
+"q": []
+},
+{
+"id": "h2_pa_12",
+"cat": "paraphrase",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 9038
+},
+"K20": {
+"suff": true,
+"tok": 11393
+},
+"call": {
+"in_chars": 1468,
+"out_chars": 126,
+"luna_s": 9.2
+},
+"q": [
+"thẩm quyền quyết định đầu tư dự án đường bộ cao tốc",
+"đấu thầu rộng rãi các gói thầu dự án cao tốc Vinh Thanh Thủy"
+],
+"P": {
+"suff": true,
+"tok": 10013
+},
+"PK": {
+"suff": true,
+"tok": 11393
+}
+},
+{
+"id": "h2_vr_01",
+"cat": "validity_reasoning",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 7755
+},
+"K20": {
+"suff": true,
+"tok": 17956
+},
+"call": {
+"in_chars": 1906,
+"out_chars": 171,
+"luna_s": 8.4
+},
+"q": [
+"Nghị định 71/2026/NĐ-CP điều khoản chuyển tiếp hành vi vi phạm đã chấm dứt",
+"Nghị định 174/2013/NĐ-CP xử phạt vi phạm hành chính an toàn bức xạ thời điểm áp dụng"
+],
+"P": {
+"suff": true,
+"tok": 8628
+},
+"PK": {
+"suff": true,
+"tok": 18829
+}
+},
+{
+"id": "h2_vr_02",
+"cat": "validity_reasoning",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 7489
+},
+"K20": {
+"suff": true,
+"tok": 17067
+},
+"call": {
+"in_chars": 1357,
+"out_chars": 8,
+"luna_s": 7.7
+},
+"q": []
+},
+{
+"id": "h2_vr_03",
+"cat": "validity_reasoning",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6909
+},
+"K20": {
+"suff": true,
+"tok": 6909
+},
+"call": {
+"in_chars": 1456,
+"out_chars": 8,
+"luna_s": 7.2
+},
+"q": []
+},
+{
+"id": "h2_vr_04",
+"cat": "validity_reasoning",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": false,
+"tok": 7140
+},
+"K20": {
+"suff": false,
+"tok": 20942
+},
+"call": {
+"in_chars": 1951,
+"out_chars": 280,
+"luna_s": 8.8
+},
+"q": [
+"điều chỉnh giấy phép hoạt động phòng khám tư nhân thay đổi giờ làm việc cơ quan tiếp nhận",
+"thủ tục điều chỉnh giấy phép hoạt động cơ sở khám bệnh chữa bệnh thay đổi thời gian làm việc hồ sơ",
+"hiệu lực Quyết định 658/QĐ-BYT tháng 12 năm 2025 thủ tục điều chỉnh giấy phép"
+],
+"P": {
+"suff": true,
+"tok": 7171
+},
+"PK": {
+"suff": true,
+"tok": 20973
+}
+},
+{
+"id": "h2_vr_05",
+"cat": "validity_reasoning",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 5796
+},
+"K20": {
+"suff": true,
+"tok": 12468
+},
+"call": {
+"in_chars": 1957,
+"out_chars": 55,
+"luna_s": 7.2
+},
+"q": [
+"582/QĐ-BYT ngày 06/01/2026 còn hiệu lực không"
+],
+"P": {
+"suff": true,
+"tok": 7606
+},
+"PK": {
+"suff": true,
+"tok": 14278
+}
+},
+{
+"id": "h2_vr_06",
+"cat": "validity_reasoning",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6837
+},
+"K20": {
+"suff": true,
+"tok": 11401
+},
+"call": {
+"in_chars": 2288,
+"out_chars": 135,
+"luna_s": 7.5
+},
+"q": [
+"\"846/QĐ-BNNMT\" sửa đổi bãi bỏ thay thế hiệu lực",
+"\"Chấp thuận các hoạt động liên quan đến đê điều\" căn cứ pháp lý thủ tục"
+],
+"P": {
+"suff": true,
+"tok": 6837
+},
+"PK": {
+"suff": true,
+"tok": 11401
+}
+},
+{
+"id": "h2_vr_07",
+"cat": "validity_reasoning",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 3548
+},
+"K20": {
+"suff": true,
+"tok": 3548
+},
+"call": {
+"in_chars": 1595,
+"out_chars": 8,
+"luna_s": 7.0
+},
+"q": []
+},
+{
+"id": "h2_vr_08",
+"cat": "validity_reasoning",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 7617
+},
+"K20": {
+"suff": true,
+"tok": 17668
+},
+"call": {
+"in_chars": 1680,
+"out_chars": 149,
+"luna_s": 11.3
+},
+"q": [
+"bãi bỏ Quy chế vận hành Trung tâm dữ liệu Cần Thơ năm 2015",
+"hiệu lực thi hành Quy chế quản lý khai thác vận hành Trung tâm dữ liệu Cần Thơ"
+],
+"P": {
+"suff": true,
+"tok": 7617
+},
+"PK": {
+"suff": true,
+"tok": 17668
+}
+},
+{
+"id": "h2_md_01",
+"cat": "multi_doc",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6369
+},
+"K20": {
+"suff": true,
+"tok": 6369
+},
+"call": {
+"in_chars": 1270,
+"out_chars": 148,
+"luna_s": 10.4
+},
+"q": [
+"99/TB-VPCP thời hạn hoàn thành giải phóng mặt bằng cao tốc Bắc Nam miền Trung",
+"110/TB-VPCP sân bay Gia Bình hoàn thành phục vụ sự kiện gì"
+],
+"P": {
+"suff": true,
+"tok": 6369
+},
+"PK": {
+"suff": true,
+"tok": 6369
+}
+},
+{
+"id": "h2_md_02",
+"cat": "multi_doc",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4533
+},
+"K20": {
+"suff": true,
+"tok": 10141
+},
+"call": {
+"in_chars": 1196,
+"out_chars": 8,
+"luna_s": 8.0
+},
+"q": []
+},
+{
+"id": "h2_md_03",
+"cat": "multi_doc",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4748
+},
+"K20": {
+"suff": true,
+"tok": 9627
+},
+"call": {
+"in_chars": 1200,
+"out_chars": 8,
+"luna_s": 8.1
+},
+"q": []
+},
+{
+"id": "h2_md_04",
+"cat": "multi_doc",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 5741
+},
+"K20": {
+"suff": true,
+"tok": 9800
+},
+"call": {
+"in_chars": 1766,
+"out_chars": 8,
+"luna_s": 7.6
+},
+"q": []
+},
+{
+"id": "h2_md_05",
+"cat": "multi_doc",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6049
+},
+"K20": {
+"suff": true,
+"tok": 13720
+},
+"call": {
+"in_chars": 1977,
+"out_chars": 80,
+"luna_s": 8.0
+},
+"q": [
+"Nghị định về mật mã dân sự cơ quan chủ trì soạn thảo thời hạn ban hành"
+],
+"P": {
+"suff": true,
+"tok": 6049
+},
+"PK": {
+"suff": true,
+"tok": 13720
+}
+},
+{
+"id": "h2_md_06",
+"cat": "multi_doc",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": false,
+"tok": 8609
+},
+"K20": {
+"suff": true,
+"tok": 11522
+},
+"call": {
+"in_chars": 1152,
+"out_chars": 8,
+"luna_s": 7.2
+},
+"q": []
+},
+{
+"id": "h2_ta_01",
+"cat": "table_appendix",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 3439
+},
+"K20": {
+"suff": true,
+"tok": 3439
+},
+"call": {
+"in_chars": 1263,
+"out_chars": 8,
+"luna_s": 7.2
+},
+"q": []
+},
+{
+"id": "h2_ta_02",
+"cat": "table_appendix",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 2926
+},
+"K20": {
+"suff": true,
+"tok": 2926
+},
+"call": {
+"in_chars": 1504,
+"out_chars": 8,
+"luna_s": 6.9
+},
+"q": []
+},
+{
+"id": "h2_ta_03",
+"cat": "table_appendix",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4373
+},
+"K20": {
+"suff": true,
+"tok": 4373
+},
+"call": {
+"in_chars": 1542,
+"out_chars": 113,
+"luna_s": 7.4
+},
+"q": [
+"hồ sơ trình Bộ Nông nghiệp và Môi trường chấp thuận hoạt động liên quan đến đê điều thời hạn giải quyết"
+],
+"P": {
+"suff": true,
+"tok": 4373
+},
+"PK": {
+"suff": true,
+"tok": 4373
+}
+},
+{
+"id": "h2_ta_04",
+"cat": "table_appendix",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 14443
+},
+"K20": {
+"suff": true,
+"tok": 26622
+},
+"call": {
+"in_chars": 1994,
+"out_chars": 70,
+"luna_s": 10.6
+},
+"q": [
+"chỉ tiêu tỷ lệ trẻ nhà trẻ mẫu giáo năm 2026 đơn vị theo dõi"
+],
+"P": {
+"suff": true,
+"tok": 14443
+},
+"PK": {
+"suff": true,
+"tok": 26622
+}
+},
+{
+"id": "h2_ta_05",
+"cat": "table_appendix",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 3997
+},
+"K20": {
+"suff": true,
+"tok": 3997
+},
+"call": {
+"in_chars": 1124,
+"out_chars": 8,
+"luna_s": 7.0
+},
+"q": []
+},
+{
+"id": "h2_mh_01",
+"cat": "multi_hop",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": false,
+"tok": 7105
+},
+"K20": {
+"suff": false,
+"tok": 15423
+},
+"call": {
+"in_chars": 1747,
+"out_chars": 8,
+"luna_s": 6.7
+},
+"q": []
+},
+{
+"id": "h2_mh_02",
+"cat": "multi_hop",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": false,
+"tok": 11652
+},
+"K20": {
+"suff": false,
+"tok": 28261
+},
+"call": {
+"in_chars": 1902,
+"out_chars": 199,
+"luna_s": 8.8
+},
+"q": [
+"74/2026/NĐ-CP thẩm quyền phê duyệt Đề án cho thuê quyền khai thác hồ chứa thủy lợi thời hạn",
+"74/2026/NĐ-CP tài sản có dự án nâng cấp mở rộng được phê duyệt có được cho thuê quyền khai thác"
+],
+"P": {
+"suff": false,
+"tok": 11652
+},
+"PK": {
+"suff": false,
+"tok": 28261
+}
+},
+{
+"id": "h2_mh_03",
+"cat": "multi_hop",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 10260
+},
+"K20": {
+"suff": true,
+"tok": 23896
+},
+"call": {
+"in_chars": 2310,
+"out_chars": 143,
+"luna_s": 8.5
+},
+"q": [
+"giấy tờ bán lại nhà ở xã hội sau thời hạn 5 năm nhà riêng lẻ",
+"tiền sử dụng đất khi bán lại nhà ở xã hội sau thời hạn 5 năm cách tính"
+],
+"P": {
+"suff": true,
+"tok": 10260
+},
+"PK": {
+"suff": true,
+"tok": 23896
+}
+},
+{
+"id": "h2_mh_04",
+"cat": "multi_hop",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": false,
+"tok": 9527
+},
+"K20": {
+"suff": true,
+"tok": 21189
+},
+"call": {
+"in_chars": 1613,
+"out_chars": 129,
+"luna_s": 8.1
+},
+"q": [
+"thời hạn rà soát định kỳ quy hoạch đô thị và nông thôn",
+"rà soát quy hoạch khi sáp nhập xã thay đổi địa giới hành chính"
+],
+"P": {
+"suff": false,
+"tok": 10178
+},
+"PK": {
+"suff": true,
+"tok": 21189
+}
+},
+{
+"id": "h2_mh_05",
+"cat": "multi_hop",
+"sub": "dev4",
+"answerable": true,
+"base": {
+"suff": false,
+"tok": 7007
+},
+"K20": {
+"suff": false,
+"tok": 10190
+},
+"call": {
+"in_chars": 1304,
+"out_chars": 188,
+"luna_s": 8.0
+},
+"q": [
+"Nghị định chế độ an điều dưỡng quân nhân nghỉ hưu tỷ lệ phiếu mời",
+"Thông tư hướng dẫn tỷ lệ phiếu mời an điều dưỡng gia đình",
+"thời gian mỗi đợt an điều dưỡng quân nhân nghỉ hưu"
+],
+"P": {
+"suff": false,
+"tok": 7007
+},
+"PK": {
+"suff": false,
+"tok": 10190
+}
+},
+{
+"id": "h2_un_01",
+"cat": "unanswerable",
+"sub": "dev4",
+"answerable": false,
+"base": {
+"suff": false,
+"tok": 5431
+},
+"K20": {
+"suff": false,
+"tok": 6616
+},
+"call": {
+"in_chars": 1627,
+"out_chars": 55,
+"luna_s": 7.4
+},
+"q": [
+"giá lọc màng bụng chu kỳ Bệnh viện Quân y 103"
+],
+"P": {
+"suff": false,
+"tok": 5431
+},
+"PK": {
+"suff": false,
+"tok": 6616
+}
+},
+{
+"id": "h2_un_02",
+"cat": "unanswerable",
+"sub": "dev4",
+"answerable": false,
+"base": {
+"suff": false,
+"tok": 4168
+},
+"K20": {
+"suff": false,
+"tok": 10768
+},
+"call": {
+"in_chars": 1690,
+"out_chars": 121,
+"luna_s": 7.3
+},
+"q": [
+"mức đóng góp quỹ phòng, chống thiên tai của doanh nghiệp",
+"quản lý Quỹ phòng, chống thiên tai thành phố Đà Nẵng"
+],
+"P": {
+"suff": false,
+"tok": 4240
+},
+"PK": {
+"suff": false,
+"tok": 10768
+}
+},
+{
+"id": "h2_un_03",
+"cat": "unanswerable",
+"sub": "dev4",
+"answerable": false,
+"base": {
+"suff": false,
+"tok": 10099
+},
+"K20": {
+"suff": false,
+"tok": 16672
+},
+"call": {
+"in_chars": 1529,
+"out_chars": 8,
+"luna_s": 7.5
+},
+"q": []
+},
+{
+"id": "h2_un_04",
+"cat": "unanswerable",
+"sub": "dev4",
+"answerable": false,
+"base": {
+"suff": false,
+"tok": 9109
+},
+"K20": {
+"suff": false,
+"tok": 20822
+},
+"call": {
+"in_chars": 1947,
+"out_chars": 92,
+"luna_s": 7.8
+},
+"q": [
+"Quy chế quản lý khai thác vận hành Trung tâm dữ liệu thành phố Huế sao lưu dữ liệu"
+],
+"P": {
+"suff": false,
+"tok": 9890
+},
+"PK": {
+"suff": false,
+"tok": 20822
+}
+},
+{
+"id": "h3_mh_01",
+"cat": "multi_hop",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6305
+},
+"K20": {
+"suff": true,
+"tok": 17539
+},
+"call": {
+"in_chars": 1752,
+"out_chars": 8,
+"luna_s": 7.1
+},
+"q": []
+},
+{
+"id": "h3_mh_02",
+"cat": "multi_hop",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 12552
+},
+"K20": {
+"suff": true,
+"tok": 25429
+},
+"call": {
+"in_chars": 2263,
+"out_chars": 8,
+"luna_s": 8.0
+},
+"q": []
+},
+{
+"id": "h3_mh_03",
+"cat": "multi_hop",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 9960
+},
+"K20": {
+"suff": true,
+"tok": 22242
+},
+"call": {
+"in_chars": 1822,
+"out_chars": 9,
+"luna_s": 7.9
+},
+"q": []
+},
+{
+"id": "h3_mh_04",
+"cat": "multi_hop",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 9541
+},
+"K20": {
+"suff": true,
+"tok": 22889
+},
+"call": {
+"in_chars": 2283,
+"out_chars": 8,
+"luna_s": 6.9
+},
+"q": []
+},
+{
+"id": "h3_mh_05",
+"cat": "multi_hop",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 5431
+},
+"K20": {
+"suff": true,
+"tok": 11807
+},
+"call": {
+"in_chars": 2061,
+"out_chars": 8,
+"luna_s": 8.0
+},
+"q": []
+},
+{
+"id": "h3_mh_06",
+"cat": "multi_hop",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4151
+},
+"K20": {
+"suff": true,
+"tok": 10087
+},
+"call": {
+"in_chars": 1829,
+"out_chars": 8,
+"luna_s": 6.6
+},
+"q": []
+},
+{
+"id": "h3_mh_07",
+"cat": "multi_hop",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6349
+},
+"K20": {
+"suff": true,
+"tok": 13629
+},
+"call": {
+"in_chars": 2093,
+"out_chars": 169,
+"luna_s": 7.6
+},
+"q": [
+"Xử lý cán bộ, công chức có hành vi vi phạm trong việc tiếp nhận, xử lý tố giác",
+"Trách nhiệm của người đứng đầu khi biết cán bộ vi phạm mà không xử lý kịp thời"
+],
+"P": {
+"suff": true,
+"tok": 6349
+},
+"PK": {
+"suff": true,
+"tok": 13629
+}
+},
+{
+"id": "h3_mh_08",
+"cat": "multi_hop",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 2556
+},
+"K20": {
+"suff": true,
+"tok": 7496
+},
+"call": {
+"in_chars": 1272,
+"out_chars": 8,
+"luna_s": 10.3
+},
+"q": []
+},
+{
+"id": "h3_mh_09",
+"cat": "multi_hop",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 3263
+},
+"K20": {
+"suff": true,
+"tok": 11441
+},
+"call": {
+"in_chars": 1371,
+"out_chars": 8,
+"luna_s": 10.0
+},
+"q": []
+},
+{
+"id": "h3_mh_10",
+"cat": "multi_hop",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6591
+},
+"K20": {
+"suff": true,
+"tok": 16996
+},
+"call": {
+"in_chars": 1942,
+"out_chars": 8,
+"luna_s": 8.6
+},
+"q": []
+},
+{
+"id": "h3_mh_11",
+"cat": "multi_hop",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": false,
+"tok": 18159
+},
+"K20": {
+"suff": false,
+"tok": 33544
+},
+"call": {
+"in_chars": 2759,
+"out_chars": 8,
+"luna_s": 7.8
+},
+"q": []
+},
+{
+"id": "h3_mh_12",
+"cat": "multi_hop",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 11223
+},
+"K20": {
+"suff": true,
+"tok": 29861
+},
+"call": {
+"in_chars": 2201,
+"out_chars": 240,
+"luna_s": 8.9
+},
+"q": [
+"Sử dụng đất trong phạm vi bảo vệ công trình thủy lợi lắp đặt trạm thông tin",
+"Khai thác tài sản kết cấu hạ tầng thủy lợi bằng hình thức sử dụng tài sản kết hợp",
+"Quản lý tiền thu từ sử dụng đất hành lang bảo vệ công trình thủy lợi"
+],
+"P": {
+"suff": true,
+"tok": 13187
+},
+"PK": {
+"suff": true,
+"tok": 29861
+}
+},
+{
+"id": "h3_md_01",
+"cat": "multi_doc",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 12995
+},
+"K20": {
+"suff": true,
+"tok": 22429
+},
+"call": {
+"in_chars": 2054,
+"out_chars": 148,
+"luna_s": 8.1
+},
+"q": [
+"Nghị định 92/2016/NĐ-CP hiệu lực thay thế Nghị định 30/2013/NĐ-CP",
+"Nghị định 30/2013/NĐ-CP Điều 5 đến Điều 19 bãi bỏ ngày nào văn bản nào"
+],
+"P": {
+"suff": true,
+"tok": 15404
+},
+"PK": {
+"suff": true,
+"tok": 22429
+}
+},
+{
+"id": "h3_md_02",
+"cat": "multi_doc",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6484
+},
+"K20": {
+"suff": true,
+"tok": 6923
+},
+"call": {
+"in_chars": 1255,
+"out_chars": 8,
+"luna_s": 7.8
+},
+"q": []
+},
+{
+"id": "h3_md_03",
+"cat": "multi_doc",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 7896
+},
+"K20": {
+"suff": true,
+"tok": 14260
+},
+"call": {
+"in_chars": 1667,
+"out_chars": 9,
+"luna_s": 7.4
+},
+"q": []
+},
+{
+"id": "h3_md_04",
+"cat": "multi_doc",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6025
+},
+"K20": {
+"suff": true,
+"tok": 6025
+},
+"call": {
+"in_chars": 1110,
+"out_chars": 8,
+"luna_s": 6.5
+},
+"q": []
+},
+{
+"id": "h3_md_05",
+"cat": "multi_doc",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6366
+},
+"K20": {
+"suff": true,
+"tok": 6366
+},
+"call": {
+"in_chars": 1260,
+"out_chars": 9,
+"luna_s": 7.2
+},
+"q": []
+},
+{
+"id": "h3_md_06",
+"cat": "multi_doc",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 11561
+},
+"K20": {
+"suff": true,
+"tok": 20276
+},
+"call": {
+"in_chars": 2138,
+"out_chars": 8,
+"luna_s": 6.7
+},
+"q": []
+},
+{
+"id": "h3_md_07",
+"cat": "multi_doc",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4475
+},
+"K20": {
+"suff": true,
+"tok": 6560
+},
+"call": {
+"in_chars": 1403,
+"out_chars": 8,
+"luna_s": 7.2
+},
+"q": []
+},
+{
+"id": "h3_md_08",
+"cat": "multi_doc",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 9093
+},
+"K20": {
+"suff": true,
+"tok": 15878
+},
+"call": {
+"in_chars": 1730,
+"out_chars": 144,
+"luna_s": 8.7
+},
+"q": [
+"Tỷ lệ giao dịch trên cổng dịch vụ công được xác thực điện tử năm 2025",
+"Mục tiêu sử dụng dịch vụ điện toán đám mây giai đoạn 2026 2030"
+],
+"P": {
+"suff": true,
+"tok": 9093
+},
+"PK": {
+"suff": true,
+"tok": 15878
+}
+},
+{
+"id": "h3_md_09",
+"cat": "multi_doc",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 7944
+},
+"K20": {
+"suff": true,
+"tok": 19360
+},
+"call": {
+"in_chars": 1993,
+"out_chars": 151,
+"luna_s": 9.0
+},
+"q": [
+"rút dự toán kho bạc ghi rõ cơ chế tự chủ kinh phí quản lý hành chính",
+"Kho bạc Nhà nước từ chối thanh toán khoản chi không đúng chế độ tự chủ"
+],
+"P": {
+"suff": true,
+"tok": 7944
+},
+"PK": {
+"suff": true,
+"tok": 19360
+}
+},
+{
+"id": "h3_md_10",
+"cat": "multi_doc",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": false,
+"tok": 8826
+},
+"K20": {
+"suff": true,
+"tok": 10555
+},
+"call": {
+"in_chars": 2405,
+"out_chars": 8,
+"luna_s": 6.8
+},
+"q": []
+},
+{
+"id": "h3_pa_01",
+"cat": "paraphrase",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 7691
+},
+"K20": {
+"suff": true,
+"tok": 7691
+},
+"call": {
+"in_chars": 1271,
+"out_chars": 8,
+"luna_s": 7.7
+},
+"q": []
+},
+{
+"id": "h3_pa_02",
+"cat": "paraphrase",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 3495
+},
+"K20": {
+"suff": true,
+"tok": 6169
+},
+"call": {
+"in_chars": 1182,
+"out_chars": 8,
+"luna_s": 7.1
+},
+"q": []
+},
+{
+"id": "h3_pa_03",
+"cat": "paraphrase",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 8595
+},
+"K20": {
+"suff": true,
+"tok": 9747
+},
+"call": {
+"in_chars": 1203,
+"out_chars": 8,
+"luna_s": 7.3
+},
+"q": []
+},
+{
+"id": "h3_pa_04",
+"cat": "paraphrase",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6992
+},
+"K20": {
+"suff": true,
+"tok": 15986
+},
+"call": {
+"in_chars": 1638,
+"out_chars": 121,
+"luna_s": 8.7
+},
+"q": [
+"441/QĐ-TTg khoản hỗ trợ của Hoa Kỳ ưu tiên lĩnh vực nào",
+"441/QĐ-TTg vốn vay ưu đãi nước ngoài chi thường xuyên"
+],
+"P": {
+"suff": true,
+"tok": 6992
+},
+"PK": {
+"suff": true,
+"tok": 15986
+}
+},
+{
+"id": "h3_pa_05",
+"cat": "paraphrase",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": false,
+"tok": 5206
+},
+"K20": {
+"suff": true,
+"tok": 10455
+},
+"call": {
+"in_chars": 1089,
+"out_chars": 8,
+"luna_s": 7.6
+},
+"q": []
+},
+{
+"id": "h3_pa_06",
+"cat": "paraphrase",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 10728
+},
+"K20": {
+"suff": true,
+"tok": 20901
+},
+"call": {
+"in_chars": 2086,
+"out_chars": 8,
+"luna_s": 7.5
+},
+"q": []
+},
+{
+"id": "h3_pa_07",
+"cat": "paraphrase",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 7530
+},
+"K20": {
+"suff": true,
+"tok": 14988
+},
+"call": {
+"in_chars": 2299,
+"out_chars": 8,
+"luna_s": 6.5
+},
+"q": []
+},
+{
+"id": "h3_pa_08",
+"cat": "paraphrase",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 10119
+},
+"K20": {
+"suff": true,
+"tok": 12688
+},
+"call": {
+"in_chars": 2110,
+"out_chars": 121,
+"luna_s": 8.1
+},
+"q": [
+"công nhận giấy phép hành nghề do nước ngoài cấp hồ sơ",
+"đơn vị xử lý hồ sơ công nhận giấy phép hành nghề đông y"
+],
+"P": {
+"suff": true,
+"tok": 10119
+},
+"PK": {
+"suff": true,
+"tok": 12688
+}
+},
+{
+"id": "h3_ta_01",
+"cat": "table_appendix",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 5871
+},
+"K20": {
+"suff": true,
+"tok": 9208
+},
+"call": {
+"in_chars": 1595,
+"out_chars": 276,
+"luna_s": 10.4
+},
+"q": [
+"Kế hoạch chăm sóc sức khỏe nhân dân dân số phát triển nhiệm vụ thông tư quản lý thanh quyết toán kinh phí thường xuyên cơ quan chủ trì thời hạn trình",
+"Quyết định giao kế hoạch đầu tư công trung hạn chương trình mục tiêu quốc gia chăm sóc sức khỏe dân số phát triển"
+],
+"P": {
+"suff": true,
+"tok": 5871
+},
+"PK": {
+"suff": true,
+"tok": 9208
+}
+},
+{
+"id": "h3_ta_02",
+"cat": "table_appendix",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 3758
+},
+"K20": {
+"suff": true,
+"tok": 6096
+},
+"call": {
+"in_chars": 1736,
+"out_chars": 8,
+"luna_s": 7.2
+},
+"q": []
+},
+{
+"id": "h3_ta_03",
+"cat": "table_appendix",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 5347
+},
+"K20": {
+"suff": true,
+"tok": 9682
+},
+"call": {
+"in_chars": 1544,
+"out_chars": 8,
+"luna_s": 7.0
+},
+"q": []
+},
+{
+"id": "h3_ta_04",
+"cat": "table_appendix",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 7050
+},
+"K20": {
+"suff": true,
+"tok": 7050
+},
+"call": {
+"in_chars": 1542,
+"out_chars": 101,
+"luna_s": 13.6
+},
+"q": [
+"Phụ lục Danh mục thuốc biệt dược gốc apixaban 2,5 mg tên thương mại số đăng ký hạn hiệu lực"
+],
+"P": {
+"suff": true,
+"tok": 7050
+},
+"PK": {
+"suff": true,
+"tok": 7050
+}
+},
+{
+"id": "h3_ta_05",
+"cat": "table_appendix",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 7106
+},
+"K20": {
+"suff": true,
+"tok": 15025
+},
+"call": {
+"in_chars": 1722,
+"out_chars": 80,
+"luna_s": 8.9
+},
+"q": [
+"1377/QĐ-UBND bệnh ưu tiên phòng khống chế cá tra ngao nghêu tu hài hàu"
+],
+"P": {
+"suff": true,
+"tok": 7106
+},
+"PK": {
+"suff": true,
+"tok": 15025
+}
+},
+{
+"id": "h3_ta_06",
+"cat": "table_appendix",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6931
+},
+"K20": {
+"suff": true,
+"tok": 8545
+},
+"call": {
+"in_chars": 2198,
+"out_chars": 159,
+"luna_s": 9.5
+},
+"q": [
+"478/QĐ-BTC danh mục chế độ báo cáo định kỳ báo cáo tài chính Ngân hàng Hợp tác xã",
+"11 Thông tư 19/2018/TT-BTC báo cáo tài chính Ngân hàng Hợp tác xã"
+],
+"P": {
+"suff": true,
+"tok": 6931
+},
+"PK": {
+"suff": true,
+"tok": 8545
+}
+},
+{
+"id": "h3_vr_01",
+"cat": "validity_reasoning",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 9061
+},
+"K20": {
+"suff": true,
+"tok": 10891
+},
+"call": {
+"in_chars": 2471,
+"out_chars": 123,
+"luna_s": 8.3
+},
+"q": [
+"điều khoản chuyển tiếp hồ sơ cấp phép nhập khẩu thủy sản sống",
+"hiệu lực giấy phép nhập khẩu thủy sản sống đã cấp"
+],
+"P": {
+"suff": true,
+"tok": 9061
+},
+"PK": {
+"suff": true,
+"tok": 10891
+}
+},
+{
+"id": "h3_vr_02",
+"cat": "validity_reasoning",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 9829
+},
+"K20": {
+"suff": true,
+"tok": 10990
+},
+"call": {
+"in_chars": 1556,
+"out_chars": 201,
+"luna_s": 9.2
+},
+"q": [
+"Thông tư định mức sử dụng năng lượng ngành bia đồ uống không cồn khoản 2 Điều 9 hiệu lực bãi bỏ ngày nào",
+"Thông tư định mức sử dụng năng lượng trong ngành nhựa bị bãi bỏ hiệu lực từ ngày nào"
+],
+"P": {
+"suff": true,
+"tok": 9829
+},
+"PK": {
+"suff": true,
+"tok": 10990
+}
+},
+{
+"id": "h3_vr_03",
+"cat": "validity_reasoning",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4595
+},
+"K20": {
+"suff": true,
+"tok": 8564
+},
+"call": {
+"in_chars": 1927,
+"out_chars": 8,
+"luna_s": 7.9
+},
+"q": []
+},
+{
+"id": "h3_vr_04",
+"cat": "validity_reasoning",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6649
+},
+"K20": {
+"suff": true,
+"tok": 17502
+},
+"call": {
+"in_chars": 1709,
+"out_chars": 100,
+"luna_s": 8.2
+},
+"q": [
+"Quyết định tỉnh Trà Vinh năm 2016 quản lý thoát nước xử lý nước thải hết hiệu lực ngày nào"
+],
+"P": {
+"suff": true,
+"tok": 6649
+},
+"PK": {
+"suff": true,
+"tok": 17502
+}
+},
+{
+"id": "h3_vr_05",
+"cat": "validity_reasoning",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 5383
+},
+"K20": {
+"suff": true,
+"tok": 12049
+},
+"call": {
+"in_chars": 1920,
+"out_chars": 240,
+"luna_s": 9.1
+},
+"q": [
+"nghị quyết sắp xếp đơn vị hành chính tỉnh Bình Dương Thành phố Hồ Chí Minh 2025",
+"quyết định bãi bỏ văn bản quy phạm pháp luật Bình Dương sau sáp nhập",
+"quy chế hoạt động Đội kiểm tra liên ngành phòng chống mại dâm Bình Dương 2022"
+],
+"P": {
+"suff": true,
+"tok": 7279
+},
+"PK": {
+"suff": true,
+"tok": 13946
+}
+},
+{
+"id": "h3_vr_06",
+"cat": "validity_reasoning",
+"sub": "holdout3",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 12163
+},
+"K20": {
+"suff": true,
+"tok": 23733
+},
+"call": {
+"in_chars": 2543,
+"out_chars": 194,
+"luna_s": 8.7
+},
+"q": [
+"74/2026/NĐ-CP điều khoản chuyển tiếp hợp đồng cho thuê quyền khai thác tài sản đã ký",
+"74/2026/NĐ-CP điều khoản chuyển tiếp thủ tục giao tài sản kết cấu hạ tầng thủy lợi đang thực hiện"
+],
+"P": {
+"suff": true,
+"tok": 12467
+},
+"PK": {
+"suff": true,
+"tok": 24037
+}
+},
+{
+"id": "h3_un_01",
+"cat": "unanswerable",
+"sub": "holdout3",
+"answerable": false,
+"base": {
+"suff": false,
+"tok": 8737
+},
+"K20": {
+"suff": false,
+"tok": 9835
+},
+"call": {
+"in_chars": 1307,
+"out_chars": 141,
+"luna_s": 8.6
+},
+"q": [
+"Kế hoạch bảo đảm trật tự an toàn giao thông trường học Hà Nội năm 2026",
+"thời hạn gửi báo cáo 6 tháng Sở Giáo dục và Đào tạo Hà Nội"
+],
+"P": {
+"suff": false,
+"tok": 9831
+},
+"PK": {
+"suff": false,
+"tok": 10930
+}
+},
+{
+"id": "h3_un_02",
+"cat": "unanswerable",
+"sub": "holdout3",
+"answerable": false,
+"base": {
+"suff": false,
+"tok": 5113
+},
+"K20": {
+"suff": false,
+"tok": 9693
+},
+"call": {
+"in_chars": 1195,
+"out_chars": 87,
+"luna_s": 7.9
+},
+"q": [
+"bảng xếp loại đường tỉnh tính cước vận tải tỉnh Nghệ An tổng chiều dài loại 1"
+],
+"P": {
+"suff": false,
+"tok": 5113
+},
+"PK": {
+"suff": false,
+"tok": 9693
+}
+},
+{
+"id": "h3_un_03",
+"cat": "unanswerable",
+"sub": "holdout3",
+"answerable": false,
+"base": {
+"suff": false,
+"tok": 7739
+},
+"K20": {
+"suff": false,
+"tok": 12345
+},
+"call": null,
+"q": []
+},
+{
+"id": "h3_un_04",
+"cat": "unanswerable",
+"sub": "holdout3",
+"answerable": false,
+"base": {
+"suff": false,
+"tok": 9225
+},
+"K20": {
+"suff": false,
+"tok": 16330
+},
+"call": {
+"in_chars": 1933,
+"out_chars": 8,
+"luna_s": 7.5
+},
+"q": []
+},
+{
+"id": "h3_un_05",
+"cat": "unanswerable",
+"sub": "holdout3",
+"answerable": false,
+"base": {
+"suff": false,
+"tok": 3926
+},
+"K20": {
+"suff": false,
+"tok": 8692
+},
+"call": null,
+"q": []
+},
+{
+"id": "h3_un_06",
+"cat": "unanswerable",
+"sub": "holdout3",
+"answerable": false,
+"base": {
+"suff": false,
+"tok": 3277
+},
+"K20": {
+"suff": false,
+"tok": 3277
+},
+"call": {
+"in_chars": 1260,
+"out_chars": 70,
+"luna_s": 7.6
+},
+"q": [
+"danh mục thuốc biệt dược gốc đợt 2 năm 2026 Cục Quản lý Dược"
+],
+"P": {
+"suff": false,
+"tok": 3277
+},
+"PK": {
+"suff": false,
+"tok": 3277
+}
+},
+{
+"id": "h4_sg_01",
+"cat": "single",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 2356
+},
+"K20": {
+"suff": true,
+"tok": 7498
+},
+"call": {
+"in_chars": 1353,
+"out_chars": 9,
+"luna_s": 7.5
+},
+"q": []
+},
+{
+"id": "h4_sg_02",
+"cat": "single",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 8797
+},
+"K20": {
+"suff": true,
+"tok": 22632
+},
+"call": {
+"in_chars": 2115,
+"out_chars": 8,
+"luna_s": 7.2
+},
+"q": []
+},
+{
+"id": "h4_sg_03",
+"cat": "single",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 12670
+},
+"K20": {
+"suff": true,
+"tok": 25010
+},
+"call": {
+"in_chars": 2837,
+"out_chars": 107,
+"luna_s": 8.6
+},
+"q": [
+"mức thưởng bàn giao mặt bằng trước thời hạn thu hồi toàn bộ đất một phần diện tích TP Hồ Chí Minh"
+],
+"P": {
+"suff": true,
+"tok": 12670
+},
+"PK": {
+"suff": true,
+"tok": 25010
+}
+},
+{
+"id": "h4_sg_04",
+"cat": "single",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 8387
+},
+"K20": {
+"suff": true,
+"tok": 18041
+},
+"call": {
+"in_chars": 1945,
+"out_chars": 8,
+"luna_s": 6.8
+},
+"q": []
+},
+{
+"id": "h4_sg_05",
+"cat": "single",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 9050
+},
+"K20": {
+"suff": true,
+"tok": 27457
+},
+"call": {
+"in_chars": 1984,
+"out_chars": 8,
+"luna_s": 9.3
+},
+"q": []
+},
+{
+"id": "h4_sg_06",
+"cat": "single",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 5891
+},
+"K20": {
+"suff": true,
+"tok": 8947
+},
+"call": {
+"in_chars": 1669,
+"out_chars": 8,
+"luna_s": 8.0
+},
+"q": []
+},
+{
+"id": "h4_sg_07",
+"cat": "single",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 7610
+},
+"K20": {
+"suff": true,
+"tok": 19690
+},
+"call": {
+"in_chars": 1773,
+"out_chars": 8,
+"luna_s": 7.0
+},
+"q": []
+},
+{
+"id": "h4_sg_08",
+"cat": "single",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 7694
+},
+"K20": {
+"suff": true,
+"tok": 10986
+},
+"call": {
+"in_chars": 2066,
+"out_chars": 8,
+"luna_s": 7.4
+},
+"q": []
+},
+{
+"id": "h4_sg_09",
+"cat": "single",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 7407
+},
+"K20": {
+"suff": true,
+"tok": 9402
+},
+"call": {
+"in_chars": 1359,
+"out_chars": 8,
+"luna_s": 7.9
+},
+"q": []
+},
+{
+"id": "h4_sg_10",
+"cat": "single",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 9082
+},
+"K20": {
+"suff": true,
+"tok": 16284
+},
+"call": {
+"in_chars": 1682,
+"out_chars": 8,
+"luna_s": 8.2
+},
+"q": []
+},
+{
+"id": "h4_sg_11",
+"cat": "single",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": false,
+"tok": 7690
+},
+"K20": {
+"suff": true,
+"tok": 12248
+},
+"call": {
+"in_chars": 1779,
+"out_chars": 121,
+"luna_s": 7.9
+},
+"q": [
+"Quy chế Đội kiểm tra liên ngành 178 Thành phố thành viên vi phạm pháp luật khi thi hành nhiệm vụ báo cáo xử lý"
+],
+"P": {
+"suff": true,
+"tok": 8399
+},
+"PK": {
+"suff": true,
+"tok": 12248
+}
+},
+{
+"id": "h4_sg_12",
+"cat": "single",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4424
+},
+"K20": {
+"suff": true,
+"tok": 11698
+},
+"call": {
+"in_chars": 1866,
+"out_chars": 8,
+"luna_s": 7.1
+},
+"q": []
+},
+{
+"id": "h4_sg_13",
+"cat": "single",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 7404
+},
+"K20": {
+"suff": true,
+"tok": 17218
+},
+"call": {
+"in_chars": 1952,
+"out_chars": 8,
+"luna_s": 7.2
+},
+"q": []
+},
+{
+"id": "h4_sg_14",
+"cat": "single",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 9843
+},
+"K20": {
+"suff": true,
+"tok": 13885
+},
+"call": {
+"in_chars": 2257,
+"out_chars": 161,
+"luna_s": 7.7
+},
+"q": [
+"điều chỉnh giấy phép hoạt động tăng số giường bệnh cơ sở khám chữa bệnh giai đoạn chuyển tiếp",
+"số giường bệnh tối đa được điều chỉnh bệnh viện tư nhân"
+],
+"P": {
+"suff": true,
+"tok": 9843
+},
+"PK": {
+"suff": true,
+"tok": 13885
+}
+},
+{
+"id": "h4_pa_01",
+"cat": "paraphrase",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6814
+},
+"K20": {
+"suff": true,
+"tok": 15262
+},
+"call": {
+"in_chars": 1433,
+"out_chars": 190,
+"luna_s": 8.6
+},
+"q": [
+"Bộ luật Dân sự trách nhiệm bồi thường thiệt hại hợp đồng vận chuyển tài sản bất khả kháng",
+"hợp đồng vận chuyển tài sản trách nhiệm bồi thường mất hư hỏng hàng hóa do bất khả kháng"
+],
+"P": {
+"suff": true,
+"tok": 6814
+},
+"PK": {
+"suff": true,
+"tok": 15262
+}
+},
+{
+"id": "h4_pa_02",
+"cat": "paraphrase",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 5170
+},
+"K20": {
+"suff": true,
+"tok": 11243
+},
+"call": {
+"in_chars": 1354,
+"out_chars": 8,
+"luna_s": 6.6
+},
+"q": []
+},
+{
+"id": "h4_pa_03",
+"cat": "paraphrase",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4596
+},
+"K20": {
+"suff": true,
+"tok": 11078
+},
+"call": {
+"in_chars": 1825,
+"out_chars": 8,
+"luna_s": 7.8
+},
+"q": []
+},
+{
+"id": "h4_pa_04",
+"cat": "paraphrase",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": false,
+"tok": 4871
+},
+"K20": {
+"suff": true,
+"tok": 10946
+},
+"call": {
+"in_chars": 1471,
+"out_chars": 86,
+"luna_s": 6.8
+},
+"q": [
+"Bộ luật Lao động đơn phương chấm dứt hợp đồng lao động người lao động tố cáo"
+],
+"P": {
+"suff": false,
+"tok": 6125
+},
+"PK": {
+"suff": true,
+"tok": 10946
+}
+},
+{
+"id": "h4_pa_05",
+"cat": "paraphrase",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 11098
+},
+"K20": {
+"suff": true,
+"tok": 23325
+},
+"call": {
+"in_chars": 2166,
+"out_chars": 87,
+"luna_s": 8.3
+},
+"q": [
+"lấy ý kiến cộng đồng dân cư quy hoạch đô thị và nông thôn hình thức thời gian"
+],
+"P": {
+"suff": true,
+"tok": 11098
+},
+"PK": {
+"suff": true,
+"tok": 23325
+}
+},
+{
+"id": "h4_pa_06",
+"cat": "paraphrase",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 9175
+},
+"K20": {
+"suff": true,
+"tok": 16644
+},
+"call": {
+"in_chars": 2511,
+"out_chars": 130,
+"luna_s": 8.0
+},
+"q": [
+"Xử phạt hành vi cản trở vợ thực hiện quyền lao động",
+"Xử phạt hành vi dùng vũ lực ngăn cản vợ quyết định tài sản chung"
+],
+"P": {
+"suff": true,
+"tok": 9175
+},
+"PK": {
+"suff": true,
+"tok": 16644
+}
+},
+{
+"id": "h4_pa_07",
+"cat": "paraphrase",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 11994
+},
+"K20": {
+"suff": true,
+"tok": 20479
+},
+"call": {
+"in_chars": 2486,
+"out_chars": 144,
+"luna_s": 7.7
+},
+"q": [
+"vi phạm quy định khoảng cách an toàn phòng cháy chữa cháy nhà xưởng mức phạt",
+"buộc khôi phục khoảng cách an toàn phòng cháy chữa cháy"
+],
+"P": {
+"suff": true,
+"tok": 13673
+},
+"PK": {
+"suff": true,
+"tok": 20479
+}
+},
+{
+"id": "h4_pa_08",
+"cat": "paraphrase",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 12894
+},
+"K20": {
+"suff": true,
+"tok": 22075
+},
+"call": {
+"in_chars": 2009,
+"out_chars": 8,
+"luna_s": 7.3
+},
+"q": []
+},
+{
+"id": "h4_pa_09",
+"cat": "paraphrase",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 7196
+},
+"K20": {
+"suff": true,
+"tok": 17176
+},
+"call": {
+"in_chars": 1822,
+"out_chars": 230,
+"luna_s": 7.9
+},
+"q": [
+"71/2026/NĐ-CP mức phạt giấy phép tiến hành công việc bức xạ hết hạn",
+"71/2026/NĐ-CP mức phạt sử dụng thiết bị X-quang không có giấy phép còn hiệu lực",
+"71/2026/NĐ-CP số lượng thiết bị X-quang tình tiết tăng nặng mức phạt"
+],
+"P": {
+"suff": true,
+"tok": 7196
+},
+"PK": {
+"suff": true,
+"tok": 17176
+}
+},
+{
+"id": "h4_pa_10",
+"cat": "paraphrase",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 9531
+},
+"K20": {
+"suff": true,
+"tok": 17639
+},
+"call": {
+"in_chars": 1831,
+"out_chars": 8,
+"luna_s": 7.7
+},
+"q": []
+},
+{
+"id": "h4_pa_11",
+"cat": "paraphrase",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 11020
+},
+"K20": {
+"suff": true,
+"tok": 27510
+},
+"call": {
+"in_chars": 2303,
+"out_chars": 8,
+"luna_s": 7.4
+},
+"q": []
+},
+{
+"id": "h4_pa_12",
+"cat": "paraphrase",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 13937
+},
+"K20": {
+"suff": true,
+"tok": 22484
+},
+"call": {
+"in_chars": 3070,
+"out_chars": 8,
+"luna_s": 10.8
+},
+"q": []
+},
+{
+"id": "h4_pa_13",
+"cat": "paraphrase",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 12017
+},
+"K20": {
+"suff": true,
+"tok": 14165
+},
+"call": {
+"in_chars": 2608,
+"out_chars": 82,
+"luna_s": 9.6
+},
+"q": [
+"hồ sơ khoản chi đào tạo nghề nghiệp cho người lao động không có bằng cấp"
+],
+"P": {
+"suff": true,
+"tok": 12017
+},
+"PK": {
+"suff": true,
+"tok": 14165
+}
+},
+{
+"id": "h4_pa_14",
+"cat": "paraphrase",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4910
+},
+"K20": {
+"suff": true,
+"tok": 13887
+},
+"call": {
+"in_chars": 1293,
+"out_chars": 8,
+"luna_s": 6.6
+},
+"q": []
+},
+{
+"id": "h4_pa_15",
+"cat": "paraphrase",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 5138
+},
+"K20": {
+"suff": true,
+"tok": 17275
+},
+"call": {
+"in_chars": 2227,
+"out_chars": 8,
+"luna_s": 7.2
+},
+"q": []
+},
+{
+"id": "h4_pa_16",
+"cat": "paraphrase",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 5018
+},
+"K20": {
+"suff": true,
+"tok": 11027
+},
+"call": {
+"in_chars": 1641,
+"out_chars": 8,
+"luna_s": 8.3
+},
+"q": []
+},
+{
+"id": "h4_mh_01",
+"cat": "multi_hop",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 11499
+},
+"K20": {
+"suff": true,
+"tok": 28028
+},
+"call": {
+"in_chars": 2440,
+"out_chars": 8,
+"luna_s": 7.0
+},
+"q": []
+},
+{
+"id": "h4_mh_02",
+"cat": "multi_hop",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": false,
+"tok": 6609
+},
+"K20": {
+"suff": true,
+"tok": 13599
+},
+"call": {
+"in_chars": 1507,
+"out_chars": 8,
+"luna_s": 6.8
+},
+"q": []
+},
+{
+"id": "h4_mh_03",
+"cat": "multi_hop",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 5144
+},
+"K20": {
+"suff": true,
+"tok": 14612
+},
+"call": {
+"in_chars": 1510,
+"out_chars": 137,
+"luna_s": 8.3
+},
+"q": [
+"đơn khiếu nại phải có chữ ký hoặc điểm chỉ của người khiếu nại",
+"thời hạn thụ lý giải quyết khiếu nại và thông báo bằng văn bản"
+],
+"P": {
+"suff": true,
+"tok": 5923
+},
+"PK": {
+"suff": true,
+"tok": 14612
+}
+},
+{
+"id": "h4_mh_04",
+"cat": "multi_hop",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6552
+},
+"K20": {
+"suff": true,
+"tok": 16874
+},
+"call": {
+"in_chars": 1597,
+"out_chars": 8,
+"luna_s": 6.8
+},
+"q": []
+},
+{
+"id": "h4_mh_05",
+"cat": "multi_hop",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 9276
+},
+"K20": {
+"suff": true,
+"tok": 16644
+},
+"call": {
+"in_chars": 1954,
+"out_chars": 8,
+"luna_s": 6.9
+},
+"q": []
+},
+{
+"id": "h4_mh_06",
+"cat": "multi_hop",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 5400
+},
+"K20": {
+"suff": true,
+"tok": 14279
+},
+"call": {
+"in_chars": 1818,
+"out_chars": 8,
+"luna_s": 7.5
+},
+"q": []
+},
+{
+"id": "h4_mh_07",
+"cat": "multi_hop",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 9761
+},
+"K20": {
+"suff": true,
+"tok": 28705
+},
+"call": {
+"in_chars": 1931,
+"out_chars": 8,
+"luna_s": 6.4
+},
+"q": []
+},
+{
+"id": "h4_mh_08",
+"cat": "multi_hop",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 9097
+},
+"K20": {
+"suff": true,
+"tok": 15839
+},
+"call": {
+"in_chars": 2296,
+"out_chars": 8,
+"luna_s": 6.3
+},
+"q": []
+},
+{
+"id": "h4_mh_09",
+"cat": "multi_hop",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 9918
+},
+"K20": {
+"suff": true,
+"tok": 22811
+},
+"call": {
+"in_chars": 2683,
+"out_chars": 8,
+"luna_s": 7.2
+},
+"q": []
+},
+{
+"id": "h4_mh_10",
+"cat": "multi_hop",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": false,
+"tok": 7087
+},
+"K20": {
+"suff": true,
+"tok": 20446
+},
+"call": {
+"in_chars": 2094,
+"out_chars": 8,
+"luna_s": 8.0
+},
+"q": []
+},
+{
+"id": "h4_mh_11",
+"cat": "multi_hop",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": false,
+"tok": 3801
+},
+"K20": {
+"suff": true,
+"tok": 6397
+},
+"call": {
+"in_chars": 1766,
+"out_chars": 8,
+"luna_s": 6.9
+},
+"q": []
+},
+{
+"id": "h4_mh_12",
+"cat": "multi_hop",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6443
+},
+"K20": {
+"suff": true,
+"tok": 9597
+},
+"call": {
+"in_chars": 1379,
+"out_chars": 8,
+"luna_s": 8.6
+},
+"q": []
+},
+{
+"id": "h4_mh_13",
+"cat": "multi_hop",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": false,
+"tok": 6184
+},
+"K20": {
+"suff": true,
+"tok": 14604
+},
+"call": {
+"in_chars": 1612,
+"out_chars": 8,
+"luna_s": 7.3
+},
+"q": []
+},
+{
+"id": "h4_mh_14",
+"cat": "multi_hop",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4677
+},
+"K20": {
+"suff": true,
+"tok": 19428
+},
+"call": {
+"in_chars": 1644,
+"out_chars": 8,
+"luna_s": 7.4
+},
+"q": []
+},
+{
+"id": "h4_mh_15",
+"cat": "multi_hop",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 9443
+},
+"K20": {
+"suff": true,
+"tok": 19610
+},
+"call": {
+"in_chars": 2142,
+"out_chars": 8,
+"luna_s": 7.5
+},
+"q": []
+},
+{
+"id": "h4_mh_16",
+"cat": "multi_hop",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 11140
+},
+"K20": {
+"suff": true,
+"tok": 14737
+},
+"call": {
+"in_chars": 2292,
+"out_chars": 8,
+"luna_s": 7.2
+},
+"q": []
+},
+{
+"id": "h4_md_01",
+"cat": "multi_doc",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": false,
+"tok": 8041
+},
+"K20": {
+"suff": false,
+"tok": 14824
+},
+"call": {
+"in_chars": 2171,
+"out_chars": 258,
+"luna_s": 8.1
+},
+"q": [
+"thủ tục điều chỉnh giấy phép hoạt động bổ sung kỹ thuật hỗ trợ sinh sản hồ sơ Cục Bà mẹ và Trẻ em",
+"phân cấp lập đoàn thẩm định kỹ thuật hỗ trợ sinh sản bệnh viện trực thuộc Bộ Y tế",
+"thời hạn lập biên bản thẩm định thực tế kỹ thuật hỗ trợ sinh sản"
+],
+"P": {
+"suff": false,
+"tok": 8041
+},
+"PK": {
+"suff": false,
+"tok": 14824
+}
+},
+{
+"id": "h4_md_02",
+"cat": "multi_doc",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 8549
+},
+"K20": {
+"suff": true,
+"tok": 11549
+},
+"call": {
+"in_chars": 1822,
+"out_chars": 191,
+"luna_s": 8.8
+},
+"q": [
+"Luật Thuế thu nhập doanh nghiệp chi phí được trừ chi phí đào tạo người lao động hồ sơ chứng từ",
+"Nghị định 320/2025/NĐ-CP chi phí được trừ giáo dục quốc phòng an ninh người lao động"
+],
+"P": {
+"suff": true,
+"tok": 8549
+},
+"PK": {
+"suff": true,
+"tok": 11549
+}
+},
+{
+"id": "h4_md_03",
+"cat": "multi_doc",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6791
+},
+"K20": {
+"suff": true,
+"tok": 11304
+},
+"call": {
+"in_chars": 1880,
+"out_chars": 8,
+"luna_s": 7.5
+},
+"q": []
+},
+{
+"id": "h4_md_04",
+"cat": "multi_doc",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": false,
+"tok": 8935
+},
+"K20": {
+"suff": false,
+"tok": 24283
+},
+"call": {
+"in_chars": 2270,
+"out_chars": 143,
+"luna_s": 8.2
+},
+"q": [
+"thẩm quyền xử phạt Chủ tịch UBND cấp xã phòng cháy chữa cháy cứu nạn cứu hộ",
+"thẩm quyền xử phạt Chủ tịch UBND cấp xã bình đẳng giới"
+],
+"P": {
+"suff": true,
+"tok": 10671
+},
+"PK": {
+"suff": true,
+"tok": 26019
+}
+},
+{
+"id": "h4_md_05",
+"cat": "multi_doc",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": false,
+"tok": 8016
+},
+"K20": {
+"suff": false,
+"tok": 19770
+},
+"call": {
+"in_chars": 1245,
+"out_chars": 8,
+"luna_s": 7.6
+},
+"q": []
+},
+{
+"id": "h4_md_06",
+"cat": "multi_doc",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6031
+},
+"K20": {
+"suff": true,
+"tok": 16716
+},
+"call": {
+"in_chars": 2006,
+"out_chars": 108,
+"luna_s": 8.6
+},
+"q": [
+"69/2026/NĐ-CP phương tiện chữa cháy cơ giới không đủ số lượng yêu cầu kỹ thuật biện pháp khắc phục"
+],
+"P": {
+"suff": true,
+"tok": 6392
+},
+"PK": {
+"suff": true,
+"tok": 16716
+}
+},
+{
+"id": "h4_md_07",
+"cat": "multi_doc",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 8166
+},
+"K20": {
+"suff": true,
+"tok": 24800
+},
+"call": {
+"in_chars": 2118,
+"out_chars": 8,
+"luna_s": 6.4
+},
+"q": []
+},
+{
+"id": "h4_md_08",
+"cat": "multi_doc",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": false,
+"tok": 8446
+},
+"K20": {
+"suff": true,
+"tok": 15956
+},
+"call": {
+"in_chars": 1965,
+"out_chars": 8,
+"luna_s": 7.1
+},
+"q": []
+},
+{
+"id": "h4_md_09",
+"cat": "multi_doc",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 10813
+},
+"K20": {
+"suff": true,
+"tok": 14576
+},
+"call": {
+"in_chars": 2238,
+"out_chars": 183,
+"luna_s": 7.0
+},
+"q": [
+"Hồ sơ khoản đóng góp Quỹ phòng chống thiên tai được trừ thuế thu nhập doanh nghiệp",
+"Tài khoản tiếp nhận khoản đóng góp Quỹ phòng chống thiên tai doanh nghiệp người lao động"
+],
+"P": {
+"suff": true,
+"tok": 10813
+},
+"PK": {
+"suff": true,
+"tok": 14576
+}
+},
+{
+"id": "h4_md_10",
+"cat": "multi_doc",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 9896
+},
+"K20": {
+"suff": true,
+"tok": 25014
+},
+"call": {
+"in_chars": 2149,
+"out_chars": 250,
+"luna_s": 8.3
+},
+"q": [
+"Quan hệ Cơ sở dữ liệu tài sản kết cấu hạ tầng thủy lợi với Cơ sở dữ liệu quốc gia về tài sản công cơ quan chủ trì xây dựng nhập dữ liệu",
+"Bộ Khoa học và Công nghệ Chương trình tiết kiệm 2026 cập nhật thông tin tài sản Cơ sở dữ liệu quốc gia"
+],
+"P": {
+"suff": true,
+"tok": 10245
+},
+"PK": {
+"suff": true,
+"tok": 25014
+}
+},
+{
+"id": "h4_md_11",
+"cat": "multi_doc",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": false,
+"tok": 9678
+},
+"K20": {
+"suff": false,
+"tok": 18786
+},
+"call": {
+"in_chars": 2104,
+"out_chars": 177,
+"luna_s": 7.4
+},
+"q": [
+"số lượng mức giá mua sắm máy móc thiết bị văn phòng mức tối đa ai quyết định",
+"Bộ Khoa học Công nghệ yêu cầu mua sắm tài sản chương trình tiết kiệm chống lãng phí 2026"
+],
+"P": {
+"suff": false,
+"tok": 11602
+},
+"PK": {
+"suff": true,
+"tok": 20709
+}
+},
+{
+"id": "h4_md_12",
+"cat": "multi_doc",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4678
+},
+"K20": {
+"suff": true,
+"tok": 11374
+},
+"call": {
+"in_chars": 2138,
+"out_chars": 226,
+"luna_s": 8.8
+},
+"q": [
+"Điều 8 Bộ Quy tắc ứng xử văn hóa trên môi trường số công ty truyền thông",
+"xử phạt quảng cáo có định kiến giới nghị định lĩnh vực văn hóa quảng cáo",
+"xử phạt vi phạm hành chính bình đẳng giới quảng cáo định kiến giới"
+],
+"P": {
+"suff": true,
+"tok": 5283
+},
+"PK": {
+"suff": true,
+"tok": 11374
+}
+},
+{
+"id": "h4_md_13",
+"cat": "multi_doc",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4515
+},
+"K20": {
+"suff": true,
+"tok": 4515
+},
+"call": {
+"in_chars": 1402,
+"out_chars": 167,
+"luna_s": 9.2
+},
+"q": [
+"quy chế quản lý cung cấp thông tin Cổng thông tin điện tử tỉnh Lai Châu 2020",
+"quy định chức năng nhiệm vụ Đài Phát thanh và Truyền hình tỉnh Quảng Bình 2013"
+],
+"P": {
+"suff": true,
+"tok": 4515
+},
+"PK": {
+"suff": true,
+"tok": 4515
+}
+},
+{
+"id": "h4_md_14",
+"cat": "multi_doc",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 7562
+},
+"K20": {
+"suff": true,
+"tok": 16701
+},
+"call": {
+"in_chars": 2085,
+"out_chars": 184,
+"luna_s": 7.7
+},
+"q": [
+"hiệu lực 12/2021/TT-BCT quy định chi tiết một số nội dung về an toàn điện",
+"hiệu lực 21/2020/QĐ-BKHCN đính chính quy chuẩn kỹ thuật quốc gia sản phẩm chiếu sáng công nghệ LED"
+],
+"P": {
+"suff": true,
+"tok": 7591
+},
+"PK": {
+"suff": true,
+"tok": 16730
+}
+},
+{
+"id": "h4_md_15",
+"cat": "multi_doc",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 8331
+},
+"K20": {
+"suff": true,
+"tok": 25099
+},
+"call": {
+"in_chars": 1898,
+"out_chars": 121,
+"luna_s": 6.9
+},
+"q": [
+"nộp tiền thu ủy nhiệm thu ngân sách thời hạn",
+"kinh phí ủy nhiệm thu mức tối đa người quyết định nguồn kinh phí"
+],
+"P": {
+"suff": true,
+"tok": 8723
+},
+"PK": {
+"suff": true,
+"tok": 25099
+}
+},
+{
+"id": "h4_md_16",
+"cat": "multi_doc",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 14551
+},
+"K20": {
+"suff": true,
+"tok": 23602
+},
+"call": {
+"in_chars": 3025,
+"out_chars": 8,
+"luna_s": 7.4
+},
+"q": []
+},
+{
+"id": "h4_ta_01",
+"cat": "table_appendix",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4873
+},
+"K20": {
+"suff": true,
+"tok": 6837
+},
+"call": {
+"in_chars": 1170,
+"out_chars": 8,
+"luna_s": 5.9
+},
+"q": []
+},
+{
+"id": "h4_ta_02",
+"cat": "table_appendix",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 6677
+},
+"K20": {
+"suff": true,
+"tok": 8735
+},
+"call": {
+"in_chars": 1819,
+"out_chars": 8,
+"luna_s": 8.5
+},
+"q": []
+},
+{
+"id": "h4_ta_03",
+"cat": "table_appendix",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 7106
+},
+"K20": {
+"suff": true,
+"tok": 7106
+},
+"call": {
+"in_chars": 2008,
+"out_chars": 8,
+"luna_s": 6.4
+},
+"q": []
+},
+{
+"id": "h4_ta_04",
+"cat": "table_appendix",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 3972
+},
+"K20": {
+"suff": true,
+"tok": 3972
+},
+"call": {
+"in_chars": 1665,
+"out_chars": 8,
+"luna_s": 7.1
+},
+"q": []
+},
+{
+"id": "h4_ta_05",
+"cat": "table_appendix",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 3453
+},
+"K20": {
+"suff": true,
+"tok": 3453
+},
+"call": {
+"in_chars": 1306,
+"out_chars": 8,
+"luna_s": 8.6
+},
+"q": []
+},
+{
+"id": "h4_ta_06",
+"cat": "table_appendix",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 10935
+},
+"K20": {
+"suff": true,
+"tok": 15658
+},
+"call": {
+"in_chars": 1923,
+"out_chars": 8,
+"luna_s": 7.5
+},
+"q": []
+},
+{
+"id": "h4_vr_01",
+"cat": "validity_reasoning",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 9488
+},
+"K20": {
+"suff": true,
+"tok": 18792
+},
+"call": {
+"in_chars": 1780,
+"out_chars": 8,
+"luna_s": 6.6
+},
+"q": []
+},
+{
+"id": "h4_vr_02",
+"cat": "validity_reasoning",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": false,
+"tok": 12494
+},
+"K20": {
+"suff": false,
+"tok": 26164
+},
+"call": {
+"in_chars": 1946,
+"out_chars": 8,
+"luna_s": 6.4
+},
+"q": []
+},
+{
+"id": "h4_vr_03",
+"cat": "validity_reasoning",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 10766
+},
+"K20": {
+"suff": true,
+"tok": 22678
+},
+"call": {
+"in_chars": 1861,
+"out_chars": 8,
+"luna_s": 7.0
+},
+"q": []
+},
+{
+"id": "h4_vr_04",
+"cat": "validity_reasoning",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 5694
+},
+"K20": {
+"suff": true,
+"tok": 12299
+},
+"call": {
+"in_chars": 2011,
+"out_chars": 242,
+"luna_s": 7.7
+},
+"q": [
+"nguyên tắc áp dụng quy định xử phạt vi phạm hành chính theo thời điểm",
+"xử phạt vi phạm hành chính hành vi đã kết thúc trước khi nghị định có hiệu lực",
+"xử phạt vi phạm hành chính hành vi đang thực hiện khi nghị định mới có hiệu lực"
+],
+"P": {
+"suff": true,
+"tok": 6564
+},
+"PK": {
+"suff": true,
+"tok": 13169
+}
+},
+{
+"id": "h4_vr_05",
+"cat": "validity_reasoning",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 3402
+},
+"K20": {
+"suff": true,
+"tok": 4359
+},
+"call": {
+"in_chars": 1340,
+"out_chars": 8,
+"luna_s": 6.5
+},
+"q": []
+},
+{
+"id": "h4_vr_06",
+"cat": "validity_reasoning",
+"sub": "holdout4",
+"answerable": true,
+"base": {
+"suff": true,
+"tok": 4007
+},
+"K20": {
+"suff": true,
+"tok": 6280
+},
+"call": {
+"in_chars": 1709,
+"out_chars": 8,
+"luna_s": 7.3
+},
+"q": []
+},
+{
+"id": "h4_un_01",
+"cat": "unanswerable",
+"sub": "holdout4",
+"answerable": false,
+"base": {
+"suff": false,
+"tok": 6628
+},
+"K20": {
+"suff": false,
+"tok": 8687
+},
+"call": {
+"in_chars": 1674,
+"out_chars": 74,
+"luna_s": 6.9
+},
+"q": [
+"giá chụp cộng hưởng từ sọ não không in phim Bệnh viện Quân y 103"
+],
+"P": {
+"suff": false,
+"tok": 6628
+},
+"PK": {
+"suff": false,
+"tok": 8687
+}
+},
+{
+"id": "h4_un_02",
+"cat": "unanswerable",
+"sub": "holdout4",
+"answerable": false,
+"base": {
+"suff": false,
+"tok": 5505
+},
+"K20": {
+"suff": false,
+"tok": 17166
+},
+"call": {
+"in_chars": 1498,
+"out_chars": 113,
+"luna_s": 7.4
+},
+"q": [
+"Quy chế quản lý khai thác vận hành Trung tâm dữ liệu thành phố Đà Nẵng khóa tài khoản nhập sai mật khẩu"
+],
+"P": {
+"suff": false,
+"tok": 5505
+},
+"PK": {
+"suff": false,
+"tok": 17166
+}
+},
+{
+"id": "h4_un_03",
+"cat": "unanswerable",
+"sub": "holdout4",
+"answerable": false,
+"base": {
+"suff": false,
+"tok": 12796
+},
+"K20": {
+"suff": false,
+"tok": 28037
+},
+"call": {
+"in_chars": 2653,
+"out_chars": 68,
+"luna_s": 7.0
+},
+"q": [
+"Hà Nội bồi thường chi phí đào bốc di dời mồ mả xây kiên cố"
+],
+"P": {
+"suff": false,
+"tok": 12796
+},
+"PK": {
+"suff": false,
+"tok": 28037
+}
+},
+{
+"id": "h4_un_04",
+"cat": "unanswerable",
+"sub": "holdout4",
+"answerable": false,
+"base": {
+"suff": false,
+"tok": 4815
+},
+"K20": {
+"suff": false,
+"tok": 10031
+},
+"call": null,
+"q": []
+},
+{
+"id": "h4_un_05",
+"cat": "unanswerable",
+"sub": "holdout4",
+"answerable": false,
+"base": {
+"suff": false,
+"tok": 6814
+},
+"K20": {
+"suff": false,
+"tok": 9997
+},
+"call": {
+"in_chars": 1267,
+"out_chars": 8,
+"luna_s": 6.2
+},
+"q": []
+},
+{
+"id": "h4_un_06",
+"cat": "unanswerable",
+"sub": "holdout4",
+"answerable": false,
+"base": {
+"suff": false,
+"tok": 8781
+},
+"K20": {
+"suff": false,
+"tok": 16860
+},
+"call": {
+"in_chars": 1441,
+"out_chars": 75,
+"luna_s": 7.4
+},
+"q": [
+"Kế hoạch Quảng Ngãi người cao tuổi khám sức khỏe định kỳ chỉ tiêu"
+],
+"P": {
+"suff": false,
+"tok": 8781
+},
+"PK": {
+"suff": false,
+"tok": 16860
+}
+}
+]

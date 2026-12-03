@@ -1,0 +1,6 @@
+data/
+node_modules/
+.wrangler/
+tail*.json
+bench*.json
+.dev.vars

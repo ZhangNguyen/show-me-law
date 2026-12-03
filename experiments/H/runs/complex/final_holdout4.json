@@ -1,0 +1,41 @@
+{
+ "summary": {
+  "base": "base: n_samples=2 Perf 8.43±0.02 Cost 7.65±0.00 Time 7.93±0.04 Total 8.11±0.00",
+  "M2-AD": "M2-AD: n_samples=2 Perf 8.47±0.14 Cost 7.28±0.00 Time 7.05±0.05 Total 7.82±0.08"
+ },
+ "paired_AD_vs_base": {
+  "dPerf": 0.047,
+  "se_Perf": 0.134,
+  "dPerf_answerable": 0.047,
+  "q_changed_ans": 21,
+  "dPerf_unans": 0.0,
+  "q_changed_unans": 0,
+  "dCostTime_in_Total": -0.312,
+  "dTotal": -0.288,
+  "se_Total": 0.068,
+  "verdict_Perf": "tie (|d|<=2SE)",
+  "verdict_Total": "worse"
+ },
+ "usd": {
+  "base": 0.0022612391649999997,
+  "M2-AD": 0.0025700990608333333
+ },
+ "by_cat": {
+  "base": {
+   "multi_doc": "J=0.70 (n=16)",
+   "multi_hop": "J=0.81 (n=16)",
+   "paraphrase": "J=0.75 (n=16)",
+   "single": "J=0.91 (n=14)",
+   "table_appendix": "J=1.00 (n=6)",
+   "validity_reasoning": "J=0.79 (n=6)"
+  },
+  "M2-AD": {
+   "multi_doc": "J=0.81 (n=16)",
+   "multi_hop": "J=0.77 (n=16)",
+   "paraphrase": "J=0.69 (n=16)",
+   "single": "J=0.89 (n=14)",
+   "table_appendix": "J=1.00 (n=6)",
+   "validity_reasoning": "J=0.88 (n=6)"
+  }
+ }
+}

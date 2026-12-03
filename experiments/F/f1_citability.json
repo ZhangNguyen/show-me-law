@@ -1,0 +1,281 @@
+{
+ "parse_s_108": 1.2,
+ "node_kinds": {
+  "preamble": 108,
+  "tail": 106,
+  "dieu": 1162,
+  "appendix": 102,
+  "section": 956,
+  "footnote": 354,
+  "subsec": 394,
+  "prose": 35
+ },
+ "table_rows": 1744,
+ "per_set_category": {
+  "cx/multi_doc": {
+   "segs": 28,
+   "F_cite_ok": 28,
+   "F_kind_dieu": 23,
+   "C_cite_ok": 24,
+   "F_kind_prose": 2,
+   "F_kind_section": 1,
+   "F_kind_appendix": 2
+  },
+  "cx/multi_hop": {
+   "segs": 21,
+   "F_cite_ok": 21,
+   "F_kind_dieu": 21,
+   "C_cite_ok": 21
+  },
+  "cx/paraphrase": {
+   "segs": 10,
+   "F_cite_ok": 10,
+   "F_kind_dieu": 7,
+   "C_cite_ok": 10,
+   "F_kind_preamble": 3
+  },
+  "cx/table_appendix": {
+   "segs": 18,
+   "F_cite_ok": 18,
+   "F_kind_appendix": 8,
+   "C_cite_ok": 3,
+   "F_kind_section": 9,
+   "F_kind_dieu": 1
+  },
+  "cx/validity_reasoning": {
+   "segs": 14,
+   "F_cite_ok": 14,
+   "F_kind_dieu": 13,
+   "C_cite_ok": 13,
+   "F_kind_footnote": 1
+  },
+  "v2/no_doc_number": {
+   "segs": 50,
+   "F_cite_ok": 50,
+   "F_kind_dieu": 49,
+   "C_cite_ok": 50,
+   "F_kind_preamble": 1
+  },
+  "v2/validity": {
+   "segs": 55,
+   "F_cite_ok": 55,
+   "F_kind_dieu": 38,
+   "C_cite_ok": 54,
+   "F_kind_preamble": 16,
+   "F_kind_footnote": 1
+  }
+ },
+ "total": {
+  "segs": 196,
+  "F_cite_ok": 196,
+  "F_kind_dieu": 152,
+  "C_cite_ok": 175,
+  "F_kind_preamble": 20,
+  "F_kind_footnote": 2,
+  "F_kind_prose": 2,
+  "F_kind_section": 10,
+  "F_kind_appendix": 10
+ },
+ "row_citations_examples": [
+  [
+   "cx_md_06",
+   "367/QĐ-UBND › Phụ lục › STT 1"
+  ],
+  [
+   "cx_md_06",
+   "569/QĐ-BYT › Phụ lục › STT 1 (mã 1.001189)"
+  ],
+  [
+   "cx_ta_01",
+   "563/QĐ-BYT › Phụ lục I › STT 4 (mã 10.0260.0399)"
+  ],
+  [
+   "cx_ta_01",
+   "563/QĐ-BYT › Phụ lục I › STT 4 (mã 10.0260.0399)"
+  ],
+  [
+   "cx_ta_01",
+   "563/QĐ-BYT › Phụ lục I › STT 4 (mã 10.0260.0399)"
+  ],
+  [
+   "cx_ta_02",
+   "785/QĐ-VP › DANH MỤC › I › STT 1"
+  ],
+  [
+   "cx_ta_02",
+   "785/QĐ-VP › DANH MỤC › I › STT 1"
+  ],
+  [
+   "cx_ta_02",
+   "785/QĐ-VP › DANH MỤC › I › STT 1"
+  ],
+  [
+   "cx_ta_02",
+   "785/QĐ-VP › DANH MỤC › I › STT 6"
+  ],
+  [
+   "cx_ta_02",
+   "785/QĐ-VP › DANH MỤC › I › STT 6"
+  ],
+  [
+   "cx_ta_02",
+   "785/QĐ-VP › DANH MỤC › I › STT 6"
+  ],
+  [
+   "cx_ta_03",
+   "780/QĐ-UBND › Phụ lục › STT 1"
+  ]
+ ],
+ "fails_F": [],
+ "fails_C_sample": [
+  [
+   "valid_026",
+   "Điều 30",
+   [
+    "5"
+   ]
+  ],
+  [
+   "cx_md_04",
+   null,
+   [
+    "1"
+   ]
+  ],
+  [
+   "cx_md_05",
+   "Điều 18",
+   [
+    "1"
+   ]
+  ],
+  [
+   "cx_md_06",
+   "Điều 3",
+   [
+    "1",
+    "2"
+   ]
+  ],
+  [
+   "cx_md_06",
+   "Điều 3",
+   [
+    "1",
+    "2"
+   ]
+  ],
+  [
+   "cx_ta_01",
+   "Điều 3",
+   [
+    "1"
+   ]
+  ],
+  [
+   "cx_ta_01",
+   "Điều 3",
+   [
+    "1"
+   ]
+  ],
+  [
+   "cx_ta_01",
+   "Điều 3",
+   [
+    "1"
+   ]
+  ],
+  [
+   "cx_ta_02",
+   null,
+   [
+    "1"
+   ]
+  ],
+  [
+   "cx_ta_02",
+   null,
+   [
+    "1"
+   ]
+  ],
+  [
+   "cx_ta_02",
+   null,
+   [
+    "1"
+   ]
+  ],
+  [
+   "cx_ta_02",
+   null,
+   [
+    "1"
+   ]
+  ],
+  [
+   "cx_ta_02",
+   null,
+   [
+    "1"
+   ]
+  ],
+  [
+   "cx_ta_02",
+   null,
+   [
+    "1"
+   ]
+  ],
+  [
+   "cx_ta_03",
+   "Điều 4",
+   [
+    "1"
+   ]
+  ],
+  [
+   "cx_ta_03",
+   "Điều 4",
+   [
+    "1"
+   ]
+  ],
+  [
+   "cx_ta_03",
+   "Điều 4",
+   [
+    "1"
+   ]
+  ],
+  [
+   "cx_ta_04",
+   "Điều 10",
+   [
+    "1"
+   ]
+  ],
+  [
+   "cx_ta_04",
+   "Điều 10",
+   [
+    "1"
+   ]
+  ],
+  [
+   "cx_ta_04",
+   "Điều 10",
+   [
+    "1"
+   ]
+  ],
+  [
+   "cx_vr_04",
+   "Điều 47",
+   [
+    "8"
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "legalrag-spike",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-01",
+  "ai": { "binding": "AI" },
+  "d1_databases": [{ "binding": "DB", "database_name": "legalrag-spike", "database_id": "720a6628-d78b-4433-bc3e-32bbfb22b135" }],
+  "vectorize": [{ "binding": "VEC", "index_name": "legalrag-spike" }],
+  "observability": { "enabled": true }
+}

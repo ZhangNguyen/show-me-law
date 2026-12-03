@@ -1,0 +1,47 @@
+[
+ {
+  "set": "dev6",
+  "base": "K1",
+  "cand": "S-J60",
+  "Perf_base": 9.061,
+  "Perf_cand": 9.061,
+  "dPerf": 0.0,
+  "se": 0.0,
+  "verdict": "tie (|d|<=2SE)",
+  "dPerf_answerable": 0.0,
+  "dPerf_unanswerable": 0.0,
+  "pass2_rate": 0.112,
+  "dPerf_on_pass2_q": 0.0,
+  "dPerf_on_other_q": 0.0,
+  "n_changed": 0,
+  "worse": [],
+  "dTotal": 0.002,
+  "se_Total": 0.003,
+  "hard_base": {
+   "usd": 0.00254,
+   "p50": 3.656,
+   "p95": 6.851,
+   "ttft50": 2.525
+  },
+  "hard_cand": {
+   "usd": 0.00277,
+   "p50": 3.656,
+   "p95": 5.345,
+   "ttft50": 2.525
+  },
+  "hard_ok": {
+   "usd<=0.005": true,
+   "p50<=5": true,
+   "p95<=10": true,
+   "ttft50<=base+0.10": true
+  },
+  "pass_all_hard": true,
+  "dp95": -1.506,
+  "dp95_ci95_boot": [
+   -1.719,
+   -0.69
+  ],
+  "n_spec": 47.0,
+  "jev_errors": 270.0
+ }
+]

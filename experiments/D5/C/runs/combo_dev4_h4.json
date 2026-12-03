@@ -1,0 +1,137 @@
+{
+ "dev4+holdout4|P": {
+  "dPerf": 0.125,
+  "se": 0.06,
+  "d_ans": 0.145,
+  "d_unans": -0.021,
+  "changed_ans": 8,
+  "changed_unans": 1,
+  "pass2_rate": 0.0
+ },
+ "dev4+holdout4|P2": {
+  "dPerf": 0.08,
+  "se": 0.037,
+  "d_ans": 0.08,
+  "d_unans": 0.0,
+  "changed_ans": 5,
+  "changed_unans": 0,
+  "pass2_rate": 0.0
+ },
+ "dev4+holdout4|R": {
+  "dPerf": 0.239,
+  "se": 0.086,
+  "d_ans": 0.239,
+  "d_unans": 0.0,
+  "changed_ans": 8,
+  "changed_unans": 0,
+  "pass2_rate": 0.103
+ },
+ "dev4+holdout4|R+P": {
+  "dPerf": 0.256,
+  "se": 0.095,
+  "d_ans": 0.277,
+  "d_unans": -0.021,
+  "changed_ans": 10,
+  "changed_unans": 1,
+  "pass2_rate": 0.03
+ },
+ "dev4+holdout4|R+P2": {
+  "dPerf": 0.258,
+  "se": 0.088,
+  "d_ans": 0.258,
+  "d_unans": 0.0,
+  "changed_ans": 9,
+  "changed_unans": 0,
+  "pass2_rate": 0.03
+ },
+ "dev4|P": {
+  "dPerf": 0.078,
+  "se": 0.072,
+  "d_ans": 0.109,
+  "d_unans": -0.031,
+  "changed_ans": 4,
+  "changed_unans": 1,
+  "pass2_rate": 0.0
+ },
+ "dev4|P2": {
+  "dPerf": 0.042,
+  "se": 0.031,
+  "d_ans": 0.042,
+  "d_unans": 0.0,
+  "changed_ans": 2,
+  "changed_unans": 0,
+  "pass2_rate": 0.0
+ },
+ "dev4|R": {
+  "dPerf": 0.124,
+  "se": 0.074,
+  "d_ans": 0.124,
+  "d_unans": 0.0,
+  "changed_ans": 3,
+  "changed_unans": 0,
+  "pass2_rate": 0.103
+ },
+ "dev4|R+P": {
+  "dPerf": 0.149,
+  "se": 0.095,
+  "d_ans": 0.18,
+  "d_unans": -0.031,
+  "changed_ans": 5,
+  "changed_unans": 1,
+  "pass2_rate": 0.03
+ },
+ "dev4|R+P2": {
+  "dPerf": 0.152,
+  "se": 0.079,
+  "d_ans": 0.152,
+  "d_unans": 0.0,
+  "changed_ans": 4,
+  "changed_unans": 0,
+  "pass2_rate": 0.03
+ },
+ "holdout4|P": {
+  "dPerf": 0.224,
+  "se": 0.113,
+  "d_ans": 0.224,
+  "d_unans": 0.0,
+  "changed_ans": 4,
+  "changed_unans": 0,
+  "pass2_rate": 0.0
+ },
+ "holdout4|P2": {
+  "dPerf": 0.163,
+  "se": 0.097,
+  "d_ans": 0.163,
+  "d_unans": 0.0,
+  "changed_ans": 3,
+  "changed_unans": 0,
+  "pass2_rate": 0.0
+ },
+ "holdout4|R": {
+  "dPerf": 0.489,
+  "se": 0.219,
+  "d_ans": 0.489,
+  "d_unans": 0.0,
+  "changed_ans": 5,
+  "changed_unans": 0,
+  "pass2_rate": 0.103
+ },
+ "holdout4|R+P": {
+  "dPerf": 0.489,
+  "se": 0.219,
+  "d_ans": 0.489,
+  "d_unans": 0.0,
+  "changed_ans": 5,
+  "changed_unans": 0,
+  "pass2_rate": 0.03
+ },
+ "holdout4|R+P2": {
+  "dPerf": 0.489,
+  "se": 0.219,
+  "d_ans": 0.489,
+  "d_unans": 0.0,
+  "changed_ans": 5,
+  "changed_unans": 0,
+  "pass2_rate": 0.03
+ }
+}

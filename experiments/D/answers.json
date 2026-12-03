@@ -1,0 +1,1123 @@
+{
+ "packs": [
+  {
+   "docs": [
+    "49/VBHN-VPQH",
+    "74/2026/NĐ-CP"
+   ],
+   "ids": [
+    "nodoc_022"
+   ],
+   "chars": 326167,
+   "usage": {
+    "s": 30.0,
+    "in": 93543,
+    "out": 756,
+    "reasoning": 570,
+    "raw_len": 537
+   },
+   "answers": {
+    "nodoc_022": {
+     "answer": "Không. Theo quy định của Luật Đường bộ, đối với đường ngõ, ngách, kiệt, hẻm trong đô thị và đường khác không cho xe ô tô di chuyển thì không bắt buộc bố trí hành lang an toàn đường bộ.",
+     "citations": [
+      {
+       "so_hieu": "49/VBHN-VPQH",
+       "dieu": "Điều 15",
+       "khoan": "Khoản 1, điểm e"
+      }
+     ],
+     "quote": "Đối với đường thôn, đường ngõ, ngách, kiệt, hẻm trong đô thị và đường khác không cho xe ô tô di chuyển thì không bắt buộc bố trí hành lang an toàn đường bộ."
+    }
+   }
+  },
+  {
+   "docs": [
+    "49/VBHN-VPQH",
+    "74/2026/NĐ-CP"
+   ],
+   "ids": [
+    "nodoc_023"
+   ],
+   "chars": 326167,
+   "usage": {
+    "s": 38.1,
+    "in": 93546,
+    "out": 1551,
+    "reasoning": 1314,
+    "raw_len": 751
+   },
+   "answers": {
+    "nodoc_023": {
+     "answer": "Khi đường bộ đi chung với đê hoặc hành lang an toàn đường bộ chồng lấn với hành lang bảo vệ đê, việc phân định ranh giới quản lý ưu tiên bố trí hành lang bảo vệ đê. Tuy nhiên, nếu hành lang an toàn đường bộ lớn hơn hành lang bảo vệ đê thì tính theo hành lang an toàn đường bộ.",
+     "citations": [
+      {
+       "so_hieu": "49/VBHN-VPQH",
+       "dieu": "Điều 15",
+       "khoan": "Khoản 2, điểm c"
+      }
+     ],
+     "quote": "Đường bộ đi chung với đê hoặc có hành lang an toàn chồng lấn với hành lang bảo vệ đê, việc phân định ranh giới quản lý theo nguyên tắc ưu tiên bố trí hành lang bảo vệ đê; trường hợp hành lang an toàn đường bộ lớn hơn hành lang bảo vệ đê thì tính theo hành lang an toàn đường bộ."
+    }
+   }
+  },
+  {
+   "docs": [
+    "74/2026/NĐ-CP"
+   ],
+   "ids": [
+    "nodoc_032",
+    "valid_015",
+    "nodoc_029"
+   ],
+   "chars": 168763,
+   "usage": {
+    "s": 46.4,
+    "in": 48195,
+    "out": 1513,
+    "reasoning": 738,
+    "raw_len": 1925
+   },
+   "answers": {
+    "nodoc_032": {
+     "answer": "Không. Công trình thủy lợi nội đồng, công trình thủy lợi nhỏ được giao cho tổ chức thủy lợi cơ sở quản lý KHÔNG thuộc phạm vi điều chỉnh của Nghị định 74/2026/NĐ-CP.",
+     "citations": [
+      {
+       "so_hieu": "74/2026/NĐ-CP",
+       "dieu": "Điều 1",
+       "khoan": "Khoản 2, điểm a"
+      }
+     ],
+     "quote": "Nghị định này không điều chỉnh đối với: a) Tài sản kết cấu hạ tầng thủy lợi là công trình thủy lợi nội đồng, công trình thủy lợi nhỏ được giao cho tổ chức thủy lợi cơ sở quản lý theo quy định của pháp luật về thủy lợi."
+    },
+    "valid_015": {
+     "answer": "Nghị định 74/2026/NĐ-CP có hiệu lực thi hành từ ngày 14 tháng 3 năm 2026. Nghị định này bãi bỏ: Nghị định số 08/2025/NĐ-CP ngày 09/01/2025; Điều 18 Nghị định số 125/2025/NĐ-CP ngày 11/06/2025; Điều 9 Nghị định số 127/2025/NĐ-CP ngày 11/06/2025.",
+     "citations": [
+      {
+       "so_hieu": "74/2026/NĐ-CP",
+       "dieu": "Điều 32",
+       "khoan": "Khoản 1"
+      },
+      {
+       "so_hieu": "74/2026/NĐ-CP",
+       "dieu": "Điều 32",
+       "khoan": "Khoản 2, điểm a, b, c"
+      }
+     ],
+     "quote": "1. Nghị định này có hiệu lực thi hành từ ngày 14 tháng 3 năm 2026. 2. Bãi bỏ các văn bản quy phạm pháp luật sau: a) Bãi bỏ Nghị định số 08/2025/NĐ-CP ngày 09 tháng 01 năm 2025...; b) Bãi bỏ Điều 18 Nghị định số 125/2025/NĐ-CP...; c) Bãi bỏ Điều 9 Nghị định số 127/2025/NĐ-CP..."
+    },
+    "nodoc_029": {
+     "answer": "Văn bản 74/2026/NĐ-CP không quy định về xử phạt vi phạm hành chính xúc phạm danh dự người ứng cử đại biểu Quốc hội. Nghị định này chỉ quy định về quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng thủy lợi.",
+     "citations": [
+      {
+       "so_hieu": "74/2026/NĐ-CP",
+       "dieu": "Điều 1",
+       "khoan": "Khoản 1"
+      }
+     ],
+     "quote": "Nghị định này quy định việc quản lý, sử dụng và khai thác tài sản kết cấu hạ tầng thủy lợi do Nhà nước đầu tư, quản lý."
+    }
+   }
+  },
+  {
+   "docs": [
+    "22/CĐ-TTg",
+    "46/NQ-CP",
+    "49/VBHN-VPQH"
+   ],
+   "ids": [
+    "nodoc_024",
+    "nodoc_025",
+    "valid_021",
+    "nodoc_041",
+    "nodoc_033"
+   ],
+   "chars": 170057,
+   "usage": {
+    "s": 42.6,
+    "in": 49819,
+    "out": 2525,
+    "reasoning": 1308,
+    "raw_len": 3651
+   },
+   "answers": {
+    "nodoc_024": {
+     "answer": "Nhà nước thu phí sử dụng đường cao tốc đối với: (a) Đường cao tốc do Nhà nước đầu tư theo hình thức đầu tư công; (b) Đường cao tốc được đầu tư theo các hình thức khác khi kết thúc hợp đồng, chuyển giao cho Nhà nước.",
+     "citations": [
+      {
+       "so_hieu": "49/VBHN-VPQH",
+       "dieu": "Điều 50",
+       "khoan": "Khoản 1"
+      }
+     ],
+     "quote": "Nhà nước thu phí sử dụng đường cao tốc đối với phương tiện lưu thông trên đường cao tốc thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và trực tiếp quản lý, khai thác, bao gồm: a) Đường cao tốc do Nhà nước đầu tư theo hình thức đầu tư công; b) Đường cao tốc được đầu tư theo các hình thức khác khi kết thúc hợp đồng, chuyển giao cho Nhà nước."
+    },
+    "nodoc_025": {
+     "answer": "Đường bộ bao gồm: đường, cầu đường bộ, cống đường bộ, hầm đường bộ, bến phà đường bộ, cầu phao đường bộ, đường cứu nạn và các công trình phụ trợ gắn liền với đường bộ.",
+     "citations": [
+      {
+       "so_hieu": "49/VBHN-VPQH",
+       "dieu": "Điều 2",
+       "khoan": "Khoản 2"
+      }
+     ],
+     "quote": "Đường bộ bao gồm: đường, cầu đường bộ, cống đường bộ, hầm đường bộ, bến phà đường bộ, cầu phao đường bộ, đường cứu nạn và các công trình phụ trợ gắn liền với đường bộ."
+    },
+    "valid_021": {
+     "answer": "Luật Đường bộ 35/2024/QH15 được sửa đổi, bổ sung bởi Luật số 118/2025/QH15 ngày 10 tháng 12 năm 2025; luật sửa đổi này có hiệu lực kể từ ngày 01 tháng 7 năm 2026.",
+     "citations": [
+      {
+       "so_hieu": "49/VBHN-VPQH",
+       "dieu": "",
+       "khoan": "Đoạn mở đầu văn bản hợp nhất"
+      }
+     ],
+     "quote": "Luật Đường bộ số 35/2024/QH15 ngày 27 tháng 6 năm 2024 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 01 năm 2025, được sửa đổi, bổ sung bởi: Luật số 118/2025/QH15 ngày 10 tháng 12 năm 2025 của Quốc hội sửa đổi, bổ sung một số điều của 10 luật có liên quan đến an ninh, trật tự, có hiệu lực kể từ ngày 01 tháng 7 năm 2026."
+    },
+    "nodoc_041": {
+     "answer": "Thủ tướng yêu cầu các thương nhân đầu mối xăng dầu chủ động xây dựng kế hoạch nguồn hàng, bảo đảm cung cấp đầy đủ xăng dầu cho hệ thống phân phối; duy trì hoạt động bán hàng thường xuyên, bán đúng giá niêm yết; theo dõi sát thị trường, chủ động điều tiết nguồn cung giữa các khu vực, địa bàn, không để thiếu hụt, đứt gãy nguồn cung.",
+     "citations": [
+      {
+       "so_hieu": "22/CĐ-TTg",
+       "dieu": "",
+       "khoan": "Điểm 1b"
+      }
+     ],
+     "quote": "Chỉ đạo các thương nhân đầu mối sản xuất, kinh doanh xăng dầu chủ động xây dựng kế hoạch nguồn hàng, bảo đảm cung cấp đầy đủ xăng dầu cho hệ thống phân phối; duy trì hoạt động bán hàng thường xuyên, bán đúng giá niêm yết; theo dõi sát diễn biến thị trường xăng dầu thế giới và trong nước, chủ động có các giải pháp điều hành phù hợp; kịp thời điều tiết nguồn cung giữa các khu vực, địa bàn, bảo đảm chủ động, không để thiếu hụt, đứt gãy nguồn cung xăng dầu, đáp ứng đủ nhu cầu của nền kinh tế và tiêu dùng của xã hội."
+    },
+    "nodoc_033": {
+     "answer": "Bộ Tài chính chủ trì tổ chức thẩm định, Bộ trưởng Bộ Tài chính làm Chủ tịch Hội đồng thẩm định báo cáo nghiên cứu tiền khả thi điều chỉnh chủ trương đầu tư dự án điện hạt nhân Ninh Thuận 1.",
+     "citations": [
+      {
+       "so_hieu": "46/NQ-CP",
+       "dieu": "Điều 1",
+       "khoan": ""
+      }
+     ],
+     "quote": "Bộ Tài chính tiếp tục thực hiện nhiệm vụ chủ trì tổ chức thẩm định và Bộ trưởng Bộ Tài chính làm Chủ tịch Hội đồng thẩm định Báo cáo nghiên cứu tiền khả thi điều chỉnh chủ trương đầu tư dự án điện hạt nhân Ninh Thuận 1 đã được Thủ tướng Chính phủ giao tại văn bản số 21/TB-VPCP ngày 11 tháng 01 năm 2026."
+    }
+   }
+  },
+  {
+   "docs": [
+    "13/VBHN-BXD",
+    "426/QĐ-TTg"
+   ],
+   "ids": [
+    "nodoc_017",
+    "nodoc_018",
+    "nodoc_019",
+    "nodoc_020",
+    "nodoc_021",
+    "nodoc_010",
+    "nodoc_011",
+    "valid_004"
+   ],
+   "chars": 169151,
+   "usage": {
+    "s": 51.7,
+    "in": 50656,
+    "out": 3425,
+    "reasoning": 1919,
+    "raw_len": 4506
+   },
+   "answers": {
+    "nodoc_017": {
+     "answer": "Người độc thân (chưa kết hôn hoặc được xác nhận độc thân) thu nhập tối đa 20 triệu đồng/tháng; nếu đang nuôi con dưới 18 tuổi thì tối đa 30 triệu đồng/tháng. Vợ chồng (người đứng đơn đã kết hôn) tổng thu nhập tối đa 40 triệu đồng/tháng.",
+     "citations": [
+      {
+       "so_hieu": "13/VBHN-BXD",
+       "dieu": "Điều 30",
+       "khoan": "Khoản 1, Điểm a, Điểm b"
+      }
+     ],
+     "quote": "a) Trường hợp người đứng đơn là người chưa kết hôn hoặc được xác nhận là độc thân thì có thu nhập bình quân hàng tháng thực nhận không quá 20 triệu đồng... Trường hợp người đứng đơn là người chưa kết hôn hoặc được xác nhận là độc thân đang nuôi con dưới tuổi thành niên thì thu nhập bình quân hàng tháng thực nhận không quá 30 triệu đồng... b) Trường hợp người đứng đơn đã kết hôn theo quy định của pháp luật thì người đứng đơn và vợ (chồng) của người đó có tổng thu nhập bình quân hàng tháng thực nhận không quá 40 triệu đồng"
+    },
+    "nodoc_018": {
+     "answer": "Mẹ đơn thân đang nuôi con nhỏ chưa đủ 18 tuổi được mua nhà ở xã hội với mức thu nhập tối đa 30 triệu đồng/tháng.",
+     "citations": [
+      {
+       "so_hieu": "13/VBHN-BXD",
+       "dieu": "Điều 30",
+       "khoan": "Khoản 1, Điểm a"
+      }
+     ],
+     "quote": "Trường hợp người đứng đơn là người chưa kết hôn hoặc được xác nhận là độc thân đang nuôi con dưới tuổi thành niên thì thu nhập bình quân hàng tháng thực nhận không quá 30 triệu đồng"
+    },
+    "nodoc_019": {
+     "answer": "Thu nhập được tính trong 12 tháng liền kề, tính từ thời điểm cơ quan có thẩm quyền thực hiện xác nhận.",
+     "citations": [
+      {
+       "so_hieu": "13/VBHN-BXD",
+       "dieu": "Điều 30",
+       "khoan": "Khoản 1, Điểm c"
+      }
+     ],
+     "quote": "Thời gian xác định điều kiện về thu nhập theo quy định tại điểm a, điểm b khoản này là trong 12 tháng liền kề, tính từ thời điểm cơ quan có thẩm quyền thực hiện xác nhận."
+    },
+    "nodoc_020": {
+     "answer": "Hộ nghèo, cận nghèo chỉ cần thuộc trường hợp hộ gia đình nghèo, cận nghèo theo chuẩn nghèo của Chính phủ, không áp dụng ngưỡng thu nhập 20/30/40 triệu đồng.",
+     "citations": [
+      {
+       "so_hieu": "13/VBHN-BXD",
+       "dieu": "Điều 30",
+       "khoan": "Khoản 3"
+      }
+     ],
+     "quote": "Đối với đối tượng quy định tại khoản 2, khoản 3 và khoản 4 Điều 76 của Luật Nhà ở thì phải thuộc trường hợp hộ gia đình nghèo, cận nghèo theo chuẩn nghèo của Chính phủ."
+    },
+    "nodoc_021": {
+     "answer": "Chủ đầu tư được hưởng lợi nhuận định mức tối đa 10% tổng chi phí đầu tư xây dựng phần diện tích nhà ở xã hội.",
+     "citations": [
+      {
+       "so_hieu": "13/VBHN-BXD",
+       "dieu": "Điều 22",
+       "khoan": "Khoản 1"
+      }
+     ],
+     "quote": "Lợi nhuận định mức của chủ đầu tư dự án đầu tư xây dựng nhà ở xã hội quy định tại điểm c khoản 2 Điều 85 của Luật Nhà ở được xác định tối đa bằng 10% tổng chi phí đầu tư xây dựng phần diện tích nhà ở xã hội được xác định theo quy định tại khoản 2 Điều này."
+    },
+    "nodoc_010": {
+     "answer": "Chủ tịch: Bộ trưởng Bộ Nông nghiệp và Môi trường. Phó Chủ tịch Thường trực: Thứ trưởng Bộ Nông nghiệp và Môi trường. Các Phó Chủ tịch: Thứ trưởng Bộ Ngoại giao và Thứ trưởng Bộ Tài chính.",
+     "citations": [
+      {
+       "so_hieu": "426/QĐ-TTg",
+       "dieu": "Điều 3",
+       "khoan": "Khoản 1, 2, 3"
+      }
+     ],
+     "quote": "1. Chủ tịch: Bộ trưởng Bộ Nông nghiệp và Môi trường kiêm Ủy viên Hội đồng Ủy hội sông Mê Công quốc tế của Việt Nam. 2. Phó Chủ tịch Thường trực: Thứ trưởng Bộ Nông nghiệp và Môi trường. 3. Các Phó Chủ tịch: Thứ trưởng các Bộ: Ngoại giao và Tài chính."
+    },
+    "nodoc_011": {
+     "answer": "Chủ tịch Ủy ban sông Mê Công Việt Nam (Bộ trưởng Bộ Nông nghiệp và Môi trường) có quyền ban hành Quy chế tổ chức và hoạt động.",
+     "citations": [
+      {
+       "so_hieu": "426/QĐ-TTg",
+       "dieu": "Điều 6",
+       "khoan": "Khoản 1, Điểm b"
+      }
+     ],
+     "quote": "b) Ban hành Quy chế tổ chức và hoạt động của Ủy ban sông Mê Công Việt Nam."
+    },
+    "valid_004": {
+     "answer": "Quyết định 426/QĐ-TTg thay thế Quyết định số 619/QĐ-TTg ngày 08/05/2020 của Thủ tướng Chính phủ.",
+     "citations": [
+      {
+       "so_hieu": "426/QĐ-TTg",
+       "dieu": "Điều 7",
+       "khoan": "Khoản 1"
+      }
+     ],
+     "quote": "Quyết định này có hiệu lực thi hành kể từ ngày ký và thay thế Quyết định số 619/QĐ-TTg ngày 08 tháng 5 năm 2020 của Thủ tướng Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Ủy ban sông Mê Công Việt Nam."
+    }
+   }
+  },
+  {
+   "docs": [
+    "12/2026/TT-BCT",
+    "28/VBHN-VPQH",
+    "29/VBHN-VPQH",
+    "427/QĐ-TTg"
+   ],
+   "ids": [
+    "nodoc_005",
+    "nodoc_003",
+    "nodoc_004",
+    "nodoc_001",
+    "nodoc_002",
+    "valid_018",
+    "valid_027",
+    "nodoc_007",
+    "nodoc_008",
+    "nodoc_009",
+    "valid_003"
+   ],
+   "chars": 169915,
+   "usage": {
+    "s": 84.6,
+    "in": 52647,
+    "out": 5570,
+    "reasoning": 3431,
+    "raw_len": 5344
+   },
+   "answers": {
+    "nodoc_005": {
+     "answer": "Cả hai đều có thời hạn giải quyết bình thường là 30 ngày kể từ ngày thụ lý (chưa tính gia hạn).",
+     "citations": [
+      {
+       "so_hieu": "28/VBHN-VPQH",
+       "dieu": "Điều 28",
+       "khoan": "Khoản 1"
+      },
+      {
+       "so_hieu": "29/VBHN-VPQH",
+       "dieu": "Điều 30",
+       "khoan": "Khoản 1"
+      }
+     ],
+     "quote": "Thời hạn giải quyết khiếu nại lần đầu không quá 30 ngày, kể từ ngày thụ lý; ... Thời hạn giải quyết tố cáo là không quá 30 ngày kể từ ngày thụ lý tố cáo."
+    },
+    "nodoc_003": {
+     "answer": "Tối đa 90 ngày (30 ngày ban đầu + 2 lần gia hạn mỗi lần không quá 30 ngày).",
+     "citations": [
+      {
+       "so_hieu": "29/VBHN-VPQH",
+       "dieu": "Điều 30",
+       "khoan": "Khoản 1"
+      },
+      {
+       "so_hieu": "29/VBHN-VPQH",
+       "dieu": "Điều 30",
+       "khoan": "Khoản 2"
+      },
+      {
+       "so_hieu": "29/VBHN-VPQH",
+       "dieu": "Điều 30",
+       "khoan": "Khoản 3"
+      }
+     ],
+     "quote": "Thời hạn giải quyết tố cáo là không quá 30 ngày kể từ ngày thụ lý tố cáo. ... gia hạn giải quyết tố cáo một lần nhưng không quá 30 ngày. ... gia hạn giải quyết tố cáo hai lần, mỗi lần không quá 30 ngày."
+    },
+    "nodoc_004": {
+     "answer": "Có thể tố cáo bằng đơn hoặc trình bày trực tiếp tại cơ quan có thẩm quyền.",
+     "citations": [
+      {
+       "so_hieu": "29/VBHN-VPQH",
+       "dieu": "Điều 22",
+       "khoan": ""
+      }
+     ],
+     "quote": "Việc tố cáo được thực hiện bằng đơn hoặc được trình bày trực tiếp tại cơ quan, tổ chức có thẩm quyền."
+    },
+    "nodoc_001": {
+     "answer": "Thời hiệu khiếu nại là 90 ngày từ ngày nhận/biết quyết định; nếu bị ốm đau thì thời gian ốm không tính vào thời hiệu. Nếu chưa quá 90 ngày (trừ thời gian ốm) thì còn kịp khiếu nại.",
+     "citations": [
+      {
+       "so_hieu": "28/VBHN-VPQH",
+       "dieu": "Điều 9",
+       "khoan": "Khoản 1"
+      },
+      {
+       "so_hieu": "28/VBHN-VPQH",
+       "dieu": "Điều 9",
+       "khoan": "Khoản 2"
+      }
+     ],
+     "quote": "Thời hiệu khiếu nại là 90 ngày, kể từ ngày nhận được quyết định hành chính hoặc biết được quyết định hành chính, hành vi hành chính. ... thời gian có trở ngại đó không tính vào thời hiệu khiếu nại."
+    },
+    "nodoc_002": {
+     "answer": "Bình thường: 30 ngày (phức tạp 45 ngày); vùng sâu/xa: 45 ngày (phức tạp 60 ngày).",
+     "citations": [
+      {
+       "so_hieu": "28/VBHN-VPQH",
+       "dieu": "Điều 28",
+       "khoan": "Khoản 1"
+      },
+      {
+       "so_hieu": "28/VBHN-VPQH",
+       "dieu": "Điều 28",
+       "khoan": "Khoản 2"
+      }
+     ],
+     "quote": "Thời hạn giải quyết khiếu nại lần đầu không quá 30 ngày, kể từ ngày thụ lý; đối với vụ việc phức tạp thì thời hạn giải quyết có thể kéo dài hơn nhưng không quá 45 ngày... Ở vùng sâu, vùng xa đi lại khó khăn thì thời hạn giải quyết khiếu nại không quá 45 ngày... đối với vụ việc phức tạp thì thời hạn giải quyết có thể kéo dài hơn nhưng không quá 60 ngày."
+    },
+    "valid_018": {
+     "answer": "Luật Khiếu nại 02/2011/QH13 được sửa đổi, bổ sung bởi 4 luật: Luật Tiếp công dân 42/2013/QH13, Luật 81/2025/QH15, Luật Thanh tra 84/2025/QH15, Luật 136/2025/QH15.",
+     "citations": [
+      {
+       "so_hieu": "28/VBHN-VPQH",
+       "dieu": "",
+       "khoan": "Phần đầu văn bản (trước Chương I)"
+      }
+     ],
+     "quote": "Luật Khiếu nại số 02/2011/QH13 ngày 11 tháng 11 năm 2011 ... được sửa đổi, bổ sung bởi: 1. Luật Tiếp công dân số 42/2013/QH13 ... 2. Luật số 81/2025/QH15 ... 3. Luật Thanh tra số 84/2025/QH15 ... 4. Luật số 136/2025/QH15 ..."
+    },
+    "valid_027": {
+     "answer": "Có, Thông tư 14/2013/TT-BCT quy định về điều kiện kinh doanh than bị bãi bỏ toàn bộ.",
+     "citations": [
+      {
+       "so_hieu": "12/2026/TT-BCT",
+       "dieu": "Điều 1",
+       "khoan": "Khoản 1, Mục 7"
+      }
+     ],
+     "quote": "Thông tư số 14/2013/TT-BCT ngày 15 tháng 7 năm 2013 của Bộ trưởng Bộ Công Thương quy định về điều kiện kinh doanh than."
+    },
+    "nodoc_007": {
+     "answer": "Bộ Y tế là cơ quan thường trực của Ủy ban Quốc gia về trẻ em.",
+     "citations": [
+      {
+       "so_hieu": "427/QĐ-TTg",
+       "dieu": "Điều 4",
+       "khoan": "Khoản 3"
+      }
+     ],
+     "quote": "Bộ Y tế là cơ quan thường trực của Ủy ban, có trách nhiệm bảo đảm các điều kiện hoạt động, sử dụng bộ máy của mình để thực hiện các nhiệm vụ giúp việc cho Ủy ban..."
+    },
+    "nodoc_008": {
+     "answer": "Báo cáo định kỳ hàng năm trước ngày 31/12; Bộ Y tế (cơ quan thường trực) gửi Bộ Nội vụ và Văn phòng Chính phủ để tổng hợp báo cáo Thủ tướng Chính phủ.",
+     "citations": [
+      {
+       "so_hieu": "427/QĐ-TTg",
+       "dieu": "Điều 5",
+       "khoan": "Khoản 1"
+      },
+      {
+       "so_hieu": "427/QĐ-TTg",
+       "dieu": "Điều 5",
+       "khoan": "Khoản 2"
+      }
+     ],
+     "quote": "Định kỳ trước ngày 31 tháng 12 hằng năm, Bộ Y tế báo cáo tình hình hoạt động của Ủy ban gửi Bộ Nội vụ và Văn phòng Chính phủ để tổng hợp, báo cáo Thủ tướng Chính phủ."
+    },
+    "nodoc_009": {
+     "answer": "Kinh phí từ ngân sách nhà nước, bố trí trong kinh phí hoạt động thường xuyên của Bộ Y tế và các nguồn kinh phí hợp pháp khác.",
+     "citations": [
+      {
+       "so_hieu": "427/QĐ-TTg",
+       "dieu": "Điều 6",
+       "khoan": ""
+      }
+     ],
+     "quote": "Kinh phí hoạt động của Ủy ban do ngân sách nhà nước bảo đảm và được bố trí trong kinh phí hoạt động thường xuyên của Bộ Y tế và các nguồn kinh phí hợp pháp khác (nếu có)."
+    },
+    "valid_003": {
+     "answer": "Thay thế Quyết định 856/QĐ-TTg ngày 15/6/2017 và Quyết định 1080/QĐ-TTg ngày 15/9/2023.",
+     "citations": [
+      {
+       "so_hieu": "427/QĐ-TTg",
+       "dieu": "Điều 7",
+       "khoan": "Khoản 1"
+      }
+     ],
+     "quote": "Quyết định này có hiệu lực thi hành kể từ ngày ký ban hành và thay thế các Quyết định: số 856/QĐ-TTg ngày 15 tháng 6 năm 2017 ... số 1080/QĐ-TTg ngày 15 tháng 9 năm 2023 ..."
+    }
+   }
+  },
+  {
+   "docs": [
+    "33/VBHN-VPQH",
+    "47/NQ-CP",
+    "69/2026/NĐ-CP"
+   ],
+   "ids": [
+    "nodoc_040",
+    "valid_019",
+    "valid_013",
+    "nodoc_034"
+   ],
+   "chars": 169117,
+   "usage": {
+    "s": 69.0,
+    "in": 53784,
+    "out": 2553,
+    "reasoning": 1375,
+    "raw_len": 3105
+   },
+   "answers": {
+    "nodoc_040": {
+     "answer": "Theo Luật Quy hoạch đô thị và nông thôn, nông thôn được định nghĩa là nơi sinh sống của cộng đồng dân cư và chủ yếu hoạt động trong lĩnh vực nông nghiệp.",
+     "citations": [
+      {
+       "so_hieu": "33/VBHN-VPQH",
+       "dieu": "Điều 2",
+       "khoan": "Khoản 3"
+      }
+     ],
+     "quote": "3. Nông thôn là nơi sinh sống của cộng đồng dân cư và chủ yếu hoạt động trong lĩnh vực nông nghiệp."
+    },
+    "valid_019": {
+     "answer": "Luật Quy hoạch đô thị và nông thôn 47/2024/QH14 đã được sửa đổi, bổ sung bởi 2 luật: (1) Luật Công nghiệp công nghệ số 71/2025/QH15 ngày 14/6/2025, có hiệu lực từ 01/01/2026; (2) Luật 144/2025/QH15 ngày 11/12/2025 sửa đổi, bổ sung một số điều của Luật Quy hoạch đô thị và nông thôn, có hiệu lực từ 01/01/2026.",
+     "citations": [
+      {
+       "so_hieu": "33/VBHN-VPQH",
+       "dieu": "Luật Quy hoạch đô thị và nông thôn",
+       "khoan": "Dòng 3-6 trang đầu"
+      }
+     ],
+     "quote": "Luật Quy hoạch đô thị và nông thôn số 47/2024/QH14 ngày 26 tháng 11 năm 2024 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 7 năm 2025, được sửa đổi, bổ sung bởi: 1. Luật Công nghiệp công nghệ số số 71/2025/QH15 ngày 14 tháng 6 năm 2025 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 01 năm 2026; 2. Luật số 144/2025/QH15 ngày 11 tháng 12 năm 2025 của Quốc hội sửa đổi, bổ sung một số điều của Luật Quy hoạch đô thị và nông thôn, có hiệu lực kể từ ngày 01 tháng 01 năm 2026."
+    },
+    "valid_013": {
+     "answer": "Nghị định 69/2026/NĐ-CP sửa đổi Nghị định 106/2025/NĐ-CP có hiệu lực thi hành từ ngày 20 tháng 4 năm 2026. Đối với quyết định xử phạt đã ban hành hoặc thi hành xong trước ngày có hiệu lực mà người bị phạt còn khiếu nại, áp dụng quy định về xử phạt vi phạm hành chính tại thời điểm ban hành quyết định xử phạt để giải quyết.",
+     "citations": [
+      {
+       "so_hieu": "69/2026/NĐ-CP",
+       "dieu": "Điều 23",
+       "khoan": "Khoản 1"
+      },
+      {
+       "so_hieu": "69/2026/NĐ-CP",
+       "dieu": "Điều 24",
+       "khoan": "Khoản 2"
+      }
+     ],
+     "quote": "1. Nghị định này có hiệu lực thi hành từ ngày 20 tháng 4 năm 2026. ... 2. Đối với quyết định xử phạt vi phạm hành chính đã được ban hành hoặc đã được thi hành xong trước thời điểm Nghị định này có hiệu lực, mà tổ chức, cá nhân bị xử phạt vi phạm hành chính còn khiếu nại thì áp dụng quy định về xử phạt vi phạm hành chính tại thời điểm ban hành quyết định xử phạt để giải quyết."
+    },
+    "nodoc_034": {
+     "answer": "04 luật lĩnh vực nội vụ được đề nghị bổ sung vào chương trình lập pháp 2026 là: Bộ luật Lao động năm 2019, Luật Lưu trữ năm 2024, Luật Bình đẳng giới năm 2006 và Luật Hoạt động chữ thập đỏ năm 2008.",
+     "citations": [
+      {
+       "so_hieu": "47/NQ-CP",
+       "dieu": "Điều 1",
+       "khoan": ""
+      }
+     ],
+     "quote": "Thống nhất trình Ủy ban Thường vụ Quốc hội về việc bổ sung dự án Luật sửa đổi, bổ sung một số điều của 04 Luật thuộc lĩnh vực nội vụ (Bộ luật Lao động năm 2019, Luật Lưu trữ năm 2024, Luật Bình đẳng giới năm 2006 và Luật Hoạt động chữ thập đỏ năm 2008) vào Chương trình lập pháp năm 2026..."
+    }
+   }
+  },
+  {
+   "docs": [
+    "39/2026/QĐ-UBND",
+    "48/VBHN-VPQH",
+    "71/2026/NĐ-CP"
+   ],
+   "ids": [
+    "nodoc_030",
+    "nodoc_039",
+    "valid_020",
+    "nodoc_006",
+    "valid_001"
+   ],
+   "chars": 168690,
+   "usage": {
+    "s": 47.4,
+    "in": 53348,
+    "out": 1970,
+    "reasoning": 741,
+    "raw_len": 3108
+   },
+   "answers": {
+    "nodoc_030": {
+     "answer": "Mức phạt tiền tối đa đối với cá nhân là 1.000.000.000 đồng, đối với tổ chức là 2.000.000.000 đồng.",
+     "citations": [
+      {
+       "so_hieu": "71/2026/NĐ-CP",
+       "dieu": "Điều 4",
+       "khoan": "Khoản 1"
+      }
+     ],
+     "quote": "Mức phạt tiền tối đa trong lĩnh vực năng lượng nguyên tử đối với cá nhân đến 1.000.000.000 đồng, đối với tổ chức đến 2.000.000.000 đồng."
+    },
+    "nodoc_039": {
+     "answer": "Học sinh tiểu học được giáo dục quốc phòng và an ninh lồng ghép qua các môn học và hoạt động ngoại khóa; học sinh trung học phổ thông được học là môn học chính khóa với nội dung cụ thể về quốc phòng toàn dân, an ninh nhân dân, kỹ năng quân sự và phòng thủ dân sự.",
+     "citations": [
+      {
+       "so_hieu": "48/VBHN-VPQH",
+       "dieu": "Điều 10",
+       "khoan": ""
+      },
+      {
+       "so_hieu": "48/VBHN-VPQH",
+       "dieu": "Điều 11",
+       "khoan": ""
+      }
+     ],
+     "quote": "Giáo dục quốc phòng và an ninh trong trường tiểu học, trung học cơ sở được thực hiện lồng ghép thông qua nội dung các môn học trong chương trình, kết hợp với hoạt động ngoại khoá phù hợp với lứa tuổi. / Giáo dục quốc phòng và an ninh trong trường trung học phổ thông, trung cấp chuyên nghiệp, trung cấp nghề là môn học chính khóa."
+    },
+    "valid_020": {
+     "answer": "Luật có hiệu lực từ ngày 01/01/2014. Được sửa đổi, bổ sung bởi 3 luật: Luật số 35/2018/QH14 (hiệu lực 01/01/2019), Luật số 98/2025/QH15 (hiệu lực 01/07/2025), Luật Quy hoạch số 112/2025/QH15 (hiệu lực 01/03/2026).",
+     "citations": [
+      {
+       "so_hieu": "48/VBHN-VPQH",
+       "dieu": "",
+       "khoan": "Phần mở đầu văn bản hợp nhất"
+      }
+     ],
+     "quote": "Luật Giáo dục quốc phòng và an ninh số 30/2013/QH13 ngày 19 tháng 6 năm 2013 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 01 năm 2014, được sửa đổi, bổ sung bởi: 1. Luật số 35/2018/QH14... 2. Luật số 98/2025/QH15... 3. Luật Quy hoạch số 112/2025/QH15..."
+    },
+    "nodoc_006": {
+     "answer": "Tối đa 5.000 m². Nếu chùa đã được xếp hạng di tích lịch sử - văn hóa, danh lam thắng cảnh thì không vượt quá 2 lần hạn mức (tức 10.000 m²).",
+     "citations": [
+      {
+       "so_hieu": "39/2026/QĐ-UBND",
+       "dieu": "Điều 3",
+       "khoan": "Khoản 1, Khoản 3 điểm b"
+      }
+     ],
+     "quote": "Hạn mức giao đất cho tổ chức tôn giáo, tổ chức tôn giáo trực thuộc để xây dựng cơ sở tôn giáo... không vượt quá 5.000 m2 đất... Đối với tổ chức tôn giáo... được xếp hạng di tích lịch sử - văn hóa, danh lam thắng cảnh: Không vượt quá 2 lần hạn mức quy định tại khoản 1 Điều này."
+    },
+    "valid_001": {
+     "answer": "Có hiệu lực từ ngày 01/04/2026. Làm hết hiệu lực: Quyết định 46/2024/QĐ-UBND (Tiền Giang) và Quyết định 32/2025/QĐ-UBND (Đồng Tháp).",
+     "citations": [
+      {
+       "so_hieu": "39/2026/QĐ-UBND",
+       "dieu": "Điều 4",
+       "khoan": ""
+      }
+     ],
+     "quote": "Quyết định này có hiệu lực kể từ ngày 01 tháng 4 năm 2026. Các Quyết định sau hết hiệu lực kể từ ngày Quyết định này có hiệu lực thi hành: 1. Quyết định số 46/2024/QĐ-UBND... 2. Quyết định số 32/2025/QĐ-UBND..."
+    }
+   }
+  },
+  {
+   "docs": [
+    "10/VBHN-BXD",
+    "20/2026/TT-BTC",
+    "76/2026/NĐ-CP"
+   ],
+   "ids": [
+    "nodoc_028",
+    "nodoc_038",
+    "valid_025",
+    "valid_012"
+   ],
+   "chars": 170046,
+   "usage": {
+    "s": 76.2,
+    "in": 51985,
+    "out": 3682,
+    "reasoning": 2315,
+    "raw_len": 3951
+   },
+   "answers": {
+    "nodoc_028": {
+     "answer": "Theo Điều 1 Nghị định 92/2016/NĐ-CP (văn bản hợp nhất 10/VBHN-BXD), các ngành, nghề kinh doanh có điều kiện trong lĩnh vực hàng không dân dụng bao gồm: (a) Kinh doanh vận tải hàng không; (b) Kinh doanh cảng hàng không, sân bay; (c) Kinh doanh dịch vụ hàng không tại cảng hàng không, sân bay; (d) Kinh doanh dịch vụ thiết kế, sản xuất, bảo dưỡng hoặc thử nghiệm tàu bay, động cơ tàu bay, cánh quạt tàu bay và trang thiết bị tàu bay tại Việt Nam; (đ) Kinh doanh dịch vụ bảo đảm hoạt động bay; (e) Kinh doanh dịch vụ đào tạo, huấn luyện nghiệp vụ nhân viên hàng không. Quy định này KHÔNG áp dụng đối với sân bay chuyên dùng (Khoản 2 Điều 1).",
+     "citations": [
+      {
+       "so_hieu": "10/VBHN-BXD",
+       "dieu": "Điều 1",
+       "khoan": "Khoản 1, Khoản 2"
+      }
+     ],
+     "quote": "1. Nghị định này quy định về các ngành, nghề kinh doanh có điều kiện trong lĩnh vực hàng không dân dụng bao gồm: a) Kinh doanh vận tải hàng không; b) Kinh doanh cảng hàng không, sân bay; c) Kinh doanh dịch vụ hàng không tại cảng hàng không, sân bay; d) Kinh doanh dịch vụ thiết kế, sản xuất, bảo dưỡng hoặc thử nghiệm tàu bay, động cơ tàu bay, cánh quạt tàu bay và trang thiết bị tàu bay tại Việt Nam; đ) Kinh doanh dịch vụ bảo đảm hoạt động bay; e) Kinh doanh dịch vụ đào tạo, huấn luyện nghiệp vụ nhân viên hàng không. 2. Nghị định này không áp dụng đối với sân bay chuyên dùng."
+    },
+    "nodoc_038": {
+     "answer": "Đối với hoạt động xây dựng, lắp đặt, thời điểm xác định doanh thu tính thuế thu nhập doanh nghiệp là thời điểm nghiệm thu công trình, hạng mục công trình, khối lượng xây dựng, lắp đặt, KHÔNG phân biệt đã thu được tiền hay chưa thu được tiền.",
+     "citations": [
+      {
+       "so_hieu": "20/2026/TT-BTC",
+       "dieu": "Điều 5",
+       "khoan": "Khoản 1, Điểm c"
+      }
+     ],
+     "quote": "c) Đối với hoạt động xây dựng, lắp đặt (bao gồm cả đóng tàu), thời điểm xác định doanh thu tính thuế thu nhập doanh nghiệp là thời điểm nghiệm thu công trình, hạng mục công trình, khối lượng xây dựng, lắp đặt, không phân biệt đã thu được tiền hay chưa thu được tiền;"
+    },
+    "valid_025": {
+     "answer": "Thông tư 20/2026/TT-BTC có hiệu lực thi hành từ ngày 12/3/2026 và áp dụng kể từ kỳ tính thuế năm 2025. Thông tư này thay thế Thông tư 78/2014/TT-BTC (hướng dẫn thi hành Nghị định 218/2013/NĐ-CP quy định và hướng dẫn thi hành Luật TNDN 2013) và Thông tư 96/2015/TT-BTC.",
+     "citations": [
+      {
+       "so_hieu": "20/2026/TT-BTC",
+       "dieu": "Điều 10",
+       "khoan": "Khoản 1, Khoản 6"
+      }
+     ],
+     "quote": "1. Thông tư này có hiệu lực thi hành từ ngày 12 tháng 3 năm 2026 và áp dụng kể từ kỳ tính thuế năm 2025. ... 6. Thông tư này thay thế: a) Thông tư số 78/2014/TT-BTC ngày 18 tháng 6 năm 2014 của Bộ trưởng Bộ Tài chính hướng dẫn thi hành Nghị định số 218/2013/NĐ-CP ngày 26 tháng 12 năm 2013 của Chính phủ quy định và hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp; b) Thông tư số 96/2015/TT-BTC ngày 22 tháng 6 năm 2015..."
+    },
+    "valid_012": {
+     "answer": "Nghị định 76/2026/NĐ-CP có hiệu lực thi hành từ ngày 01/5/2026. Đối với hành vi vi phạm xảy ra và kết thúc trước ngày 01/5/2026 nhưng sau đó mới bị phát hiện hoặc đang xem xét giải quyết, áp dụng Nghị định đang có hiệu lực tại thời điểm thực hiện hành vi vi phạm (tức là Nghị định 125/2021/NĐ-CP) để xử phạt.",
+     "citations": [
+      {
+       "so_hieu": "76/2026/NĐ-CP",
+       "dieu": "Điều 14",
+       "khoan": ""
+      },
+      {
+       "so_hieu": "76/2026/NĐ-CP",
+       "dieu": "Điều 13",
+       "khoan": "Khoản 1"
+      }
+     ],
+     "quote": "Nghị định này có hiệu lực thi hành từ ngày 01 tháng 5 năm 2026. ... 1. Trường hợp hành vi vi phạm hành chính trong lĩnh vực bình đẳng giới xảy ra và kết thúc trước ngày Nghị định này có hiệu lực thi hành sau đó mới bị phát hiện hoặc đang xem xét giải quyết thì áp dụng Nghị định đang có hiệu lực tại thời điểm thực hiện hành vi vi phạm để xử phạt."
+    }
+   }
+  },
+  {
+   "docs": [
+    "11/VBHN-BXD",
+    "12/VBHN-BXD",
+    "75/2026/NĐ-CP",
+    "972/QĐ-UBND"
+   ],
+   "ids": [
+    "nodoc_026",
+    "valid_017",
+    "nodoc_027",
+    "valid_016",
+    "valid_026",
+    "nodoc_031",
+    "valid_014",
+    "nodoc_012",
+    "nodoc_013"
+   ],
+   "chars": 169785,
+   "usage": {
+    "s": 139.8,
+    "in": 52590,
+    "out": 7312,
+    "reasoning": 5133,
+    "raw_len": 5555
+   },
+   "answers": {
+    "nodoc_026": {
+     "answer": "Phép bay cho chuyến bay cất, hạ cánh tại cảng hàng không, sân bay Việt Nam có hiệu lực từ 12 giờ trước đến 24 giờ sau giờ dự kiến. Phép bay cho chuyến bay qua vùng trời Việt Nam có hiệu lực từ 3 giờ trước đến 72 giờ sau giờ dự kiến.",
+     "citations": [
+      {
+       "so_hieu": "12/VBHN-BXD",
+       "dieu": "Điều 18",
+       "khoan": "Khoản 2"
+      },
+      {
+       "so_hieu": "12/VBHN-BXD",
+       "dieu": "Điều 18",
+       "khoan": "Khoản 3"
+      }
+     ],
+     "quote": "Phép bay cho chuyến bay cất, hạ cánh tại cảng hàng không, sân bay Việt Nam có giá trị hiệu lực từ mười hai (12) giờ trước giờ dự kiến ghi trong phép bay đến hai mươi bốn (24) giờ sau giờ dự kiến cất, hạ cánh ghi trong phép bay. Phép bay cho chuyến bay qua vùng trời Việt Nam có giá trị hiệu lực trong phạm vi thời gian từ ba (03) giờ trước giờ dự kiến ghi trong phép bay đến bảy mươi hai (72) giờ sau giờ dự kiến ghi trong phép bay."
+    },
+    "valid_017": {
+     "answer": "Nghị định có hiệu lực thi hành từ ngày 26 tháng 01 năm 2016 và thay thế Nghị định số 94/2007/NĐ-CP ngày 24 tháng 6 năm 2007.",
+     "citations": [
+      {
+       "so_hieu": "12/VBHN-BXD",
+       "dieu": "Điều 34",
+       "khoan": "Khoản 1"
+      },
+      {
+       "so_hieu": "12/VBHN-BXD",
+       "dieu": "Điều 34",
+       "khoan": "Khoản 2"
+      }
+     ],
+     "quote": "Nghị định này có hiệu lực thi hành kể từ ngày 26 tháng 01 năm 2016. Nghị định này thay thế Nghị định số 94/2007/NĐ-CP ngày 24 tháng 6 năm 2007 của Chính phủ về quản lý hoạt động bay."
+    },
+    "nodoc_027": {
+     "answer": "Không cần xin riêng giấy phép kinh doanh vận chuyển hàng không. Giấy chứng nhận đầu tư cho dự án đầu tư có vốn đầu tư nước ngoài đồng thời là Giấy phép kinh doanh vận chuyển hàng không và Giấy phép kinh doanh hàng không chung vì mục đích thương mại.",
+     "citations": [
+      {
+       "so_hieu": "11/VBHN-BXD",
+       "dieu": "Điều 4",
+       "khoan": "Khoản 2"
+      }
+     ],
+     "quote": "Giấy chứng nhận đầu tư cho dự án đầu tư có vốn đầu tư nước ngoài đồng thời là Giấy phép kinh doanh vận chuyển hàng không, Giấy phép kinh doanh hàng không chung vì mục đích thương mại."
+    },
+    "valid_016": {
+     "answer": "Văn bản hợp nhất 11/VBHN-BXD hợp nhất 4 nghị định sửa đổi: Nghị định 92/2016/NĐ-CP, Nghị định 89/2019/NĐ-CP, Nghị định 15/2024/NĐ-CP, Nghị định 14/2026/NĐ-CP.",
+     "citations": [
+      {
+       "so_hieu": "11/VBHN-BXD",
+       "dieu": "Phần mở đầu",
+       "khoan": ""
+      }
+     ],
+     "quote": "Nghị định số 30/2013/NĐ-CP ngày 08 tháng 4 năm 2013 của Chính phủ về kinh doanh vận chuyển hàng không và hoạt động hàng không chung được sửa đổi, bổ sung bởi: 1. Nghị định số 92/2016/NĐ-CP ngày 01 tháng 7 năm 2016 ... 2. Nghị định số 89/2019/NĐ-CP ngày 15 tháng 11 năm 2019 ... 3. Nghị định số 15/2024/NĐ-CP ngày 16 tháng 02 năm 2024 ... 4. Nghị định số 14/2026/NĐ-CP ngày 13 tháng 01 năm 2026 ..."
+    },
+    "valid_026": {
+     "answer": "Điều 5 đã bị bãi bỏ theo quy định tại điểm a khoản 2 Điều 31 Nghị định số 92/2016/NĐ-CP, có hiệu lực từ ngày 01 tháng 7 năm 2016.",
+     "citations": [
+      {
+       "so_hieu": "11/VBHN-BXD",
+       "dieu": "Điều 5",
+       "khoan": ""
+      },
+      {
+       "so_hieu": "11/VBHN-BXD",
+       "dieu": "",
+       "khoan": "Chú thích [3]"
+      }
+     ],
+     "quote": "Điều này được bãi bỏ theo quy định tại điểm a khoản 2 Điều 31 Nghị định số 92/2016/NĐ-CP của Chính phủ quy định về các ngành, nghề kinh doanh có điều kiện trong lĩnh vực hàng không dân dụng, có hiệu lực kể từ ngày 01 tháng 7 năm 2016."
+    },
+    "nodoc_031": {
+     "answer": "Không được tăng kinh phí quản lý hành chính được giao, trừ các trường hợp điều chỉnh theo Điều 8 (thay đổi biên chế, nhiệm vụ, định mức phân bổ, chính sách lương, điều chỉnh dự toán ngân sách).",
+     "citations": [
+      {
+       "so_hieu": "75/2026/NĐ-CP",
+       "dieu": "Điều 4",
+       "khoan": "Khoản 2"
+      },
+      {
+       "so_hieu": "75/2026/NĐ-CP",
+       "dieu": "Điều 8",
+       "khoan": "Khoản 1"
+      }
+     ],
+     "quote": "Không tăng kinh phí quản lý hành chính được giao, trừ trường hợp quy định tại Điều 8 của Nghị định này."
+    },
+    "valid_014": {
+     "answer": "Nghị định có hiệu lực thi hành từ ngày 01 tháng 5 năm 2026 và làm hết hiệu lực Nghị định 130/2005/NĐ-CP và Nghị định 117/2013/NĐ-CP.",
+     "citations": [
+      {
+       "so_hieu": "75/2026/NĐ-CP",
+       "dieu": "Điều 15",
+       "khoan": "Khoản 1"
+      },
+      {
+       "so_hieu": "75/2026/NĐ-CP",
+       "dieu": "Điều 15",
+       "khoan": "Khoản 2"
+      }
+     ],
+     "quote": "Nghị định này có hiệu lực thi hành từ ngày 01 tháng 5 năm 2026. Các văn bản sau hết hiệu lực thi hành kể từ ngày Nghị định này có hiệu lực thi hành: a) Nghị định số 130/2005/NĐ-CP ngày 17 tháng 10 năm 2005 ... b) Nghị định số 117/2013/NĐ-CP ngày 07 tháng 10 năm 2013 ..."
+    },
+    "nodoc_012": {
+     "answer": "Có, Quỹ phòng, chống thiên tai thành phố Hà Nội là quỹ tài chính nhà nước ngoài ngân sách, có tư cách pháp nhân, con dấu riêng, mở tài khoản tại Kho bạc Nhà nước và các ngân hàng thương mại hoạt động hợp pháp tại Việt Nam.",
+     "citations": [
+      {
+       "so_hieu": "972/QĐ-UBND",
+       "dieu": "Điều 1",
+       "khoan": "Khoản 1"
+      }
+     ],
+     "quote": "Quỹ phòng, chống thiên tai thành phố Hà Nội (sau đây gọi tắt là Quỹ) là Quỹ tài chính nhà nước ngoài ngân sách. Quỹ có tư cách pháp nhân, con dấu riêng và được mở tài khoản tại Kho bạc Nhà nước và các ngân hàng thương mại hoạt động hợp pháp tại Việt Nam."
+    },
+    "nodoc_013": {
+     "answer": "Đối tượng và mức đóng góp thực hiện theo quy định tại khoản 1, khoản 3 Điều 12 Nghị định 78/2021/NĐ-CP (đã được sửa đổi, bổ sung bởi khoản 7 Điều 1 Nghị định 63/2025/NĐ-CP).",
+     "citations": [
+      {
+       "so_hieu": "972/QĐ-UBND",
+       "dieu": "Điều 8",
+       "khoan": ""
+      }
+     ],
+     "quote": "Thực hiện theo quy định tại khoản 1, khoản 3 Điều 12 Nghị định số 78/2021/NĐ-CP được điều chỉnh, bổ sung tại khoản 7 Điều 1 Nghị định số 63/2025/NĐ-CP."
+    }
+   }
+  },
+  {
+   "docs": [
+    "10/VBHN-BYT",
+    "1314/QĐ-UBND",
+    "16/2026/TT-BTC",
+    "17/2026/TT-BQP",
+    "1767/QĐ-BKHCN",
+    "19/2026/TT-BTC",
+    "26/2026/QĐ-UBND",
+    "423/QĐ-BVHTTDL",
+    "72/2026/NĐ-CP",
+    "779/QĐ-UBND"
+   ],
+   "ids": [
+    "nodoc_037",
+    "nodoc_035",
+    "nodoc_036",
+    "valid_024",
+    "nodoc_014",
+    "valid_010",
+    "valid_011",
+    "nodoc_015",
+    "nodoc_016",
+    "valid_023",
+    "valid_009",
+    "valid_002",
+    "valid_007",
+    "valid_008",
+    "valid_022",
+    "valid_005",
+    "valid_006"
+   ],
+   "chars": 157601,
+   "usage": {
+    "s": 282.2,
+    "in": 55107,
+    "out": 12766,
+    "reasoning": 8810,
+    "raw_len": 10159
+   },
+   "answers": {
+    "nodoc_037": {
+     "answer": "Mật khẩu của cán bộ, công chức, viên chức và người sử dụng tối thiểu 08 ký tự; mật khẩu quản trị, truy cập hệ thống tối thiểu 12 ký tự. Cả hai loại mật khẩu đều phải thay đổi định kỳ 03 tháng/lần.",
+     "citations": [
+      {
+       "so_hieu": "26/2026/QĐ-UBND",
+       "dieu": "Điều 9",
+       "khoan": "Khoản 3, điểm a và c"
+      }
+     ],
+     "quote": "Đối với mật khẩu của cán bộ, công chức, viên chức và người sử dụng (dùng để đăng nhập thư điện tử, ứng dụng nghiệp vụ, máy tính cá nhân) tối thiểu là 08 (tám) ký tự; - Đối với mật khẩu quản trị, truy cập hệ thống (sử dụng cho các hệ thống mạng, bảo mật, máy chủ, thư điện tử, ứng dụng) tối thiểu là 12 (mười hai) ký tự. ... Đối với mật khẩu của người sử dụng: được thiết lập trên hệ thống định kỳ thay đổi 03 tháng/lần; - Đối với mật khẩu của người quản trị hệ thống: được thiết lập trên hệ thống định kỳ phải thay đổi 03 tháng/lần."
+    },
+    "nodoc_035": {
+     "answer": "Tối đa 04 người thân, gồm: cha đẻ, mẹ đẻ; cha vợ, mẹ vợ hoặc cha chồng, mẹ chồng; vợ hoặc chồng; con đẻ, con nuôi theo quy định của pháp luật.",
+     "citations": [
+      {
+       "so_hieu": "17/2026/TT-BQP",
+       "dieu": "Điều 3",
+       "khoan": "Khoản 1, điểm c"
+      }
+     ],
+     "quote": "phiếu mời gia đình gồm cá nhân cán bộ Quân đội nghỉ hưu và không quá 04 thân nhân (cha đẻ, mẹ đẻ; cha vợ, mẹ vợ hoặc cha chồng, mẹ chồng; vợ hoặc chồng; con đẻ, con nuôi theo quy định của pháp luật)"
+    },
+    "nodoc_036": {
+     "answer": "Bộ Tư lệnh Thủ đô Hà Nội hoặc Bộ Chỉ huy quân sự cấp tỉnh (tùy theo đơn vị quản lý cán bộ nghỉ hưu) có trách nhiệm thanh toán chi phí khám giám định y khoa cho Hội đồng giám định y khoa.",
+     "citations": [
+      {
+       "so_hieu": "17/2026/TT-BQP",
+       "dieu": "Điều 4",
+       "khoan": "Khoản 1"
+      }
+     ],
+     "quote": "Bộ Tư lệnh Thủ đô Hà Nội hoặc Bộ Chỉ huy quân sự cấp tỉnh có trách nhiệm thanh toán chi phí khám giám định y khoa cho Hội đồng giám định y khoa."
+    },
+    "valid_024": {
+     "answer": "Thông tư 17/2026/TT-BQP có hiệu lực thi hành từ ngày 10 tháng 3 năm 2026. Nó thay thế (làm hết hiệu lực) Thông tư 158/2011/TT-BQP, Điều 2 Thông tư 13/2024/TT-BQP và Điều 9 Thông tư 103/2025/TT-BQP.",
+     "citations": [
+      {
+       "so_hieu": "17/2026/TT-BQP",
+       "dieu": "Điều 8",
+       "khoan": "Khoản 1 và 2"
+      }
+     ],
+     "quote": "Thông tư này có hiệu lực thi hành từ ngày 10 tháng 3 năm 2026. ... Thông tư số 158/2011/TT-BQP ngày 15 tháng 8 năm 2011 ... Điều 2 Thông tư số 13/2024/TT-BQP ... Điều 9 Thông tư 103/2025/TT-BQP ... hết hiệu lực từ ngày Thông tư này có hiệu lực."
+    },
+    "nodoc_014": {
+     "answer": "Sở Y tế làm thường trực; Đội trưởng là công chức lãnh đạo Chi cục Phòng, chống tệ nạn xã hội (do Sở Y tế cử); Sở Y tế phải cử ít nhất 12 công chức làm thành viên.",
+     "citations": [
+      {
+       "so_hieu": "1314/QĐ-UBND",
+       "dieu": "Điều 7",
+       "khoan": "Khoản 2 và 3"
+      }
+     ],
+     "quote": "Đội kiểm tra liên ngành 178 Thành phố do Sở Y tế làm thường trực, chủ trì và cử công chức lãnh đạo Chi cục Phòng, chống tệ nạn xã hội đảm nhận Đội trưởng. ... Sở Y tế cử ít nhất 12 công chức phụ trách phòng, chống tệ nạn xã hội, kiểm tra - pháp chế, nghiệp vụ y và các phòng chuyên môn nghiệp vụ khác tham gia làm thành viên."
+    },
+    "valid_010": {
+     "answer": "Văn bản hợp nhất 10/VBHN-BYT hợp nhất nội dung Thông tư 57/2024/TT-BYT đã được sửa đổi bởi Thông tư 02/2026/TT-BYT và bãi bỏ một phần bởi Thông tư 03/2026/TT-BYT.",
+     "citations": [
+      {
+       "so_hieu": "10/VBHN-BYT",
+       "dieu": "Phần đầu văn bản (Trước Điều 1)",
+       "khoan": "Chú thích [1]"
+      }
+     ],
+     "quote": "Thông tư số 57/2024/TT-BYT ngày 31 tháng 12 năm 2024 ... được bãi bỏ bởi: Thông tư số 02/2026/TT-BYT ngày 04 tháng 02 năm 2026 ... sửa đổi Thông tư 57/2024/TT-BYT ... Thông tư số 03/2026/TT-BYT ngày 12 tháng 02 năm 2026 ... bãi bỏ một phần các văn bản quy phạm pháp luật do Bộ trưởng Bộ Y tế ban hành"
+    },
+    "valid_011": {
+     "answer": "Có hiệu lực từ ngày 25 tháng 3 năm 2026. Hồ sơ đã nộp trước ngày đó: cơ quan tiếp nhận tiếp tục giải quyết theo quy định hiện hành cho đến khi kết thúc thủ tục hành chính.",
+     "citations": [
+      {
+       "so_hieu": "10/VBHN-BYT",
+       "dieu": "Điều 5 (theo Chú thích [6])",
+       "khoan": "Khoản 1 (theo Điều 2 TT 02/2026/TT-BYT)"
+      },
+      {
+       "so_hieu": "10/VBHN-BYT",
+       "dieu": "Điều 6 (theo Chú thích [7])",
+       "khoan": "Khoản 1 (theo Điều 3 TT 02/2026/TT-BYT)"
+      }
+     ],
+     "quote": "Thông tư này có hiệu lực kể từ ngày 25 tháng 3 năm 2026. ... Đối với các hồ sơ đã nộp trước ngày Thông tư này có hiệu lực: Cơ quan tiếp nhận hồ sơ tiếp tục giải quyết theo các quy định hiện hành cho đến khi kết thúc thủ tục hành chính."
+    },
+    "nodoc_015": {
+     "answer": "Nên sử dụng họ tên thật của cá nhân hoặc tên, thương hiệu thuộc sở hữu hợp pháp.",
+     "citations": [
+      {
+       "so_hieu": "423/QĐ-BVHTTDL",
+       "dieu": "Điều 5",
+       "khoan": "Khoản 2"
+      }
+     ],
+     "quote": "Nên sử dụng họ tên thật của cá nhân hoặc tên, thương hiệu thuộc sở hữu hợp pháp khi tham gia các hoạt động trên môi trường số."
+    },
+    "nodoc_016": {
+     "answer": "Có, người có ảnh hưởng (KOL) khi quảng cáo trên môi trường số phải thông báo công khai với người tiếp nhận quảng cáo việc mình thực hiện quảng cáo hoặc có nhận được tài trợ.",
+     "citations": [
+      {
+       "so_hieu": "423/QĐ-BVHTTDL",
+       "dieu": "Điều 5",
+       "khoan": "Khoản 8, điểm d"
+      }
+     ],
+     "quote": "Khi thực hiện quảng cáo trên môi trường số, cần thông báo công khai với người tiếp nhận quảng cáo việc mình thực hiện quảng cáo hoặc có nhận được tài trợ; bảo đảm nội dung quảng cáo trung thực..."
+    },
+    "valid_023": {
+     "answer": "Thay thế Bộ Quy tắc ứng xử trên mạng xã hội ban hành kèm theo Quyết định số 874/QĐ-BTTTT ngày 17 tháng 6 năm 2021 của Bộ Thông tin và Truyền thông.",
+     "citations": [
+      {
+       "so_hieu": "423/QĐ-BVHTTDL",
+       "dieu": "Điều 11",
+       "khoan": ""
+      }
+     ],
+     "quote": "Bộ Quy tắc này thay thế Bộ Quy tắc ứng xử trên mạng xã hội được ban hành tại Quyết định số 874/QĐ-BTTTT ngày 17 tháng 6 năm 2021 của Bộ Thông tin và Truyền thông."
+    },
+    "valid_009": {
+     "answer": "Có hiệu lực từ ngày ký (09/3/2026) đến ngày 30/4/2026. Sau đó áp dụng mức thuế theo Nghị định số 26/2023/NĐ-CP.",
+     "citations": [
+      {
+       "so_hieu": "72/2026/NĐ-CP",
+       "dieu": "Điều 2",
+       "khoan": "Khoản 1"
+      }
+     ],
+     "quote": "Nghị định này có hiệu lực kể từ ngày ký đến ngày 30 tháng 4 năm 2026. Sau ngày Nghị định này hết hiệu lực, mức thuế suất thuế nhập khẩu ưu đãi đối với một số mặt hàng xăng, dầu, nguyên liệu sản xuất xăng, dầu quy định tại Phụ lục ban hành kèm theo Nghị định này được thực hiện theo quy định tại Nghị định số 26/2023/NĐ-CP"
+    },
+    "valid_002": {
+     "answer": "Có hiệu lực kể từ ngày ký (06/3/2026). Thay thế Quyết định 1036/QĐ-UBND ngày 26/5/2015 và Quyết định 1417/QĐ-UBND ngày 27/4/2017.",
+     "citations": [
+      {
+       "so_hieu": "779/QĐ-UBND",
+       "dieu": "Điều 2",
+       "khoan": ""
+      }
+     ],
+     "quote": "Quyết định này có hiệu lực kể từ ngày ký và thay thế Quyết định số 1036/QĐ-UBND ngày 26/5/2015 của Ủy ban nhân dân tỉnh Quảng Trị (cũ) về xếp loại đường để tính cước vận tải và Quyết định số 1417/QĐ-UBND ngày 27/4/2017 của Ủy ban nhân dân tỉnh Quảng Bình (cũ) về việc xếp loại đường bộ các tuyến đường tỉnh để xác định cước vận tải năm 2017."
+    },
+    "valid_007": {
+     "answer": "Có hiệu lực từ ngày 01/5/2026. Bãi bỏ Thông tư 338/2016/TT-BTC và Thông tư 42/2022/TT-BTC.",
+     "citations": [
+      {
+       "so_hieu": "19/2026/TT-BTC",
+       "dieu": "Điều 1",
+       "khoan": ""
+      },
+      {
+       "so_hieu": "19/2026/TT-BTC",
+       "dieu": "Điều 2",
+       "khoan": "Khoản 1"
+      }
+     ],
+     "quote": "Bãi bỏ toàn bộ các Thông tư: 1. Thông tư số 338/2016/TT-BTC ngày 28 tháng 12 năm 2016 ... 2. Thông tư số 42/2022/TT-BTC ngày 06 tháng 7 năm 2022 ... Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 5 năm 2026."
+    },
+    "valid_008": {
+     "answer": "Vẫn thực hiện theo Thông tư 338/2016/TT-BTC và Thông tư 42/2022/TT-BTC.",
+     "citations": [
+      {
+       "so_hieu": "19/2026/TT-BTC",
+       "dieu": "Điều 3",
+       "khoan": ""
+      }
+     ],
+     "quote": "Việc thanh toán, quyết toán kinh phí ngân sách nhà nước bảo đảm cho công tác xây dựng văn bản quy phạm pháp luật và hoàn thiện hệ thống pháp luật trước ngày 01 tháng 7 năm 2025 thực hiện theo quy định tại Thông tư số 338/2016/TT-BTC ngày 28 tháng 12 năm 2016 ... và Thông tư số 42/2022/TT-BTC ngày 06 tháng 7 năm 2022 ..."
+    },
+    "valid_022": {
+     "answer": "Bãi bỏ 04 Quyết định (số 1550/QĐ-BKHCN, 1382/QĐ-BKHCN, 1383/QĐ-BKHCN, 790/QĐ-BKHCN). Có hiệu lực từ ngày 15/4/2026.",
+     "citations": [
+      {
+       "so_hieu": "1767/QĐ-BKHCN",
+       "dieu": "Điều 1",
+       "khoan": ""
+      },
+      {
+       "so_hieu": "1767/QĐ-BKHCN",
+       "dieu": "Điều 2",
+       "khoan": ""
+      }
+     ],
+     "quote": "Bãi bỏ các Quyết định do Bộ trưởng Bộ Khoa học và Công nghệ ban hành sau đây: 1. Quyết định số 1550/QĐ-BKHCN ... 2. Quyết định số 1382/QĐ-BKHCN ... 3. Quyết định số 1383/QĐ-BKHCN ... 4. Quyết định số 790/QĐ-BKHCN ... Quyết định này có hiệu lực thi hành kể từ ngày 15 tháng 4 năm 2026."
+    },
+    "valid_005": {
+     "answer": "Bãi bỏ Thông tư 89/2021/TT-BTC và Thông tư 17/2024/TT-BTC.",
+     "citations": [
+      {
+       "so_hieu": "16/2026/TT-BTC",
+       "dieu": "Điều 1",
+       "khoan": ""
+      }
+     ],
+     "quote": "Bãi bỏ toàn bộ 02 Thông tư do Bộ trưởng Bộ Tài chính ban hành: 1. Thông tư số 89/2021/TT-BTC ngày 11 tháng 10 năm 2021 ... 2. Thông tư số 17/2024/TT-BTC ngày 14 tháng 03 năm 2024 ..."
+    },
+    "valid_006": {
+     "answer": "Áp dụng đến hết ngày 31/1/2026.",
+     "citations": [
+      {
+       "so_hieu": "16/2026/TT-BTC",
+       "dieu": "Điều 3",
+       "khoan": ""
+      }
+     ],
+     "quote": "Các quy định tại Thông tư số 17/2024/TT-BTC ngày 14 tháng 03 năm 2024 ... được tiếp tục thực hiện đối với các khoản chi thường xuyên của năm ngân sách 2025 đến hết ngày 31 tháng 01 năm 2026."
+    }
+   }
+  }
+ ]
+}

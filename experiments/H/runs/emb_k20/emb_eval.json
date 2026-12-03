@@ -1,0 +1,63 @@
+{
+ "cos_local_vs_api": {
+  "query_mean": 0.9864,
+  "query_min": 0.9704,
+  "corpus_first64_mean": 0.9893
+ },
+ "06b | dev4": {
+  "recall@1": "73/161",
+  "recall@5": "125/161",
+  "recall@10": "142/161",
+  "recall@20": "147/161",
+  "pipe_base": "145/161 tok~5982",
+  "pipe_K20": "152/161 tok~11387"
+ },
+ "06b | holdout3": {
+  "recall@1": "7/42",
+  "recall@5": "29/42",
+  "recall@10": "38/42",
+  "recall@20": "41/42",
+  "pipe_base": "36/42 tok~7048",
+  "pipe_K20": "42/42 tok~13184"
+ },
+ "bge | dev4": {
+  "recall@1": "75/161",
+  "recall@5": "132/161",
+  "recall@10": "142/161",
+  "recall@20": "148/161",
+  "pipe_base": "146/161 tok~6474",
+  "pipe_K20": "152/161 tok~12201"
+ },
+ "bge | holdout3": {
+  "recall@1": "7/42",
+  "recall@5": "33/42",
+  "recall@10": "37/42",
+  "recall@20": "41/42",
+  "pipe_base": "39/42 tok~7663",
+  "pipe_K20": "41/42 tok~14037"
+ },
+ "8b | dev4": {
+  "recall@1": "86/161",
+  "recall@5": "139/161",
+  "recall@10": "148/161",
+  "recall@20": "154/161",
+  "pipe_base": "148/161 tok~5919",
+  "pipe_K20": "152/161 tok~11483"
+ },
+ "8bM | dev4": {
+  "recall@1": "85/161",
+  "recall@5": "138/161",
+  "recall@10": "149/161",
+  "recall@20": "154/161",
+  "pipe_base": "147/161 tok~6005",
+  "pipe_K20": "152/161 tok~11415"
+ },
+ "8bM | holdout3": {
+  "recall@1": "7/42",
+  "recall@5": "36/42",
+  "recall@10": "41/42",
+  "recall@20": "41/42",
+  "pipe_base": "40/42 tok~6455",
+  "pipe_K20": "42/42 tok~12934"
+ }
+}

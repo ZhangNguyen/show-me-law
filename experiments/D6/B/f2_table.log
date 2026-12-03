@@ -1,0 +1,5 @@
+n=180 (a 166, u 14); questions with a NEW pass 2: 144
+always switch dPerf = +0.163; oracle switch (only where it helps) = +0.284
+better: 31 worse: 26 | unanswerable worse: 0
+holdout4 always 0.14 oracle 0.277
+holdout5 always 0.181 oracle 0.289

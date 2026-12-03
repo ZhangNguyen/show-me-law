@@ -1,0 +1,6 @@
+round-3 frozen code unchanged
+{"out": "C:\\LegalRAG\\experiments\\H\\runs\\e06base_s0_M2_holdout2.jsonl", "n": 40, "errors": 0, "abstained": 8, "world
+{"out": "C:\\LegalRAG\\experiments\\H\\runs\\e06final_s0_M2_holdout2.jsonl", "n": 40, "errors": 0, "abstained": 9, "worl
+{"out": "C:\\LegalRAG\\experiments\\H\\runs\\e06finalc1_s0_M2_holdout2.jsonl", "n": 40, "errors": 0, "abstained": 9, "wo
+{"out": "C:\\LegalRAG\\experiments\\H\\runs\\e06base_s1_M2_holdout2.jsonl", "n": 40, "errors": 0, "abstained": 8, "world
+{"out": "C:\\LegalRAG\\experiments\\H\\runs\\e06final_s1_M2_holdout2.jsonl", "n": 40, "errors": 4, "abstained": 8, "worl

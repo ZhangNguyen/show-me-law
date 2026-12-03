@@ -1,0 +1,40 @@
+[
+ {
+  "set": "dev6",
+  "base": "base",
+  "cand": "K1",
+  "Perf_base": 8.702,
+  "Perf_cand": 9.061,
+  "dPerf": 0.359,
+  "se": 0.079,
+  "verdict": "better",
+  "dPerf_answerable": 0.359,
+  "dPerf_unanswerable": 0.0,
+  "pass2_rate": 0.112,
+  "dPerf_on_pass2_q": 0.356,
+  "dPerf_on_other_q": 0.002,
+  "n_changed": 48,
+  "worse": [],
+  "dTotal": -0.128,
+  "se_Total": 0.04,
+  "hard_base": {
+   "usd": 0.00209,
+   "p50": 3.526,
+   "p95": 4.566,
+   "ttft50": 2.496
+  },
+  "hard_cand": {
+   "usd": 0.00254,
+   "p50": 3.656,
+   "p95": 6.851,
+   "ttft50": 2.525
+  },
+  "hard_ok": {
+   "usd<=0.003": true,
+   "p50<=5": true,
+   "p95<=10": true,
+   "ttft50<=base+0.10": true
+  },
+  "pass_all_hard": true
+ }
+]

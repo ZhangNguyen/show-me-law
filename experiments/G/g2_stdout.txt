@@ -1,0 +1,368 @@
+{
+ "complex_C": {
+  "dev": {
+   "raw": {
+    "n_scored(answerable)": 15,
+    "art_any": 0.8,
+    "art_cov": 0.667,
+    "cl_cov": 0.589,
+    "art_precision_proxy": [
+     0.767,
+     30
+    ]
+   },
+   "R1": {
+    "n_scored(answerable)": 15,
+    "art_any": 0.933,
+    "art_cov": 0.833,
+    "cl_cov": 0.756,
+    "art_precision_proxy": [
+     0.788,
+     33
+    ]
+   },
+   "R2": {
+    "n_scored(answerable)": 15,
+    "art_any": 0.8,
+    "art_cov": 0.7,
+    "cl_cov": 0.639,
+    "art_precision_proxy": [
+     0.781,
+     32
+    ]
+   },
+   "R1+R2": {
+    "n_scored(answerable)": 15,
+    "art_any": 0.933,
+    "art_cov": 0.867,
+    "cl_cov": 0.806,
+    "art_precision_proxy": [
+     0.8,
+     35
+    ]
+   }
+  },
+  "holdout": {
+   "raw": {
+    "n_scored(answerable)": 12,
+    "art_any": 0.75,
+    "art_cov": 0.59,
+    "cl_cov": 0.507,
+    "art_precision_proxy": [
+     0.76,
+     25
+    ]
+   },
+   "R1": {
+    "n_scored(answerable)": 12,
+    "art_any": 0.833,
+    "art_cov": 0.722,
+    "cl_cov": 0.639,
+    "art_precision_proxy": [
+     0.759,
+     29
+    ]
+   },
+   "R2": {
+    "n_scored(answerable)": 12,
+    "art_any": 0.75,
+    "art_cov": 0.701,
+    "cl_cov": 0.59,
+    "art_precision_proxy": [
+     0.774,
+     31
+    ]
+   },
+   "R1+R2": {
+    "n_scored(answerable)": 12,
+    "art_any": 0.833,
+    "art_cov": 0.833,
+    "cl_cov": 0.722,
+    "art_precision_proxy": [
+     0.771,
+     35
+    ]
+   }
+  }
+ },
+ "complex_D": {
+  "dev": {
+   "raw": {
+    "n_scored(answerable)": 15,
+    "art_any": 0.6,
+    "art_cov": 0.45,
+    "cl_cov": 0.428,
+    "art_precision_proxy": [
+     0.812,
+     16
+    ]
+   },
+   "R1": {
+    "n_scored(answerable)": 15,
+    "art_any": 0.667,
+    "art_cov": 0.533,
+    "cl_cov": 0.511,
+    "art_precision_proxy": [
+     0.842,
+     19
+    ]
+   },
+   "R2": {
+    "n_scored(answerable)": 15,
+    "art_any": 0.6,
+    "art_cov": 0.483,
+    "cl_cov": 0.461,
+    "art_precision_proxy": [
+     0.824,
+     17
+    ]
+   },
+   "R1+R2": {
+    "n_scored(answerable)": 15,
+    "art_any": 0.667,
+    "art_cov": 0.567,
+    "cl_cov": 0.544,
+    "art_precision_proxy": [
+     0.85,
+     20
+    ]
+   }
+  },
+  "holdout": {
+   "raw": {
+    "n_scored(answerable)": 12,
+    "art_any": 0.667,
+    "art_cov": 0.569,
+    "cl_cov": 0.431,
+    "art_precision_proxy": [
+     0.611,
+     18
+    ]
+   },
+   "R1": {
+    "n_scored(answerable)": 12,
+    "art_any": 0.833,
+    "art_cov": 0.736,
+    "cl_cov": 0.597,
+    "art_precision_proxy": [
+     0.619,
+     21
+    ]
+   },
+   "R2": {
+    "n_scored(answerable)": 12,
+    "art_any": 0.667,
+    "art_cov": 0.639,
+    "cl_cov": 0.472,
+    "art_precision_proxy": [
+     0.636,
+     22
+    ]
+   },
+   "R1+R2": {
+    "n_scored(answerable)": 12,
+    "art_any": 0.833,
+    "art_cov": 0.806,
+    "cl_cov": 0.639,
+    "art_precision_proxy": [
+     0.64,
+     25
+    ]
+   }
+  }
+ },
+ "v2_C": {
+  "all": {
+   "raw": {
+    "n_scored(answerable)": 68,
+    "art_any": 0.985,
+    "art_cov": 0.978,
+    "cl_cov": 0.951,
+    "art_precision_proxy": [
+     0.915,
+     106
+    ]
+   },
+   "R1": {
+    "n_scored(answerable)": 68,
+    "art_any": 0.985,
+    "art_cov": 0.978,
+    "cl_cov": 0.951,
+    "art_precision_proxy": [
+     0.867,
+     113
+    ]
+   },
+   "R2": {
+    "n_scored(answerable)": 68,
+    "art_any": 0.985,
+    "art_cov": 0.985,
+    "cl_cov": 0.958,
+    "art_precision_proxy": [
+     0.862,
+     116
+    ]
+   },
+   "R1+R2": {
+    "n_scored(answerable)": 68,
+    "art_any": 0.985,
+    "art_cov": 0.985,
+    "cl_cov": 0.958,
+    "art_precision_proxy": [
+     0.821,
+     123
+    ]
+   }
+  }
+ },
+ "v2_D": {
+  "all": {
+   "raw": {
+    "n_scored(answerable)": 68,
+    "art_any": 0.985,
+    "art_cov": 0.971,
+    "cl_cov": 0.907,
+    "art_precision_proxy": [
+     0.968,
+     95
+    ]
+   },
+   "R1": {
+    "n_scored(answerable)": 68,
+    "art_any": 0.985,
+    "art_cov": 0.971,
+    "cl_cov": 0.907,
+    "art_precision_proxy": [
+     0.902,
+     102
+    ]
+   },
+   "R2": {
+    "n_scored(answerable)": 68,
+    "art_any": 0.985,
+    "art_cov": 0.985,
+    "cl_cov": 0.922,
+    "art_precision_proxy": [
+     0.897,
+     107
+    ]
+   },
+   "R1+R2": {
+    "n_scored(answerable)": 68,
+    "art_any": 0.985,
+    "art_cov": 0.985,
+    "cl_cov": 0.922,
+    "art_precision_proxy": [
+     0.842,
+     114
+    ]
+   }
+  }
+ },
+ "abstain_gate": {
+  "unanswerable_flagged": "2/4",
+  "answerable_false_flag": "2/95",
+  "v2_jurisdiction_unanswerable_flagged": "3/4",
+  "v2_jurisdiction_answerable_false_flag": "2/95",
+  "unanswerable_rows": [
+   {
+    "id": "cx_un_01",
+    "unans": true,
+    "anchors": [
+     "Quân y 103"
+    ],
+    "missing": [
+     "Quân y 103"
+    ],
+    "flag": true,
+    "jur_missing": [],
+    "flag_v2": true,
+    "top1_sim": 0.51
+   },
+   {
+    "id": "cx_un_02",
+    "unans": true,
+    "anchors": [
+     "Lai Châu"
+    ],
+    "missing": [],
+    "flag": false,
+    "jur_missing": [],
+    "flag_v2": false,
+    "top1_sim": 0.499
+   },
+   {
+    "id": "cx_un_03",
+    "unans": true,
+    "anchors": [
+     "flycam"
+    ],
+    "missing": [
+     "flycam"
+    ],
+    "flag": true,
+    "jur_missing": [],
+    "flag_v2": true,
+    "top1_sim": 0.539
+   },
+   {
+    "id": "cx_un_04",
+    "unans": true,
+    "anchors": [
+     "Hà Nội"
+    ],
+    "missing": [],
+    "flag": false,
+    "jur_missing": [
+     "Hà Nội"
+    ],
+    "flag_v2": true,
+    "top1_sim": 0.682
+   }
+  ],
+  "false_flags": [
+   {
+    "id": "cx_ta_03",
+    "unans": false,
+    "anchors": [
+     "Quảng Bình",
+     "Quảng Trị",
+     "online"
+    ],
+    "missing": [
+     "online"
+    ],
+    "flag": true,
+    "jur_missing": [
+     "Quảng Bình"
+    ],
+    "flag_v2": true,
+    "top1_sim": 0.706
+   },
+   {
+    "id": "cx_pp_04",
+    "unans": false,
+    "anchors": [
+     "tới 3"
+    ],
+    "missing": [
+     "tới 3"
+    ],
+    "flag": true,
+    "jur_missing": [],
+    "flag_v2": true,
+    "top1_sim": 0.665
+   }
+  ],
+  "top1_sim_unans": [
+   0.51,
+   0.499,
+   0.539,
+   0.682
+  ],
+  "top1_sim_answerable_p5_p50": [
+   0.643,
+   0.775
+  ]
+ }
+}

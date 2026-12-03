@@ -1,0 +1,2 @@
+{"out": "C:\\LegalRAG\\experiments\\D6\\B\\k1\\runs\\F2_s0_holdout4.jsonl", "n": 80, "pass2": 78, "abstain": 6, "new_llm_calls": 68, "min": 13.6}
+{"out": "C:\\LegalRAG\\experiments\\D6\\B\\k1\\runs\\F2_s1_holdout4.jsonl", "n": 80, "pass2": 78, "abstain": 6, "new_llm_calls": 68, "min": 14.2}

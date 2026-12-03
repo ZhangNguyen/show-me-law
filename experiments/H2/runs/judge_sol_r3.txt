@@ -1,0 +1,4 @@
+runs/e06r3_M2_dev.jsonl judged 95 mean 1.832 missing []
+runs/e06r3_M1_dev.jsonl judged 95 mean 1.863 missing []
+runs/e06r3_M2_holdout.jsonl judged 30 mean 1.733 missing []
+runs/e06r3_M1_holdout.jsonl judged 30 mean 1.5 missing []

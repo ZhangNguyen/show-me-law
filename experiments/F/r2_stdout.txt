@@ -1,0 +1,123 @@
+﻿{
+ "context": {
+  "v2": {
+   "F_final_all_in": "68/68",
+   "C_base_core_all_in": "67/68",
+   "seg_cov": 1.0,
+   "gold_art_in_ctx": 1.0,
+   "recall@5_doc_art": 1.0,
+   "tok_p50": 4762,
+   "tok_p90": 8140,
+   "base_tok_p50": 2194,
+   "ms_p50": 73.55,
+   "ms_p95": 167.0,
+   "fails": [],
+   "base_fails": [
+    "valid_026"
+   ]
+  },
+  "cx": {
+   "F_final_all_in": "27/27",
+   "C_base_core_all_in": "21/27",
+   "seg_cov": 1.0,
+   "gold_art_in_ctx": 0.991,
+   "recall@5_doc_art": 0.932,
+   "tok_p50": 5814,
+   "tok_p90": 9965,
+   "base_tok_p50": 3007,
+   "ms_p50": 41.2,
+   "ms_p95": 141.4,
+   "fails": [],
+   "base_fails": [
+    "cx_md_01",
+    "cx_md_05",
+    "cx_md_06",
+    "cx_ta_04",
+    "cx_vr_02",
+    "cx_vr_04"
+   ]
+  }
+ },
+ "G_cases": {
+  "cx_md_04": {
+   "all_in": true,
+   "seg_cov": 1.0,
+   "tok": 5087,
+   "ms": 41.2,
+   "zone": "normal"
+  },
+  "cx_md_06": {
+   "all_in": true,
+   "seg_cov": 1.0,
+   "tok": 6721,
+   "ms": 8.9,
+   "zone": "normal"
+  },
+  "cx_vr_02": {
+   "all_in": true,
+   "seg_cov": 1.0,
+   "tok": 12201,
+   "ms": 62.7,
+   "zone": "normal"
+  }
+ },
+ "s1_dist_1024": {
+  "pos": [
+   0.638,
+   0.716,
+   0.775,
+   0.819,
+   0.869
+  ],
+  "lodo": [
+   0.401,
+   0.462,
+   0.521,
+   0.605,
+   0.69
+  ],
+  "real": [
+   0.489,
+   0.511,
+   0.54,
+   0.689
+  ]
+ },
+ "gates": {
+  "F_hard(refuse zone)": {
+   "false_flag_pos": "0/95",
+   "flag_lodo": "48/95",
+   "flag_real_unans": "4/4"
+  },
+  "F_hard+low": {
+   "false_flag_pos": "6/95",
+   "flag_lodo": "78/95",
+   "flag_real_unans": "4/4"
+  },
+  "F_scope_only": {
+   "false_flag_pos": "0/95",
+   "flag_lodo": "4/95",
+   "flag_real_unans": "1/4"
+  },
+  "G_anchor_v1": {
+   "false_flag_pos": "2/95",
+   "flag_lodo": "19/95",
+   "flag_real_unans": "2/4"
+  },
+  "G_anchor_v2(post-hoc)": {
+   "false_flag_pos": "2/95",
+   "flag_lodo": "22/95",
+   "flag_real_unans": "3/4"
+  },
+  "F_hard OR G_v1": {
+   "false_flag_pos": "2/95",
+   "flag_lodo": "48/95",
+   "flag_real_unans": "4/4"
+  }
+ },
+ "pos_flagged_by_F_hard": [],
+ "pos_flagged_by_G_v1": [
+  "cx_ta_03",
+  "cx_pp_04"
+ ]
+}

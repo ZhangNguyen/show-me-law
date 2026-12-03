@@ -1,0 +1,17 @@
+{"id": "nodoc_035", "cat": "no_doc_number", "miss": "1/1", "causes": [["DIEU_BI_CAT", "17/2026/TT-BQP", "Điều 3"]], "sel": ["17/2026/TT-BQP"], "gold_docs": ["17/2026/TT-BQP"], "gate": ""}
+{"id": "ho_md_02", "cat": "multi_doc", "miss": "1/5", "causes": [["SAI_DIEU", "10/2026/NQ-CP", "Điều 3"]], "sel": ["10/2026/NQ-CP", "73/2026/NĐ-CP", "75/2026/NĐ-CP"], "gold_docs": ["10/2026/NQ-CP", "73/2026/NĐ-CP"], "gate": ""}
+{"id": "ho_md_05", "cat": "multi_doc", "miss": "1/4", "causes": [["PHU_LUC_BI_CAT", "10/2026/NQ-CP", "Điều 1"]], "sel": ["440/QĐ-BTC", "10/2026/NQ-CP"], "gold_docs": ["10/2026/NQ-CP", "440/QĐ-BTC"], "gate": ""}
+{"id": "ho_md_06", "cat": "multi_doc", "miss": "1/4", "causes": [["SAI_VB", "733/QĐ-UBND", "Điều 1"]], "sel": ["789/QĐ-UBND", "446/QĐ-UBND", "732/QĐ-UBND"], "gold_docs": ["446/QĐ-UBND", "733/QĐ-UBND"], "gate": ""}
+{"id": "ho_mh_04", "cat": "multi_hop", "miss": "1/5", "causes": [["THIEU_DIEU_DAN_CHIEU", "10/VBHN-BXD", "Điều 5"]], "sel": ["10/VBHN-BXD", "11/VBHN-BXD"], "gold_docs": ["10/VBHN-BXD"], "gate": ""}
+{"id": "ho_ta_02", "cat": "table_appendix", "miss": "3/3", "causes": [["PHU_LUC_BI_CAT", "142/QĐ-QLD", "Điều 1"], ["PHU_LUC_BI_CAT", "142/QĐ-QLD", "Điều 1"], ["PHU_LUC_BI_CAT", "142/QĐ-QLD", "Điều 1"]], "sel": ["142/QĐ-QLD"], "gold_docs": ["142/QĐ-QLD"], "gate": ""}
+{"id": "ho_ta_05", "cat": "table_appendix", "miss": "1/4", "causes": [["DIEU_HIEU_LUC", "750/QĐ-BNNMT", "Điều 2"]], "sel": ["750/QĐ-BNNMT"], "gold_docs": ["750/QĐ-BNNMT"], "gate": ""}
+{"id": "h2_pa_08", "cat": "paraphrase", "miss": "1/2", "causes": [["DIEU_BI_CAT", "48/VBHN-VPQH", "Điều 16"]], "sel": ["48/VBHN-VPQH", "501/QĐ-BGDĐT"], "gold_docs": ["48/VBHN-VPQH"], "gate": ""}
+{"id": "h2_pa_10", "cat": "paraphrase", "miss": "1/1", "causes": [["SAI_VB", "1709/QĐ-BKHCN", "Điều 1"]], "sel": ["814/QĐ-BNNMT", "438/QĐ-TTg"], "gold_docs": ["1709/QĐ-BKHCN"], "gate": ""}
+{"id": "h2_vr_01", "cat": "validity_reasoning", "miss": "2/3", "causes": [["DIEU_HIEU_LUC", "71/2026/NĐ-CP", "Điều 55"], ["DIEU_HIEU_LUC", "71/2026/NĐ-CP", "Điều 55"]], "sel": ["71/2026/NĐ-CP", "438/QĐ-TTg"], "gold_docs": ["71/2026/NĐ-CP"], "gate": ""}
+{"id": "h2_vr_04", "cat": "validity_reasoning", "miss": "1/4", "causes": [["DIEU_HIEU_LUC", "658/QĐ-BYT", "Điều 2"]], "sel": ["658/QĐ-BYT", "10/VBHN-BYT"], "gold_docs": ["658/QĐ-BYT"], "gate": ""}
+{"id": "h2_md_04", "cat": "multi_doc", "miss": "1/2", "causes": [["SAI_DIEU", "207/QĐ-BHXH", "Điều 2"]], "sel": ["580/QĐ-BYT", "207/QĐ-BHXH"], "gold_docs": ["207/QĐ-BHXH", "580/QĐ-BYT"], "gate": ""}
+{"id": "h2_md_06", "cat": "multi_doc", "miss": "2/3", "causes": [["SAI_VB", "41/NQ-CP", "Điều 1"], ["SAI_VB", "41/NQ-CP", "Điều 1"]], "sel": ["97/TB-VPCP"], "gold_docs": ["41/NQ-CP", "97/TB-VPCP"], "gate": ""}
+{"id": "h2_mh_01", "cat": "multi_hop", "miss": "1/3", "causes": [["SAI_DIEU", "71/2026/NĐ-CP", "Điều 4"]], "sel": ["71/2026/NĐ-CP", "438/QĐ-TTg"], "gold_docs": ["71/2026/NĐ-CP"], "gate": ""}
+{"id": "h2_mh_04", "cat": "multi_hop", "miss": "1/3", "causes": [["THIEU_DIEU_DAN_CHIEU", "33/VBHN-VPQH", "Điều 45"]], "sel": ["33/VBHN-VPQH"], "gold_docs": ["33/VBHN-VPQH"], "gate": ""}
+{"id": "h2_mh_05", "cat": "multi_hop", "miss": "1/3", "causes": [["THIEU_DIEU_DAN_CHIEU", "17/2026/TT-BQP", "Điều 2"]], "sel": ["17/2026/TT-BQP"], "gold_docs": ["17/2026/TT-BQP"], "gate": ""}
+{"n_insufficient": 16, "main_cause": {"DIEU_BI_CAT": 2, "SAI_DIEU": 3, "PHU_LUC_BI_CAT": 2, "SAI_VB": 3, "THIEU_DIEU_DAN_CHIEU": 3, "DIEU_HIEU_LUC": 3}}

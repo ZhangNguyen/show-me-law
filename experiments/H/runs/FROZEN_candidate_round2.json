@@ -1,0 +1,34 @@
+{
+ "name": "M2-A-final",
+ "method": "M2",
+ "tag_prefix": "e06final",
+ "cfg": {
+  "EMB": "06b",
+  "S1_HARD": 0.4,
+  "S1_LOW": 0.57,
+  "VERIFY": "v3",
+  "PARSE": "v2",
+  "QUOTE": "v2",
+  "UNITS": "dense",
+  "HEADER_CAP": 800,
+  "SPECIAL_CAP": 1500,
+  "SL_NB": 0,
+  "SLICE_CAP": 1500,
+  "TOPN": 1,
+  "PICK_SL": 2,
+  "PROMPT": "v2"
+ },
+ "sha256": {
+  "h_core.py": "94182449df4790cc3d2bb07524cf80f70405c05f6c3c54b3e90ab8bf6eeccd07",
+  "llm.py": "888a567b43e14391cbd6dac4547bb7d8f18bda26bd331abd22beaf62daa83d45",
+  "judge.py": "9dfedf944023615249ef5fe5626cb0463ed9e4ea481be68d78a8c4c94596a969",
+  "rubric.py": "ef52f7ba0c8165f655f8b3cc5c1d5b707323a947a335f53cdbfabd1f99c12de8",
+  "vendor\\exp1_bm25.py": "4b8c479705843795422aefd85d57229fa64e029b72553e878e9de199db24f979",
+  "vendor\\exp2_hybrid.py": "c91e7bc138b6c65228700b551232cc3f726fcca9762e5970b8f6616c4c7f4ae3",
+  "vendor\\exp3_v2.py": "b431063ff4b4b0838f723df5f7be6609097c72bdc6cba84258ddb43681f91e44",
+  "vendor\\exp9_context.py": "2210363048ea7940b1feddf9c380ad028b8269efb55d273162e2d7412b35c2c3",
+  "vendor\\f_tree.py": "152d20fff3bb775ce6fa1e885dd670edb9a27e1b58589025d069cee7042b7228",
+  "vendor\\g_pipeline.py": "71ff3739b6353acf91a2a0742b1fa010754673ce144bb9f76c4bd2d4cf23d37a"
+ },
+ "cmd": "h_core.py --method M2 --set <set> --tag e06final --cfg '<cfg json>'; judge.py (gpt-6.1-sol); rubric.py e06final"
+}

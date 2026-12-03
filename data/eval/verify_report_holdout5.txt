@@ -1,0 +1,541 @@
+verify_holdout5: 100 items, 100 pass, 0 fail
+global checks: PASS
+documents covered: 61; max items per document: 4; paraphrase items with synonym_pairs: 18
+excerpt segments found: 228/228; article check ok/zone-skipped: 228/228 (50 zone-skipped)
+paraphrase lexical overlap (question vs gold Điều text): 13/18 items with bigram overlap <= 0.2; mean unigram 0.49, mean bigram 0.19
+multi_doc kinds: {"3+": 5, "main+amend": 4, "pair": 11}
+reuse vs old benchmarks (same doc): 0 segments reused; questions checked against 326 old questions
+categories: {"paraphrase": 18, "multi_hop": 20, "single": 16, "validity_reasoning": 10, "multi_doc": 20, "table_appendix": 8, "unanswerable": 8}
+
+[h5_pa_01] paraphrase
+   RESULT: PASS
+   overlap vs gold Điều text (1329 chars): unigram 0.37, bigram 0.12 LOW
+   synonym 'chen chúc' -> 'diện tích nhà ở bình quân đầu người'
+   synonym 'mười lăm mét vuông' -> '15 m2 sàn/người'
+   synonym 'căn hộ giá rẻ của Nhà nước' -> 'nhà ở xã hội'
+   synonym 'chỗ ở' -> 'điều kiện về nhà ở'
+   found 13/VBHN-BXD          Điều 29   K2   đ- OK | có nhà ở thuộc sở hữu của mình nhưng diện tích nhà ở bình qu
+   found 13/VBHN-BXD          Điều 29   K2   đ- OK | Trong thời hạn 07 ngày, kể từ ngày nhận được đơn đề nghị xác
+[h5_pa_02] paraphrase
+   RESULT: PASS
+   overlap vs gold Điều text (3195 chars): unigram 0.56, bigram 0.10 LOW
+   synonym 'chẳng ký giấy tờ làm công' -> 'không có hợp đồng lao động'
+   synonym 'tiền kiếm được hàng tháng' -> 'thu nhập bình quân hàng tháng'
+   synonym 'căn hộ giá rẻ' -> 'nhà ở xã hội'
+   found 13/VBHN-BXD          Điều 30   K2   đ- OK | không có hợp đồng lao động thì phải bảo đảm điều kiện về thu
+   found 13/VBHN-BXD          Điều 30   K2   đ- OK | Công dân có trách nhiệm kê khai và cam kết thông tin thu nhậ
+[h5_mh_01] multi_hop
+   RESULT: PASS
+   found 13/VBHN-BXD          Điều 39   K2   đa OK | nộp hồ sơ đến Sở Xây dựng địa phương nơi có dự án để xác địn
+   found 13/VBHN-BXD          Điều 39   K2   đb OK | Người bán lại phải làm thủ tục thanh lý Hợp đồng với chủ đầu
+   found 13/VBHN-BXD          Điều 38   K1   đđ OK | Chủ đầu tư có trách nhiệm rà soát, đánh giá, tổng hợp ý kiến
+[h5_mh_02] multi_hop
+   RESULT: PASS
+   found 28/VBHN-VPQH         Điều 33   K1   đ- OK | đối với vùng sâu, vùng xa đi lại khó khăn thì thời hạn có th
+   found 28/VBHN-VPQH         Điều 33   K1   đ- OK | Trường hợp khiếu nại lần hai thì người khiếu nại phải gửi đơ
+   found 28/VBHN-VPQH         Điều 37   K-   đ- OK | Ở vùng sâu, vùng xa đi lại khó khăn thì thời hạn giải quyết 
+[h5_pa_03] paraphrase
+   RESULT: PASS
+   overlap vs gold Điều text (1519 chars): unigram 0.44, bigram 0.10 LOW
+   synonym 'ngồi nói chuyện ba bên' -> 'đối thoại'
+   synonym 'lá đơn tôi kiện quyết định hành chính' -> 'khiếu nại'
+   synonym 'ghi chép lại' -> 'lập thành biên bản'
+   synonym 'không báo lý do' -> 'không có lý do chính đáng'
+   found 28/VBHN-VPQH         Điều 30   K4   đ- OK | Việc đối thoại phải được lập thành biên bản; biên bản phải g
+   found 28/VBHN-VPQH         Điều 30   K6   đ- OK | Trường hợp người khiếu nại đã được mời đối thoại nhưng không
+[h5_sg_02] single
+   RESULT: PASS
+   found 28/VBHN-VPQH         Điều 44   K1   đ- OK | Quyết định giải quyết khiếu nại lần đầu có hiệu lực pháp luậ
+   found 28/VBHN-VPQH         Điều 44   K2   đ- OK | Quyết định giải quyết khiếu nại lần hai có hiệu lực pháp luậ
+   found 28/VBHN-VPQH         Điều 44   K4   đ- OK | Quyết định giải quyết khiếu nại có hiệu lực pháp luật có hiệ
+[h5_sg_03] single
+   RESULT: PASS
+   found 28/VBHN-VPQH         Điều 8    K4   đa OK | Trường hợp nhiều người đến khiếu nại trực tiếp thì cơ quan c
+   found 28/VBHN-VPQH         Điều 8    K4   đb OK | có chữ ký của những người khiếu nại và phải cử người đại diệ
+[h5_mh_03] multi_hop
+   RESULT: PASS
+   found 29/VBHN-VPQH         Điều 37   K2   đ- OK | Trong thời hạn 20 ngày kể từ ngày nhận được tố cáo tiếp, ngư
+   found 29/VBHN-VPQH         Điều 37   K3   đb OK | Bỏ sót, bỏ lọt thông tin, tài liệu, chứng cứ quan trọng tron
+   found 29/VBHN-VPQH         Điều 35   K2   đc OK | Kết luận về nội dung tố cáo là đúng, đúng một phần hoặc tố c
+[h5_mh_04] multi_hop
+   RESULT: PASS
+   found 29/VBHN-VPQH         Điều 24   K1   đ- OK | Trong thời hạn 07 ngày làm việc kể từ ngày nhận được tố cáo,
+   found 29/VBHN-VPQH         Điều 29   K1   đb OK | Người tố cáo có đủ năng lực hành vi dân sự; trường hợp không
+   found 29/VBHN-VPQH         Điều 29   K3   đ- OK | Trong thời hạn 05 ngày làm việc kể từ ngày ra quyết định thụ
+[h5_pa_04] paraphrase
+   RESULT: PASS
+   overlap vs gold Điều text (893 chars): unigram 0.26, bigram 0.12 LOW
+   synonym 'thư giấu tên' -> 'không rõ họ tên, địa chỉ của người tố cáo'
+   synonym 'tố giác' -> 'tố cáo'
+   synonym 'có được xem xét không' -> 'không xử lý theo quy định của Luật này'
+   synonym 'chứng cứ rõ ràng' -> 'tài liệu, chứng cứ cụ thể'
+   found 29/VBHN-VPQH         Điều 25   K1   đ- OK | Khi nhận được thông tin có nội dung tố cáo nhưng không rõ họ
+   found 29/VBHN-VPQH         Điều 25   K2   đ- OK | có tài liệu, chứng cứ cụ thể về hành vi vi phạm pháp luật và
+[h5_sg_04] single
+   RESULT: PASS
+   found 29/VBHN-VPQH         Điều 40   K1   đ- OK | Trong thời hạn 07 ngày làm việc kể từ ngày ra kết luận nội d
+   found 29/VBHN-VPQH         Điều 40   K2   đc OK | Đăng tải trên cổng thông tin điện tử hoặc mạng thông tin nội
+   found 29/VBHN-VPQH         Điều 40   K3   đ- OK | phải bảo đảm không làm tiết lộ thông tin về người tố cáo và 
+[h5_pa_05] paraphrase
+   RESULT: PASS
+   overlap vs gold Điều text (1230 chars): unigram 0.50, bigram 0.14 LOW
+   synonym 'bãi giữ xe' -> 'bãi đỗ xe'
+   synonym 'gửi xe' -> 'trông giữ'
+   synonym 'không cánh mà bay' -> 'mất mát'
+   synonym 'đền' -> 'Bồi thường thiệt hại'
+   synonym 'dán bảng giá' -> 'Niêm yết công khai nội quy, giá dịch vụ'
+   found 49/VBHN-VPQH         Điều 73   K3   đc OK | Bồi thường thiệt hại nếu để xảy ra mất mát, hư hỏng phương t
+   found 49/VBHN-VPQH         Điều 73   K3   đb OK | Niêm yết công khai nội quy, giá dịch vụ tại bãi đỗ xe, tên v
+[h5_pa_06] paraphrase
+   RESULT: PASS
+   overlap vs gold Điều text (1285 chars): unigram 0.41, bigram 0.05 LOW
+   synonym 'thuê một chiếc xe tải chở lô hàng' -> 'Người thuê vận tải hàng hóa bằng xe ô tô'
+   synonym 'không chất hàng lên' -> 'Từ chối xếp hàng hóa lên phương tiện'
+   synonym 'khác hẳn loại đã hẹn' -> 'không đúng thỏa thuận'
+   synonym 'đền' -> 'bồi thường thiệt hại'
+   found 49/VBHN-VPQH         Điều 64   K1   đa OK | Từ chối xếp hàng hóa lên phương tiện khi phương tiện đó khôn
+   found 49/VBHN-VPQH         Điều 64   K1   đc OK | Yêu cầu người kinh doanh vận tải hàng hóa bằng xe ô tô bồi t
+   found 49/VBHN-VPQH         Điều 64   K2   đa OK | Có đầy đủ giấy tờ hợp pháp về hàng hóa và cung cấp cho người
+[h5_sg_05] single
+   RESULT: PASS
+   found 49/VBHN-VPQH         Điều 79   K1   đc OK | Không được sử dụng xe cứu hộ để kinh doanh vận tải hàng hóa 
+   found 49/VBHN-VPQH         Điều 79   K1   đb OK | Phải bảo đảm an toàn giao thông, an toàn lao động trong quá 
+[h5_mh_05] multi_hop
+   RESULT: PASS
+   found 48/VBHN-VPQH         Điều 22   K1   đ- OK | người lao động trong doanh nghiệp, đơn vị sự nghiệp được phổ
+   found 48/VBHN-VPQH         Điều 22   K2   đ- OK | Người quản lý doanh nghiệp, đơn vị sự nghiệp có trách nhiệm 
+   found 48/VBHN-VPQH         Điều 19   K-   đ- OK | âm mưu, thủ đoạn hoạt động chống phá của các thế lực thù địc
+   found 48/VBHN-VPQH         Điều 20   K1   đ- OK | Thông qua báo cáo viên, tuyên truyền viên và các phương tiện
+   found 48/VBHN-VPQH         Điều 20   K3   đ- OK | Lồng ghép vào các đợt gọi công dân nhập ngũ, ngày kỷ niệm, n
+[h5_sg_06] single
+   RESULT: PASS
+   found 48/VBHN-VPQH         Điều 12   K1   đ- OK | Giáo dục quốc phòng và an ninh trong trường cao đẳng nghề, c
+   found 48/VBHN-VPQH         Điều 12   K3   đ- OK | Tổ chức dạy và học tập trung tại trung tâm giáo dục quốc phò
+[h5_sg_07] single
+   RESULT: PASS
+   found 33/VBHN-VPQH         Điều 36   K4   đ- OK | Các cơ quan được yêu cầu có trách nhiệm cho ý kiến bằng văn 
+   found 33/VBHN-VPQH         Điều 36   K5   đ- OK | Nội dung báo cáo tiếp thu, giải trình phải được công bố công
+[h5_mh_06] multi_hop
+   RESULT: PASS
+   found 33/VBHN-VPQH         Điều 46   K2   đa OK | quy hoạch chi tiết được điều chỉnh cục bộ mà không phải thực
+   found 33/VBHN-VPQH         Điều 46   K2   đb OK | Việc điều chỉnh cục bộ quy hoạch đô thị và nông thôn không t
+   found 33/VBHN-VPQH         Điều 45   K8   đ- OK | Cần thiết điều chỉnh về ranh giới hoặc một số chỉ tiêu sử dụ
+[h5_sg_08] single
+   RESULT: PASS
+   found 10/VBHN-BXD          Điều 12a  K-   đ- OK | phải thực hiện việc thông báo bằng văn bản với Cục Hàng khôn
+   found 10/VBHN-BXD          Điều 12a  K5   đ- OK | Thay đổi cổ đông chiếm giữ từ 5% vốn điều lệ trở lên.
+[h5_pa_07] paraphrase
+   RESULT: PASS
+   overlap vs gold Điều text (1326 chars): unigram 0.28, bigram 0.18 LOW
+   synonym 'hãng bay' -> 'doanh nghiệp kinh doanh vận tải hàng không'
+   synonym 'nằm im không cất cánh' -> 'Ngừng khai thác vận tải hàng không'
+   synonym 'ba năm liền' -> '36 tháng liên tục'
+   synonym 'tước giấy phép' -> 'hủy bỏ giấy phép'
+   found 10/VBHN-BXD          Điều 12   K1   đc OK | Ngừng khai thác vận tải hàng không 36 tháng liên tục;
+   found 10/VBHN-BXD          Điều 12   K2   đ- OK | Bộ Giao thông vận tải ra quyết định hủy bỏ giấy phép và doan
+[h5_mh_07] multi_hop
+   RESULT: PASS
+   found 11/VBHN-BXD          Điều 26   K3   đa OK | Thuê tàu bay với tổng thời gian khai thác không quá 06 tháng
+   found 11/VBHN-BXD          Điều 26   K5   đ- OK | phải được Cục Hàng không Việt Nam chấp thuận theo thủ tục ch
+   found 11/VBHN-BXD          Điều 27   K-   đ- OK | Hãng hàng không không được phép thực hiện nhượng quyền kinh 
+[h5_sg_09] single
+   RESULT: PASS
+   found 71/2026/NĐ-CP        Điều 18   K5   đ- OK | Phạt tiền từ 200.000.000 đồng đến 300.000.000 đồng đối với h
+   found 71/2026/NĐ-CP        Điều 18   K6   đb OK | chất thải phóng xạ đối với hành vi quy định tại điểm b khoản
+[h5_mh_08] multi_hop
+   RESULT: PASS
+   found 71/2026/NĐ-CP        Điều 49   K4   đ- OK | Trưởng Công an cấp xã có quyền:
+   found 71/2026/NĐ-CP        Điều 3    K3   đb OK | Buộc tổ chức khám và theo dõi sức khỏe đối với nhân viên có 
+[h5_pa_08] paraphrase
+   RESULT: PASS
+   overlap vs gold Điều text (375 chars): unigram 0.36, bigram 0.15 LOW
+   synonym 'ao nuôi cá' -> 'vật nuôi là thủy sản'
+   synonym 'lấy đất làm dự án' -> 'Nhà nước thu hồi đất'
+   synonym 'chuyển đi nơi khác được' -> 'không thể di chuyển'
+   synonym 'đền' -> 'bồi thường thiệt hại'
+   found 11/2026/QĐ-UBND      Điều 4    K-   đ- OK | thì được bồi thường thiệt hại thực tế bằng 100% đơn giá bồi 
+[h5_sg_10] single
+   RESULT: PASS
+   found 74/2026/NĐ-CP        Điều 27   K1   đ- OK | Việc xử lý tài sản kết cấu hạ tầng thủy lợi bị mất, bị hủy h
+   found 74/2026/NĐ-CP        Điều 27   K2   đa OK | Chủ tịch Ủy ban nhân dân cấp tỉnh quyết định hoặc phân cấp t
+   found 74/2026/NĐ-CP        Điều 27   K3   đc OK | Biên bản xác định tài sản bị mất, bị hủy hoại: Bản chính;
+   found 74/2026/NĐ-CP        Điều 27   K4   đ- OK | Trong thời hạn 15 ngày, kể từ ngày nhận đủ hồ sơ quy định tạ
+[h5_sg_11] single
+   RESULT: PASS
+   found 74/2026/NĐ-CP        Điều 29   K6   đa OK | Thời hạn gửi báo cáo trước ngày 28 tháng 02 hằng năm.
+   found 74/2026/NĐ-CP        Điều 29   K6   đb OK | gửi Bộ Tài chính trước ngày 15 tháng 3 hằng năm.
+[h5_vr_01] validity_reasoning
+   RESULT: PASS
+   found 12/2026/TT-BCT       Điều 1    K13  đ- OK | Thông tư số 21/2020/TT-BCT ngày 09 tháng 9 năm 2020 của Bộ t
+   found 12/2026/TT-BCT       Điều 1    K16  đ- OK | Thông tư số 10/2023/TT-BCT ngày 21 tháng 4 năm 2023 của Bộ t
+[h5_vr_02] validity_reasoning
+   RESULT: PASS
+   found 71/2026/NĐ-CP        Điều 56   K2   đ- OK | Đối với quyết định xử phạt vi phạm hành chính đã được ban hà
+   found 71/2026/NĐ-CP        Điều 56   K2   đd OK | Nghị định số 107/2013/NĐ-CP ngày 20 tháng 9 năm 2013 của Chí
+[h5_vr_03] validity_reasoning
+   RESULT: PASS
+   found 74/2026/NĐ-CP        Điều 31   K4   đ- OK | mà chưa thực hiện xong thì được tiếp tục thực hiện theo Quyế
+   found 74/2026/NĐ-CP        Điều 31   K5   đ- OK | thẩm quyền quyết định được thực hiện theo phân cấp hoặc quy 
+[h5_vr_04] validity_reasoning
+   RESULT: PASS
+   found 13/VBHN-BXD          Điều 78   K10  đ- OK | mà đến ngày Nghị định này có hiệu lực thi hành vẫn chưa nộp 
+   found 13/VBHN-BXD          Điều 78   K11  đ- OK | Việc đăng ký hồ sơ, xét duyệt hồ sơ, thẩm định giá, ký Hợp đ
+[h5_vr_05] validity_reasoning
+   RESULT: PASS
+   found 75/2026/NĐ-CP        Điều 15   K3   đ- OK | Đối với các cơ quan đã được cấp có thẩm quyền giao dự toán k
+[h5_vr_06] validity_reasoning
+   RESULT: PASS
+   found 20/2026/TT-BTC       Điều 10   K4   đ- OK | thì việc xác định nghĩa vụ thuế thu nhập doanh nghiệp tiếp t
+[h5_vr_07] validity_reasoning
+   RESULT: PASS
+   found 33/VBHN-VPQH         Điều 59   K5   đ- OK | mà có sự thay đổi về thẩm quyền phê duyệt theo quy định của 
+[h5_vr_08] validity_reasoning
+   RESULT: PASS
+   found 10/2026/NQ-CP        Điều 4    K15  đ- zone(appendix/attached/footnote) - skipped | Nghị định số 31/2015/NĐ-CP quy định chi tiết thi hành một số
+   found 10/2026/NQ-CP        Điều 4    K14  đ- zone(appendix/attached/footnote) - skipped | Luật Việc làm số 38/2013/QH13 được sửa đổi, bổ sung bởi Luật
+[h5_sg_12] single
+   RESULT: PASS
+   found 12/VBHN-BXD          Điều 29   K2   đ- OK | Cục trưởng Cục Hàng không Việt Nam quyết định danh mục sân b
+   found 12/VBHN-BXD          Điều 29   K3   đ- OK | Cục Hàng không Việt Nam công bố sân bay dự bị và các điều ki
+[h5_sg_13] single
+   RESULT: PASS
+   found 1314/QĐ-UBND         Điều 8    K3   đ- OK | Trường hợp thành viên làm mất thẻ kiểm tra thì phải báo cáo 
+   found 1314/QĐ-UBND         Điều 8    K4   đ- OK | do Đội trưởng trực tiếp thực hiện.
+[h5_sg_14] single
+   RESULT: PASS
+   found 11/2026/QĐ-UBND      Điều 18   K1   đ- OK | Hỗ trợ bằng hai (02) lần giá đất nông nghiệp cùng loại trong
+   found 11/2026/QĐ-UBND      Điều 18   K2   đ- OK | Hỗ trợ bằng một (01) lần giá đất nông nghiệp cùng loại trong
+[h5_sg_15] single
+   RESULT: PASS
+   found 10/VBHN-BXD          Điều 29   K1   đe OK | Giấy chứng nhận bị tẩy xóa, sửa chữa.
+   found 10/VBHN-BXD          Điều 29   K2   đ- OK | cơ sở đào tạo huấn luyện nghiệp vụ nhân viên hàng không phải
+[h5_sg_16] single
+   RESULT: PASS
+   found 49/VBHN-VPQH         Điều 69   K3   đ- OK | Xe ô tô cứu thương vận tải người bệnh phải có dấu hiệu nhận 
+   found 49/VBHN-VPQH         Điều 69   K2   đ- OK | phải đáp ứng điều kiện theo quy định của pháp luật về khám b
+[h5_sg_17] single
+   RESULT: PASS
+   found 33/VBHN-VPQH         Điều 18   K1   đ- OK | Tổ chức tư vấn nước ngoài lập nhiệm vụ quy hoạch, quy hoạch 
+[h5_pa_09] paraphrase
+   RESULT: PASS
+   overlap vs gold Điều text (1200 chars): unigram 0.39, bigram 0.17 LOW
+   synonym 'thuê nhà của Nhà nước' -> 'nhà ở thuộc sở hữu nhà nước'
+   synonym 'sửa sang, nâng cấp' -> 'cải tạo, sửa chữa, nâng cấp'
+   synonym 'giải tỏa phải đập bỏ' -> 'thu hồi đất phải phá dỡ'
+   synonym 'xây lấn thêm' -> 'cơi nới trái phép'
+   synonym 'đền' -> 'bồi thường'
+   found 11/2026/QĐ-UBND      Điều 11   K-   đ- OK | người đang thuê nhà không được bồi thường đối với diện tích 
+[h5_pa_10] paraphrase
+   RESULT: PASS
+   overlap vs gold Điều text (1269 chars): unigram 0.42, bigram 0.22
+   synonym 'trút bớt nhiên liệu' -> 'xả nhiên liệu'
+   synonym 'Chỗ được phép trút' -> 'Khu vực xả nhiên liệu'
+   synonym 'máy bay' -> 'tàu bay dân dụng'
+   synonym 'người dân bên dưới' -> 'người, tài sản, công trình ở mặt đất'
+   found 12/VBHN-BXD          Điều 12   K2   đ- OK | phải bảo đảm an toàn, vệ sinh, môi trường cho người, tài sản
+   found 12/VBHN-BXD          Điều 12   K5   đ- OK | Cục Hàng không Việt Nam công bố khu vực xả nhiên liệu, thả h
+[h5_pa_11] paraphrase
+   RESULT: PASS
+   overlap vs gold Điều text (579 chars): unigram 0.41, bigram 0.17 LOW
+   synonym 'Công ty cung cấp đường truyền mạng' -> 'nhà cung cấp dịch vụ Internet'
+   synonym 'chặn bớt nội dung xấu' -> 'công cụ lọc, cảnh báo, hạn chế đối với nội dung vi phạm'
+   synonym 'bị bắt nạt trên mạng' -> 'bị xâm hại trên mạng'
+   synonym 'đang tuổi đi học' -> 'trẻ em, thanh thiếu niên'
+   found 423/QĐ-BVHTTDL       Điều 7    K1   đ- OK | Triển khai công cụ lọc, cảnh báo, hạn chế đối với nội dung v
+   found 423/QĐ-BVHTTDL       Điều 7    K3   đ- OK | Hỗ trợ người dùng khi bị xâm hại trên mạng (hướng dẫn cách x
+[h5_pa_12] paraphrase
+   RESULT: PASS
+   overlap vs gold Điều text (5838 chars): unigram 0.89, bigram 0.46
+   synonym 'bộ lưu điện' -> 'lưu điện (UPS)'
+   synonym 'máy lạnh' -> 'Hệ thống điều hòa'
+   synonym 'bao lâu một lần' -> 'Tần suất thực hiện bảo trì, bảo dưỡng'
+   synonym 'bảo dưỡng' -> 'bảo trì, bảo dưỡng'
+   found 26/2026/QĐ-UBND      Điều 16   K2   đa OK | Tần suất thực hiện bảo trì, bảo dưỡng: tối thiểu mỗi 06 thán
+   found 26/2026/QĐ-UBND      Điều 16   K3   đa OK | Tần suất thực hiện bảo trì, bảo dưỡng: tối thiểu mỗi quý (03
+[h5_pa_13] paraphrase
+   RESULT: PASS
+   overlap vs gold Điều text (1626 chars): unigram 0.45, bigram 0.14 LOW
+   synonym 'soi xem chính quyền tiêu tiền công' -> 'Giám sát ngân sách nhà nước của cộng đồng'
+   synonym 'Hội đoàn thể' -> 'tổ chức thành viên của Mặt trận Tổ quốc Việt Nam'
+   synonym 'cơ quan bị soi' -> 'Cơ quan, tổ chức, đơn vị được giám sát'
+   found 73/2026/NĐ-CP        Điều 40   K1   đ- OK | Giám sát ngân sách nhà nước của cộng đồng là hoạt động do Mặ
+   found 73/2026/NĐ-CP        Điều 40   K3   đa OK | Cung cấp đầy đủ, kịp thời thông tin, tài liệu liên quan đến 
+[h5_pa_14] paraphrase
+   RESULT: PASS
+   overlap vs gold Điều text (18056 chars): unigram 0.90, bigram 0.61
+   synonym 'bán hàng online' -> 'kinh doanh thương mại điện tử'
+   synonym 'qua sàn số' -> 'kinh doanh dựa trên nền tảng số'
+   synonym 'không đặt văn phòng ở Việt Nam' -> 'không có cơ sở thường trú tại Việt Nam'
+   synonym 'công ty nước ngoài' -> 'Doanh nghiệp nước ngoài'
+   found 20/2026/TT-BTC       Điều 7    K1   đa OK | Doanh nghiệp nước ngoài có cơ sở thường trú tại Việt Nam hoặ
+[h5_pa_15] paraphrase
+   RESULT: PASS
+   overlap vs gold Điều text (1646 chars): unigram 0.56, bigram 0.00 LOW
+   synonym 'hãng bay' -> 'Hãng hàng không'
+   synonym 'tên và logo' -> 'thương hiệu'
+   synonym 'đã giải thể được hai năm' -> 'bị chấm dứt sử dụng'
+   found 11/VBHN-BXD          Điều 26   K2   đc OK | Hãng hàng không không được sử dụng thương hiệu mà hãng hàng 
+[h5_pa_16] paraphrase
+   RESULT: PASS
+   overlap vs gold Điều text (551 chars): unigram 0.50, bigram 0.25
+   synonym 'tiêu vào những việc gì' -> 'Nội dung chi'
+   synonym 'mỗi khoản được bao nhiêu' -> 'mức chi'
+   synonym 'ai là người đặt ra' -> 'thẩm quyền chi Quỹ'
+   synonym 'quỹ thiên tai' -> 'Quỹ'
+   found 972/QĐ-UBND          Điều 13   K1   đ- OK | Nội dung chi, mức chi và thẩm quyền chi Quỹ thực hiện theo Q
+   found 972/QĐ-UBND          Điều 13   K2   đ- OK | Cơ quan quản lý Quỹ tham mưu, đề xuất Ủy ban nhân dân Thành 
+[h5_pa_17] paraphrase
+   RESULT: PASS
+   overlap vs gold Điều text (1054 chars): unigram 0.65, bigram 0.27
+   synonym 'tự quyết chi tiêu khoản kinh phí được giao' -> 'chế độ tự chủ'
+   synonym 'bản tổng kết' -> 'kết quả thực hiện chế độ tự chủ'
+   synonym 'Hết năm' -> 'Trước ngày 31 tháng 01 năm sau'
+   found 75/2026/NĐ-CP        Điều 12   K3   đ- OK | Trước ngày 31 tháng 01 năm sau, cơ quan thực hiện chế độ tự 
+[h5_pa_18] paraphrase
+   RESULT: PASS
+   overlap vs gold Điều text (919 chars): unigram 0.50, bigram 0.19 LOW
+   synonym 'quỹ thiên tai' -> 'Quỹ'
+   synonym 'ký duyệt quyết toán' -> 'phê duyệt quyết toán'
+   synonym 'cơ quan giữ quỹ' -> 'Cơ quan quản lý Quỹ'
+   synonym 'nhận tiền' -> 'tiếp nhận kinh phí hỗ trợ từ Quỹ'
+   found 972/QĐ-UBND          Điều 14   K1   đ- OK | đồng thời gửi Cơ quan quản lý Quỹ tổng hợp trước ngày 15 thá
+[h5_mh_09] multi_hop
+   RESULT: PASS
+   found 12/VBHN-BXD          Điều 14   K4   đ- OK | Cục Hàng không Việt Nam ủy quyền cho Trung tâm quản lý luồng
+   found 12/VBHN-BXD          Điều 14   K4   đb OK | Chuyến bay tìm kiếm, cứu nạn, cấp cứu, y tế, cứu hộ;
+   found 12/VBHN-BXD          Điều 15   K2   đb OK | Kiểu loại tàu bay, số hiệu chuyến bay, số hiệu đăng ký, quốc
+[h5_mh_10] multi_hop
+   RESULT: PASS
+   found 19/2026/QĐ-UBND      Điều 16   K4   đ- OK | Các hộ thoát nước chỉ được phép thực hiện đấu nối vào hệ thố
+   found 19/2026/QĐ-UBND      Điều 17   K1   đa OK | Mỗi hộ thoát nước được bố trí ít nhất 01 điểm đấu nối.
+   found 19/2026/QĐ-UBND      Điều 33   K2   đb OK | Thông báo thời điểm thi công đấu nối để đơn vị thoát nước ki
+[h5_mh_11] multi_hop
+   RESULT: PASS
+   found 1784/QĐ-BKHCN        Điều 9    K2   đ- OK | phải được công khai chậm nhất là 05 ngày làm việc kể từ ngày
+   found 1784/QĐ-BKHCN        Điều 9    K1   đc OK | Thông báo tại hội nghị cán bộ, công chức, viên chức, người l
+   found 1784/QĐ-BKHCN        Điều 8    K6   đ- OK | Việc tuyển dụng, tiếp nhận, đào tạo, bồi dưỡng, điều động, b
+   found 1784/QĐ-BKHCN        Điều 8    K7   đ- OK | Kết luận của cấp có thẩm quyền về vụ việc tiêu cực, tham nhũ
+[h5_mh_12] multi_hop
+   RESULT: PASS
+   found 74/2026/NĐ-CP        Điều 23   K5   đ- OK | Tài sản kết cấu hạ tầng thủy lợi sau khi thu hồi được xử lý 
+   found 74/2026/NĐ-CP        Điều 23   K4   đ- OK | Chủ tịch Ủy ban nhân dân cấp tỉnh quyết định hoặc phân cấp t
+   found 74/2026/NĐ-CP        Điều 24   K2   đa OK | Chủ tịch Ủy ban nhân dân cấp tỉnh quyết định điều chuyển tài
+[h5_mh_13] multi_hop
+   RESULT: PASS
+   found 48/VBHN-VPQH         Điều 26   K4   đ- OK | Lãnh đạo sở, ban, ngành cấp tỉnh; phòng thuộc sở, ban, ngành
+   found 48/VBHN-VPQH         Điều 28   K1   đ- OK | Truyền đạt đúng nội dung giáo dục quốc phòng và an ninh quy 
+   found 48/VBHN-VPQH         Điều 28   K3   đ- OK | Được cung cấp thông tin và tài liệu cần thiết liên quan đến 
+[h5_mh_14] multi_hop
+   RESULT: PASS
+   found 423/QĐ-BVHTTDL       Điều 9    K9   đ- OK | Khi phát hiện nội dung vi phạm quy định pháp luật, có trách 
+   found 423/QĐ-BVHTTDL       Điều 9    K4   đ- OK | không lan truyền tin giả, không đăng tải, chia sẻ thông tin 
+   found 423/QĐ-BVHTTDL       Điều 7    K3   đ- OK | hợp tác cùng trường học, tổ chức xã hội để giáo dục kỹ năng 
+[h5_mh_15] multi_hop
+   RESULT: PASS
+   found 73/2026/NĐ-CP        Điều 15   K1   đ- OK | Trước ngày 15 tháng 5 hằng năm, Thủ tướng Chính phủ ban hành
+   found 73/2026/NĐ-CP        Điều 15   K3   đb OK | Ủy ban nhân dân cấp tỉnh gửi Bộ Tài chính, Kiểm toán nhà nướ
+   found 73/2026/NĐ-CP        Điều 16   K2   đb OK | Ủy ban nhân dân cấp tỉnh trình dự toán ngân sách địa phương 
+[h5_mh_16] multi_hop
+   RESULT: PASS
+   found 26/2026/QĐ-UBND      Điều 16   K1   đb OK | Việc thực hiện bảo trì, bảo dưỡng không được làm gián đoạn v
+   found 26/2026/QĐ-UBND      Điều 16   K1   đc OK | Quá trình bảo trì, bảo dưỡng phải thực hiện theo đúng kịch b
+   found 26/2026/QĐ-UBND      Điều 18   K1   đ- OK | Thực hiện kiểm tra, báo cáo theo định kỳ tháng, quý, năm:
+   found 26/2026/QĐ-UBND      Điều 18   K2   đđ OK | Kiểm tra công tác sao lưu, lưu trữ, phục hồi dữ liệu;
+[h5_mh_17] multi_hop
+   RESULT: PASS
+   found 11/VBHN-BXD          Điều 25   K1   đ- OK | Hãng hàng không phải xây dựng thương hiệu riêng của hãng, ba
+   found 11/VBHN-BXD          Điều 26   K1   đ- OK | phải được thể hiện trên biển hiệu, bên ngoài tàu bay sử dụng
+   found 11/VBHN-BXD          Điều 26   K2   đa OK | Sử dụng thương hiệu gây nhầm lẫn với hãng hàng không khác;
+[h5_mh_18] multi_hop
+   RESULT: PASS
+   found 1314/QĐ-UBND         Điều 8    K5   đa OK | Trước khi tiến hành kiểm tra Đội trưởng phải xuất trình quyế
+   found 1314/QĐ-UBND         Điều 8    K5   đa OK | lập biên bản đối với hành vi vi phạm hành chính và xử lý các
+   found 1314/QĐ-UBND         Điều 9    K5   đ- OK | nhằm ngăn chặn, xử lý kịp thời hành vi cản trở hoặc chống ng
+[h5_mh_19] multi_hop
+   RESULT: PASS
+   found 17/2026/TT-BQP       Điều 6    K-   đ- OK | in phiếu mời an điều dưỡng; gặp mặt, cung cấp thông tin, thô
+   found 17/2026/TT-BQP       Điều 7    K1   đa OK | Hằng năm, dự kiến số lượng cán bộ Quân đội nghỉ hưu đi an đi
+[h5_mh_20] multi_hop
+   RESULT: PASS
+   found 10/2026/NQ-CP        Điều 3    K-   đ- OK | Bộ Tài chính, Bộ Giáo dục và Đào tạo có trách nhiệm chủ trì,
+   found 10/2026/NQ-CP        Điều 3    K1   đ- OK | Hướng dẫn tổ chức triển khai thi hành Nghị quyết này.
+   found 10/2026/NQ-CP        Điều 4    K2   đ- OK | Trong quá trình thực hiện, trường hợp có khó khăn, vướng mắc
+[h5_vr_09] validity_reasoning
+   RESULT: PASS
+   found 11/2026/QĐ-UBND      Điều 25   K1   đ- OK | đối với phần diện tích đất chưa phê duyệt phương án bồi thườ
+   found 11/2026/QĐ-UBND      Điều 25   K3   đ- OK | nhưng chưa có quyết định phê duyệt Phương án bồi thường, hỗ 
+[h5_vr_10] validity_reasoning
+   RESULT: PASS
+   found 21/2026/TT-BTC       Điều 2    K1   đ- OK | thì Ủy ban nhân dân cấp tỉnh quyết định việc áp dụng hồ sơ m
+[h5_md_01] multi_doc
+   RESULT: PASS
+   found 405/QĐ-BCT           Điều 3    K2   đb zone(appendix/attached/footnote) - skipped | 100% đạt cấp độ 3 mức độ trưởng thành về quản trị dữ liệu.
+   found 405/QĐ-BCT           Điều 3    K2   đb zone(appendix/attached/footnote) - skipped | 50% cán bộ chuyên trách về công nghệ thông tin, dữ liệu của 
+   found 405/QĐ-BCT           Điều 3    K2   đb zone(appendix/attached/footnote) - skipped | Đạt cấp độ 4 mức độ trưởng thành về quản trị dữ liệu.
+   found 447/QĐ-BCT           Điều 3    K2   đ- zone(appendix/attached/footnote) - skipped | 50% cán bộ, công chức, viên chức đảm nhiệm vị trí việc làm c
+[h5_md_02] multi_doc
+   RESULT: PASS
+   found 590/QĐ-BYT           Điều 2    K-   đ- OK | Cấp lại giấy xác nhận nội dung quảng cáo mỹ phẩm khi có thay
+   found 569/QĐ-BYT           Điều 3    K-   đ- zone(appendix/attached/footnote) - skipped | Cấp lại giấy xác nhận nội dung quảng cáo khi có thay đổi về 
+   found 367/QĐ-UBND          Điều 3    K-   đ- zone(appendix/attached/footnote) - skipped | 1.001114.H35
+[h5_md_03] multi_doc
+   RESULT: PASS
+   found 590/QĐ-BYT           Điều 3    K-   đ- zone(appendix/attached/footnote) - skipped | Cấp lại giấy xác nhận nội dung quảng cáo mỹ phẩm trong trườn
+   found 1552/QĐ-UBND         Điều 2    K2   đ- zone(appendix/attached/footnote) - skipped | 1.000793.H61
+[h5_md_04] multi_doc
+   RESULT: PASS
+   found 69/2026/NĐ-CP        Điều 15   K1   đ- OK | Chiến sĩ Công an nhân dân đang thi hành công vụ có quyền: a)
+   found 76/2026/NĐ-CP        Điều 9    K1   đ- OK | Chiến sỹ Công an nhân dân đang thi hành công vụ có quyền: a)
+   found 71/2026/NĐ-CP        Điều 49   K1   đ- OK | Chiến sĩ Công an nhân dân đang thi hành công vụ có quyền: a)
+[h5_md_05] multi_doc
+   RESULT: PASS
+   found 97/TB-VPCP           Điều -    K1   đ- OK | Ủy ban nhân dân thành phố Đà Nẵng: đẩy nhanh tiến độ đầu tư 
+   found 108/TB-VPCP          Điều -    K3   đb OK | Giai đoạn đến 27 tháng 7 năm 2027 là giai đoạn cao điểm và G
+   found 124/TB-VPCP          Điều -    K1   đ- OK | Ủy ban nhân dân tỉnh Điện Biên rà soát tổng thể nhu cầu xây 
+[h5_md_06] multi_doc
+   RESULT: PASS
+   found 1784/QĐ-BKHCN        Điều 24   K3   đ- OK | Ban Thanh tra nhân dân xây dựng chương trình công tác để thự
+   found 1709/QĐ-BKHCN        Điều 3    K1   đb zone(appendix/attached/footnote) - skipped | 100% các đơn vị thuộc Bộ triệt để tiết kiệm các khoản chi th
+   found 1767/QĐ-BKHCN        Điều 1    K2   đ- OK | Quyết định số 1382/QĐ-BKHCN ngày 22 tháng 5 năm 2020 của Bộ 
+[h5_md_07] multi_doc
+   RESULT: PASS
+   found 10/2026/NQ-CP        Điều 4    K11  đ- zone(appendix/attached/footnote) - skipped | Nghị định số 98/2025/NĐ-CP quy định việc lập dự toán, quản l
+   found 73/2026/NĐ-CP        Điều 1    K1   đ- OK | Nghị định này quy định chi tiết, hướng dẫn thi hành khoản 3 
+[h5_md_08] multi_doc
+   RESULT: PASS
+   found 20/2026/QĐ-UBND      Điều 6    K1   đa OK | Tại trụ sở chính theo giấy chứng nhận đăng ký kinh doanh hoặ
+   found 19/2026/QĐ-UBND      Điều 20   K3   đa OK | Chủ sở hữu công trình thoát nước ban hành quyết định về việc
+   found 19/2026/QĐ-UBND      Điều 20   K3   đc OK | Nội dung quyết định về đấu nối được thông báo công khai đến 
+   found 1552/QĐ-UBND         Điều 2    K2   đ- zone(appendix/attached/footnote) - skipped | 1.002483.H61
+[h5_md_09] multi_doc
+   RESULT: PASS
+   found 99/TB-VPCP           Điều -    K2   đa OK | đối với các đoạn tuyến đã hoàn thành thi công xây dựng trước
+   found 99/TB-VPCP           Điều -    K2   đa OK | tổ chức triển khai thi công hoàn thiện các ống hầm để đưa và
+   found 110/TB-VPCP          Điều -    K2   đc OK | (Hà Nội, Bắc Ninh, Hưng Yên, Hải Phòng, Quảng Ninh) rà soát 
+[h5_md_10] multi_doc
+   RESULT: PASS
+   found 437/QĐ-TTg           Điều 3    K2   đ- zone(appendix/attached/footnote) - skipped | Tổ chức tập huấn chuyên sâu, bồi dưỡng pháp luật, nghiệp vụ 
+   found 437/QĐ-TTg           Điều 3    K3   đc zone(appendix/attached/footnote) - skipped | Bộ Công an tổng hợp kết quả rà soát, báo cáo Thủ tướng Chính
+   found 423/QĐ-BVHTTDL       Điều 12   K-   đ- OK | Bộ Quy tắc này được phổ biến đến tất cả các tổ chức, cá nhân
+[h5_md_11] multi_doc
+   RESULT: PASS
+   found 21/CĐ-TTg            Điều -    K1   đ- OK | xử lý kịp thời các rào cản kỹ thuật để đảm bảo gia tăng khối
+   found 23/CĐ-TTg            Điều -    K2   đb OK | Tiếp tục triển khai đàm phán mở cửa thị trường, công nhận lẫ
+   found 23/CĐ-TTg            Điều -    K2   đc OK | Đẩy mạnh xây dựng chỉ dẫn địa lý, thương hiệu sản phẩm, cấp 
+[h5_md_12] multi_doc
+   RESULT: PASS
+   found 11/VBHN-BXD          Điều 22   K1   đ- OK | phải gửi 01 bộ hồ sơ trực tiếp hoặc qua hệ thống bưu chính
+   found 11/VBHN-BXD          Điều 22   K2   đđ OK | Bản chính Phương án khai thác, bảo dưỡng tàu bay;
+   found 12/VBHN-BXD          Điều 15   K3   đa OK | Hành trình bay; khu vực bay phục vụ hoạt động hàng không chu
+   found 12/VBHN-BXD          Điều 15   K3   đb OK | Thời gian thực hiện phép bay.
+[h5_md_13] multi_doc
+   RESULT: PASS
+   found 22/CĐ-TTg            Điều -    K5   đ- OK | xử lý nghiêm theo quy định của pháp luật đối với hành vi đầu
+   found 10/CT-UBND           Điều -    K4   đ- OK | ngăn chặn tình trạng người dân đổ xô đi mua xăng dầu tích tr
+[h5_md_14] multi_doc
+   RESULT: PASS
+   found 795/QĐ-UBND          Điều 1    K3   đa OK | 100 % người cao tuổi có thẻ bảo hiểm y tế; ít nhất 90% người
+   found 789/QĐ-UBND          Điều 1    K5   đ- OK | Quyết định số 43/2021/QĐ-UBND ngày 23/11/2021 của UBND tỉnh 
+[h5_md_15] multi_doc
+   RESULT: PASS
+   found 207/QĐ-BHXH          Điều 4    K2   đ- zone(appendix/attached/footnote) - skipped | Quý I: Gửi trước ngày 16/3/2026;
+   found 207/QĐ-BHXH          Điều 4    K2   đ- zone(appendix/attached/footnote) - skipped | Quý II: Gửi trước ngày 16/6/2026;
+   found 580/QĐ-BYT           Điều 1    K-   đ- OK | phương án tái cấu trúc quy trình giải quyết 01 thủ tục hành 
+[h5_md_16] multi_doc
+   RESULT: PASS
+   found 586/QĐ-BYT           Điều 3    K1   đ- zone(appendix/attached/footnote) - skipped | Thông tư thay thế Thông tư số 54/2017/TT-BYT ngày 29/12/2017
+   found 631/QĐ-BYT           Điều 3    K2   đ- zone(appendix/attached/footnote) - skipped | Tích lũy từ đầu năm đến nay cả nước ghi nhận 155.087 ca mắc,
+[h5_md_17] multi_doc
+   RESULT: PASS
+   found 441/QĐ-TTg           Điều 3    K1   đ- zone(appendix/attached/footnote) - skipped | Huy động và phân bổ các nguồn vốn ODA, vốn vay ưu đãi nước n
+   found 441/QĐ-TTg           Điều 3    K1   đ- zone(appendix/attached/footnote) - skipped | Giải quyết căn bản các khó khăn, vướng mắc cản trở tiến độ v
+   found 10/2026/NQ-CP        Điều 4    K9   đ- zone(appendix/attached/footnote) - skipped | Nghị định số 242/2025/NĐ-CP về quản lý và sử dụng vốn hỗ trợ
+[h5_md_18] multi_doc
+   RESULT: PASS
+   found 75/2026/NĐ-CP        Điều 12   K1   đ- OK | Chịu trách nhiệm trước pháp luật về các quyết định của mình 
+   found 75/2026/NĐ-CP        Điều 12   K2   đ- OK | Tổ chức thực hiện Quy chế chi tiêu nội bộ, công khai tài chí
+   found 1709/QĐ-BKHCN        Điều 3    K1   đb zone(appendix/attached/footnote) - skipped | 100% các đơn vị dự toán thuộc Bộ thực hiện nghiêm tài chính 
+[h5_md_19] multi_doc
+   RESULT: PASS
+   found 33/NQ-CP             Điều -    K1   đ- OK | Chính phủ cơ bản thống nhất dự án Luật Thủ đô (sửa đổi) do B
+   found 33/NQ-CP             Điều -    K1   đb OK | nội dung bổ sung mới; nội dung lược bỏ so với Luật Thủ đô hi
+   found 36/NQ-CP             Điều -    K2   đ- OK | Bộ trưởng, Thủ trưởng cơ quan ngang bộ trực tiếp chỉ đạo xây
+[h5_md_20] multi_doc
+   RESULT: PASS
+   found 58/KH-UBND           Điều -    K3   đ- OK | Từng bước hoàn thiện cơ sở dữ liệu số, bản đồ rủi ro thiên t
+   found 58/KH-UBND           Điều -    K4   đ- OK | Hoàn thành sắp xếp, bố trí ổn định dân cư tại các điểm có ng
+   found 846/QĐ-BNNMT         Điều 3    K1   đ- zone(appendix/attached/footnote) - skipped | Tên thủ tục hành chính: Chấp thuận các hoạt động liên quan đ
+   found 846/QĐ-BNNMT         Điều 3    K1   đ- zone(appendix/attached/footnote) - skipped | Thời hạn giải quyết: 10 ngày làm việc, kể từ ngày nhận đầy đ
+[h5_ta_01] table_appendix
+   RESULT: PASS
+   found 142/QĐ-QLD           Điều 3    K-   đ- zone(appendix/attached/footnote) - skipped | Mebeverine hydrochloride 200mg
+   found 142/QĐ-QLD           Điều 3    K-   đ- zone(appendix/attached/footnote) - skipped | Viên nang cứng giải phóng kéo dài
+   found 142/QĐ-QLD           Điều 3    K-   đ- zone(appendix/attached/footnote) - skipped | 300100982124
+   found 142/QĐ-QLD           Điều 3    K-   đ- zone(appendix/attached/footnote) - skipped | Mylan Laboratories S.A.S.
+[h5_ta_02] table_appendix
+   RESULT: PASS
+   found 142/QĐ-QLD           Điều 3    K-   đ- zone(appendix/attached/footnote) - skipped | Hộp 2 vỉ x 10 viên; Hộp 1 vỉ x 20 viên
+   found 142/QĐ-QLD           Điều 3    K-   đ- zone(appendix/attached/footnote) - skipped | 539110436323
+   found 142/QĐ-QLD           Điều 3    K-   đ- zone(appendix/attached/footnote) - skipped | - Cơ sở đóng gói và xuất xưởng: Pfizer Manufacturing Deutsch
+[h5_ta_03] table_appendix
+   RESULT: PASS
+   found 382/QĐ-CHQ           Điều 3    K-   đ- zone(appendix/attached/footnote) - skipped | - Thịt lợn và các sản phẩm từ thịt lợn
+   found 382/QĐ-CHQ           Điều 3    K-   đ- zone(appendix/attached/footnote) - skipped | - Chương 02 : các nhóm và phân nhóm 0203, 021011, 021012, 02
+   found 382/QĐ-CHQ           Điều 3    K-   đ- zone(appendix/attached/footnote) - skipped | - Chương 16 : các phân nhóm 16021010, 160241, 160242, 160249
+[h5_ta_04] table_appendix
+   RESULT: PASS
+   found 72/2026/NĐ-CP        Điều 2    K3   đ- zone(appendix/attached/footnote) - skipped | 2707.10.00
+   found 72/2026/NĐ-CP        Điều 2    K3   đ- zone(appendix/attached/footnote) - skipped | - Benzen
+   found 72/2026/NĐ-CP        Điều 2    K3   đ- zone(appendix/attached/footnote) - skipped | 2707.20.00
+   found 72/2026/NĐ-CP        Điều 2    K3   đ- zone(appendix/attached/footnote) - skipped | - Toluen
+[h5_ta_05] table_appendix
+   RESULT: PASS
+   found 478/QĐ-BTC           Điều 3    K-   đ- zone(appendix/attached/footnote) - skipped | DANH MỤC BÁO CÁO ĐỊNH KỲ BỊ BÃI BỎ TRONG LĨNH VỰC DỊCH VỤ TÀ
+   found 478/QĐ-BTC           Điều 3    K-   đ- zone(appendix/attached/footnote) - skipped | - Khoản 2 Điều 38 Nghị định số 93/2017/NĐ-CP ngày 07/8/2017 
+[h5_ta_06] table_appendix
+   RESULT: PASS
+   found 72/2026/NĐ-CP        Điều 2    K3   đ- zone(appendix/attached/footnote) - skipped | 2709.00.10
+   found 72/2026/NĐ-CP        Điều 2    K3   đ- zone(appendix/attached/footnote) - skipped | - Dầu mỏ thô
+   found 72/2026/NĐ-CP        Điều 2    K3   đ- zone(appendix/attached/footnote) - skipped | - Condensate
+[h5_ta_07] table_appendix
+   RESULT: PASS
+   found 10/CT-UBND           Điều -    K8   đ- zone(appendix/attached/footnote) - skipped | Trường Nội trú liên cấp Tiểu học-THCS Chiềng Khoong
+   found 10/CT-UBND           Điều -    K8   đ- zone(appendix/attached/footnote) - skipped | Trường Nội trú liên cấp Tiểu học-THCS Mường Hung
+   found 10/CT-UBND           Điều -    K8   đ- zone(appendix/attached/footnote) - skipped | Trường Nội trú liên cấp Tiểu học-THCS Phiêng Khoài
+[h5_ta_08] table_appendix
+   RESULT: PASS
+   found 72/2026/NĐ-CP        Điều 2    K3   đ- zone(appendix/attached/footnote) - skipped | 2707.40.00
+   found 72/2026/NĐ-CP        Điều 2    K3   đ- zone(appendix/attached/footnote) - skipped | - Naphthalen
+   found 72/2026/NĐ-CP        Điều 2    K3   đ- zone(appendix/attached/footnote) - skipped | - - Dầu creosote
+[h5_un_01] unanswerable
+   RESULT: PASS
+   absent  'tái định cư khi Nhà nước thu hồi đất trên địa bàn thành phố Cần Thơ': 0 files []
+   near    'tái định cư khi Nhà nước thu hồi đất trên địa bàn Thành phố Hồ Chí Minh': 1 files ['11_2026_QD-UBND_697188.docx']
+[h5_un_02] unanswerable
+   RESULT: PASS
+   absent  'Quỹ phòng, chống thiên tai Thành phố Hồ Chí Minh': 0 files []
+   near    'Quỹ phòng, chống thiên tai thành phố Hà Nội': 1 files ['972_QD-UBND_696841.docx']
+[h5_un_03] unanswerable
+   RESULT: PASS
+   absent  'Bệnh viện Quân y 175': 0 files []
+   near    'Bệnh viện Quân y 110': 1 files ['563_QD-BYT_696825.docx']
+[h5_un_04] unanswerable
+   RESULT: PASS
+   absent  'tổ chức tôn giáo trực thuộc trên địa bàn tỉnh An Giang': 0 files []
+   near    'tổ chức tôn giáo trực thuộc trên địa bàn tỉnh Đồng Tháp': 1 files ['39_2026_QD-UBND_697600.docx']
+[h5_un_05] unanswerable
+   RESULT: PASS
+   absent  'phòng, chống tệ nạn mại dâm thành phố Hà Nội': 0 files []
+   near    'PHÒNG, CHỐNG TỆ NẠN MẠI DÂM THÀNH PHỐ HỒ CHÍ MINH': 1 files ['1314_QD-UBND_697062.docx']
+[h5_un_06] unanswerable
+   RESULT: PASS
+   absent  'xử phạt vi phạm hành chính trong lĩnh vực hàng không dân dụng': 0 files []
+   near    'kinh doanh vận chuyển hàng không': 2 files ['10_VBHN-BXD_697639.docx', '11_VBHN-BXD_697808.docx']
+[h5_un_07] unanswerable
+   RESULT: PASS
+   absent  'Trung tâm dữ liệu thành phố Hải Phòng': 0 files []
+   near    'TRUNG TÂM DỮ LIỆU THÀNH PHỐ CẦN THƠ': 1 files ['26_2026_QD-UBND_697648.docx']
+[h5_un_08] unanswerable
+   RESULT: PASS
+   absent  'phòng, chống dịch thủy sản trên địa bàn tỉnh Cà Mau': 0 files []
+   near    'PHÒNG, CHỐNG DỊCH THỦY SẢN TRÊN ĐỊA BÀN THÀNH PHỐ HỒ CHÍ MINH': 1 files ['1377_QD-UBND_697115.docx']

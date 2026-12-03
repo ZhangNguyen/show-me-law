@@ -1,0 +1,24 @@
+﻿M2-A-final {'A': 0.867, 'B': 0.803, 'R': 0.952, 'U_unans': 1.0, 'false_abs': 0.071, 'U': 0.964, 'J': 0.851, 'Perf': 8.75, 'usd_q': 0.002, 'Cost': 8.1, 'T_p50': 3.655, 'T_p90': 4.32, 'Time': 8.015, 'in_tok_p50': 6584.0, 'Total': 8.405}
+M4f {'A': 0.893, 'B': 0.821, 'R': 0.952, 'U_unans': 1.0, 'false_abs': 0.071, 'U': 0.964, 'J': 0.869, 'Perf': 8.905, 'usd_q': 0.002, 'Cost': 7.865, 'T_p50': 3.645, 'T_p90': 4.485, 'Time': 7.935, 'in_tok_p50': 6761.0, 'Total': 8.4}
+M4g {'A': 0.881, 'B': 0.805, 'R': 0.952, 'U_unans': 1.0, 'false_abs': 0.083, 'U': 0.958, 'J': 0.863, 'Perf': 8.825, 'usd_q': 0.002, 'Cost': 7.71, 'T_p50': 3.92, 'T_p90': 4.83, 'Time': 7.63, 'in_tok_p50': 8190.0, 'Total': 8.245}
+novel ['h3_pa_01', 'h3_pa_02', 'h3_pa_03', 'h3_pa_04', 'h3_pa_05', 'h3_ta_01', 'h3_ta_02']
+h3_mh_01 [multi_hop] base 7.62 M4f -0.88 M4g +0.00 J {'M2-A-final': [2, 1], 'M4f': [1, 1], 'M4g': [1, 2]} gold ['10/VBHN-BXD Điều 27', '10/VBHN-BXD Điều 27', '10/VBHN-BXD Điều 26', '10/VBHN-BXD Điều 26']
+    cites {'M2-A-final': ['10/VBHN-BXD Điều 26', '10/VBHN-BXD Điều 27'], 'M4f': ['10/VBHN-BXD Điều 26', '10/VBHN-BXD Điều 27'], 'M4g': ['10/VBHN-BXD Điều 26', '10/VBHN-BXD Điều 27']}
+h3_mh_04 [multi_hop] base 1.00 M4f +7.88 M4g +7.88 J {'M2-A-final': [0, 0], 'M4f': [2, 2], 'M4g': [2, 2]} gold ['13/VBHN-BXD Điều 58', '13/VBHN-BXD Điều 59', '13/VBHN-BXD Điều 59', '13/VBHN-BXD Điều 59']
+    cites {'M2-A-final': [], 'M4f': ['13/VBHN-BXD Điều 58', '13/VBHN-BXD Điều 59'], 'M4g': ['13/VBHN-BXD Điều 58', '13/VBHN-BXD Điều 59']}
+h3_mh_06 [multi_hop] base 7.42 M4f +1.33 M4g +1.33 J {'M2-A-final': [2, 2], 'M4f': [2, 2], 'M4g': [2, 2]} gold ['28/VBHN-VPQH Điều 55', '28/VBHN-VPQH Điều 55', '28/VBHN-VPQH Điều 53']
+    cites {'M2-A-final': ['28/VBHN-VPQH Điều 30', '28/VBHN-VPQH Điều 39', '28/VBHN-VPQH Điều 55'], 'M4f': ['28/VBHN-VPQH Điều 53', '28/VBHN-VPQH Điều 55'], 'M4g': ['28/VBHN-VPQH Điều 53', '28/VBHN-VPQH Điều 55']}
+h3_mh_09 [multi_hop] base 7.50 M4f -0.38 M4g -0.38 J {'M2-A-final': [2, 0], 'M4f': [1, 1], 'M4g': [1, 1]} gold ['49/VBHN-VPQH Điều 59', '49/VBHN-VPQH Điều 59', '49/VBHN-VPQH Điều 60', '49/VBHN-VPQH Điều 59']
+    cites {'M2-A-final': ['49/VBHN-VPQH Điều 59', '49/VBHN-VPQH Điều 60'], 'M4f': ['49/VBHN-VPQH Điều 59', '49/VBHN-VPQH Điều 60'], 'M4g': ['49/VBHN-VPQH Điều 59', '49/VBHN-VPQH Điều 60']}
+h3_mh_10 [multi_hop] base 9.00 M4f +0.25 M4g +0.25 J {'M2-A-final': [2, 2], 'M4f': [2, 2], 'M4g': [2, 2]} gold ['71/2026/NĐ-CP Điều 43', '71/2026/NĐ-CP Điều 43', '71/2026/NĐ-CP Điều 44']
+    cites {'M2-A-final': ['71/2026/NĐ-CP Điều 43', '71/2026/NĐ-CP Điều 44'], 'M4f': ['71/2026/NĐ-CP Điều 43', '71/2026/NĐ-CP Điều 44', '71/2026/NĐ-CP Điều 55'], 'M4g': ['71/2026/NĐ-CP Điều 43', '71/2026/NĐ-CP Điều 44', '71/2026/NĐ-CP Điều 55']}
+h3_md_01 [multi_doc] base 9.25 M4f +0.00 M4g -0.25 J {'M2-A-final': [2, 2], 'M4f': [2, 2], 'M4g': [2, 2]} gold ['10/VBHN-BXD Điều 31', '10/VBHN-BXD Điều 31', '11/VBHN-BXD Điều 29']
+    cites {'M2-A-final': ['10/VBHN-BXD Điều 31', '11/VBHN-BXD Điều 29'], 'M4f': ['10/VBHN-BXD Điều 31', '11/VBHN-BXD Điều 29'], 'M4g': ['10/VBHN-BXD Điều 31', '11/VBHN-BXD Điều 29']}
+h3_md_10 [multi_doc] base 3.25 M4f +6.00 M4g +1.88 J {'M2-A-final': [0, 1], 'M4f': [2, 2], 'M4g': [0, 2]} gold ['17/2026/TT-BNNMT Điều 2', '814/QĐ-BNNMT Điều 1']
+    cites {'M2-A-final': ['814/QĐ-BNNMT Điều 1'], 'M4f': ['17/2026/TT-BNNMT Điều 2', '814/QĐ-BNNMT Điều 1'], 'M4g': ['17/2026/TT-BNNMT Điều 2', '814/QĐ-BNNMT Điều 1']}
+h3_pa_04 [paraphrase] base 4.25 M4f -3.25 M4g -3.25 J {'M2-A-final': [1, 0], 'M4f': [0, 0], 'M4g': [0, 0]} gold ['441/QĐ-TTg Điều 1', '441/QĐ-TTg Điều 1']
+    cites {'M2-A-final': ['441/QĐ-TTg Điều 1'], 'M4f': [], 'M4g': []}
+h3_pa_06 [paraphrase] base 5.50 M4f +3.75 M4g +3.75 J {'M2-A-final': [1, 1], 'M4f': [2, 2], 'M4g': [2, 2]} gold ['75/2026/NĐ-CP Điều 11', '75/2026/NĐ-CP Điều 10']
+    cites {'M2-A-final': ['75/2026/NĐ-CP Điều 11', '75/2026/NĐ-CP Điều 7'], 'M4f': ['75/2026/NĐ-CP Điều 10', '75/2026/NĐ-CP Điều 11'], 'M4g': ['75/2026/NĐ-CP Điều 10', '75/2026/NĐ-CP Điều 11']}
+h3_ta_04 [table_appendix] base 9.25 M4f -8.25 M4g -8.25 J {'M2-A-final': [2, 2], 'M4f': [0, 0], 'M4g': [0, 0]} gold ['142/QĐ-QLD Điều 1']
+    cites {'M2-A-final': ['142/QĐ-QLD Điều 1'], 'M4f': [], 'M4g': []}

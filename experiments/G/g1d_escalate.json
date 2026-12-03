@@ -1,0 +1,139 @@
+{
+ "tune_dev": {
+  "0.01_30000": {
+   "all_segs": "14/15",
+   "seg_cov": 0.967,
+   "gold_unit_in_ctx": 0.95,
+   "tok_p50_est": 5528,
+   "tok_p90_est": 8417,
+   "assemble_ms_p50": 42.6,
+   "trigger_rate_all_cx": 0.07
+  },
+  "0.01_60000": {
+   "all_segs": "14/15",
+   "seg_cov": 0.967,
+   "gold_unit_in_ctx": 0.95,
+   "tok_p50_est": 5528,
+   "tok_p90_est": 8417,
+   "assemble_ms_p50": 48.7,
+   "trigger_rate_all_cx": 0.07
+  },
+  "0.02_30000": {
+   "all_segs": "14/15",
+   "seg_cov": 0.967,
+   "gold_unit_in_ctx": 0.95,
+   "tok_p50_est": 5921,
+   "tok_p90_est": 9860,
+   "assemble_ms_p50": 44.0,
+   "trigger_rate_all_cx": 0.11
+  },
+  "0.02_60000": {
+   "all_segs": "14/15",
+   "seg_cov": 0.967,
+   "gold_unit_in_ctx": 0.95,
+   "tok_p50_est": 5921,
+   "tok_p90_est": 9860,
+   "assemble_ms_p50": 43.8,
+   "trigger_rate_all_cx": 0.11
+  },
+  "0.03_30000": {
+   "all_segs": "15/15",
+   "seg_cov": 1.0,
+   "gold_unit_in_ctx": 0.95,
+   "tok_p50_est": 5921,
+   "tok_p90_est": 15349,
+   "assemble_ms_p50": 37.8,
+   "trigger_rate_all_cx": 0.15
+  },
+  "0.03_60000": {
+   "all_segs": "15/15",
+   "seg_cov": 1.0,
+   "gold_unit_in_ctx": 0.95,
+   "tok_p50_est": 5921,
+   "tok_p90_est": 17695,
+   "assemble_ms_p50": 38.2,
+   "trigger_rate_all_cx": 0.15
+  },
+  "0.05_30000": {
+   "all_segs": "15/15",
+   "seg_cov": 1.0,
+   "gold_unit_in_ctx": 0.95,
+   "tok_p50_est": 5921,
+   "tok_p90_est": 15349,
+   "assemble_ms_p50": 36.2,
+   "trigger_rate_all_cx": 0.15
+  },
+  "0.05_60000": {
+   "all_segs": "15/15",
+   "seg_cov": 1.0,
+   "gold_unit_in_ctx": 0.95,
+   "tok_p50_est": 5921,
+   "tok_p90_est": 17695,
+   "assemble_ms_p50": 39.9,
+   "trigger_rate_all_cx": 0.15
+  }
+ },
+ "chosen": "0.03_30000",
+ "final": {
+  "dev": {
+   "n": 15,
+   "recall5_unit": 0.933,
+   "G_esc": {
+    "all_segs": "15/15",
+    "seg_cov": 1.0,
+    "gold_unit_in_ctx": 0.95,
+    "tok_p50_est": 5921,
+    "tok_p90_est": 15349,
+    "assemble_ms_p50": 43.5
+   }
+  },
+  "holdout": {
+   "n": 12,
+   "recall5_unit": 0.715,
+   "G_esc": {
+    "all_segs": "9/12",
+    "seg_cov": 0.931,
+    "gold_unit_in_ctx": 0.856,
+    "tok_p50_est": 5238,
+    "tok_p90_est": 7854,
+    "assemble_ms_p50": 55.6
+   }
+  },
+  "v2": {
+   "n": 68,
+   "recall5_unit": 0.912,
+   "G_esc": {
+    "all_segs": "68/68",
+    "seg_cov": 1.0,
+    "gold_unit_in_ctx": 1.0,
+    "tok_p50_est": 4377,
+    "tok_p90_est": 7854,
+    "assemble_ms_p50": 41.7
+   }
+  },
+  "trigger_rate": {
+   "complex_answerable": 0.15,
+   "v2": 0.03
+  },
+  "triggered_ids_cx": [
+   "cx_md_01",
+   "cx_md_02",
+   "cx_md_03",
+   "cx_md_05"
+  ],
+  "fails": [
+   [
+    "cx_md_04",
+    0.67
+   ],
+   [
+    "cx_md_06",
+    0.83
+   ],
+   [
+    "cx_vr_02",
+    0.67
+   ]
+  ]
+ }
+}

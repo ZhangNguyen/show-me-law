@@ -1,0 +1,6 @@
+{
+ "query_embed_batch_s": 14.39,
+ "retrieval_ms_p50": 10.3,
+ "retrieval_ms_p95": 17.4,
+ "embed_cost_usd": 2.4360000000000004e-05
+}

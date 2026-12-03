@@ -1,0 +1,8 @@
+base_s0_dev4.jsonl judged 161 mean 1.745 missing []
+base_s0_holdout3.jsonl judged 42 mean 1.857 missing []
+P_s0_dev4.jsonl judged 161 mean 1.77 missing []
+P_s0_holdout3.jsonl judged 42 mean 1.905 missing []
+P_s0_holdout4.jsonl judged 74 mean 1.689 missing []
+P_s1_holdout4.jsonl judged 74 mean 1.635 missing []
+{"out": "C:\\LegalRAG\\experiments\\D5\\C\\runs\\v4_s0_holdout4.jsonl", "n": 80, "errors": 0, "abstain": 2, "cached": 0, "min": 5.9}
+v4_s0_holdout4.jsonl judged 74 mean 1.689 missing []

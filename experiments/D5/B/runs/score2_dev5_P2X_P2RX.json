@@ -1,0 +1,36 @@
+[
+ {
+  "pool": "dev5",
+  "base": "P2X",
+  "cand": "P2RX",
+  "Perf_b": 8.967,
+  "Perf_c": 9.17,
+  "dPerf": 0.202,
+  "se": 0.07,
+  "verdict": "better",
+  "dPerf_ans": 0.202,
+  "dPerf_unans": 0.0,
+  "n_changed": 30,
+  "dPerf_changed": 0.202,
+  "dPerf_unchanged(judge rebatch)": 0.0,
+  "worse_q": [],
+  "dTotal": -0.151,
+  "se_Total": 0.036,
+  "hard_b": {
+   "usd": 0.002,
+   "p50": 3.46,
+   "p90": 4.31,
+   "p95": 4.51,
+   "ttft50": 2.49
+  },
+  "hard_c": {
+   "usd": 0.0024,
+   "p50": 3.58,
+   "p90": 5.21,
+   "p95": 6.56,
+   "ttft50": 2.51
+  },
+  "hard_ok(relative ttft)": true,
+  "pass2_rate": 0.1
+ }
+]

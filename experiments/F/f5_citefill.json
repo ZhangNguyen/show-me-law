@@ -1,0 +1,228 @@
+{
+ "complex_C": {
+  "dev": {
+   "n_answered": 14,
+   "base": {
+    "cite_doc_art_any": 0.733,
+    "cite_doc_art_cov": 0.578,
+    "cite_doc_art_cl_cov": 0.522,
+    "precision_doc_art": [
+     0.714,
+     28
+    ]
+   },
+   "filled": {
+    "cite_doc_art_any": 0.933,
+    "cite_doc_art_cov": 0.811,
+    "cite_doc_art_cl_cov": 0.756,
+    "precision_doc_art": [
+     0.871,
+     31
+    ]
+   },
+   "per_cat_cov_base_to_filled": {
+    "multi_doc": [
+     0.5,
+     0.67
+    ],
+    "multi_hop": [
+     1.0,
+     1.0
+    ],
+    "table_appendix": [
+     0.0,
+     1.0
+    ],
+    "paraphrase": [
+     1.0,
+     1.0
+    ],
+    "validity_reasoning": [
+     0.39,
+     0.39
+    ]
+   }
+  },
+  "holdout": {
+   "n_answered": 11,
+   "base": {
+    "cite_doc_art_any": 0.833,
+    "cite_doc_art_cov": 0.701,
+    "cite_doc_art_cl_cov": 0.59,
+    "precision_doc_art": [
+     0.815,
+     27
+    ]
+   },
+   "filled": {
+    "cite_doc_art_any": 0.833,
+    "cite_doc_art_cov": 0.785,
+    "cite_doc_art_cl_cov": 0.729,
+    "precision_doc_art": [
+     0.933,
+     30
+    ]
+   },
+   "per_cat_cov_base_to_filled": {
+    "multi_doc": [
+     0.64,
+     0.81
+    ],
+    "multi_hop": [
+     1.0,
+     1.0
+    ],
+    "table_appendix": [
+     0.25,
+     0.5
+    ],
+    "paraphrase": [
+     1.0,
+     1.0
+    ],
+    "validity_reasoning": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  "all": {
+   "n_answered": 25,
+   "base": {
+    "cite_doc_art_any": 0.778,
+    "cite_doc_art_cov": 0.633,
+    "cite_doc_art_cl_cov": 0.552,
+    "precision_doc_art": [
+     0.764,
+     55
+    ]
+   },
+   "filled": {
+    "cite_doc_art_any": 0.889,
+    "cite_doc_art_cov": 0.799,
+    "cite_doc_art_cl_cov": 0.744,
+    "precision_doc_art": [
+     0.902,
+     61
+    ]
+   },
+   "per_cat_cov_base_to_filled": {
+    "multi_doc": [
+     0.57,
+     0.74
+    ],
+    "multi_hop": [
+     1.0,
+     1.0
+    ],
+    "table_appendix": [
+     0.1,
+     0.8
+    ],
+    "paraphrase": [
+     1.0,
+     1.0
+    ],
+    "validity_reasoning": [
+     0.43,
+     0.43
+    ]
+   }
+  }
+ },
+ "v2_C_llm_norm": {
+  "dev": {
+   "n_answered": 35,
+   "base": {
+    "cite_doc_art_any": 0.971,
+    "cite_doc_art_cov": 0.957,
+    "cite_doc_art_cl_cov": 0.919,
+    "precision_doc_art": [
+     0.891,
+     55
+    ]
+   },
+   "filled": {
+    "cite_doc_art_any": 0.971,
+    "cite_doc_art_cov": 0.957,
+    "cite_doc_art_cl_cov": 0.919,
+    "precision_doc_art": [
+     0.841,
+     63
+    ]
+   },
+   "per_cat_cov_base_to_filled": {
+    "no_doc_number": [
+     0.95,
+     0.95
+    ],
+    "validity": [
+     0.96,
+     0.96
+    ]
+   }
+  },
+  "holdout": {
+   "n_answered": 33,
+   "base": {
+    "cite_doc_art_any": 1.0,
+    "cite_doc_art_cov": 1.0,
+    "cite_doc_art_cl_cov": 0.985,
+    "precision_doc_art": [
+     1.0,
+     51
+    ]
+   },
+   "filled": {
+    "cite_doc_art_any": 1.0,
+    "cite_doc_art_cov": 1.0,
+    "cite_doc_art_cl_cov": 0.985,
+    "precision_doc_art": [
+     0.912,
+     57
+    ]
+   },
+   "per_cat_cov_base_to_filled": {
+    "no_doc_number": [
+     1.0,
+     1.0
+    ],
+    "validity": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "all": {
+   "n_answered": 68,
+   "base": {
+    "cite_doc_art_any": 0.985,
+    "cite_doc_art_cov": 0.978,
+    "cite_doc_art_cl_cov": 0.951,
+    "precision_doc_art": [
+     0.943,
+     106
+    ]
+   },
+   "filled": {
+    "cite_doc_art_any": 0.985,
+    "cite_doc_art_cov": 0.978,
+    "cite_doc_art_cl_cov": 0.951,
+    "precision_doc_art": [
+     0.875,
+     120
+    ]
+   },
+   "per_cat_cov_base_to_filled": {
+    "no_doc_number": [
+     0.98,
+     0.98
+    ],
+    "validity": [
+     0.98,
+     0.98
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,82 @@
+M2-A-final errors 0 judge ok missing=[]
+M4f errors 0 judge ok missing=[]
+M4g errors 0 judge ok missing=[]
+{
+ "subset_n": 53,
+ "kept_n": 53,
+ "dropped_errors": [],
+ "per_config": {
+  "M2-A-final": {
+   "Perf_sub": 7.112,
+   "A": 0.678,
+   "B": 0.611,
+   "R": 0.843,
+   "J": 0.671,
+   "noabs": 0.829,
+   "unans_abstain": "11/12",
+   "gen_in_tok_mean": 6709,
+   "gen_in_tok_p90": 10912,
+   "gen_out_tok_mean": 217
+  },
+  "M4f": {
+   "Perf_sub": 8.276,
+   "A": 0.818,
+   "B": 0.765,
+   "R": 0.839,
+   "J": 0.817,
+   "noabs": 0.927,
+   "unans_abstain": "11/12",
+   "gen_in_tok_mean": 7484,
+   "gen_in_tok_p90": 12241,
+   "gen_out_tok_mean": 236
+  },
+  "M4g": {
+   "Perf_sub": 8.501,
+   "A": 0.855,
+   "B": 0.802,
+   "R": 0.839,
+   "J": 0.829,
+   "noabs": 0.976,
+   "unans_abstain": "11/12",
+   "gen_in_tok_mean": 8222,
+   "gen_in_tok_p90": 12873,
+   "gen_out_tok_mean": 237
+  }
+ },
+ "paired": {
+  "M4f - M2-A-final": {
+   "dPerf_sub": 1.164,
+   "se_answerable": 0.363,
+   "dJ": 0.146,
+   "dA": 0.14,
+   "d_unans_abstain": 0.0,
+   "win/tie/loss": [
+    13,
+    27,
+    1
+   ]
+  },
+  "M4g - M2-A-final": {
+   "dPerf_sub": 1.389,
+   "se_answerable": 0.432,
+   "dJ": 0.159,
+   "dA": 0.177,
+   "d_unans_abstain": 0.0,
+   "win/tie/loss": [
+    14,
+    24,
+    3
+   ]
+  }
+ },
+ "errors": {
+  "M2-A-final": [],
+  "M4f": [],
+  "M4g": []
+ },
+ "judge_missing": {
+  "M2-A-final": [],
+  "M4f": [],
+  "M4g": []
+ }
+}

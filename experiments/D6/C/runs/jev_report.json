@@ -1,0 +1,136 @@
+{
+ "weak cal dev4+h3": {
+  "n": 90,
+  "pos": 45,
+  "complete": 0.653,
+  "grounded": 0.543,
+  "partial": 0.395,
+  "quality": 0.549,
+  "f_alen": 0.689,
+  "f_qlen": 0.527
+ },
+ "weak chk h4+h5": {
+  "n": 40,
+  "pos": 20,
+  "complete": 0.541,
+  "grounded": 0.48,
+  "partial": 0.619,
+  "quality": 0.565,
+  "f_alen": 0.472,
+  "f_qlen": 0.569
+ },
+ "abstained: answerable vs unanswerable": {
+  "n": 55,
+  "answerable": 9,
+  "complete": 0.572,
+  "grounded": 0.434,
+  "partial": 0.572,
+  "quality": 0.866,
+  "rows_answerable": [
+   [
+    "nodoc_013",
+    0,
+    {
+     "complete": 0.01,
+     "grounded": 0.03,
+     "partial": 0.11,
+     "quality": 0.63
+    }
+   ],
+   [
+    "ho_ta_02",
+    0,
+    {
+     "complete": 0.02,
+     "grounded": 0.34,
+     "partial": 0.01,
+     "quality": 0.99
+    }
+   ],
+   [
+    "h2_pa_10",
+    0,
+    {
+     "complete": 0.06,
+     "grounded": 0.05,
+     "partial": 0.01,
+     "quality": 0.96
+    }
+   ],
+   [
+    "ho_ta_02",
+    1,
+    {
+     "complete": 0.02,
+     "grounded": 0.58,
+     "partial": 0.01,
+     "quality": 0.57
+    }
+   ],
+   [
+    "h2_pa_10",
+    1,
+    {
+     "complete": 0.07,
+     "grounded": 0.1,
+     "partial": 0.02,
+     "quality": 1.18
+    }
+   ],
+   [
+    "h5_pa_14",
+    0,
+    {
+     "complete": 0.02,
+     "grounded": 0.19,
+     "partial": 0.02,
+     "quality": 0.73
+    }
+   ],
+   [
+    "h5_md_16",
+    0,
+    {
+     "complete": 0.01,
+     "grounded": 0.04,
+     "partial": 0.14,
+     "quality": 1.02
+    }
+   ],
+   [
+    "h5_pa_08",
+    1,
+    {
+     "complete": 0.03,
+     "grounded": 0.04,
+     "partial": 0.94,
+     "quality": 1.42
+    }
+   ],
+   [
+    "h5_pa_14",
+    1,
+    {
+     "complete": 0.02,
+     "grounded": 0.15,
+     "partial": 0.02,
+     "quality": 0.82
+    }
+   ]
+  ],
+  "max_unans": {
+   "complete": 0.04,
+   "grounded": 0.79,
+   "partial": 0.03,
+   "quality": 1.11
+  }
+ },
+ "ledger": {
+  "calls": 185,
+  "usd": 0.005513,
+  "in_tok_p50": 699.0,
+  "lat_p50": 0.849,
+  "lat_p95": 0.925,
+  "lat_max": 1.865
+ }
+}

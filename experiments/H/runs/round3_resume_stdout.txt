@@ -1,0 +1,10 @@
+round-3 frozen code unchanged
+{"out": "C:\\LegalRAG\\experiments\\H\\runs\\e06final_s1_M2_holdout2.jsonl", "n": 40, "errors": 0, "abstained": 8, "worl
+{"out": "C:\\LegalRAG\\experiments\\H\\runs\\e06finalc1_s1_M2_holdout2.jsonl", "n": 40, "errors": 0, "abstained": 8, "wo
+runs/e06base_s0_M2_holdout2.jsonl judged 36 mean 1.556 missing []
+runs/e06base_s1_M2_holdout2.jsonl judged 36 mean 1.528 missing []
+runs/e06final_s0_M2_holdout2.jsonl judged 36 mean 1.528 missing []
+runs/e06final_s1_M2_holdout2.jsonl judged 36 mean 1.528 missing []
+runs/e06finalc1_s0_M2_holdout2.jsonl judged 36 mean 1.472 missing []
+runs/e06finalc1_s1_M2_holdout2.jsonl judged 36 mean 1.528 missing []
+ROUND3_RUNS_DONE

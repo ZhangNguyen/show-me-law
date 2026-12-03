@@ -1,0 +1,27 @@
+﻿{"frozen": "C:\\LegalRAG\\experiments\\H\\runs\\FROZEN_d4.json", "files_hashed": 18, "changed": [], "core_files_not_hashed": [], "configs": ["M2-A-final", "M4f", "M4g"]}
+GEN C:\LegalRAG\experiments\H\h_core.py --method M2 --set dev --tag e06final_s0 --cfg <frozen+NONCE>
+GEN C:\LegalRAG\experiments\H\h_core.py --method M2 --set dev --tag e06final_s1 --cfg <frozen+NONCE>
+GEN C:\LegalRAG\experiments\H\h_core.py --method M2 --set dev --tag e06m4f_s0 --cfg <frozen+NONCE>
+GEN C:\LegalRAG\experiments\H\h_core.py --method M2 --set dev --tag e06m4f_s1 --cfg <frozen+NONCE>
+GEN C:\LegalRAG\experiments\H\h_core.py --method M2 --set dev --tag e06m4g_s0 --cfg <frozen+NONCE>
+GEN C:\LegalRAG\experiments\H\h_core.py --method M2 --set dev --tag e06m4g_s1 --cfg <frozen+NONCE>
+JUDGE (sol) 6 files
+
+== dev (n=99) -> C:\LegalRAG\experiments\H2\runs\final_dev.json
+NOTE --map: run files are NOT the frozen configs; suff/token columns are the frozen configs (maths test only)
+config | Perf[ĐO] | Cost[ƯT] | Time[ƯT] | Total gốc ± SE | Total-sửa (R1) | đủ ngữ cảnh[ĐO] | token ctx TB/p90 | Total mẫu
+M2-A-final | 9.37 | 7.908 | 7.947 | 8.649 ± 0.076 | 8.649 | 94/95 | [5980, 10678] | [8.648, 8.65]
+M4f | 9.389 | 8.45 | 8.047 | 8.819 ± 0.076 | 8.819 | 95/95 | [6720, 12539] | [8.838, 8.799]
+M4g | 9.393 | 8.518 | 8.387 | 8.923 ± 0.07 | 8.923 | 95/95 | [7054, 12539] | [8.929, 8.917]
+M4f vs M2-A-final: dPerf +0.019 ± 0.048 (tie (|d|<=2SE)); dTotal +0.17 ± 0.025 (better)
+M4g vs M2-A-final: dPerf +0.023 ± 0.062 (tie (|d|<=2SE)); dTotal +0.274 ± 0.033 (better)
+M4g vs M4f: dPerf +0.004 ± 0.064 (tie (|d|<=2SE)); dTotal +0.104 ± 0.035 (better)
+ALL {"n": 99, "n_ans": 95, "M2-A-final": {"perf_q_mean": 8.302, "A": 0.934, "J": 0.929, "suff": "94/95"}, "M4f": {"perf_q_mean": 8.32, "A": 0.933, "J": 0.932, "suff": "95/95"}, "M4g": {"perf_q_mean": 8.324, "A": 0.939, "J": 0.934, "suff": "95/95"}, "d_M4f": "+0.018 ± 0.046", "d_M4g": "+0.022 ± 0.059"}
+cat:multi_doc {"n": 6, "n_ans": 6, "M2-A-final": {"perf_q_mean": 7.535, "A": 0.722, "J": 0.875, "suff": "6/6"}, "M4f": {"perf_q_mean": 7.5, "A": 0.75, "J": 0.833, "suff": "6/6"}, "M4g": {"perf_q_mean": 7.646, "A": 0.75, "J": 0.875, "suff": "6/6"}, "d_M4f": "-0.035 ± 0.361", "d_M4g": "+0.111 ± 0.300"}
+cat:multi_hop {"n": 6, "n_ans": 6, "M2-A-final": {"perf_q_mean": 8.917, "A": 1.0, "J": 0.917, "suff": "6/6"}, "M4f": {"perf_q_mean": 8.729, "A": 1.0, "J": 0.875, "suff": "6/6"}, "M4g": {"perf_q_mean": 8.521, "A": 0.958, "J": 0.875, "suff": "6/6"}, "d_M4f": "-0.188 ± 0.143", "d_M4g": "-0.396 ± 0.189"}
+cat:no_doc_number {"n": 41, "n_ans": 41, "M2-A-final": {"perf_q_mean": 8.518, "A": 0.927, "J": 0.909, "suff": "40/41"}, "M4f": {"perf_q_mean": 8.479, "A": 0.915, "J": 0.909, "suff": "41/41"}, "M4g": {"perf_q_mean": 8.582, "A": 0.939, "J": 0.921, "suff": "41/41"}, "d_M4f": "-0.040 ± 0.058", "d_M4g": "+0.064 ± 0.119"}
+cat:paraphrase {"n": 5, "n_ans": 5, "M2-A-final": {"perf_q_mean": 8.6, "A": 1.0, "J": 0.9, "suff": "5/5"}, "M4f": {"perf_q_mean": 8.925, "A": 1.0, "J": 0.95, "suff": "5/5"}, "M4g": {"perf_q_mean": 8.525, "A": 1.0, "J": 0.9, "suff": "5/5"}, "d_M4f": "+0.325 ± 0.325", "d_M4g": "-0.075 ± 0.075"}
+cat:table_appendix {"n": 5, "n_ans": 5, "M2-A-final": {"perf_q_mean": 8.7, "A": 1.0, "J": 0.9, "suff": "5/5"}, "M4f": {"perf_q_mean": 8.875, "A": 1.0, "J": 0.95, "suff": "5/5"}, "M4g": {"perf_q_mean": 9.05, "A": 1.0, "J": 1.0, "suff": "5/5"}, "d_M4f": "+0.175 ± 0.429", "d_M4g": "+0.350 ± 0.350"}
+cat:unanswerable {"n": 4, "n_ans": 0, "M2-A-final": {"perf_q_mean": 0.75, "A": NaN, "J": NaN, "suff": "0/0"}, "M4f": {"perf_q_mean": 0.75, "A": NaN, "J": NaN, "suff": "0/0"}, "M4g": {"perf_q_mean": 0.75, "A": NaN, "J": NaN, "suff": "0/0"}, "d_M4f": "+0.000 ± 0.000", "d_M4g": "+0.000 ± 0.000"}
+cat:validity {"n": 27, "n_ans": 27, "M2-A-final": {"perf_q_mean": 8.94, "A": 0.954, "J": 0.972, "suff": "27/27"}, "M4f": {"perf_q_mean": 9.023, "A": 0.963, "J": 0.981, "suff": "27/27"}, "M4g": {"perf_q_mean": 8.935, "A": 0.954, "J": 0.963, "suff": "27/27"}, "d_M4f": "+0.083 ± 0.070", "d_M4g": "-0.005 ± 0.061"}
+cat:validity_reasoning {"n": 5, "n_ans": 5, "M2-A-final": {"perf_q_mean": 8.617, "A": 0.933, "J": 1.0, "suff": "5/5"}, "M4f": {"perf_q_mean": 8.617, "A": 0.933, "J": 1.0, "suff": "5/5"}, "M4g": {"perf_q_mean": 8.617, "A": 0.933, "J": 1.0, "suff": "5/5"}, "d_M4f": "+0.000 ± 0.000", "d_M4g": "+0.000 ± 0.000"}

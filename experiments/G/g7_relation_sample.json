@@ -1,0 +1,413 @@
+[
+ {
+  "rule": "R5",
+  "type": "amended_by",
+  "scope": "partial",
+  "subj": "48/VBHN-VPQH#Điều 44",
+  "obj": "98/QH15",
+  "node": "Điều 44",
+  "src": "[12] Khoản này được sửa đổi, bổ sung theo quy định tại điểm a khoản 7 Điều 11 của Luật số 98/2025/QH15 sửa đổi, bổ sung một số điều của 11 luật về quân sự, quốc phòng, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.",
+  "dates": [
+   "1/7/2025"
+  ],
+  "doc": "48/VBHN-VPQH"
+ },
+ {
+  "rule": "R5",
+  "type": "repealed_by",
+  "scope": "partial",
+  "subj": "11/VBHN-BXD#Điều 17",
+  "obj": "92/ND-CP",
+  "node": "Điều 17",
+  "src": "[15] Điều này được bãi bỏ theo quy định tại điểm a khoản 2 Điều 31 Nghị định số 92/2016/NĐ-CP của Chính phủ quy định về các ngành, nghề kinh doanh có điều kiện trong lĩnh vực hàng không dân dựng, có hiệu lực kể từ ngày 01 tháng 7 năm 2016.",
+  "dates": [
+   "1/7/2016"
+  ],
+  "doc": "11/VBHN-BXD"
+ },
+ {
+  "rule": "R1",
+  "type": "consolidates",
+  "scope": "whole",
+  "subj": "11/VBHN-BXD",
+  "obj": "30/ND-CP",
+  "node": "",
+  "src": "Nghị định số 30/2013/NĐ-CP ngày 08 tháng 4 năm 2013 của Chính phủ về kinh doanh vận chuyển hàng không và hoạt động hàng không chung được sửa đổi, bổ sung bởi:",
+  "dates": [
+   "8/4/2013"
+  ],
+  "doc": "11/VBHN-BXD"
+ },
+ {
+  "rule": "R1",
+  "type": "consolidates",
+  "scope": "whole",
+  "subj": "13/VBHN-BXD",
+  "obj": "100/ND-CP",
+  "node": "",
+  "src": "Nghị định số 100/2024/NĐ-CP ngày 26 tháng 7 năm 2024 của Chính phủ quy định chi tiết một số điều của Luật Nhà ở về phát triển và quản lý nhà ở xã hội, được sửa đổi bởi:",
+  "dates": [
+   "26/7/2024"
+  ],
+  "doc": "13/VBHN-BXD"
+ },
+ {
+  "rule": "R5",
+  "type": "amended_by",
+  "scope": "partial",
+  "subj": "33/VBHN-VPQH#Điều 2",
+  "obj": "144/QH15",
+  "node": "Điều 2",
+  "src": "[2] Khoản này được sửa đổi, bổ sung theo quy định tại điểm a khoản 1 Điều 1 của Luật số 144/2025/QH15 sửa đổi, bổ sung một số điều của Luật Quy hoạch đô thị và nông thôn, có hiệu lực kể từ ngày 01 tháng 01 năm 2026.",
+  "dates": [
+   "1/1/2026"
+  ],
+  "doc": "33/VBHN-VPQH"
+ },
+ {
+  "rule": "R2",
+  "type": "repeals",
+  "scope": "whole",
+  "subj": "18/QD-UBND",
+  "obj": "43/QD-UBND",
+  "node": "Điều 1",
+  "src": "8. Quyết định số 43/2020/QĐ-UBND ngày 02 tháng 12 năm 2020 của UBND tỉnh ban hành Quy chế quản lý, cung cấp và sử dụng thông tin trên Cổng Thông tin điện tử tỉnh Lai Châu.",
+  "dates": [
+   "2/12/2020"
+  ],
+  "doc": "18/QD-UBND"
+ },
+ {
+  "rule": "R3",
+  "type": "repeals",
+  "scope": "whole",
+  "subj": "12/TT-BCT",
+  "obj": "21/TT-BCT",
+  "node": "Điều 1",
+  "src": "13. Thông tư số 21/2020/TT-BCT ngày 09 tháng 9 năm 2020 của Bộ trưởng Bộ Công Thương quy định về trình tự, thủ tục cấp, thu hồi giấy phép hoạt động điện lực.",
+  "dates": [
+   "9/9/2020"
+  ],
+  "doc": "12/TT-BCT"
+ },
+ {
+  "rule": "R5",
+  "type": "amended_by",
+  "scope": "partial",
+  "subj": "48/VBHN-VPQH#Điều 39",
+  "obj": "98/QH15",
+  "node": "Điều 39",
+  "src": "[11] Tên Điều này được sửa đổi, bổ sung theo quy định tại khoản 6 Điều 11 của Luật số 98/2025/QH15 sửa đổi, bổ sung một số điều của 11 luật về quân sự, quốc phòng, có hiệu lực kể từ ngày 01 tháng 7 năm 2025.",
+  "dates": [
+   "1/7/2025"
+  ],
+  "doc": "48/VBHN-VPQH"
+ },
+ {
+  "rule": "R1",
+  "type": "amended_by",
+  "scope": "whole",
+  "subj": "30/QH13",
+  "obj": "35/QH14",
+  "node": "",
+  "src": "1. Luật số 35/2018/QH14 ngày 20 tháng 11 năm 2018 của Quốc hội sửa đổi, bổ sung một số điều của 37 luật có liên quan đến quy hoạch, có hiệu lực kể từ ngày 01 tháng 01 năm 2019;",
+  "dates": [
+   "1/1/2019",
+   "20/11/2018"
+  ],
+  "doc": "48/VBHN-VPQH"
+ },
+ {
+  "rule": "R5",
+  "type": "repealed_by",
+  "scope": "partial",
+  "subj": "33/VBHN-VPQH#Điều 5",
+  "obj": "144/QH15",
+  "node": "Điều 5",
+  "src": "[19] Khoản này được bãi bỏ theo quy định tại khoản 37 Điều 1 của Luật số 144/2025/QH15 sửa đổi, bổ sung một số điều của Luật Quy hoạch đô thị và nông thôn, có hiệu lực kể từ ngày 01 tháng 01 năm 2026.",
+  "dates": [
+   "1/1/2026"
+  ],
+  "doc": "33/VBHN-VPQH"
+ },
+ {
+  "rule": "R3",
+  "type": "repeals",
+  "scope": "whole",
+  "subj": "789/QD-UBND",
+  "obj": "14/QD-UBND",
+  "node": "Điều 1",
+  "src": "6. Quyết định số 14/2022/QĐ-UBND ngày 07/4/2022 của UBND tỉnh Quảng Bình về sửa đổi, bổ sung, bãi bỏ một số điều tại Quy định phân công, phân cấp quản lý tổ chức bộ máy, biên chế, số lượng người làm việc, vị trí việc làm của tỉnh Quảng Bình ban hành kèm theo Q",
+  "dates": [
+   "23/11/2021",
+   "7/4/2022"
+  ],
+  "doc": "789/QD-UBND"
+ },
+ {
+  "rule": "R5",
+  "type": "amended_by",
+  "scope": "partial",
+  "subj": "49/VBHN-VPQH#Điều 28",
+  "obj": "118/QH15",
+  "node": "Điều 28",
+  "src": "[14] Cụm từ “Bộ Giao thông vận tải” được thay thế bằng cụm từ “Bộ Xây dựng” theo quy định tại khoản 8 Điều 8 của Luật số 118/2025/QH15 sửa đổi, bổ sung một số điều của 10 luật có liên quan đến an ninh, trật tự, có hiệu lực kể từ ngày 01 tháng 7 năm 2026.",
+  "dates": [
+   "1/7/2026"
+  ],
+  "doc": "49/VBHN-VPQH"
+ },
+ {
+  "rule": "R1",
+  "type": "amended_by",
+  "scope": "whole",
+  "subj": "125/ND-CP",
+  "obj": "288/ND-CP",
+  "node": "",
+  "src": "1. Nghị định số 288/2025/NĐ-CP ngày 05 tháng 11 năm 2025 của Chính phủ quy định về quản lý tàu bay không người lái và phương tiện bay khác, có hiệu lực kể từ ngày 05 tháng 11 năm 2025.",
+  "dates": [
+   "5/11/2025"
+  ],
+  "doc": "12/VBHN-BXD"
+ },
+ {
+  "rule": "R3",
+  "type": "repeals",
+  "scope": "whole",
+  "subj": "18/QD-UBND",
+  "obj": "12/QD-UBND",
+  "node": "Điều 1",
+  "src": "13. Quyết định số 12/2024/QĐ-UBND ngày 05 tháng 4 năm 2024 của UBND tỉnh ban hành Quy chế quản lý và sử dụng kinh phí thực hiện chính sách, chế độ ưu đãi người có công với cách mạng trên địa bàn tỉnh Lai Châu.",
+  "dates": [
+   "5/4/2024"
+  ],
+  "doc": "18/QD-UBND"
+ },
+ {
+  "rule": "R3",
+  "type": "repeals",
+  "scope": "whole",
+  "subj": "18/QD-UBND",
+  "obj": "62/QD-UB",
+  "node": "Điều 1",
+  "src": "2. Quyết định số 62/2004/QĐ-UB ngày 20 tháng 8 năm 2004 của UBND tỉnh về việc công nhận Trung tâm huyện lỵ huyện Phong Thổ tại Pa So là đô thị loại V.",
+  "dates": [
+   "20/8/2004"
+  ],
+  "doc": "18/QD-UBND"
+ },
+ {
+  "rule": "R5",
+  "type": "amended_by",
+  "scope": "partial",
+  "subj": "29/VBHN-VPQH#Điều 19",
+  "obj": "59/QH14",
+  "node": "Điều 19",
+  "src": "[10] Cụm từ “doanh nghiệp nhà nước” được thay thế bằng cụm từ “doanh nghiệp do Nhà nước nắm giữ 100% vốn điều lệ” theo quy định tại khoản 3 Điều 217 của Luật Doanh nghiệp số 59/2020/QH14, có hiệu lực kể từ ngày 01 tháng 01 năm 2021.",
+  "dates": [
+   "1/1/2021"
+  ],
+  "doc": "29/VBHN-VPQH"
+ },
+ {
+  "rule": "R5",
+  "type": "amended_by",
+  "scope": "partial",
+  "subj": "49/VBHN-VPQH#Điều 52",
+  "obj": "118/QH15",
+  "node": "Điều 52",
+  "src": "[33] Cụm từ “Bộ Giao thông vận tải” được thay thế bằng cụm từ “Bộ Xây dựng” theo quy định tại khoản 8 Điều 8 của Luật số 118/2025/QH15 sửa đổi, bổ sung một số điều của 10 luật có liên quan đến an ninh, trật tự, có hiệu lực kể từ ngày 01 tháng 7 năm 2026.",
+  "dates": [
+   "1/7/2026"
+  ],
+  "doc": "49/VBHN-VPQH"
+ },
+ {
+  "rule": "R3",
+  "type": "repeals",
+  "scope": "whole",
+  "subj": "18/QD-UBND",
+  "obj": "45/QD-UBND",
+  "node": "Điều 1",
+  "src": "9. Quyết định số 45/2020/QĐ-UBND ngày 15 tháng 12 năm 2020 của UBND tỉnh về Giao Kế hoạch phát triển kinh tế - xã hội 5 năm giai đoạn 2021-2025.",
+  "dates": [
+   "15/12/2020"
+  ],
+  "doc": "18/QD-UBND"
+ },
+ {
+  "rule": "R1",
+  "type": "consolidates",
+  "scope": "whole",
+  "subj": "49/VBHN-VPQH",
+  "obj": "35/QH15",
+  "node": "",
+  "src": "Luật Đường bộ số 35/2024/QH15 ngày 27 tháng 6 năm 2024 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 01 năm 2025, được sửa đổi, bổ sung bởi:",
+  "dates": [
+   "1/1/2025",
+   "27/6/2024"
+  ],
+  "doc": "49/VBHN-VPQH"
+ },
+ {
+  "rule": "R2",
+  "type": "replaces",
+  "scope": "whole",
+  "subj": "11/QD-UBND",
+  "obj": "66/QD-UBND",
+  "node": "Điều 2",
+  "src": "e) Quyết định số 66/2025/QĐ-UBND ngày 20 tháng 6 năm 2025 của Ủy ban nhân dân tỉnh Bà Rịa – Vũng Tàu quy định về tỷ lệ quy đổi, điều kiện bồi thường bằng đất có mục đích sử dụng khác với loại đất thu hồi hoặc bằng nhà ở để bồi thường cho người có đất thu hồi; ",
+  "dates": [
+   "20/6/2025"
+  ],
+  "doc": "11/QD-UBND"
+ },
+ {
+  "rule": "R5",
+  "type": "amended_by",
+  "scope": "partial",
+  "subj": "10/VBHN-BXD#Điều 26",
+  "obj": "89/ND-CP",
+  "node": "Điều 26",
+  "src": "[38] Điều này được bổ sung theo quy định tại khoản 21 Điều 1 của Nghị định số 89/2019/NĐ-CP ngày 15 tháng 11 năm 2019 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 92/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định về các ngành, nghề k",
+  "dates": [
+   "1/1/2020",
+   "1/7/2016",
+   "15/11/2019",
+   "8/4/2013"
+  ],
+  "doc": "10/VBHN-BXD"
+ },
+ {
+  "rule": "R1",
+  "type": "amended_by",
+  "scope": "whole",
+  "subj": "30/QH13",
+  "obj": "112/QH15",
+  "node": "",
+  "src": "3. Luật Quy hoạch số 112/2025/QH15 ngày 10 tháng 12 năm 2025 của Quốc hội, có hiệu lực kể từ ngày 01 tháng 3 năm 2026.",
+  "dates": [
+   "1/3/2026",
+   "10/12/2025"
+  ],
+  "doc": "48/VBHN-VPQH"
+ },
+ {
+  "rule": "R3",
+  "type": "repeals",
+  "scope": "whole",
+  "subj": "12/TT-BCT",
+  "obj": "15/TT-BCT",
+  "node": "Điều 1",
+  "src": "8. Thông tư số 15/2014/TT-BCT ngày 28 tháng 5 năm 2014 của Bộ trưởng Bộ Công Thương quy định về mua bán công suất phản kháng.",
+  "dates": [
+   "28/5/2014"
+  ],
+  "doc": "12/TT-BCT"
+ },
+ {
+  "rule": "R2",
+  "type": "repeals",
+  "scope": "whole",
+  "subj": "18/QD-UBND",
+  "obj": "46/QD-UBND",
+  "node": "Điều 1",
+  "src": "14. Quyết định số 46/2024/QĐ-UBND ngày 04 tháng 10 năm 2024 của UBND tỉnh Ban hành Quy định về tiêu chuẩn một số chức danh lãnh đạo, quản lý các tổ chức hội cấp tỉnh; chi cục và tương đương; đơn vị sự nghiệp và doanh nghiệp Nhà nước thuộc UBND tỉnh.",
+  "dates": [
+   "4/10/2024"
+  ],
+  "doc": "18/QD-UBND"
+ },
+ {
+  "rule": "R5",
+  "type": "repealed_by",
+  "scope": "partial",
+  "subj": "33/VBHN-VPQH#Điều 29",
+  "obj": "144/QH15",
+  "node": "Điều 29",
+  "src": "[67] Khoản này được bãi bỏ theo quy định tại khoản 37 Điều 1 của Luật số 144/2025/QH15 sửa đổi, bổ sung một số điều của Luật Quy hoạch đô thị và nông thôn, có hiệu lực kể từ ngày 01 tháng 01 năm 2026.",
+  "dates": [
+   "1/1/2026"
+  ],
+  "doc": "33/VBHN-VPQH"
+ },
+ {
+  "rule": "R5",
+  "type": "amended_by",
+  "scope": "partial",
+  "subj": "10/VBHN-BXD#Điều 27",
+  "obj": "89/ND-CP",
+  "node": "Điều 27",
+  "src": "[39] Điều này được bổ sung theo quy định tại khoản 22 Điều 1 của Nghị định số 89/2019/NĐ-CP ngày 15 tháng 11 năm 2019 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 92/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định về các ngành, nghề k",
+  "dates": [
+   "1/1/2020",
+   "1/7/2016",
+   "15/11/2019",
+   "8/4/2013"
+  ],
+  "doc": "10/VBHN-BXD"
+ },
+ {
+  "rule": "R5",
+  "type": "repealed_by",
+  "scope": "partial",
+  "subj": "11/VBHN-BXD#Điều 26",
+  "obj": "14/ND-CP",
+  "node": "Điều 26",
+  "src": "[23] Khoản này được bãi bỏ theo quy định tại khoản 1 Điều 117 của Nghị định số 14/2026/NĐ-CP của Chính phủ sửa đổi, bổ sung một số điều của các Nghị định để cắt giảm, đơn giản hóa thủ tục hành chính liên quan đến hoạt động sản xuất, kinh doanh thuộc phạm vi qu",
+  "dates": [
+   "15/1/2026"
+  ],
+  "doc": "11/VBHN-BXD"
+ },
+ {
+  "rule": "R2",
+  "type": "repeals",
+  "scope": "partial",
+  "subj": "20/TT-BTC",
+  "obj": "119/TT-BTC",
+  "node": "Điều 10",
+  "src": "b) Điều 6 Thông tư số 119/2014/TT-BTC ngày 25 tháng 8 năm 2014 của Bộ trưởng Bộ Tài chính sửa đổi, bổ sung một số điều của Thông tư số 156/2013/TT-BTC ngày 06 tháng 11 năm 2013, Thông tư số 111/2013/TT-BTC ngày 15 tháng 8 năm 2013, Thông tư số 219/2013/TT-BTC ",
+  "dates": [
+   "10/1/2013",
+   "15/8/2013",
+   "17/6/2011",
+   "18/6/2014",
+   "25/8/2014",
+   "31/12/2013",
+   "31/3/2014",
+   "6/11/2013"
+  ],
+  "doc": "20/TT-BTC"
+ },
+ {
+  "rule": "R2",
+  "type": "replaces",
+  "scope": "whole",
+  "subj": "972/QD-UBND",
+  "obj": "2024/QD-UBND",
+  "node": "Điều 2",
+  "src": "Quyết định này có hiệu lực thi hành kể từ ngày ký và thay thế Quyết định số 2024/QĐ-UBND ngày 30/3/2017 của Ủy ban nhân dân thành phố Hà Nội về việc ban hành Quy chế về tổ chức và hoạt động của Quỹ phòng, chống thiên tai thành phố Hà Nội.",
+  "dates": [
+   "30/3/2017",
+   "ký"
+  ],
+  "doc": "972/QD-UBND"
+ },
+ {
+  "rule": "R5",
+  "type": "amended_by",
+  "scope": "partial",
+  "subj": "10/VBHN-BXD#Điều 6",
+  "obj": "89/ND-CP",
+  "node": "Điều 6",
+  "src": "[5] Điều này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 1 của Nghị định số 89/2019/NĐ-CP ngày 15 tháng 11 năm 2019 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 92/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định về các ngành,",
+  "dates": [
+   "1/1/2020",
+   "1/7/2016",
+   "15/11/2019",
+   "8/4/2013"
+  ],
+  "doc": "10/VBHN-BXD"
+ }
+]

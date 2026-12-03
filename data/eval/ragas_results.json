@@ -1,0 +1,614 @@
+{
+  "summary": {
+    "num_samples": 25,
+    "metrics": {
+      "faithfulness": 0.6263471673254282,
+      "answer_relevancy": 0.4517481642287678,
+      "context_precision": 0.9234999999375292,
+      "context_recall": 0.8466666666666667,
+      "answer_correctness": 0.5533890201327898
+    }
+  },
+  "samples": [
+    {
+      "id": "basic_001",
+      "question": "Nghị quyết 10/2026/NQ-CP quy định về việc tiếp tục áp dụng những loại văn bản nào?",
+      "answer": "Điều 1 trong văn bản 10/2026/NQ-CP quy định: Điều 1. Phạm vi điều chỉnh\n1. Nghị quyết này quy định về việc tiếp tục áp dụng các nghị định của Chính phủ, quyết định của Thủ tướng Chính phủ quy định chi tiết, quy định biện pháp cụ thể để tổ chức, hướng dẫn thi hành một số luật đã được sửa đổi, bổ sung hoặc thay thế từ ngày 01 tháng 01 năm 2026 và từ ngày 01 tháng 3 năm 2026 cho đến khi có văn bản của cơ quan nhà nước có thẩm quyền thay thế hoặc bãi bỏ.\n2. Ban hành kèm theo Nghị quyết này Danh mục nghị định của Chính phủ, quyết định của Thủ tướng Chính phủ được tiếp tục áp dụng toàn bộ hoặc một phần.",
+      "ground_truth": "Nghị quyết 10/2026/NQ-CP quy định việc tiếp tục áp dụng các nghị định của Chính phủ và quyết định của Thủ tướng Chính phủ quy định chi tiết, quy định biện pháp cụ thể để tổ chức, hướng dẫn thi hành một số luật đã được sửa đổi, bổ sung hoặc thay thế.",
+      "latency_ms": 29813.09,
+      "metrics": {
+        "faithfulness": {
+          "score": 1.0
+        },
+        "answer_relevancy": {
+          "score": 0.6022157575395163
+        },
+        "context_precision": {
+          "score": 0.99999999995
+        },
+        "context_recall": {
+          "score": 1.0
+        },
+        "answer_correctness": {
+          "score": 0.4217851606094226
+        }
+      }
+    },
+    {
+      "id": "basic_002",
+      "question": "Theo Nghị quyết 10/2026/NQ-CP, Bộ Tài chính và Bộ Giáo dục và Đào tạo phải trình văn bản sửa đổi, thay thế hoặc bãi bỏ trước thời hạn nào?",
+      "answer": "Theo Nghị quyết 10/2026/NQ-CP, Bộ Tài chính và Bộ Giáo dục và Đào tạo phải trình văn bản sửa đổi, thay thế hoặc bãi bỏ các văn bản trong Danh mục ban hành kèm theo Nghị quyết này trước ngày 01 tháng 4 năm\n2026. Căn cứ này được nêu rõ tại Điều 3, Khoản 2 của Nghị quyết.",
+      "ground_truth": "Bộ Tài chính và Bộ Giáo dục và Đào tạo phải xây dựng, trình Chính phủ, Thủ tướng Chính phủ ban hành văn bản để sửa đổi, bổ sung, thay thế hoặc bãi bỏ các văn bản trong Danh mục trước ngày 01 tháng 4 năm 2026.",
+      "latency_ms": 27994.29,
+      "metrics": {
+        "faithfulness": {
+          "score": 0.3333333333333333
+        },
+        "answer_relevancy": {
+          "score": 0.5658749549561214
+        },
+        "context_precision": {
+          "score": 0.9999999999
+        },
+        "context_recall": {
+          "score": 1.0
+        },
+        "answer_correctness": {
+          "score": 0.4412449643819269
+        }
+      }
+    },
+    {
+      "id": "basic_003",
+      "question": "Quyết định 11/2026/QĐ-UBND của Thành phố Hồ Chí Minh ban hành quy định về nội dung gì?",
+      "answer": "Quyết định 11/2026/QĐ-UBND của Thành phố Hồ Chí Minh ban hành quy định về bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất trên địa bàn Thành phố Hồ Chí Minh. Căn cứ theo Điều 1 của Quyết định này, nội dung quy định được ban hành kèm theo quyết định.",
+      "ground_truth": "Quyết định 11/2026/QĐ-UBND ban hành Quy định về bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất trên địa bàn Thành phố Hồ Chí Minh.",
+      "latency_ms": 33497.87,
+      "metrics": {
+        "faithfulness": {
+          "score": 0.5
+        },
+        "answer_relevancy": {
+          "score": 0.7846056415504895
+        },
+        "context_precision": {
+          "score": 0.9999999999
+        },
+        "context_recall": {
+          "score": 1.0
+        },
+        "answer_correctness": {
+          "score": 0.4491988062833202
+        }
+      }
+    },
+    {
+      "id": "basic_004",
+      "question": "Theo Quyết định 11/2026/QĐ-UBND, Quyết định 42/2024/QĐ-UBND bị thay thế là của địa phương nào?",
+      "answer": "Điều 2 trong văn bản 11/2026/QĐ-UBND quy định: Điều 2. Hiệu lực thi hành\n1. Quyết định này có hiệu lực thi hành kể từ ngày ký.\n2. Quyết định này thay thế các Quyết định:",
+      "ground_truth": "Quyết định 42/2024/QĐ-UBND ngày 18 tháng 10 năm 2024 bị thay thế là của Ủy ban nhân dân tỉnh Bình Dương.",
+      "latency_ms": 28675.08,
+      "metrics": {
+        "faithfulness": {
+          "score": 0.0
+        },
+        "answer_relevancy": {
+          "score": 0.5947920387954492
+        },
+        "context_precision": {
+          "score": 0.0
+        },
+        "context_recall": {
+          "score": 0.0
+        },
+        "answer_correctness": {
+          "score": 0.14745187031791734
+        }
+      }
+    },
+    {
+      "id": "basic_005",
+      "question": "Thông tư 12/2026/TT-BCT bãi bỏ nhóm văn bản nào?",
+      "answer": "Điều 1 trong văn bản 12/2026/TT-BCT quy định: Điều 1. Bãi bỏ toàn bộ một số văn bản quy phạm pháp luật thuộc thẩm quyền của Bộ trưởng Bộ Công Thương\n1. Quyết định số 69/2003/QĐ-BCN ngày 25 tháng 4 năm 2003 của Bộ trưởng Bộ Công nghiệp về việc ban hành quy định kiểm kê than tồn kho.\n2. Quyết định số 07/2006/QĐ-BCN ngày 11 tháng 4 năm 2006 của Bộ trưởng Bộ Công nghiệp về việc quy định tiêu chuẩn kỹ thuật và điều kiện sử dụng điện làm phương tiện bảo vệ trực tiếp.\n3. Quyết định số 44/2006/QĐ-BCN ngày 08 tháng 12 năm 2006 của Bộ trưởng Bộ Công nghiệp quy định kỹ thuật điện nông thôn.\n4. Thông tư số 40/2010/TT-BCT ngày 13 tháng 12 năm 2010 của Bộ trưởng Bộ Công Thương quy định về trình tự, thủ tục giải quyết tranh chấp trên thị trường điện lực.\n5. Thông tư số 43/2010/TT-BCT ngày 29 tháng 12 năm 2010 của Bộ trưởng Bộ Công Thương quy định công tác quản lý an toàn trong ngành Công Thương.\n6. Thông tư số 45/2012/TT-BCT ngày 28 tháng 12 năm 2012 của Bộ trưởng Bộ Công Thương quy định về hoạt động kiểm tra chất lượng, an toàn thực phẩm trong quá trình sản xuất thực phẩm thuộc trách nhiệm quản lý nhà nước của Bộ Công Thương.\n7. Thông tư số 14/2013/TT-BCT ngày 15 tháng 7 năm 2013 của Bộ trưởng Bộ Công Thương quy định về điều kiện kinh doanh than.\n8. Thông tư số 15/2014/TT-BCT ngày 28 tháng 5 năm 2014 của Bộ trưởng Bộ Công Thương quy định về mua bán công suất phản kháng.\n9. Thông tư số 06/2015/TT-BCT ngày 23 tháng 4 năm 2015 của Bộ trưởng Bộ Công Thương sửa đổi, bổ sung một số thông tư của Bộ Công Thương về thủ tục hành chính trong lĩnh vực hóa chất, điện lực và hoạt động mua bán hàng hóa qua sở giao dịch hàng hóa.\n10. Thông tư số 33/2015/TT-BCT ngày 27 tháng 10 năm 2015 của Bộ trưởng Bộ Công Thương quy định về kiểm định an toàn kỹ thuật các thiết bị, dụng cụ điện.\n11. Thông tư số 24/2016/TT-BCT ngày 30 tháng 11 năm 2016 của Bộ trưởng Bộ Công Thương quy định một số nội dung về rút ngắn thời gian tiếp cận điện năng.\n12. Thông tư số 13/2017/TT-BCT ngày 03 tháng 8 năm 2017 của Bộ trưởng Bộ Công Thương sửa đổi, bổ sung một số điều của Thông tư số 56/2014/TT-BCT quy định phương pháp xác định giá phát điện, trình tự kiểm tra hợp đồng mua bán điện; Thông tư số 30/2014/TT-BCT quy định vận hành thị trường phát điện cạnh tranh và Thông tư số 57/2014/TT-BCT quy định phương pháp, trình tự xây dựng và ban hành khung giá phát điện.\n13. Thông tư số 21/2020/TT-BCT ngày 09 tháng 9 năm 2020 của Bộ trưởng Bộ Công Thương quy định về trình tự, thủ tục cấp, thu hồi giấy phép hoạt động điện lực.\n14. Thông tư số 05/2021/TT-BCT ngày 02 tháng 8 năm 2021 của Bộ trưởng Bộ Công Thương quy định chi tiết một số nội dung về an toàn điện.\n15. Thông tư số 13/2022/TT-BCT ngày 25 tháng 8 năm 2022 của Bộ trưởng Bộ Công Thương ban hành Thông tư bãi bỏ khoản 6 Điều 7 Thông tư số 05/2021/TT-BCT ngày 02 tháng 8 năm 2021 của Bộ trưởng Bộ Công Thương quy định chi tiết một số nội dung về an toàn điện.\n16. Thông tư số 10/2023/TT-BCT ngày 21 tháng 4 năm 2023 của Bộ trưởng Bộ Công Thương sửa đổi, bổ sung một số điều của Thông tư 21/2020/TT-BCT ngày 09 tháng 9 năm 2020 của Bộ trưởng Bộ Công Thương quy định về trình tự, thủ tục cấp giấy phép hoạt động điện lực.\n17. Thông tư số 16/2023/TT-BCT ngày 31 tháng 8 năm 2023 của Bộ trưởng Bộ Công Thương hướng dẫn về hợp đồng mua bán điện phục vụ mục đích sinh hoạt.\n18. Thông tư số 12/2024/TT-BCT ngày 01 tháng 8 năm 2024 của Bộ trưởng Bộ Công Thương sửa đổi, bổ sung một số Thông tư của Bộ trưởng Bộ Công Thương liên quan đến điều độ, vận hành hệ thống điện quốc gia và thị trường điện.\n19. Thông tư liên tịch số 16/2011/TTLT-BCT-BNV ngày 05 tháng 4 năm 2011 của Bộ trưởng Bộ Công Thương, Bộ trưởng Bộ Nội vụ hướng dẫn chức năng, nhiệm vụ, quyền hạn, cơ cấu tổ chức và biên chế của Trung tâm khuyến công và tư vấn phát triển công nghiệp trực thuộc Sở Công Thương.\n20. Thông tư liên tịch số 29/2011/TTLT-BCT-BTC ngày 04 tháng 8 năm 2011 của Bộ trưởng Bộ Công Thương, Bộ trưởng Bộ Tài chính hướng dẫn tổ chức phối hợp kiểm tra giữa cơ quan Quản lý thị trường và cơ quan Quản lý giá.\n21. Thông tư liên tịch số 36/2012/TTLT-BCT-BCA-BTP-BYT-TANDTC-VKSNDTC ngày 07 tháng 12 năm 2012 của Bộ trưởng Bộ Công Thương, Bộ trưởng Bộ Công an, Bộ trưởng Bộ Tư pháp, Bộ trưởng Bộ Y tế, Chánh án Tòa án nhân dân tối cao, Viện trưởng Viện kiểm sát nhân dân tối cao hướng dẫn xử lý vi phạm về kinh doanh rượu nhập lậu, sản phẩm thuốc lá và nguyên liệu thuốc lá nhập lậu.\n22. Thông tư liên tịch số 27/2015/TTLT-BCT-BCA-VKSNDTC-TANDTC ngày 17 tháng 8 năm 2015 của Bộ trưởng Bộ Công Thương, Bộ trưởng Bộ Công an, Viện trưởng Viện kiểm sát nhân dân tối cao, Chánh án Tòa án nhân dân tối cao về việc hướng dẫn chuyển hồ sơ vụ trộm cắp điện để truy cứu trách nhiệm hình sự.",
+      "ground_truth": "Thông tư 12/2026/TT-BCT bãi bỏ toàn bộ một số văn bản quy phạm pháp luật thuộc thẩm quyền của Bộ trưởng Bộ Công Thương.",
+      "latency_ms": 27091.9,
+      "metrics": {
+        "faithfulness": {
+          "score": 0.21739130434782608
+        },
+        "answer_relevancy": {
+          "score": 0.6403943137093477
+        },
+        "context_precision": {
+          "score": 0.99999999998
+        },
+        "context_recall": {
+          "score": 1.0
+        },
+        "answer_correctness": {
+          "score": 0.22163798872370766
+        }
+      }
+    },
+    {
+      "id": "basic_006",
+      "question": "Nghị định 75/2026/NĐ-CP quy định chế độ tự chủ, tự chịu trách nhiệm về nội dung gì?",
+      "answer": "Nghị định 75/2026/NĐ-CP quy định chế độ tự chủ, tự chịu trách nhiệm về quản lý, sử dụng kinh phí quản lý hành chính của cơ quan nhà nước. Căn cứ này được nêu rõ trong Điều 1, Khoản 1 của Nghị định.",
+      "ground_truth": "Nghị định 75/2026/NĐ-CP quy định chế độ tự chủ, tự chịu trách nhiệm về quản lý, sử dụng kinh phí quản lý hành chính của cơ quan nhà nước.",
+      "latency_ms": 28062.01,
+      "metrics": {
+        "faithfulness": {
+          "score": 0.5
+        },
+        "answer_relevancy": {
+          "score": 0.5703385212839307
+        },
+        "context_precision": {
+          "score": 0.9999999999
+        },
+        "context_recall": {
+          "score": 1.0
+        },
+        "answer_correctness": {
+          "score": 0.8963531676146679
+        }
+      }
+    },
+    {
+      "id": "basic_007",
+      "question": "Theo Nghị định 75/2026/NĐ-CP, Mặt trận Tổ quốc Việt Nam được xem xét áp dụng Nghị định này trong trường hợp nào?",
+      "answer": "Điều 1 trong văn bản 75/2026/NĐ-CP quy định: Điều 1. Phạm vi điều chỉnh\n1. Nghị định này quy định chế độ tự chủ, tự chịu trách nhiệm về quản lý, sử dụng kinh phí quản lý hành chính của cơ quan nhà nước.\n2. Nghị định này không điều chỉnh đối với:",
+      "ground_truth": "Mặt trận Tổ quốc Việt Nam, gồm cơ quan Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam và cơ quan Ủy ban Mặt trận Tổ quốc Việt Nam các cấp, được cơ quan có thẩm quyền giao kinh phí quản lý hành chính thì xem xét tự quyết định việc áp dụng các quy định tại Nghị định này.",
+      "latency_ms": 35912.82,
+      "metrics": {
+        "faithfulness": {
+          "score": 0.0
+        },
+        "answer_relevancy": {
+          "score": 0.5751800670782522
+        },
+        "context_precision": {
+          "score": 0.9999999999
+        },
+        "context_recall": {
+          "score": 1.0
+        },
+        "answer_correctness": {
+          "score": 0.3281296960731969
+        }
+      }
+    },
+    {
+      "id": "basic_008",
+      "question": "Quyết định 423/QĐ-BVHTTDL ban hành văn bản kèm theo nào?",
+      "answer": "Quyết định 423/QĐ-BVHTTDL ban hành kèm theo Bộ Quy tắc ứng xử văn hóa trên môi trường số. Căn cứ này được nêu rõ trong Điều 1 của văn bản.",
+      "ground_truth": "Quyết định 423/QĐ-BVHTTDL ban hành kèm theo Bộ Quy tắc ứng xử văn hóa trên môi trường số.",
+      "latency_ms": 30960.67,
+      "metrics": {
+        "faithfulness": {
+          "score": 0.5
+        },
+        "answer_relevancy": {
+          "score": 0.6971400368370141
+        },
+        "context_precision": {
+          "score": 0.9999999999
+        },
+        "context_recall": {
+          "score": 1.0
+        },
+        "answer_correctness": {
+          "score": 0.7358689146316149
+        }
+      }
+    },
+    {
+      "id": "basic_009",
+      "question": "Bộ Quy tắc ứng xử văn hóa trên môi trường số áp dụng cho bao nhiêu nhóm đối tượng?",
+      "answer": "Điều 1 trong văn bản 423/QD-BVHTTDL quy định: Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng\n1. Phạm vi điều chỉnh Bộ Quy tắc ứng xử văn hóa trên môi trường số (sau đây gọi tắt là Bộ Quy tắc): Quy định quy tắc ứng xử văn hóa của cá nhân, tổ chức khi tham gia hoạt động trên môi trường số.\n2. Đối tượng áp dụng: Bộ Quy tắc áp dụng cho 05 nhóm đối tượng gồm: (a) Cá nhân; (b) Tổ chức, doanh nghiệp cung cấp dịch vụ mạng xã hội, nền tảng số trong và ngoài nước; (c) Nhà cung cấp dịch vụ Internet; (d) Cơ quan báo chí, cơ quan báo chí hoạt động phát thanh, truyền hình, công ty truyền thông, người kinh doanh dịch vụ quảng cáo, công ty tổ chức nghệ thuật biểu diễn; (e) Cơ quan, tổ chức, doanh nghiệp khác.",
+      "ground_truth": "Bộ Quy tắc ứng xử văn hóa trên môi trường số áp dụng cho 05 nhóm đối tượng.",
+      "latency_ms": 33717.51,
+      "metrics": {
+        "faithfulness": {
+          "score": 0.875
+        },
+        "answer_relevancy": {
+          "score": 0.2789607873004113
+        },
+        "context_precision": {
+          "score": 0.49999999995
+        },
+        "context_recall": {
+          "score": 1.0
+        },
+        "answer_correctness": {
+          "score": 0.3153040104176552
+        }
+      }
+    },
+    {
+      "id": "basic_010",
+      "question": "Quyết định 433/QĐ-TTg phê duyệt đề án nào?",
+      "answer": "Quyết định 433/QĐ-TTg phê duyệt Đề án “Chuyển đổi số các doanh nghiệp nhỏ và vừa giai đoạn 2026 - 2030” (sau đây gọi tắt là Đề án). Căn cứ theo Điều 1 của văn bản, nội dung này được nêu rõ.",
+      "ground_truth": "Quyết định 433/QĐ-TTg phê duyệt Đề án “Chuyển đổi số các doanh nghiệp nhỏ và vừa giai đoạn 2026 - 2030”.",
+      "latency_ms": 27827.17,
+      "metrics": {
+        "faithfulness": {
+          "score": 0.6666666666666666
+        },
+        "answer_relevancy": {
+          "score": 0.4748287257323674
+        },
+        "context_precision": {
+          "score": 0.9999999999
+        },
+        "context_recall": {
+          "score": 1.0
+        },
+        "answer_correctness": {
+          "score": 0.5972366174860335
+        }
+      }
+    },
+    {
+      "id": "basic_011",
+      "question": "Quyết định 437/QĐ-TTg ban hành kế hoạch triển khai thi hành luật nào?",
+      "answer": "Quyết định 437/QĐ-TTg ban hành kế hoạch triển khai thi hành Luật An ninh mạng số 116/2025/QH15 ngày 10 tháng 12 năm\n2025. Căn cứ này được nêu rõ tại Điều 1 của văn bản.",
+      "ground_truth": "Quyết định 437/QĐ-TTg ban hành Kế hoạch triển khai thi hành Luật An ninh mạng số 116/2025/QH15 ngày 10 tháng 12 năm 2025.",
+      "latency_ms": 27572.04,
+      "metrics": {
+        "faithfulness": {
+          "score": 0.3333333333333333
+        },
+        "answer_relevancy": {
+          "score": 0.5075644172284203
+        },
+        "context_precision": {
+          "score": 0.9999999999
+        },
+        "context_recall": {
+          "score": 1.0
+        },
+        "answer_correctness": {
+          "score": 0.7416366382724522
+        }
+      }
+    },
+    {
+      "id": "basic_012",
+      "question": "Quyết định 438/QĐ-TTg phê duyệt chiến lược phát triển, ứng dụng năng lượng nguyên tử đến năm nào và tầm nhìn đến năm nào?",
+      "answer": "Quyết định 438/QĐ-TTg phê duyệt Chiến lược phát triển, ứng dụng năng lượng nguyên tử vì mục đích hòa bình đến năm 2035, tầm nhìn đến năm\n2050. Căn cứ theo Điều 1 của văn bản.",
+      "ground_truth": "Quyết định 438/QĐ-TTg phê duyệt Chiến lược phát triển, ứng dụng năng lượng nguyên tử vì mục đích hòa bình đến năm 2035, tầm nhìn đến năm 2050.",
+      "latency_ms": 28923.63,
+      "metrics": {
+        "faithfulness": {
+          "score": 0.6666666666666666
+        },
+        "answer_relevancy": {
+          "score": 0.6025978110572839
+        },
+        "context_precision": {
+          "score": 0.9999999999
+        },
+        "context_recall": {
+          "score": 1.0
+        },
+        "answer_correctness": {
+          "score": 0.8402260816352114
+        }
+      }
+    },
+    {
+      "id": "basic_013",
+      "question": "Quyết định 586/QĐ-BYT phê duyệt kế hoạch triển khai nội dung gì trong năm 2026?",
+      "answer": "Quyết định 586/QĐ-BYT phê duyệt Kế hoạch triển khai hồ sơ bệnh án điện tử tại các cơ sở khám bệnh, chữa bệnh trên toàn quốc năm\n2026. Căn cứ theo Điều 1 của Quyết định này.",
+      "ground_truth": "Quyết định 586/QĐ-BYT phê duyệt Kế hoạch triển khai hồ sơ bệnh án điện tử tại các cơ sở khám bệnh, chữa bệnh trên toàn quốc năm 2026.",
+      "latency_ms": 28032.76,
+      "metrics": {
+        "faithfulness": {
+          "score": 0.3333333333333333
+        },
+        "answer_relevancy": {
+          "score": 0.4699963641497052
+        },
+        "context_precision": {
+          "score": 0.9999999999
+        },
+        "context_recall": {
+          "score": 1.0
+        },
+        "answer_correctness": {
+          "score": 0.7367190108052495
+        }
+      }
+    },
+    {
+      "id": "basic_014",
+      "question": "Quyết định 631/QĐ-BYT ban hành kế hoạch nào?",
+      "answer": "Quyết định 631/QĐ-BYT ban hành kèm theo \"Kế hoạch Phòng, chống bệnh truyền nhiễm năm 2026\". Căn cứ theo Điều 1 của văn bản.",
+      "ground_truth": "Quyết định 631/QĐ-BYT ban hành kèm theo Kế hoạch Phòng, chống bệnh truyền nhiễm năm 2026.",
+      "latency_ms": 27358.12,
+      "metrics": {
+        "faithfulness": {
+          "score": 0.5
+        },
+        "answer_relevancy": {
+          "score": 0.5505123633183958
+        },
+        "context_precision": {
+          "score": 0.9999999999
+        },
+        "context_recall": {
+          "score": 1.0
+        },
+        "answer_correctness": {
+          "score": 0.7411913220800512
+        }
+      }
+    },
+    {
+      "id": "basic_015",
+      "question": "Theo Luật Tố cáo trong văn bản hợp nhất 29/VBHN-VPQH, người tố cáo là ai?",
+      "answer": "Điều 2 trong văn bản 29/VBHN-VPQH quy định: Điều 2. Giải thích từ ngữ\n1. Tố cáo là việc cá nhân theo thủ tục quy định của Luật này báo cho cơ quan, tổ chức, cá nhân có thẩm quyền biết về hành vi vi phạm pháp luật của bất kỳ cơ quan, tổ chức, cá nhân nào gây thiệt hại hoặc đe dọa gây thiệt hại đến lợi ích của Nhà nước, quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân, bao gồm:\n2. Tố cáo hành vi vi phạm pháp luật trong việc thực hiện nhiệm vụ, công vụ là tố cáo về hành vi vi phạm pháp luật trong việc thực hiện nhiệm vụ, công vụ của các đối tượng sau đây:\n3. Tố cáo hành vi vi phạm pháp luật về quản lý nhà nước trong các lĩnh vực là tố cáo về hành vi vi phạm pháp luật về quản lý nhà nước trong các lĩnh vực của bất kỳ cơ quan, tổ chức, cá nhân nào về việc chấp hành quy định của pháp luật, trừ hành vi vi phạm pháp luật trong việc thực hiện nhiệm vụ, công vụ.\n4. Người tố cáo là cá nhân thực hiện việc tố cáo.\n5. Người bị tố cáo là cơ quan, tổ chức, cá nhân có hành vi bị tố cáo.\n6. Người giải quyết tố cáo là cơ quan, tổ chức, cá nhân có thẩm quyền giải quyết tố cáo.\n7. Giải quyết tố cáo là việc thụ lý, xác minh, kết luận nội dung tố cáo và xử lý kết luận nội dung tố cáo của người giải quyết tố cáo.",
+      "ground_truth": "Người tố cáo là cá nhân thực hiện việc tố cáo.",
+      "latency_ms": 25266.72,
+      "metrics": {
+        "faithfulness": {
+          "score": 0.75
+        },
+        "answer_relevancy": {
+          "score": 0.3707673684629438
+        },
+        "context_precision": {
+          "score": 0.999999999975
+        },
+        "context_recall": {
+          "score": 1.0
+        },
+        "answer_correctness": {
+          "score": 0.27426507081204465
+        }
+      }
+    },
+    {
+      "id": "medium_016",
+      "question": "Theo Điều 2 Nghị quyết 10/2026/NQ-CP, việc áp dụng các nghị định, quyết định tại Điều 1 phải bảo đảm những yêu cầu gì và các quyết định, hành vi đã áp dụng có giá trị pháp lý ra sao?",
+      "answer": "Điều 2 trong văn bản 10/2026/NQ-CP quy định: Điều 2. Nguyên tắc áp dụng pháp luật\n1. Việc áp dụng các nghị định, quyết định tại Điều 1 của Nghị quyết này phải bảo đảm phù hợp với quy định của luật sửa đổi, bổ sung hoặc thay thế đã có hiệu lực nhằm triển khai thi hành hiệu quả các luật này, bảo đảm hoạt động quản lý nhà nước không bị gián đoạn, bảo đảm quyền và lợi ích hợp pháp của tổ chức, cá nhân trong khoảng thời gian chưa có văn bản quy định chi tiết, quy định cụ thể biện pháp thi hành để tổ chức, hướng dẫn thi hành luật sửa đổi, bổ sung hoặc thay thế.\n2. Các quyết định, hành vi áp dụng pháp luật đã được cơ quan, người có thẩm quyền thực hiện trên cơ sở áp dụng các văn bản nêu tại Điều 1 của Nghị quyết này có giá trị pháp lý và có hiệu lực thi hành.",
+      "ground_truth": "Việc áp dụng phải phù hợp với luật sửa đổi, bổ sung hoặc thay thế đã có hiệu lực, nhằm triển khai thi hành hiệu quả các luật này, không làm gián đoạn hoạt động quản lý nhà nước và bảo đảm quyền, lợi ích hợp pháp của tổ chức, cá nhân trong thời gian chưa có văn bản thay thế. Các quyết định, hành vi áp dụng pháp luật đã được cơ quan, người có thẩm quyền thực hiện trên cơ sở các văn bản nêu tại Điều 1 có giá trị pháp lý và có hiệu lực thi hành.",
+      "latency_ms": 28368.17,
+      "metrics": {
+        "faithfulness": {
+          "score": 1.0
+        },
+        "answer_relevancy": {
+          "score": 0.6112400832509001
+        },
+        "context_precision": {
+          "score": 0.99999999995
+        },
+        "context_recall": {
+          "score": 1.0
+        },
+        "answer_correctness": {
+          "score": 0.848677156316553
+        }
+      }
+    },
+    {
+      "id": "medium_017",
+      "question": "Theo Quy định kèm Quyết định 11/2026/QĐ-UBND, những nhóm đối tượng nào áp dụng quy định bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất?",
+      "answer": "Ngữ cảnh hiện tại không cung cấp thông tin cụ thể về các nhóm đối tượng áp dụng quy định bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất theo Quyết định 11/2026/QĐ-UBND. Do đó, không đủ căn cứ để trả lời câu hỏi này.",
+      "ground_truth": "Đối tượng áp dụng gồm: cơ quan nhà nước thực hiện quyền hạn và trách nhiệm đại diện chủ sở hữu toàn dân về đất đai, nhiệm vụ quản lý nhà nước về đất đai và các đơn vị, tổ chức thực hiện bồi thường, hỗ trợ, tái định cư; người có đất thu hồi và chủ sở hữu tài sản gắn liền với đất thu hồi; cùng các đối tượng khác có liên quan.",
+      "latency_ms": 60887.92,
+      "metrics": {
+        "faithfulness": {
+          "score": 1.0
+        },
+        "answer_relevancy": {
+          "score": 0.0
+        },
+        "context_precision": {
+          "score": 0.9999999999
+        },
+        "context_recall": {
+          "score": 0.6666666666666666
+        },
+        "answer_correctness": {
+          "score": 0.13428827752729544
+        }
+      }
+    },
+    {
+      "id": "medium_018",
+      "question": "Theo Bộ Quy tắc kèm Quyết định 423/QĐ-BVHTTDL, quy tắc ứng xử chung trên môi trường số gồm những yêu cầu chính nào?",
+      "answer": "Điều 4 trong văn bản 423/QD-BVHTTDL quy định: Điều 4. Quy tắc ứng xử chung\n1. Tuân thủ các quy định của pháp luật Việt Nam, tôn trọng quyền và lợi ích hợp pháp của mọi tổ chức, cá nhân.\n2. Ứng xử văn minh, lịch sự, giữ gìn bản sắc văn hóa, giá trị đạo đức và truyền thống tốt đẹp của dân tộc Việt Nam.\n3. Tôn trọng và thúc đẩy các giá trị văn hóa trên môi trường số, phù hợp với chuẩn mực văn hóa, đạo đức xã hội, truyền thống văn hóa dân tộc Việt Nam; tôn trọng sự đa dạng văn hoá, khác biệt vùng miền, dân tộc, tôn giáo.\n4. Chịu trách nhiệm về hành vi ứng xử trên mạng; phối hợp với cơ quan chức năng để xử lý hành vi, nội dung thông tin vi phạm pháp luật, ứng xử thiếu văn hóa, phản cảm.",
+      "ground_truth": "Quy tắc ứng xử chung yêu cầu tuân thủ pháp luật Việt Nam và tôn trọng quyền, lợi ích hợp pháp của tổ chức, cá nhân; ứng xử văn minh, lịch sự, giữ gìn bản sắc văn hóa, giá trị đạo đức và truyền thống tốt đẹp của dân tộc; tôn trọng và thúc đẩy các giá trị văn hóa trên môi trường số, tôn trọng đa dạng văn hóa, vùng miền, dân tộc, tôn giáo; đồng thời chịu trách nhiệm về hành vi trên mạng và phối hợp xử lý hành vi, nội dung vi phạm pháp luật hoặc thiếu văn hóa.",
+      "latency_ms": 62506.91,
+      "metrics": {
+        "faithfulness": {
+          "score": 0.9090909090909091
+        },
+        "answer_relevancy": {
+          "score": 0.5014199844768742
+        },
+        "context_precision": {
+          "score": 0.999999999975
+        },
+        "context_recall": {
+          "score": 1.0
+        },
+        "answer_correctness": {
+          "score": 0.9513042348275057
+        }
+      }
+    },
+    {
+      "id": "medium_019",
+      "question": "Theo Đề án kèm Quyết định 433/QĐ-TTg, đến năm 2030 Đề án đặt các mục tiêu cụ thể nào về số doanh nghiệp nhỏ và vừa được hỗ trợ, doanh nghiệp tiêu biểu và mạng lưới tư vấn viên?",
+      "answer": "Điều 1 trong văn bản 433/QD-TTG quy định: Khoản 2\n- Phấn đấu ít nhất 500.000 doanh nghiệp nhỏ và vừa được hỗ trợ thông qua các hoạt động của Đề án (như đánh giá mức độ sẵn sàng, thử nghiệm và ứng dụng sản phẩm, giải pháp về chuyển đổi số, tư vấn về chuyển đổi số, đào tạo, nâng cao năng lực số); trong đó, ít nhất 300.000 doanh nghiệp nhỏ và vừa được hỗ trợ ứng dụng sản phẩm, giải pháp công nghệ số, nền tảng số, trí tuệ nhân tạo.\n- Hình thành nhóm 200 doanh nghiệp nhỏ và vừa tiêu biểu về chuyển đổi số trong các ngành, lĩnh vực quan trọng như: khoa học - công nghệ, công nghiệp chế biến, chế tạo, nông nghiệp, y tế, thương mại, logistics, tài chính, giáo dục và du lịch.\n- Phát triển mạng lưới tư vấn viên chuyển đổi số với ít nhất 500 tổ chức, cá nhân tham gia, đáp ứng tiêu chí về năng lực chuyên môn, kinh nghiệm thực tiễn để đồng hành cùng doanh nghiệp nhỏ và vừa. III. NHIỆM VỤ, GIẢI PHÁP",
+      "ground_truth": "Đến năm 2030, Đề án phấn đấu ít nhất 500.000 doanh nghiệp nhỏ và vừa được hỗ trợ, trong đó ít nhất 300.000 doanh nghiệp được hỗ trợ ứng dụng sản phẩm, giải pháp công nghệ số, nền tảng số, trí tuệ nhân tạo; hình thành nhóm 200 doanh nghiệp nhỏ và vừa tiêu biểu về chuyển đổi số trong các ngành, lĩnh vực quan trọng; và phát triển mạng lưới tư vấn viên chuyển đổi số với ít nhất 500 tổ chức, cá nhân tham gia.",
+      "latency_ms": 29634.3,
+      "metrics": {
+        "faithfulness": {
+          "score": 0.875
+        },
+        "answer_relevancy": {
+          "score": 0.5437790927171152
+        },
+        "context_precision": {
+          "score": 0.9999999999666667
+        },
+        "context_recall": {
+          "score": 1.0
+        },
+        "answer_correctness": {
+          "score": 0.6926713718561697
+        }
+      }
+    },
+    {
+      "id": "medium_020",
+      "question": "Theo Kế hoạch kèm Quyết định 437/QĐ-TTg, các mục đích của việc triển khai thi hành Luật An ninh mạng là gì?",
+      "answer": "Theo Kế hoạch kèm Quyết định 437/QĐ-TTg, các mục đích của việc triển khai thi hành Luật An ninh mạng được nêu tại phần I. MỤC ĐÍCH, YÊU CẦU. Tuy nhiên, nội dung cụ thể về các mục đích này không được cung cấp trong ngữ cảnh hiện tại. Do đó, tôi không thể cung cấp thông tin chi tiết về các mục đích của việc triển khai thi hành Luật An ninh mạng.",
+      "ground_truth": "Kế hoạch nhằm xác định cụ thể nội dung công việc, thời hạn, tiến độ hoàn thành và trách nhiệm của các cơ quan, tổ chức liên quan để triển khai thi hành Luật kịp thời, đồng bộ, thống nhất, hiệu lực, hiệu quả; xác định rõ trách nhiệm cơ quan chủ trì, cơ quan phối hợp và cơ chế phối hợp giữa các cơ quan trung ương, địa phương; đồng thời nâng cao nhận thức về Luật và trách nhiệm của các cấp, ngành, cơ quan, tổ chức liên quan.",
+      "latency_ms": 31160.51,
+      "metrics": {
+        "faithfulness": {
+          "score": 0.75
+        },
+        "answer_relevancy": {
+          "score": 0.0
+        },
+        "context_precision": {
+          "score": 0.7499999999625
+        },
+        "context_recall": {
+          "score": 0.0
+        },
+        "answer_correctness": {
+          "score": 0.1445592841667938
+        }
+      }
+    },
+    {
+      "id": "medium_021",
+      "question": "Theo Chiến lược kèm Quyết định 438/QĐ-TTg, mục tiêu tổng quát đến năm 2035 của phát triển, ứng dụng năng lượng nguyên tử là gì?",
+      "answer": "Điều 1 trong văn bản 438/QD-TTG quy định: Khoản 1\na) Mục tiêu tổng quát Phát triển, ứng dụng năng lượng nguyên tử bảo đảm an toàn, an ninh, phục vụ hiệu quả các mục tiêu phát triển kinh tế - xã hội, nâng cao chất lượng đời sống nhân dân, bảo vệ môi trường và an ninh năng lượng quốc gia, góp phần đạt mục tiêu phát thải ròng bằng “0” vào năm\n2050. Đưa vào vận hành các nhà máy điện hạt nhân một cách an toàn, hiệu quả, góp phần bảo đảm an ninh năng lượng phục vụ chuyển đổi số, chuyển đổi xanh; hoàn thành một số nhiệm vụ cơ bản trong chương trình phát triển điện hạt nhân. Mở rộng ứng dụng bức xạ và đồng vị phóng xạ trong các ngành kinh tế - kỹ thuật. Hoàn thiện thể chế, nâng cao năng lực quản lý nhà nước, tăng cường tiềm lực khoa học và công nghệ hạt nhân, từng bước làm chủ các công nghệ chiến lược, phát triển nguồn nhân lực đáp ứng yêu cầu phát triển, ứng dụng năng lượng nguyên tử, bảo đảm an toàn, an ninh.\nb) Mục tiêu cụ thể Đến năm 2030:",
+      "ground_truth": "Đến năm 2035, phát triển và ứng dụng năng lượng nguyên tử phải bảo đảm an toàn, an ninh, phục vụ hiệu quả mục tiêu phát triển kinh tế - xã hội, nâng cao chất lượng đời sống nhân dân, bảo vệ môi trường và an ninh năng lượng quốc gia, góp phần đạt phát thải ròng bằng 0 vào năm 2050; đưa vào vận hành an toàn, hiệu quả các nhà máy điện hạt nhân, góp phần bảo đảm an ninh năng lượng cho chuyển đổi số, chuyển đổi xanh; mở rộng ứng dụng bức xạ, đồng vị phóng xạ và hoàn thiện thể chế, năng lực quản lý, tiềm lực khoa học công nghệ.",
+      "latency_ms": 26465.51,
+      "metrics": {
+        "faithfulness": {
+          "score": 0.9375
+        },
+        "answer_relevancy": {
+          "score": 0.537594879833909
+        },
+        "context_precision": {
+          "score": 0.99999999995
+        },
+        "context_recall": {
+          "score": 1.0
+        },
+        "answer_correctness": {
+          "score": 0.9522160818823127
+        }
+      }
+    },
+    {
+      "id": "medium_022",
+      "question": "Theo Quyết định 586/QĐ-BYT, mục đích triển khai hồ sơ bệnh án điện tử trong năm 2026 gồm những nội dung nào?",
+      "answer": "Mục đích triển khai hồ sơ bệnh án điện tử trong năm 2026 được nêu trong Quyết định 586/QĐ-BYT tại phần I. MỤC ĐÍCH, YÊU CẦU. Tuy nhiên, ngữ cảnh hiện tại không cung cấp nội dung chi tiết về các mục đích cụ thể này. Do đó, tôi không thể cung cấp thông tin cụ thể về nội dung của mục đích triển khai hồ sơ bệnh án điện tử trong năm 2026.",
+      "ground_truth": "Mục đích là bảo đảm 100% cơ sở khám bệnh, chữa bệnh trên toàn quốc hoàn thành triển khai hồ sơ bệnh án điện tử vào ngày 31/12/2026; từ ngày 01/01/2027 tất cả bệnh viện, gồm bệnh viện công lập và tư nhân, không sử dụng hồ sơ bệnh án giấy; đồng thời bảo đảm hồ sơ bệnh án điện tử được kết nối đồng bộ để quản lý dữ liệu sức khỏe người dân theo vòng đời tại tất cả cơ sở khám bệnh, chữa bệnh trên toàn quốc.",
+      "latency_ms": 28464.96,
+      "metrics": {
+        "faithfulness": {
+          "score": 0.5
+        },
+        "answer_relevancy": {
+          "score": 0.0
+        },
+        "context_precision": {
+          "score": 0.999999999975
+        },
+        "context_recall": {
+          "score": 0.3333333333333333
+        },
+        "answer_correctness": {
+          "score": 0.4995567626613753
+        }
+      }
+    },
+    {
+      "id": "medium_023",
+      "question": "Theo Kế hoạch Phòng, chống bệnh truyền nhiễm năm 2026 kèm Quyết định 631/QĐ-BYT, mục tiêu chung và các chỉ tiêu chuyên môn kỹ thuật chung là gì?",
+      "answer": "Theo Kế hoạch Phòng, chống bệnh truyền nhiễm năm 2026 kèm theo Quyết định 631/QĐ-BYT, mục tiêu chung là \"Giảm tối đa tỷ lệ mắc và tử vong do các bệnh truyền nhiễm, đảm bảo kiểm soát kịp thời, hiệu quả, bền vững các dịch bệnh truyền nhiễm, hạn chế nguy cơ bùng phát và chuẩn bị sẵn sàng ứng phó với các đại dịch hoặc các tình huống khẩn cấp về dịch bệnh\" (căn cứ tại PHẦN 2 > I. MỤC TIÊU).\nVề các chỉ tiêu cụ thể, ngữ cảnh không cung cấp thông tin chi tiết, do đó không thể nêu rõ các chỉ tiêu chuyên môn kỹ thuật chung.",
+      "ground_truth": "Mục tiêu chung là giảm tối đa tỷ lệ mắc và tử vong do các bệnh truyền nhiễm, bảo đảm kiểm soát kịp thời, hiệu quả, bền vững các dịch bệnh, hạn chế nguy cơ bùng phát và sẵn sàng ứng phó với đại dịch hoặc tình huống khẩn cấp. Các chỉ tiêu chuyên môn kỹ thuật chung gồm duy trì thành quả thanh toán bại liệt, loại trừ uốn ván sơ sinh, giun chỉ bạch huyết, mắt hột; tỷ lệ tiêm chủng các vắc xin trong chương trình tiêm chủng mở rộng đạt từ 95% trở lên trong năm 2026; 100% đối tượng kiểm dịch y tế biên giới được giám sát, kiểm tra và xử lý y tế đúng quy định; và 100% tỉnh, thành phố triển khai truyền thông phòng chống bệnh truyền nhiễm theo hướng dẫn của Bộ Y tế.",
+      "latency_ms": 58676.41,
+      "metrics": {
+        "faithfulness": {
+          "score": 1.0
+        },
+        "answer_relevancy": {
+          "score": 0.0
+        },
+        "context_precision": {
+          "score": 0.94999999997625
+        },
+        "context_recall": {
+          "score": 0.5
+        },
+        "answer_correctness": {
+          "score": 0.4858262021967156
+        }
+      }
+    },
+    {
+      "id": "medium_024",
+      "question": "Theo Luật Khiếu nại trong văn bản hợp nhất 28/VBHN-VPQH, người bị khiếu nại và người giải quyết khiếu nại khác nhau như thế nào?",
+      "answer": "Điều 2 trong văn bản 28/VBHN-VPQH quy định: Điều 2. Giải thích từ ngữ\n4. Cơ quan, tổ chức có quyền khiếu nại là cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức xã hội, tổ chức xã hội - nghề nghiệp, tổ chức kinh tế, đơn vị vũ trang nhân dân.\n5. Người bị khiếu nại là cơ quan hành chính nhà nước hoặc người có thẩm quyền trong cơ quan hành chính nhà nước có quyết định hành chính, hành vi hành chính bị khiếu nại; cơ quan, tổ chức, cá nhân có thẩm quyền có quyết định kỷ luật cán bộ, công chức bị khiếu nại.\n6. Người giải quyết khiếu nại là cơ quan, tổ chức, cá nhân có thẩm quyền giải quyết khiếu nại.\n7. Người có quyền, nghĩa vụ liên quan là cá nhân, cơ quan, tổ chức không phải là người khiếu nại, người bị khiếu nại nhưng việc giải quyết khiếu nại có liên quan đến quyền, nghĩa vụ của họ.\n8. Quyết định hành chính là văn bản do cơ quan hành chính nhà nước hoặc người có thẩm quyền trong cơ quan hành chính nhà nước ban hành để quyết định về một vấn đề cụ thể trong hoạt động quản lý hành chính nhà nước được áp dụng một lần đối với một hoặc một số đối tượng cụ thể.\n9. Hành vi hành chính là hành vi của cơ quan hành chính nhà nước, của người có thẩm quyền trong cơ quan hành chính nhà nước thực hiện hoặc không thực hiện nhiệm vụ, công vụ theo quy định của pháp luật.\n10. Quyết định kỷ luật là quyết định bằng văn bản của người đứng đầu cơ quan, tổ chức để áp dụng một trong các hình thức kỷ luật đối với cán bộ, công chức thuộc quyền quản lý của mình theo quy định của pháp luật về cán bộ, công chức.\n11. Giải quyết khiếu nại là việc thụ lý, xác minh, kết luận và ra quyết định giải quyết khiếu nại.",
+      "ground_truth": "Người bị khiếu nại là cơ quan hành chính nhà nước hoặc người có thẩm quyền trong cơ quan hành chính nhà nước có quyết định hành chính, hành vi hành chính bị khiếu nại, hoặc cơ quan, tổ chức, cá nhân có thẩm quyền có quyết định kỷ luật cán bộ, công chức bị khiếu nại. Người giải quyết khiếu nại là cơ quan, tổ chức, cá nhân có thẩm quyền giải quyết khiếu nại.",
+      "latency_ms": 30605.91,
+      "metrics": {
+        "faithfulness": {
+          "score": 0.6363636363636364
+        },
+        "answer_relevancy": {
+          "score": 0.4568284445054968
+        },
+        "context_precision": {
+          "score": 0.8874999999778125
+        },
+        "context_recall": {
+          "score": 1.0
+        },
+        "answer_correctness": {
+          "score": 0.49735670393619225
+        }
+      }
+    },
+    {
+      "id": "medium_025",
+      "question": "Theo Luật Tố cáo trong văn bản hợp nhất 29/VBHN-VPQH, tố cáo bao gồm những nhóm hành vi nào và nguyên tắc giải quyết tố cáo yêu cầu gì?",
+      "answer": "Điều 4 trong văn bản 29/VBHN-VPQH quy định: Điều 4. Nguyên tắc giải quyết tố cáo\n1. Việc giải quyết tố cáo phải kịp thời, chính xác, khách quan, đúng thẩm quyền, trình tự, thủ tục và thời hạn theo quy định của pháp luật.\n2. Việc giải quyết tố cáo phải bảo đảm an toàn cho người tố cáo; bảo đảm quyền và lợi ích hợp pháp của người bị tố cáo trong quá trình giải quyết tố cáo.",
+      "ground_truth": "Tố cáo bao gồm tố cáo hành vi vi phạm pháp luật trong việc thực hiện nhiệm vụ, công vụ và tố cáo hành vi vi phạm pháp luật về quản lý nhà nước trong các lĩnh vực. Việc giải quyết tố cáo phải kịp thời, chính xác, khách quan, đúng thẩm quyền, trình tự, thủ tục và thời hạn theo quy định pháp luật; đồng thời bảo đảm an toàn cho người tố cáo và bảo đảm quyền, lợi ích hợp pháp của người bị tố cáo trong quá trình giải quyết.",
+      "latency_ms": 26001.92,
+      "metrics": {
+        "faithfulness": {
+          "score": 0.875
+        },
+        "answer_relevancy": {
+          "score": 0.3570724519352498
+        },
+        "context_precision": {
+          "score": 0.99999999995
+        },
+        "context_recall": {
+          "score": 0.6666666666666666
+        },
+        "answer_correctness": {
+          "score": 0.7400201078043587
+        }
+      }
+    }
+  ]
+}

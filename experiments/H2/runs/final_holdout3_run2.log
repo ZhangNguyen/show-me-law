@@ -1,0 +1,29 @@
+﻿{"frozen": "C:\\LegalRAG\\experiments\\H\\runs\\FROZEN_d4.json", "files_hashed": 18, "changed": [], "core_files_not_hashed": [], "configs": ["M2-A-final", "M4f", "M4g"]}
+GEN C:\LegalRAG\experiments\H\h_core.py --method M2 --set holdout3 --tag e06m4g_s0 --cfg <frozen+NONCE>
+{"out": "C:\\LegalRAG\\experiments\\H\\runs\\e06m4g_s0_M2_holdout3.jsonl", "n": 48, "errors": 0, "abstained": 10, "world_build_s": 3.5, "slice_build_s": 1.2, "n_slices": 7749, "qembed_local_s_p50": "cached", "cfg": {"EMB": "06b", "S1_HARD": 0.4, "S1_LOW": 0.57, "TOP1": 5, "TOPN": 1, "NDOC": 3, "CANDS": 12, "PICK_SL": 2, "ROUTER_MAX": 3, "GEN_EFFORT": "low", "UNIT_CAP": 6000, "SHORT": 12000, "SHORT2": 12000, "HEADER_CAP": 800, "SPECIAL_CAP": 1500, "SLICE_CAP": 1500, "SL_NB": 0, "PROMPT": "v2", "CLAUSE_FROM_QUOTE": false, "SLICE_ALL": false, "VERIFY": "v3", "PARSE": "v2", "QUOTE": "v2", "UNITS": "dense", "EFFECT2": true, "XREF2": true, "XREF_MAX": 2, "XREF_CAP": 1500, "EXP_BUDGET": 4500, "XREF_RANK": true, "XREF_FULL": true, "WHOLE_LOW": true, "SUBQ": true, "SUBQ_CAP": 9000, "SUBQ_MAXDOCS": 5, "NONCE": 0}}
+GEN C:\LegalRAG\experiments\H\h_core.py --method M2 --set holdout3 --tag e06m4g_s1 --cfg <frozen+NONCE>
+{"out": "C:\\LegalRAG\\experiments\\H\\runs\\e06m4g_s1_M2_holdout3.jsonl", "n": 48, "errors": 0, "abstained": 9, "world_build_s": 3.3, "slice_build_s": 1.2, "n_slices": 7749, "qembed_local_s_p50": "cached", "cfg": {"EMB": "06b", "S1_HARD": 0.4, "S1_LOW": 0.57, "TOP1": 5, "TOPN": 1, "NDOC": 3, "CANDS": 12, "PICK_SL": 2, "ROUTER_MAX": 3, "GEN_EFFORT": "low", "UNIT_CAP": 6000, "SHORT": 12000, "SHORT2": 12000, "HEADER_CAP": 800, "SPECIAL_CAP": 1500, "SLICE_CAP": 1500, "SL_NB": 0, "PROMPT": "v2", "CLAUSE_FROM_QUOTE": false, "SLICE_ALL": false, "VERIFY": "v3", "PARSE": "v2", "QUOTE": "v2", "UNITS": "dense", "EFFECT2": true, "XREF2": true, "XREF_MAX": 2, "XREF_CAP": 1500, "EXP_BUDGET": 4500, "XREF_RANK": true, "XREF_FULL": true, "WHOLE_LOW": true, "SUBQ": true, "SUBQ_CAP": 9000, "SUBQ_MAXDOCS": 5, "NONCE": 1}}
+JUDGE (sol) 6 files
+C:\LegalRAG\experiments\H\runs\e06final_s0_M2_holdout3.jsonl judged 42 mean 1.738 missing []
+C:\LegalRAG\experiments\H\runs\e06final_s1_M2_holdout3.jsonl judged 42 mean 1.667 missing []
+C:\LegalRAG\experiments\H\runs\e06m4f_s0_M2_holdout3.jsonl judged 42 mean 1.738 missing []
+C:\LegalRAG\experiments\H\runs\e06m4f_s1_M2_holdout3.jsonl judged 42 mean 1.738 missing []
+C:\LegalRAG\experiments\H\runs\e06m4g_s0_M2_holdout3.jsonl judged 42 mean 1.69 missing []
+C:\LegalRAG\experiments\H\runs\e06m4g_s1_M2_holdout3.jsonl judged 42 mean 1.762 missing []
+
+== holdout3 (n=48) -> C:\LegalRAG\experiments\H2\runs\final_holdout3.json
+config | Perf[ĐO] | Cost[ƯT] | Time[ƯT] | Total gốc ± SE | Total-sửa (R1) | đủ ngữ cảnh[ĐO] | token ctx TB/p90 | Total mẫu
+M2-A-final | 8.751 | 8.103 | 8.055 | 8.415 ± 0.172 | 8.415 | 36/42 | [6932, 10896] | [8.461, 8.369]
+M4f | 8.905 | 7.866 | 7.966 | 8.41 ± 0.176 | 8.41 | 39/42 | [7608, 11994] | [8.407, 8.414]
+M4g | 8.821 | 7.71 | 7.903 | 8.314 ± 0.178 | 8.314 | 39/42 | [8081, 12502] | [8.253, 8.375]
+M4f vs M2-A-final: dPerf +0.154 ± 0.334 (tie (|d|<=2SE)); dTotal -0.005 ± 0.167 (tie (|d|<=2SE))
+M4g vs M2-A-final: dPerf +0.07 ± 0.305 (tie (|d|<=2SE)); dTotal -0.101 ± 0.152 (tie (|d|<=2SE))
+M4g vs M4f: dPerf -0.083 ± 0.101 (tie (|d|<=2SE)); dTotal -0.096 ± 0.051 (tie (|d|<=2SE))
+ALL {"n": 48, "n_ans": 42, "M2-A-final": {"perf_q_mean": 7.095, "A": 0.867, "J": 0.851, "suff": "36/42"}, "M4f": {"perf_q_mean": 7.229, "A": 0.893, "J": 0.869, "suff": "39/42"}, "M4g": {"perf_q_mean": 7.156, "A": 0.881, "J": 0.863, "suff": "39/42"}, "d_M4f": "+0.135 ± 0.292", "d_M4g": "+0.062 ± 0.266"}
+cat:multi_doc {"n": 10, "n_ans": 10, "M2-A-final": {"perf_q_mean": 8.1, "A": 0.925, "J": 0.825, "suff": "9/10"}, "M4f": {"perf_q_mean": 8.7, "A": 1.0, "J": 0.9, "suff": "10/10"}, "M4g": {"perf_q_mean": 8.262, "A": 0.95, "J": 0.85, "suff": "10/10"}, "d_M4f": "+0.600 ± 0.600", "d_M4g": "+0.163 ± 0.192"}
+cat:multi_hop {"n": 12, "n_ans": 12, "M2-A-final": {"perf_q_mean": 7.587, "A": 0.847, "J": 0.812, "suff": "10/12"}, "M4f": {"perf_q_mean": 8.271, "A": 0.958, "J": 0.875, "suff": "11/12"}, "M4g": {"perf_q_mean": 8.344, "A": 0.958, "J": 0.896, "suff": "11/12"}, "d_M4f": "+0.684 ± 0.669", "d_M4g": "+0.757 ± 0.658"}
+cat:paraphrase {"n": 8, "n_ans": 8, "M2-A-final": {"perf_q_mean": 7.125, "A": 0.75, "J": 0.719, "suff": "5/8"}, "M4f": {"perf_q_mean": 7.188, "A": 0.75, "J": 0.75, "suff": "6/8"}, "M4g": {"perf_q_mean": 7.188, "A": 0.75, "J": 0.75, "suff": "6/8"}, "d_M4f": "+0.062 ± 0.663", "d_M4g": "+0.062 ± 0.663"}
+cat:table_appendix {"n": 6, "n_ans": 6, "M2-A-final": {"perf_q_mean": 8.583, "A": 0.833, "J": 1.0, "suff": "6/6"}, "M4f": {"perf_q_mean": 7.208, "A": 0.667, "J": 0.833, "suff": "6/6"}, "M4g": {"perf_q_mean": 7.208, "A": 0.667, "J": 0.833, "suff": "6/6"}, "d_M4f": "-1.375 ± 1.375", "d_M4g": "-1.375 ± 1.375"}
+cat:unanswerable {"n": 6, "n_ans": 0, "M2-A-final": {"perf_q_mean": 0.75, "A": NaN, "J": NaN, "suff": "0/0"}, "M4f": {"perf_q_mean": 0.75, "A": NaN, "J": NaN, "suff": "0/0"}, "M4g": {"perf_q_mean": 0.75, "A": NaN, "J": NaN, "suff": "0/0"}, "d_M4f": "+0.000 ± 0.000", "d_M4g": "+0.000 ± 0.000"}
+cat:validity_reasoning {"n": 6, "n_ans": 6, "M2-A-final": {"perf_q_mean": 9.25, "A": 1.0, "J": 1.0, "suff": "6/6"}, "M4f": {"perf_q_mean": 9.25, "A": 1.0, "J": 1.0, "suff": "6/6"}, "M4g": {"perf_q_mean": 9.25, "A": 1.0, "J": 1.0, "suff": "6/6"}, "d_M4f": "+0.000 ± 0.000", "d_M4g": "+0.000 ± 0.000"}
+văn bản mới (ngoài gold dev4) {"n": 7, "n_ans": 7, "M2-A-final": {"perf_q_mean": 6.786, "A": 0.643, "J": 0.75, "suff": "5/7"}, "M4f": {"perf_q_mean": 6.321, "A": 0.571, "J": 0.714, "suff": "5/7"}, "M4g": {"perf_q_mean": 6.321, "A": 0.571, "J": 0.714, "suff": "5/7"}, "d_M4f": "-0.464 ± 0.464", "d_M4g": "-0.464 ± 0.464"}

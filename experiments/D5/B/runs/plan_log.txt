@@ -1,0 +1,4 @@
+trigger 115/301; on base-insufficient 15/30; on unanswerable 16
+P suff 250/277 (base 247); lost []
+PK suff 255/277 (base 247); lost []
+planner in_tok mean 569 out_tok 19

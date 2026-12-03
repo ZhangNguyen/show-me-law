@@ -1,0 +1,176 @@
+[
+ {
+  "pool": "dev5",
+  "base": "B0",
+  "cand": "RX",
+  "Perf_b": 8.885,
+  "Perf_c": 9.154,
+  "dPerf": 0.269,
+  "se": 0.084,
+  "verdict": "better",
+  "dPerf_ans": 0.269,
+  "dPerf_unans": 0.0,
+  "n_changed": 30,
+  "dPerf_changed": 0.262,
+  "dPerf_unchanged(judge rebatch)": 0.006,
+  "worse_q": [],
+  "dTotal": -0.118,
+  "se_Total": 0.043,
+  "hard_b": {
+   "usd": 0.002,
+   "p50": 3.46,
+   "p90": 4.31,
+   "p95": 4.51,
+   "ttft50": 2.49
+  },
+  "hard_c": {
+   "usd": 0.0024,
+   "p50": 3.58,
+   "p90": 5.21,
+   "p95": 6.56,
+   "ttft50": 2.51
+  },
+  "hard_ok(relative ttft)": true,
+  "pass2_rate": 0.1
+ },
+ {
+  "pool": "dev5",
+  "base": "B0",
+  "cand": "PX",
+  "Perf_b": 8.885,
+  "Perf_c": 9.039,
+  "dPerf": 0.154,
+  "se": 0.058,
+  "verdict": "better",
+  "dPerf_ans": 0.169,
+  "dPerf_unans": -0.016,
+  "n_changed": 11,
+  "dPerf_changed": 0.147,
+  "dPerf_unchanged(judge rebatch)": 0.006,
+  "worse_q": [
+   "cx_un_02"
+  ],
+  "dTotal": 0.077,
+  "se_Total": 0.029,
+  "hard_b": {
+   "usd": 0.002,
+   "p50": 3.46,
+   "p90": 4.31,
+   "p95": 4.51,
+   "ttft50": 2.49
+  },
+  "hard_c": {
+   "usd": 0.002,
+   "p50": 3.46,
+   "p90": 4.31,
+   "p95": 4.51,
+   "ttft50": 2.49
+  },
+  "hard_ok(relative ttft)": true,
+  "pass2_rate": 0.0
+ },
+ {
+  "pool": "dev5",
+  "base": "B0",
+  "cand": "PRX",
+  "Perf_b": 8.885,
+  "Perf_c": 9.171,
+  "dPerf": 0.285,
+  "se": 0.09,
+  "verdict": "better",
+  "dPerf_ans": 0.301,
+  "dPerf_unans": -0.016,
+  "n_changed": 30,
+  "dPerf_changed": 0.279,
+  "dPerf_unchanged(judge rebatch)": 0.006,
+  "worse_q": [
+   "cx_un_02"
+  ],
+  "dTotal": -0.11,
+  "se_Total": 0.046,
+  "hard_b": {
+   "usd": 0.002,
+   "p50": 3.46,
+   "p90": 4.31,
+   "p95": 4.51,
+   "ttft50": 2.49
+  },
+  "hard_c": {
+   "usd": 0.0024,
+   "p50": 3.58,
+   "p90": 5.21,
+   "p95": 6.56,
+   "ttft50": 2.51
+  },
+  "hard_ok(relative ttft)": true,
+  "pass2_rate": 0.1
+ },
+ {
+  "pool": "dev5",
+  "base": "B0",
+  "cand": "P2X",
+  "Perf_b": 8.885,
+  "Perf_c": 8.967,
+  "dPerf": 0.082,
+  "se": 0.033,
+  "verdict": "better",
+  "dPerf_ans": 0.082,
+  "dPerf_unans": 0.0,
+  "n_changed": 6,
+  "dPerf_changed": 0.076,
+  "dPerf_unchanged(judge rebatch)": 0.006,
+  "worse_q": [],
+  "dTotal": 0.041,
+  "se_Total": 0.016,
+  "hard_b": {
+   "usd": 0.002,
+   "p50": 3.46,
+   "p90": 4.31,
+   "p95": 4.51,
+   "ttft50": 2.49
+  },
+  "hard_c": {
+   "usd": 0.002,
+   "p50": 3.46,
+   "p90": 4.31,
+   "p95": 4.51,
+   "ttft50": 2.49
+  },
+  "hard_ok(relative ttft)": true,
+  "pass2_rate": 0.0
+ },
+ {
+  "pool": "dev5",
+  "base": "B0",
+  "cand": "P2RX",
+  "Perf_b": 8.885,
+  "Perf_c": 9.17,
+  "dPerf": 0.285,
+  "se": 0.085,
+  "verdict": "better",
+  "dPerf_ans": 0.285,
+  "dPerf_unans": 0.0,
+  "n_changed": 30,
+  "dPerf_changed": 0.278,
+  "dPerf_unchanged(judge rebatch)": 0.006,
+  "worse_q": [],
+  "dTotal": -0.11,
+  "se_Total": 0.043,
+  "hard_b": {
+   "usd": 0.002,
+   "p50": 3.46,
+   "p90": 4.31,
+   "p95": 4.51,
+   "ttft50": 2.49
+  },
+  "hard_c": {
+   "usd": 0.0024,
+   "p50": 3.58,
+   "p90": 5.21,
+   "p95": 6.56,
+   "ttft50": 2.51
+  },
+  "hard_ok(relative ttft)": true,
+  "pass2_rate": 0.1
+ }
+]

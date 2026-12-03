@@ -1,0 +1,6 @@
+{'batch_ids': ['cx_md_01', 'cx_md_02', 'cx_md_03', 'cx_md_04', 'cx_md_05', 'cx_md_06', 'cx_mh_01'], 'sec': 318.8, 'prompt_tokens': 30736, 'completion_tokens': 7973, 'parsed': 7, 'prompt_chars': 84404}
+{'batch_ids': ['cx_mh_02', 'cx_mh_03', 'cx_mh_04', 'cx_mh_05', 'cx_mh_06', 'cx_ta_01'], 'sec': 106.9, 'prompt_tokens': 23566, 'completion_tokens': 4546, 'parsed': 6, 'prompt_chars': 68825}
+{'batch_ids': ['cx_ta_02', 'cx_ta_03', 'cx_ta_04', 'cx_ta_05', 'cx_pp_01', 'cx_pp_02'], 'sec': 244.7, 'prompt_tokens': 27364, 'completion_tokens': 5848, 'parsed': 6, 'prompt_chars': 71305}
+{'batch_ids': ['cx_pp_03', 'cx_pp_04', 'cx_pp_05', 'cx_vr_01', 'cx_vr_02', 'cx_vr_03'], 'sec': 105.7, 'prompt_tokens': 29557, 'completion_tokens': 5132, 'parsed': 6, 'prompt_chars': 87065}
+retry 0 HTTP Error 429: Too Many Requests
+retry 1 HTTP Error 429: Too Many Requests

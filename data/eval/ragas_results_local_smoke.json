@@ -1,0 +1,38 @@
+{
+  "summary": {
+    "num_samples": 1,
+    "metrics": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.6046624407263753,
+      "context_precision": 0.99999999995,
+      "context_recall": 1.0,
+      "answer_correctness": 0.3949930112583948
+    }
+  },
+  "samples": [
+    {
+      "id": "basic_001",
+      "question": "Nghị quyết 10/2026/NQ-CP quy định về việc tiếp tục áp dụng những loại văn bản nào?",
+      "answer": "Điều 1 trong văn bản 10/2026/NQ-CP quy định: Điều 1. Phạm vi điều chỉnh\n1. Nghị quyết này quy định về việc tiếp tục áp dụng các nghị định của Chính phủ, quyết định của Thủ tướng Chính phủ quy định chi tiết, quy định biện pháp cụ thể để tổ chức, hướng dẫn thi hành một số luật đã được sửa đổi, bổ sung hoặc thay thế từ ngày 01 tháng 01 năm 2026 và từ ngày 01 tháng 3 năm 2026 cho đến khi có văn bản của cơ quan nhà nước có thẩm quyền thay thế hoặc bãi bỏ.\n2. Ban hành kèm theo Nghị quyết này Danh mục nghị định của Chính phủ, quyết định của Thủ tướng Chính phủ được tiếp tục áp dụng toàn bộ hoặc một phần.",
+      "ground_truth": "Nghị quyết 10/2026/NQ-CP quy định việc tiếp tục áp dụng các nghị định của Chính phủ và quyết định của Thủ tướng Chính phủ quy định chi tiết, quy định biện pháp cụ thể để tổ chức, hướng dẫn thi hành một số luật đã được sửa đổi, bổ sung hoặc thay thế.",
+      "latency_ms": 11464.08,
+      "metrics": {
+        "faithfulness": {
+          "score": 1.0
+        },
+        "answer_relevancy": {
+          "score": 0.6046624407263753
+        },
+        "context_precision": {
+          "score": 0.99999999995
+        },
+        "context_recall": {
+          "score": 1.0
+        },
+        "answer_correctness": {
+          "score": 0.3949930112583948
+        }
+      }
+    }
+  ]
+}

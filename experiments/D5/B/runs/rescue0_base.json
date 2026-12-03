@@ -1,0 +1,610 @@
+[
+{
+"id": "nodoc_013",
+"cat": "no_doc_number",
+"samples": [
+0,
+1
+],
+"answerable": true,
+"base": true,
+"D": true,
+"K": true,
+"KD": true,
+"tok": {
+"base": 3569,
+"D": 3569,
+"K": 7132,
+"KD": 7132
+}
+},
+{
+"id": "cx_un_02",
+"cat": "unanswerable",
+"samples": [
+0,
+1
+],
+"answerable": false,
+"base": null,
+"D": null,
+"K": null,
+"KD": null,
+"tok": {
+"base": 14559,
+"D": 15261,
+"K": 15170,
+"KD": 15872
+}
+},
+{
+"id": "cx_un_03",
+"cat": "unanswerable",
+"samples": [
+0,
+1
+],
+"answerable": false,
+"base": null,
+"D": null,
+"K": null,
+"KD": null,
+"tok": {
+"base": 26022,
+"D": 27787,
+"K": 33388,
+"KD": 35154
+}
+},
+{
+"id": "cx_un_04",
+"cat": "unanswerable",
+"samples": [
+0,
+1
+],
+"answerable": false,
+"base": null,
+"D": null,
+"K": null,
+"KD": null,
+"tok": {
+"base": 11370,
+"D": 11370,
+"K": 23479,
+"KD": 23479
+}
+},
+{
+"id": "ho_ta_02",
+"cat": "table_appendix",
+"samples": [
+0,
+1
+],
+"answerable": true,
+"base": false,
+"D": false,
+"K": false,
+"KD": false,
+"tok": {
+"base": 3488,
+"D": 3488,
+"K": 3488,
+"KD": 3488
+}
+},
+{
+"id": "ho_ta_05",
+"cat": "table_appendix",
+"samples": [
+0,
+1
+],
+"answerable": true,
+"base": false,
+"D": false,
+"K": false,
+"KD": false,
+"tok": {
+"base": 3379,
+"D": 4988,
+"K": 3379,
+"KD": 4988
+}
+},
+{
+"id": "ho_un_01",
+"cat": "unanswerable",
+"samples": [
+0,
+1
+],
+"answerable": false,
+"base": null,
+"D": null,
+"K": null,
+"KD": null,
+"tok": {
+"base": 3508,
+"D": 5155,
+"K": 3508,
+"KD": 5155
+}
+},
+{
+"id": "ho_un_02",
+"cat": "unanswerable",
+"samples": [
+0,
+1
+],
+"answerable": false,
+"base": null,
+"D": null,
+"K": null,
+"KD": null,
+"tok": {
+"base": 13056,
+"D": 13056,
+"K": 19458,
+"KD": 19458
+}
+},
+{
+"id": "ho_un_03",
+"cat": "unanswerable",
+"samples": [
+0,
+1
+],
+"answerable": false,
+"base": null,
+"D": null,
+"K": null,
+"KD": null,
+"tok": {
+"base": 5591,
+"D": 5679,
+"K": 5591,
+"KD": 5679
+}
+},
+{
+"id": "h2_pa_10",
+"cat": "paraphrase",
+"samples": [
+0,
+1
+],
+"answerable": true,
+"base": false,
+"D": false,
+"K": false,
+"KD": false,
+"tok": {
+"base": 16449,
+"D": 16449,
+"K": 27020,
+"KD": 27020
+}
+},
+{
+"id": "h2_md_06",
+"cat": "multi_doc",
+"samples": [
+0,
+1
+],
+"answerable": true,
+"base": false,
+"D": false,
+"K": true,
+"KD": true,
+"tok": {
+"base": 8609,
+"D": 8609,
+"K": 11522,
+"KD": 11522
+}
+},
+{
+"id": "h2_mh_05",
+"cat": "multi_hop",
+"samples": [
+0,
+1
+],
+"answerable": true,
+"base": false,
+"D": false,
+"K": false,
+"KD": false,
+"tok": {
+"base": 7007,
+"D": 7007,
+"K": 10190,
+"KD": 10190
+}
+},
+{
+"id": "h2_un_01",
+"cat": "unanswerable",
+"samples": [
+0,
+1
+],
+"answerable": false,
+"base": null,
+"D": null,
+"K": null,
+"KD": null,
+"tok": {
+"base": 5431,
+"D": 5431,
+"K": 6616,
+"KD": 6616
+}
+},
+{
+"id": "h2_un_02",
+"cat": "unanswerable",
+"samples": [
+0,
+1
+],
+"answerable": false,
+"base": null,
+"D": null,
+"K": null,
+"KD": null,
+"tok": {
+"base": 4168,
+"D": 4905,
+"K": 10768,
+"KD": 11433
+}
+},
+{
+"id": "h2_un_03",
+"cat": "unanswerable",
+"samples": [
+0,
+1
+],
+"answerable": false,
+"base": null,
+"D": null,
+"K": null,
+"KD": null,
+"tok": {
+"base": 10099,
+"D": 10099,
+"K": 16672,
+"KD": 16672
+}
+},
+{
+"id": "h2_un_04",
+"cat": "unanswerable",
+"samples": [
+0,
+1
+],
+"answerable": false,
+"base": null,
+"D": null,
+"K": null,
+"KD": null,
+"tok": {
+"base": 9109,
+"D": 9109,
+"K": 20822,
+"KD": 20822
+}
+},
+{
+"id": "h3_md_10",
+"cat": "multi_doc",
+"samples": [
+0,
+1
+],
+"answerable": true,
+"base": false,
+"D": true,
+"K": true,
+"KD": true,
+"tok": {
+"base": 8826,
+"D": 11463,
+"K": 10555,
+"KD": 12833
+}
+},
+{
+"id": "h3_pa_05",
+"cat": "paraphrase",
+"samples": [
+0,
+1
+],
+"answerable": true,
+"base": false,
+"D": false,
+"K": true,
+"KD": true,
+"tok": {
+"base": 5206,
+"D": 6010,
+"K": 10455,
+"KD": 11260
+}
+},
+{
+"id": "h3_un_01",
+"cat": "unanswerable",
+"samples": [
+0,
+1
+],
+"answerable": false,
+"base": null,
+"D": null,
+"K": null,
+"KD": null,
+"tok": {
+"base": 8737,
+"D": 8737,
+"K": 9835,
+"KD": 9835
+}
+},
+{
+"id": "h3_un_02",
+"cat": "unanswerable",
+"samples": [
+0,
+1
+],
+"answerable": false,
+"base": null,
+"D": null,
+"K": null,
+"KD": null,
+"tok": {
+"base": 5113,
+"D": 6026,
+"K": 9693,
+"KD": 9693
+}
+},
+{
+"id": "h3_un_04",
+"cat": "unanswerable",
+"samples": [
+0,
+1
+],
+"answerable": false,
+"base": null,
+"D": null,
+"K": null,
+"KD": null,
+"tok": {
+"base": 9225,
+"D": 9225,
+"K": 16330,
+"KD": 16330
+}
+},
+{
+"id": "h3_un_06",
+"cat": "unanswerable",
+"samples": [
+0,
+1
+],
+"answerable": false,
+"base": null,
+"D": null,
+"K": null,
+"KD": null,
+"tok": {
+"base": 3277,
+"D": 3277,
+"K": 3277,
+"KD": 3277
+}
+},
+{
+"id": "h4_sg_11",
+"cat": "single",
+"samples": [
+0,
+1
+],
+"answerable": true,
+"base": false,
+"D": false,
+"K": true,
+"KD": true,
+"tok": {
+"base": 7690,
+"D": 8382,
+"K": 12248,
+"KD": 12940
+}
+},
+{
+"id": "h4_pa_09",
+"cat": "paraphrase",
+"samples": [
+0,
+1
+],
+"answerable": true,
+"base": true,
+"D": true,
+"K": true,
+"KD": true,
+"tok": {
+"base": 7196,
+"D": 7196,
+"K": 17176,
+"KD": 17176
+}
+},
+{
+"id": "h4_mh_11",
+"cat": "multi_hop",
+"samples": [
+0,
+1
+],
+"answerable": true,
+"base": false,
+"D": false,
+"K": true,
+"KD": true,
+"tok": {
+"base": 3801,
+"D": 4660,
+"K": 6397,
+"KD": 7256
+}
+},
+{
+"id": "h4_md_04",
+"cat": "multi_doc",
+"samples": [
+0,
+1
+],
+"answerable": true,
+"base": false,
+"D": true,
+"K": false,
+"KD": true,
+"tok": {
+"base": 8935,
+"D": 9485,
+"K": 24283,
+"KD": 24834
+}
+},
+{
+"id": "h4_md_11",
+"cat": "multi_doc",
+"samples": [
+0,
+1
+],
+"answerable": true,
+"base": false,
+"D": false,
+"K": false,
+"KD": false,
+"tok": {
+"base": 9678,
+"D": 10253,
+"K": 18786,
+"KD": 19361
+}
+},
+{
+"id": "h4_un_01",
+"cat": "unanswerable",
+"samples": [
+0,
+1
+],
+"answerable": false,
+"base": null,
+"D": null,
+"K": null,
+"KD": null,
+"tok": {
+"base": 6628,
+"D": 6628,
+"K": 8687,
+"KD": 8687
+}
+},
+{
+"id": "h4_un_02",
+"cat": "unanswerable",
+"samples": [
+0,
+1
+],
+"answerable": false,
+"base": null,
+"D": null,
+"K": null,
+"KD": null,
+"tok": {
+"base": 5505,
+"D": 5505,
+"K": 17166,
+"KD": 17166
+}
+},
+{
+"id": "h4_un_03",
+"cat": "unanswerable",
+"samples": [
+0,
+1
+],
+"answerable": false,
+"base": null,
+"D": null,
+"K": null,
+"KD": null,
+"tok": {
+"base": 12796,
+"D": 12796,
+"K": 28037,
+"KD": 28037
+}
+},
+{
+"id": "h4_un_05",
+"cat": "unanswerable",
+"samples": [
+0,
+1
+],
+"answerable": false,
+"base": null,
+"D": null,
+"K": null,
+"KD": null,
+"tok": {
+"base": 6814,
+"D": 6814,
+"K": 9997,
+"KD": 9997
+}
+},
+{
+"id": "h4_un_06",
+"cat": "unanswerable",
+"samples": [
+0,
+1
+],
+"answerable": false,
+"base": null,
+"D": null,
+"K": null,
+"KD": null,
+"tok": {
+"base": 8781,
+"D": 8781,
+"K": 16860,
+"KD": 16860
+}
+}
+]

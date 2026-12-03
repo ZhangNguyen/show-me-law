@@ -1,0 +1,714 @@
+{
+ "by_type": {
+  "ALL": {
+   "n": 68,
+   "D:cite_doc_art_any": 0.985,
+   "D:cite_doc_art_cov": 0.971,
+   "D:cite_doc_art_cl_any": 0.926,
+   "D:cite_doc_art_cl_cov": 0.846,
+   "D_norm:cite_doc_art_any": 0.985,
+   "D_norm:cite_doc_art_cov": 0.971,
+   "D_norm:cite_doc_art_cl_any": 0.941,
+   "D_norm:cite_doc_art_cl_cov": 0.907,
+   "C:cite_doc_art_any": 0.985,
+   "C:cite_doc_art_cov": 0.978,
+   "C:cite_doc_art_cl_any": 0.941,
+   "C:cite_doc_art_cl_cov": 0.907,
+   "C_norm:cite_doc_art_any": 0.985,
+   "C_norm:cite_doc_art_cov": 0.978,
+   "C_norm:cite_doc_art_cl_any": 0.971,
+   "C_norm:cite_doc_art_cl_cov": 0.951
+  },
+  "no_doc_number": {
+   "n": 41,
+   "D:cite_doc_art_any": 0.976,
+   "D:cite_doc_art_cov": 0.976,
+   "D:cite_doc_art_cl_any": 0.927,
+   "D:cite_doc_art_cl_cov": 0.874,
+   "D_norm:cite_doc_art_any": 0.976,
+   "D_norm:cite_doc_art_cov": 0.976,
+   "D_norm:cite_doc_art_cl_any": 0.927,
+   "D_norm:cite_doc_art_cl_cov": 0.927,
+   "C:cite_doc_art_any": 0.976,
+   "C:cite_doc_art_cov": 0.976,
+   "C:cite_doc_art_cl_any": 0.927,
+   "C:cite_doc_art_cl_cov": 0.911,
+   "C_norm:cite_doc_art_any": 0.976,
+   "C_norm:cite_doc_art_cov": 0.976,
+   "C_norm:cite_doc_art_cl_any": 0.951,
+   "C_norm:cite_doc_art_cl_cov": 0.951
+  },
+  "validity": {
+   "n": 27,
+   "D:cite_doc_art_any": 1.0,
+   "D:cite_doc_art_cov": 0.963,
+   "D:cite_doc_art_cl_any": 0.926,
+   "D:cite_doc_art_cl_cov": 0.802,
+   "D_norm:cite_doc_art_any": 1.0,
+   "D_norm:cite_doc_art_cov": 0.963,
+   "D_norm:cite_doc_art_cl_any": 0.963,
+   "D_norm:cite_doc_art_cl_cov": 0.877,
+   "C:cite_doc_art_any": 1.0,
+   "C:cite_doc_art_cov": 0.981,
+   "C:cite_doc_art_cl_any": 0.963,
+   "C:cite_doc_art_cl_cov": 0.901,
+   "C_norm:cite_doc_art_any": 1.0,
+   "C_norm:cite_doc_art_cov": 0.981,
+   "C_norm:cite_doc_art_cl_any": 1.0,
+   "C_norm:cite_doc_art_cl_cov": 0.951
+  },
+  "multi_Dieu_gold(>=2 Điều)": {
+   "n": 9,
+   "D:cite_doc_art_any": 1.0,
+   "D:cite_doc_art_cov": 0.889,
+   "D:cite_doc_art_cl_any": 0.889,
+   "D:cite_doc_art_cl_cov": 0.704,
+   "D_norm:cite_doc_art_any": 1.0,
+   "D_norm:cite_doc_art_cov": 0.889,
+   "D_norm:cite_doc_art_cl_any": 0.889,
+   "D_norm:cite_doc_art_cl_cov": 0.704,
+   "C:cite_doc_art_any": 1.0,
+   "C:cite_doc_art_cov": 0.944,
+   "C:cite_doc_art_cl_any": 1.0,
+   "C:cite_doc_art_cl_cov": 0.944,
+   "C_norm:cite_doc_art_any": 1.0,
+   "C_norm:cite_doc_art_cov": 0.944,
+   "C_norm:cite_doc_art_cl_any": 1.0,
+   "C_norm:cite_doc_art_cl_cov": 0.944
+  },
+  "single_Dieu_gold": {
+   "n": 59,
+   "D:cite_doc_art_any": 0.983,
+   "D:cite_doc_art_cov": 0.983,
+   "D:cite_doc_art_cl_any": 0.932,
+   "D:cite_doc_art_cl_cov": 0.867,
+   "D_norm:cite_doc_art_any": 0.983,
+   "D_norm:cite_doc_art_cov": 0.983,
+   "D_norm:cite_doc_art_cl_any": 0.949,
+   "D_norm:cite_doc_art_cl_cov": 0.938,
+   "C:cite_doc_art_any": 0.983,
+   "C:cite_doc_art_cov": 0.983,
+   "C:cite_doc_art_cl_any": 0.932,
+   "C:cite_doc_art_cl_cov": 0.901,
+   "C_norm:cite_doc_art_any": 0.983,
+   "C_norm:cite_doc_art_cov": 0.983,
+   "C_norm:cite_doc_art_cl_any": 0.966,
+   "C_norm:cite_doc_art_cl_cov": 0.952
+  },
+  "gold_doc>40k": {
+   "n": 33,
+   "D:cite_doc_art_any": 1.0,
+   "D:cite_doc_art_cov": 0.985,
+   "D:cite_doc_art_cl_any": 0.97,
+   "D:cite_doc_art_cl_cov": 0.924,
+   "D_norm:cite_doc_art_any": 1.0,
+   "D_norm:cite_doc_art_cov": 0.985,
+   "D_norm:cite_doc_art_cl_any": 0.97,
+   "D_norm:cite_doc_art_cl_cov": 0.955,
+   "C:cite_doc_art_any": 0.97,
+   "C:cite_doc_art_cov": 0.97,
+   "C:cite_doc_art_cl_any": 0.939,
+   "C:cite_doc_art_cl_cov": 0.924,
+   "C_norm:cite_doc_art_any": 0.97,
+   "C_norm:cite_doc_art_cov": 0.97,
+   "C_norm:cite_doc_art_cl_any": 0.939,
+   "C_norm:cite_doc_art_cl_cov": 0.924
+  },
+  "gold_doc<=40k": {
+   "n": 35,
+   "D:cite_doc_art_any": 0.971,
+   "D:cite_doc_art_cov": 0.957,
+   "D:cite_doc_art_cl_any": 0.886,
+   "D:cite_doc_art_cl_cov": 0.771,
+   "D_norm:cite_doc_art_any": 0.971,
+   "D_norm:cite_doc_art_cov": 0.957,
+   "D_norm:cite_doc_art_cl_any": 0.914,
+   "D_norm:cite_doc_art_cl_cov": 0.862,
+   "C:cite_doc_art_any": 1.0,
+   "C:cite_doc_art_cov": 0.986,
+   "C:cite_doc_art_cl_any": 0.943,
+   "C:cite_doc_art_cl_cov": 0.89,
+   "C_norm:cite_doc_art_any": 1.0,
+   "C_norm:cite_doc_art_cov": 0.986,
+   "C_norm:cite_doc_art_cl_any": 1.0,
+   "C_norm:cite_doc_art_cl_cov": 0.976
+  },
+  "VBHN_gold": {
+   "n": 28,
+   "D:cite_doc_art_any": 1.0,
+   "D:cite_doc_art_cov": 0.982,
+   "D:cite_doc_art_cl_any": 0.964,
+   "D:cite_doc_art_cl_cov": 0.929,
+   "D_norm:cite_doc_art_any": 1.0,
+   "D_norm:cite_doc_art_cov": 0.982,
+   "D_norm:cite_doc_art_cl_any": 0.964,
+   "D_norm:cite_doc_art_cl_cov": 0.946,
+   "C:cite_doc_art_any": 1.0,
+   "C:cite_doc_art_cov": 1.0,
+   "C:cite_doc_art_cl_any": 0.964,
+   "C:cite_doc_art_cl_cov": 0.964,
+   "C_norm:cite_doc_art_any": 1.0,
+   "C_norm:cite_doc_art_cov": 1.0,
+   "C_norm:cite_doc_art_cl_any": 0.964,
+   "C_norm:cite_doc_art_cl_cov": 0.964
+  }
+ },
+ "per_question_diffs": [
+  {
+   "id": "nodoc_020",
+   "metric": "cite_doc_art_cl_cov",
+   "D": 1.0,
+   "C": 0.0,
+   "n_gold_Dieu": 1,
+   "gold_kchars": 155,
+   "gold": [
+    [
+     "13/VBHN-BXD",
+     "Điều 30",
+     "Khoản 3"
+    ]
+   ],
+   "D_cited": [
+    [
+     "13/VBHN-BXD",
+     "Điều 30",
+     "Khoản 3"
+    ]
+   ],
+   "C_cited": [
+    [
+     "13/VBHN-BXD",
+     "Điều 30",
+     "Khoản 1"
+    ]
+   ]
+  },
+  {
+   "id": "nodoc_029",
+   "metric": "cite_doc_art_cov",
+   "D": 0.0,
+   "C": 1.0,
+   "n_gold_Dieu": 1,
+   "gold_kchars": 24,
+   "gold": [
+    [
+     "76/2026/NĐ-CP",
+     "Điều 2",
+     ""
+    ]
+   ],
+   "D_cited": [
+    [
+     "74/2026/NĐ-CP",
+     "Điều 1",
+     "Khoản 1"
+    ]
+   ],
+   "C_cited": [
+    [
+     "76/2026/NĐ-CP",
+     "Điều 2",
+     "Khoản 1"
+    ]
+   ]
+  },
+  {
+   "id": "nodoc_029",
+   "metric": "cite_doc_art_cl_cov",
+   "D": 0.0,
+   "C": 1.0,
+   "n_gold_Dieu": 1,
+   "gold_kchars": 24,
+   "gold": [
+    [
+     "76/2026/NĐ-CP",
+     "Điều 2",
+     ""
+    ]
+   ],
+   "D_cited": [
+    [
+     "74/2026/NĐ-CP",
+     "Điều 1",
+     "Khoản 1"
+    ]
+   ],
+   "C_cited": [
+    [
+     "76/2026/NĐ-CP",
+     "Điều 2",
+     "Khoản 1"
+    ]
+   ]
+  },
+  {
+   "id": "nodoc_031",
+   "metric": "cite_doc_art_cov",
+   "D": 1.0,
+   "C": 0.0,
+   "n_gold_Dieu": 1,
+   "gold_kchars": 47,
+   "gold": [
+    [
+     "75/2026/NĐ-CP",
+     "Điều 4",
+     "Khoản 2"
+    ]
+   ],
+   "D_cited": [
+    [
+     "75/2026/NĐ-CP",
+     "Điều 4",
+     "Khoản 2"
+    ],
+    [
+     "75/2026/NĐ-CP",
+     "Điều 8",
+     "Khoản 1"
+    ]
+   ],
+   "C_cited": [
+    [
+     "75/2026/NĐ-CP",
+     "Điều 8",
+     "Khoản 1"
+    ],
+    [
+     "75/2026/NĐ-CP",
+     "Điều 8",
+     "Khoản 2"
+    ]
+   ]
+  },
+  {
+   "id": "nodoc_031",
+   "metric": "cite_doc_art_cl_cov",
+   "D": 1.0,
+   "C": 0.0,
+   "n_gold_Dieu": 1,
+   "gold_kchars": 47,
+   "gold": [
+    [
+     "75/2026/NĐ-CP",
+     "Điều 4",
+     "Khoản 2"
+    ]
+   ],
+   "D_cited": [
+    [
+     "75/2026/NĐ-CP",
+     "Điều 4",
+     "Khoản 2"
+    ],
+    [
+     "75/2026/NĐ-CP",
+     "Điều 8",
+     "Khoản 1"
+    ]
+   ],
+   "C_cited": [
+    [
+     "75/2026/NĐ-CP",
+     "Điều 8",
+     "Khoản 1"
+    ],
+    [
+     "75/2026/NĐ-CP",
+     "Điều 8",
+     "Khoản 2"
+    ]
+   ]
+  },
+  {
+   "id": "nodoc_039",
+   "metric": "cite_doc_art_cl_cov",
+   "D": 0.0,
+   "C": 1.0,
+   "n_gold_Dieu": 2,
+   "gold_kchars": 40,
+   "gold": [
+    [
+     "48/VBHN-VPQH",
+     "Điều 10",
+     "Khoản 1"
+    ],
+    [
+     "48/VBHN-VPQH",
+     "Điều 11",
+     "Khoản 1"
+    ]
+   ],
+   "D_cited": [
+    [
+     "48/VBHN-VPQH",
+     "Điều 10",
+     ""
+    ],
+    [
+     "48/VBHN-VPQH",
+     "Điều 11",
+     ""
+    ]
+   ],
+   "C_cited": [
+    [
+     "48/VBHN-VPQH",
+     "Điều 10",
+     "Khoản 1"
+    ],
+    [
+     "48/VBHN-VPQH",
+     "Điều 10",
+     "Khoản 2"
+    ],
+    [
+     "48/VBHN-VPQH",
+     "Điều 11",
+     "Khoản 1"
+    ],
+    [
+     "48/VBHN-VPQH",
+     "Điều 11",
+     "Khoản 2"
+    ],
+    [
+     "48/VBHN-VPQH",
+     "Điều 11",
+     "Khoản 3"
+    ]
+   ]
+  },
+  {
+   "id": "nodoc_041",
+   "metric": "cite_doc_art_cl_cov",
+   "D": 0.0,
+   "C": 1.0,
+   "n_gold_Dieu": 1,
+   "gold_kchars": 10,
+   "gold": [
+    [
+     "22/CĐ-TTg",
+     "",
+     "Khoản 1"
+    ]
+   ],
+   "D_cited": [
+    [
+     "22/CĐ-TTg",
+     "",
+     "Điểm 1b"
+    ]
+   ],
+   "C_cited": [
+    [
+     "22/CĐ-TTg",
+     "",
+     "Khoản 1"
+    ]
+   ]
+  },
+  {
+   "id": "valid_001",
+   "metric": "cite_doc_art_cl_cov",
+   "D": 0.33,
+   "C": 0.67,
+   "n_gold_Dieu": 1,
+   "gold_kchars": 4,
+   "gold": [
+    [
+     "39/2026/QĐ-UBND",
+     "Điều 4",
+     ""
+    ],
+    [
+     "39/2026/QĐ-UBND",
+     "Điều 4",
+     "Khoản 1"
+    ],
+    [
+     "39/2026/QĐ-UBND",
+     "Điều 4",
+     "Khoản 2"
+    ]
+   ],
+   "D_cited": [
+    [
+     "39/2026/QĐ-UBND",
+     "Điều 4",
+     ""
+    ]
+   ],
+   "C_cited": [
+    [
+     "39/2026/QĐ-UBND",
+     "Điều 4",
+     "Khoản 2"
+    ]
+   ]
+  },
+  {
+   "id": "valid_005",
+   "metric": "cite_doc_art_cl_cov",
+   "D": 0.0,
+   "C": 1.0,
+   "n_gold_Dieu": 1,
+   "gold_kchars": 3,
+   "gold": [
+    [
+     "16/2026/TT-BTC",
+     "Điều 1",
+     "Khoản 1"
+    ],
+    [
+     "16/2026/TT-BTC",
+     "Điều 1",
+     "Khoản 2"
+    ]
+   ],
+   "D_cited": [
+    [
+     "16/2026/TT-BTC",
+     "Điều 1",
+     ""
+    ]
+   ],
+   "C_cited": [
+    [
+     "16/2026/TT-BTC",
+     "Điều 1",
+     "Khoản 1"
+    ],
+    [
+     "16/2026/TT-BTC",
+     "Điều 1",
+     "Khoản 2"
+    ]
+   ]
+  },
+  {
+   "id": "valid_007",
+   "metric": "cite_doc_art_cl_cov",
+   "D": 0.33,
+   "C": 1.0,
+   "n_gold_Dieu": 2,
+   "gold_kchars": 3,
+   "gold": [
+    [
+     "19/2026/TT-BTC",
+     "Điều 2",
+     "Khoản 1"
+    ],
+    [
+     "19/2026/TT-BTC",
+     "Điều 1",
+     "Khoản 1"
+    ],
+    [
+     "19/2026/TT-BTC",
+     "Điều 1",
+     "Khoản 2"
+    ]
+   ],
+   "D_cited": [
+    [
+     "19/2026/TT-BTC",
+     "Điều 1",
+     ""
+    ],
+    [
+     "19/2026/TT-BTC",
+     "Điều 2",
+     "Khoản 1"
+    ]
+   ],
+   "C_cited": [
+    [
+     "19/2026/TT-BTC",
+     "Điều 2",
+     "Khoản 1"
+    ],
+    [
+     "19/2026/TT-BTC",
+     "Điều 1",
+     "Khoản 1"
+    ],
+    [
+     "19/2026/TT-BTC",
+     "Điều 1",
+     "Khoản 2"
+    ]
+   ]
+  },
+  {
+   "id": "valid_020",
+   "metric": "cite_doc_art_cov",
+   "D": 0.5,
+   "C": 1.0,
+   "n_gold_Dieu": 2,
+   "gold_kchars": 40,
+   "gold": [
+    [
+     "48/VBHN-VPQH",
+     "Điều 46",
+     ""
+    ],
+    [
+     "48/VBHN-VPQH",
+     "",
+     ""
+    ]
+   ],
+   "D_cited": [
+    [
+     "48/VBHN-VPQH",
+     "",
+     "Phần mở đầu văn bản hợp nhất"
+    ]
+   ],
+   "C_cited": [
+    [
+     "48/VBHN-VPQH",
+     "",
+     ""
+    ],
+    [
+     "48/VBHN-VPQH",
+     "Điều 46",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "valid_020",
+   "metric": "cite_doc_art_cl_cov",
+   "D": 0.5,
+   "C": 1.0,
+   "n_gold_Dieu": 2,
+   "gold_kchars": 40,
+   "gold": [
+    [
+     "48/VBHN-VPQH",
+     "Điều 46",
+     ""
+    ],
+    [
+     "48/VBHN-VPQH",
+     "",
+     ""
+    ]
+   ],
+   "D_cited": [
+    [
+     "48/VBHN-VPQH",
+     "",
+     "Phần mở đầu văn bản hợp nhất"
+    ]
+   ],
+   "C_cited": [
+    [
+     "48/VBHN-VPQH",
+     "",
+     ""
+    ],
+    [
+     "48/VBHN-VPQH",
+     "Điều 46",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "valid_025",
+   "metric": "cite_doc_art_cl_cov",
+   "D": 1.0,
+   "C": 0.5,
+   "n_gold_Dieu": 1,
+   "gold_kchars": 54,
+   "gold": [
+    [
+     "20/2026/TT-BTC",
+     "Điều 10",
+     "Khoản 1"
+    ],
+    [
+     "20/2026/TT-BTC",
+     "Điều 10",
+     "Khoản 6"
+    ]
+   ],
+   "D_cited": [
+    [
+     "20/2026/TT-BTC",
+     "Điều 10",
+     "Khoản 1"
+    ],
+    [
+     "20/2026/TT-BTC",
+     "Điều 10",
+     "Khoản 6"
+    ]
+   ],
+   "C_cited": [
+    [
+     "20/2026/TT-BTC",
+     "Điều 10",
+     "Khoản 1"
+    ],
+    [
+     "20/2026/TT-BTC",
+     "Điều 10",
+     "Khoản 2"
+    ]
+   ]
+  }
+ ],
+ "latency_model_gemini31fl": {
+  "n_calls": 128,
+  "in_tok_range": [
+   196,
+   23276
+  ],
+  "s = a + b*in_k + c*out_k": [
+   1.795,
+   0.0737,
+   5.588
+  ],
+  "resid_sd_s": 0.76
+ },
+ "per_question_tokens_and_latency_est": {
+  "D_full_doc_in_tok": {
+   "p50": 11868,
+   "p90": 47618,
+   "max": 98672,
+   "mean": 19050
+  },
+  "C_top5_in_tok_mean": 2100,
+  "est_wall_s_250_out_tok": {
+   "C_2.1k": 3.35,
+   "D_p50": 4.07,
+   "D_p90": 6.7,
+   "D_max": 10.46
+  },
+  "note": "extrapolation beyond 23k input tokens (max seen in round-1 paid calls) is an ESTIMATE"
+ },
+ "router_2stage_1x_bm25_catalog": {
+  "all_53": {
+   "recall@1": 48,
+   "recall@3": 51,
+   "recall@5": 51,
+   "recall@10": 52,
+   "recall@20": 52,
+   "recall@30": 52,
+   "n": 53
+  },
+  "no_doc_41": {
+   "recall@1": 37,
+   "recall@3": 39,
+   "recall@5": 39,
+   "recall@10": 40,
+   "recall@20": 40,
+   "recall@30": 40,
+   "n": 41
+  }
+ }
+}

@@ -1,0 +1,726 @@
+{
+  "5d7c456d257a378006a7a32d9546b9d2303c3e8bdc3e7cb2e930154fb5a8a93a": {
+    "metric_name": "faithfulness_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"unsupported_claims\": [],\n  \"reason\": \"Mọi claim trong câu trả lời đều được hỗ trợ bởi context, cụ thể là thông tin về việc cung cấp thông tin giữa Ngân hàng Nhà nước Việt Nam và Bảo hiểm tiền gửi Việt Nam được nêu rõ trong tiêu đề và nội dung của Thông tư 01/2026/TT-NHNN.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "unsupported_claims": [],
+      "reason": "Mọi claim trong câu trả lời đều được hỗ trợ bởi context, cụ thể là thông tin về việc cung cấp thông tin giữa Ngân hàng Nhà nước Việt Nam và Bảo hiểm tiền gửi Việt Nam được nêu rõ trong tiêu đề và nội dung của Thông tư 01/2026/TT-NHNN."
+    }
+  },
+  "b8ec27ac98b4bb472b48bf9cd7ce367d4686bd1b8501f7180dabe1339f06aa3a": {
+    "metric_name": "answer_relevancy_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"reason\": \"Trả lời trực tiếp đúng câu hỏi về nội dung quy định của Thông tư 01/2026/TT-NHNN.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "reason": "Trả lời trực tiếp đúng câu hỏi về nội dung quy định của Thông tư 01/2026/TT-NHNN."
+    }
+  },
+  "8f9c49b2e8be019fe8cb5d2b2d5171437227ae4ab1d277a8d7a6155df51c466e": {
+    "metric_name": "answer_correctness_lite",
+    "raw_response": "{\n  \"score\": 0.8,\n  \"missing_points\": [\"Nguyên tắc\", \"Phạm vi\", \"Nội dung\", \"Phương thức\"],\n  \"incorrect_points\": [],\n  \"reason\": \"Answer đúng ý chính về việc cung cấp thông tin nhưng thiếu các chi tiết quan trọng như nguyên tắc, phạm vi, nội dung và phương thức.\"\n}",
+    "parsed_response": {
+      "score": 0.8,
+      "missing_points": [
+        "Nguyên tắc",
+        "Phạm vi",
+        "Nội dung",
+        "Phương thức"
+      ],
+      "incorrect_points": [],
+      "reason": "Answer đúng ý chính về việc cung cấp thông tin nhưng thiếu các chi tiết quan trọng như nguyên tắc, phạm vi, nội dung và phương thức."
+    }
+  },
+  "756a8d48cbede5e35764f2c1f36b41df7efeda37e57a03ab5378a6ad784d10dc": {
+    "metric_name": "faithfulness_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"unsupported_claims\": [],\n  \"reason\": \"Mọi claim trong câu trả lời đều được hỗ trợ bởi context, cụ thể là Khoản 4, Điều 3 của Thông tư 01/2026/TT-NHNN.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "unsupported_claims": [],
+      "reason": "Mọi claim trong câu trả lời đều được hỗ trợ bởi context, cụ thể là Khoản 4, Điều 3 của Thông tư 01/2026/TT-NHNN."
+    }
+  },
+  "c76c4674b294ad687b32e2777f7962bb9f4580714ffc41c24fa4a69a48a71c80": {
+    "metric_name": "answer_relevancy_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"reason\": \"Câu trả lời trực tiếp trả lời đúng câu hỏi về việc Bảo hiểm tiền gửi Việt Nam có được cung cấp thông tin do Ngân hàng Nhà nước cung cấp cho bên thứ ba hay không, và nêu rõ các điều kiện cụ thể theo quy định của Thông tư 01/2026/TT-NHNN.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "reason": "Câu trả lời trực tiếp trả lời đúng câu hỏi về việc Bảo hiểm tiền gửi Việt Nam có được cung cấp thông tin do Ngân hàng Nhà nước cung cấp cho bên thứ ba hay không, và nêu rõ các điều kiện cụ thể theo quy định của Thông tư 01/2026/TT-NHNN."
+    }
+  },
+  "7a833835e530b31acf2be5d5fc255f32625e25474c3f091ae19dff62b863d56f": {
+    "metric_name": "answer_correctness_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"missing_points\": [],\n  \"incorrect_points\": [],\n  \"reason\": \"Answer hoàn toàn đúng và đầy đủ, trích dẫn chính xác nội dung từ Thông tư 01/2026/TT-NHNN.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "missing_points": [],
+      "incorrect_points": [],
+      "reason": "Answer hoàn toàn đúng và đầy đủ, trích dẫn chính xác nội dung từ Thông tư 01/2026/TT-NHNN."
+    }
+  },
+  "13d47c64472a5bb29f5e85c49101e31385012e19bf0b85a911cb6cef9c4c62ec": {
+    "metric_name": "faithfulness_lite",
+    "raw_response": "{\n  \"score\": 0.0,\n  \"unsupported_claims\": [\"Công điện 01/CĐ-BTC yêu cầu tăng cường phối hợp trong lĩnh vực nào?\"],\n  \"reason\": \"Câu trả lời không cung cấp thông tin nào từ ngữ cảnh để xác định lĩnh vực mà Công điện 01/CĐ-BTC yêu cầu tăng cường phối hợp.\"\n}",
+    "parsed_response": {
+      "score": 0.0,
+      "unsupported_claims": [
+        "Công điện 01/CĐ-BTC yêu cầu tăng cường phối hợp trong lĩnh vực nào?"
+      ],
+      "reason": "Câu trả lời không cung cấp thông tin nào từ ngữ cảnh để xác định lĩnh vực mà Công điện 01/CĐ-BTC yêu cầu tăng cường phối hợp."
+    }
+  },
+  "78c18feec33872f27e14e83dc4473dcc1985200a66ed9348fb701cb8aa7fb882": {
+    "metric_name": "answer_relevancy_lite",
+    "raw_response": "{\n  \"score\": 0.0,\n  \"reason\": \"Không có thông tin nào liên quan đến câu hỏi, chỉ nêu rằng không đủ căn cứ để trả lời.\"\n}",
+    "parsed_response": {
+      "score": 0.0,
+      "reason": "Không có thông tin nào liên quan đến câu hỏi, chỉ nêu rằng không đủ căn cứ để trả lời."
+    }
+  },
+  "0f8679c9e31abd764a9c6ab0146ba8e4f99269b3314e158d76894fef642873f6": {
+    "metric_name": "answer_correctness_lite",
+    "raw_response": "{\n  \"score\": 0.0,\n  \"missing_points\": [\"Nội dung yêu cầu tăng cường phối hợp thúc đẩy thanh toán không dùng tiền mặt nhằm nâng cao hiệu quả quản lý thuế năm 2026.\"],\n  \"incorrect_points\": [],\n  \"reason\": \"Câu trả lời không cung cấp thông tin nào liên quan đến nội dung của Công điện 01/CĐ-BTC, do đó không đáp ứng yêu cầu của câu hỏi.\"\n}",
+    "parsed_response": {
+      "score": 0.0,
+      "missing_points": [
+        "Nội dung yêu cầu tăng cường phối hợp thúc đẩy thanh toán không dùng tiền mặt nhằm nâng cao hiệu quả quản lý thuế năm 2026."
+      ],
+      "incorrect_points": [],
+      "reason": "Câu trả lời không cung cấp thông tin nào liên quan đến nội dung của Công điện 01/CĐ-BTC, do đó không đáp ứng yêu cầu của câu hỏi."
+    }
+  },
+  "20e3cae2e2b8554b153063aebbf86b1dbef88d29de65147c5d68fcce20a218c1": {
+    "metric_name": "faithfulness_lite",
+    "raw_response": "{\n  \"score\": 0.0,\n  \"unsupported_claims\": [\"Ngữ cảnh truy xuất hiện tại chưa đủ căn cứ để trả lời chính xác câu hỏi này.\"],\n  \"reason\": \"Câu trả lời không cung cấp thông tin nào từ ngữ cảnh về hình thức thanh toán mà các trường hợp vi phạm trong quản lý thuế đã lợi dụng.\"\n}",
+    "parsed_response": {
+      "score": 0.0,
+      "unsupported_claims": [
+        "Ngữ cảnh truy xuất hiện tại chưa đủ căn cứ để trả lời chính xác câu hỏi này."
+      ],
+      "reason": "Câu trả lời không cung cấp thông tin nào từ ngữ cảnh về hình thức thanh toán mà các trường hợp vi phạm trong quản lý thuế đã lợi dụng."
+    }
+  },
+  "7cfb1fffb9cf8d1eb3d991886dd510ab1855c999070fdd9672829abb48293d8d": {
+    "metric_name": "answer_relevancy_lite",
+    "raw_response": "{\n  \"score\": 0.0,\n  \"reason\": \"Câu trả lời không cung cấp thông tin nào liên quan đến hình thức thanh toán mà các trường hợp vi phạm trong quản lý thuế đã lợi dụng, do đó không trả lời câu hỏi.\"\n}",
+    "parsed_response": {
+      "score": 0.0,
+      "reason": "Câu trả lời không cung cấp thông tin nào liên quan đến hình thức thanh toán mà các trường hợp vi phạm trong quản lý thuế đã lợi dụng, do đó không trả lời câu hỏi."
+    }
+  },
+  "bccc6166e7de46ea60f62c5c18e3e56cf1c7f5f8e02cc93b697ad88b24b94fc0": {
+    "metric_name": "answer_correctness_lite",
+    "raw_response": "{\n  \"score\": 0.0,\n  \"missing_points\": [\"N/A\"],\n  \"incorrect_points\": [\"Không cung cấp thông tin về hình thức thanh toán vi phạm trong quản lý thuế.\"],\n  \"reason\": \"Câu trả lời không đề cập đến hình thức thanh toán nào đã bị lợi dụng, do đó không đáp ứng yêu cầu của câu hỏi.\"\n}",
+    "parsed_response": {
+      "score": 0.0,
+      "missing_points": [
+        "N/A"
+      ],
+      "incorrect_points": [
+        "Không cung cấp thông tin về hình thức thanh toán vi phạm trong quản lý thuế."
+      ],
+      "reason": "Câu trả lời không đề cập đến hình thức thanh toán nào đã bị lợi dụng, do đó không đáp ứng yêu cầu của câu hỏi."
+    }
+  },
+  "534e44815ed601e95d70a101fc31283e4b537dc45911a8f6f27d5b11aae04c28": {
+    "metric_name": "faithfulness_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"unsupported_claims\": [],\n  \"reason\": \"Mọi claim trong câu trả lời đều được hỗ trợ bởi các đoạn trong ngữ cảnh đã cung cấp, đặc biệt là thông tin về nội dung sửa đổi, bổ sung tại Điều 1 và các khoản, điểm tương ứng.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "unsupported_claims": [],
+      "reason": "Mọi claim trong câu trả lời đều được hỗ trợ bởi các đoạn trong ngữ cảnh đã cung cấp, đặc biệt là thông tin về nội dung sửa đổi, bổ sung tại Điều 1 và các khoản, điểm tương ứng."
+    }
+  },
+  "46f24e23700584a8c0a8ae42ea69caca080dc2c51e010d21ed6c0bb2c8ad5ef3": {
+    "metric_name": "answer_relevancy_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"reason\": \"Câu trả lời đã trực tiếp nêu rõ nội dung sửa đổi của Thông tư 04/2026/TT-TANDTC đối với Thông tư 03/2025/TT-TANDTC, liệt kê cụ thể các khoản và điểm có sự thay đổi, đáp ứng đúng yêu cầu của câu hỏi.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "reason": "Câu trả lời đã trực tiếp nêu rõ nội dung sửa đổi của Thông tư 04/2026/TT-TANDTC đối với Thông tư 03/2025/TT-TANDTC, liệt kê cụ thể các khoản và điểm có sự thay đổi, đáp ứng đúng yêu cầu của câu hỏi."
+    }
+  },
+  "9efd27eca77ee4aebb5f414bd4b6e2e6a54172cf2000e2e31417624d1225b0fd": {
+    "metric_name": "answer_correctness_lite",
+    "raw_response": "```json\n{\n  \"score\": 0.5,\n  \"missing_points\": [\"Nội dung sửa đổi, bổ sung về thành lập các Tòa Phúc thẩm, cục, vụ và tương đương, cơ quan báo chí của Tòa án nhân dân tối cao.\"],\n  \"incorrect_points\": [\"Thông tư 04/2026/TT-TANDTC không chỉ sửa đổi nội dung liên quan đến Phòng Văn thư - Lưu trữ và Văn phòng Cục mà còn nhiều nội dung khác.\"],\n  \"reason\": \"Answer chỉ đề cập đến một phần nội dung sửa đổi, không đầy đủ và thiếu thông tin quan trọng về các nội dung khác được sửa đổi trong Thông tư 04/2026/TT-TANDTC.\"\n}\n```",
+    "parsed_response": {
+      "score": 0.5,
+      "missing_points": [
+        "Nội dung sửa đổi, bổ sung về thành lập các Tòa Phúc thẩm, cục, vụ và tương đương, cơ quan báo chí của Tòa án nhân dân tối cao."
+      ],
+      "incorrect_points": [
+        "Thông tư 04/2026/TT-TANDTC không chỉ sửa đổi nội dung liên quan đến Phòng Văn thư - Lưu trữ và Văn phòng Cục mà còn nhiều nội dung khác."
+      ],
+      "reason": "Answer chỉ đề cập đến một phần nội dung sửa đổi, không đầy đủ và thiếu thông tin quan trọng về các nội dung khác được sửa đổi trong Thông tư 04/2026/TT-TANDTC."
+    }
+  },
+  "3ddc52f1c6c0859239a5c18bd20c29eb61c06cd16e06fdf3ceb18d43c02e6fef": {
+    "metric_name": "faithfulness_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"unsupported_claims\": [],\n  \"reason\": \"Mọi claim quan trọng trong câu trả lời đều được hỗ trợ bởi các context, cụ thể là thông tin về việc Công điện 04/CĐ-BXD được ban hành nhằm bảo đảm giao thông phục vụ bầu cử đại biểu Quốc hội khóa XVI và đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2026 - 2031.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "unsupported_claims": [],
+      "reason": "Mọi claim quan trọng trong câu trả lời đều được hỗ trợ bởi các context, cụ thể là thông tin về việc Công điện 04/CĐ-BXD được ban hành nhằm bảo đảm giao thông phục vụ bầu cử đại biểu Quốc hội khóa XVI và đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2026 - 2031."
+    }
+  },
+  "07f52ff82dd142304f58a9121a454eb271e082cda67894c1477882bf2150eead": {
+    "metric_name": "answer_relevancy_lite",
+    "raw_response": "{\n  \"score\": 0.0,\n  \"reason\": \"Câu trả lời không cung cấp thông tin nào liên quan đến sự kiện mà Công điện 04/CĐ-BXD được ban hành, do đó không trả lời được câu hỏi.\"\n}",
+    "parsed_response": {
+      "score": 0.0,
+      "reason": "Câu trả lời không cung cấp thông tin nào liên quan đến sự kiện mà Công điện 04/CĐ-BXD được ban hành, do đó không trả lời được câu hỏi."
+    }
+  },
+  "1468b12ab380b58c21228e08640d37b7e8d8ee507f5e8d2f2266c2d9a503e5fc": {
+    "metric_name": "answer_correctness_lite",
+    "raw_response": "{\n  \"score\": 0.0,\n  \"missing_points\": [],\n  \"incorrect_points\": [\"Công điện 04/CĐ-BXD được ban hành nhằm tăng cường phối hợp bảo đảm trật tự, an toàn giao thông phục vụ bầu cử đại biểu Quốc hội khóa XVI và đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2026 - 2031.\"],\n  \"reason\": \"Câu trả lời hoàn toàn không đề cập đến sự kiện cụ thể mà Công điện 04/CĐ-BXD được ban hành để phục vụ, do đó không đáp ứng yêu cầu của câu hỏi.\"\n}",
+    "parsed_response": {
+      "score": 0.0,
+      "missing_points": [],
+      "incorrect_points": [
+        "Công điện 04/CĐ-BXD được ban hành nhằm tăng cường phối hợp bảo đảm trật tự, an toàn giao thông phục vụ bầu cử đại biểu Quốc hội khóa XVI và đại biểu Hội đồng nhân dân các cấp nhiệm kỳ 2026 - 2031."
+      ],
+      "reason": "Câu trả lời hoàn toàn không đề cập đến sự kiện cụ thể mà Công điện 04/CĐ-BXD được ban hành để phục vụ, do đó không đáp ứng yêu cầu của câu hỏi."
+    }
+  },
+  "15a48ab9fd2ccd4d4141991fb0942a5f4c5b8f0560fcb4a5e49d471a70ba47cb": {
+    "metric_name": "faithfulness_lite",
+    "raw_response": "{\n  \"score\": 0.0,\n  \"unsupported_claims\": [\"Ngữ cảnh truy xuất hiện tại chưa đủ căn cứ để trả lời chính xác câu hỏi này.\"],\n  \"reason\": \"Câu trả lời không cung cấp thông tin nào từ ngữ cảnh và không đưa ra bất kỳ nội dung nào liên quan đến yêu cầu chung về tổ chức vận tải phục vụ bầu cử.\"\n}",
+    "parsed_response": {
+      "score": 0.0,
+      "unsupported_claims": [
+        "Ngữ cảnh truy xuất hiện tại chưa đủ căn cứ để trả lời chính xác câu hỏi này."
+      ],
+      "reason": "Câu trả lời không cung cấp thông tin nào từ ngữ cảnh và không đưa ra bất kỳ nội dung nào liên quan đến yêu cầu chung về tổ chức vận tải phục vụ bầu cử."
+    }
+  },
+  "e32ed6239d8f43cce8f1406c813f79685ee1401ac6b28b734393e02ecd559d5a": {
+    "metric_name": "answer_relevancy_lite",
+    "raw_response": "{\n  \"score\": 0.0,\n  \"reason\": \"Câu trả lời không cung cấp thông tin nào liên quan đến yêu cầu chung về tổ chức vận tải phục vụ bầu cử theo Công điện 04/CĐ-BXD.\"\n}",
+    "parsed_response": {
+      "score": 0.0,
+      "reason": "Câu trả lời không cung cấp thông tin nào liên quan đến yêu cầu chung về tổ chức vận tải phục vụ bầu cử theo Công điện 04/CĐ-BXD."
+    }
+  },
+  "0f704484c3698666e0d17a052f2568912cf684e814e8ce6c6175aac25483c98b": {
+    "metric_name": "answer_correctness_lite",
+    "raw_response": "```json\n{\n  \"score\": 0.0,\n  \"missing_points\": [\"Yêu cầu về tổ chức vận tải phục vụ bầu cử\"],\n  \"incorrect_points\": [\"Không có thông tin nào liên quan đến yêu cầu tổ chức vận tải\"],\n  \"reason\": \"Câu trả lời không cung cấp thông tin nào liên quan đến yêu cầu chung về tổ chức vận tải theo Công điện 04/CĐ-BXD, do đó hoàn toàn sai.\"\n}\n```",
+    "parsed_response": {
+      "score": 0.0,
+      "missing_points": [
+        "Yêu cầu về tổ chức vận tải phục vụ bầu cử"
+      ],
+      "incorrect_points": [
+        "Không có thông tin nào liên quan đến yêu cầu tổ chức vận tải"
+      ],
+      "reason": "Câu trả lời không cung cấp thông tin nào liên quan đến yêu cầu chung về tổ chức vận tải theo Công điện 04/CĐ-BXD, do đó hoàn toàn sai."
+    }
+  },
+  "d272ba5bd9175a804cbc36e5305cdb57f358548cd9e543e27174788588e57574": {
+    "metric_name": "faithfulness_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"unsupported_claims\": [],\n  \"reason\": \"Mọi thông tin trong câu trả lời đều được hỗ trợ bởi các context đã cung cấp.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "unsupported_claims": [],
+      "reason": "Mọi thông tin trong câu trả lời đều được hỗ trợ bởi các context đã cung cấp."
+    }
+  },
+  "3b61617a75b03cfcb7be3f93f09d59cee2de61d56c65ba5f1e51aa9c2447a0e1": {
+    "metric_name": "answer_relevancy_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"reason\": \"Answer cung cấp thông tin chi tiết và trực tiếp về nội dung của Thông tư 05/2026/TT-BKHCN, bao gồm các điều chính và phạm vi áp dụng, đáp ứng đúng yêu cầu của câu hỏi.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "reason": "Answer cung cấp thông tin chi tiết và trực tiếp về nội dung của Thông tư 05/2026/TT-BKHCN, bao gồm các điều chính và phạm vi áp dụng, đáp ứng đúng yêu cầu của câu hỏi."
+    }
+  },
+  "c7952fb9bac720ba07415baaad9a59f35590013cb0eb7e877cfc979497217452": {
+    "metric_name": "answer_correctness_lite",
+    "raw_response": "```json\n{\n  \"score\": 0.8,\n  \"missing_points\": [\"Ngày ban hành thông tư\"],\n  \"incorrect_points\": [\"Ngày ban hành thông tư là 10 tháng 12 năm 2025, không phải 10 tháng 3 năm 2026.\"],\n  \"reason\": \"Answer cung cấp thông tin chính xác về nội dung của Thông tư 05/2026/TT-BKHCN, nhưng sai về ngày ban hành. Ngày ban hành là 10 tháng 12 năm 2025, trong khi answer lại ghi là 10 tháng 3 năm 2026.\"\n}\n```",
+    "parsed_response": {
+      "score": 0.8,
+      "missing_points": [
+        "Ngày ban hành thông tư"
+      ],
+      "incorrect_points": [
+        "Ngày ban hành thông tư là 10 tháng 12 năm 2025, không phải 10 tháng 3 năm 2026."
+      ],
+      "reason": "Answer cung cấp thông tin chính xác về nội dung của Thông tư 05/2026/TT-BKHCN, nhưng sai về ngày ban hành. Ngày ban hành là 10 tháng 12 năm 2025, trong khi answer lại ghi là 10 tháng 3 năm 2026."
+    }
+  },
+  "4b3ddaab5295024a268cb490249a7da45e565d5201c51a1d806d9886dcd5e7f2": {
+    "metric_name": "faithfulness_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"unsupported_claims\": [],\n  \"reason\": \"Mọi claim quan trọng trong câu trả lời đều được hỗ trợ bởi context, cụ thể là nội dung của Điều 2, Khoản 1 của Thông tư 05/2026/TT-BKHCN.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "unsupported_claims": [],
+      "reason": "Mọi claim quan trọng trong câu trả lời đều được hỗ trợ bởi context, cụ thể là nội dung của Điều 2, Khoản 1 của Thông tư 05/2026/TT-BKHCN."
+    }
+  },
+  "2a7576dc94d2c6f0d4f454f1835ef12619b3724f0ec9720f0fae7d0558298e0d": {
+    "metric_name": "answer_relevancy_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"reason\": \"Trả lời trực tiếp đúng câu hỏi về định nghĩa đạo đức trí tuệ nhân tạo theo Thông tư 05/2026/TT-BKHCN.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "reason": "Trả lời trực tiếp đúng câu hỏi về định nghĩa đạo đức trí tuệ nhân tạo theo Thông tư 05/2026/TT-BKHCN."
+    }
+  },
+  "1fa99e52fba8ff1d886306a88ffa5aa1ce01c9b14ebf45d4293671cf925d8243": {
+    "metric_name": "answer_correctness_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"missing_points\": [],\n  \"incorrect_points\": [],\n  \"reason\": \"Đáp án hoàn toàn chính xác và đầy đủ, trích dẫn đúng nội dung từ ground truth.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "missing_points": [],
+      "incorrect_points": [],
+      "reason": "Đáp án hoàn toàn chính xác và đầy đủ, trích dẫn đúng nội dung từ ground truth."
+    }
+  },
+  "b664ec3f196709a70879cb8e6c0fb97be170f834e32bbe5b23f8f508eb8274e3": {
+    "metric_name": "faithfulness_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"unsupported_claims\": [],\n  \"reason\": \"Mọi claim quan trọng trong câu trả lời đều được hỗ trợ bởi context, cụ thể là Điều 3, Khoản 1, Điểm c của Thông tư 05/2026/TT-BKHCN.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "unsupported_claims": [],
+      "reason": "Mọi claim quan trọng trong câu trả lời đều được hỗ trợ bởi context, cụ thể là Điều 3, Khoản 1, Điểm c của Thông tư 05/2026/TT-BKHCN."
+    }
+  },
+  "2ae41f0d4b7a58498ad926076ab79b3d570e6d35cfd1a676133c323910127075": {
+    "metric_name": "answer_relevancy_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"reason\": \"Câu trả lời đã trả lời trực tiếp đúng câu hỏi về các trách nhiệm của tổ chức và cá nhân để bảo đảm kiểm soát của con người đối với hệ thống AI theo Thông tư 05/2026/TT-BKHCN.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "reason": "Câu trả lời đã trả lời trực tiếp đúng câu hỏi về các trách nhiệm của tổ chức và cá nhân để bảo đảm kiểm soát của con người đối với hệ thống AI theo Thông tư 05/2026/TT-BKHCN."
+    }
+  },
+  "19633359357dc6ae2c31ca7862efb9b7ba91aa2420ccca5aada98c5e773e3ce0": {
+    "metric_name": "answer_correctness_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"missing_points\": [],\n  \"incorrect_points\": [],\n  \"reason\": \"Đáp án đúng đầy đủ, nêu rõ trách nhiệm của tổ chức, cá nhân và trích dẫn chính xác nội dung từ Thông tư 05/2026/TT-BKHCN.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "missing_points": [],
+      "incorrect_points": [],
+      "reason": "Đáp án đúng đầy đủ, nêu rõ trách nhiệm của tổ chức, cá nhân và trích dẫn chính xác nội dung từ Thông tư 05/2026/TT-BKHCN."
+    }
+  },
+  "d7117e23b1785ba17071aa0dc6688a80d4b655b9f6326869db4161919160e049": {
+    "metric_name": "faithfulness_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"unsupported_claims\": [],\n  \"reason\": \"Mọi claim trong câu trả lời đều được hỗ trợ bởi các context, bao gồm thông tin về lĩnh vực quy định, cơ quan ban hành, hiệu lực thi hành và các điều khoản liên quan đến công tác thi đua, khen thưởng trong ngành Kiểm sát nhân dân.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "unsupported_claims": [],
+      "reason": "Mọi claim trong câu trả lời đều được hỗ trợ bởi các context, bao gồm thông tin về lĩnh vực quy định, cơ quan ban hành, hiệu lực thi hành và các điều khoản liên quan đến công tác thi đua, khen thưởng trong ngành Kiểm sát nhân dân."
+    }
+  },
+  "731951ae469c856f42070761a562960065a3e83830cdcb33883dd5ac5cd6fde3": {
+    "metric_name": "answer_relevancy_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"reason\": \"Câu trả lời trực tiếp xác định lĩnh vực mà Thông tư 05/2026/TT-VKSTC quy định là công tác thi đua, khen thưởng trong ngành Kiểm sát nhân dân, đồng thời cung cấp thông tin bổ sung về nội dung và cấu trúc của thông tư, phù hợp với câu hỏi.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "reason": "Câu trả lời trực tiếp xác định lĩnh vực mà Thông tư 05/2026/TT-VKSTC quy định là công tác thi đua, khen thưởng trong ngành Kiểm sát nhân dân, đồng thời cung cấp thông tin bổ sung về nội dung và cấu trúc của thông tư, phù hợp với câu hỏi."
+    }
+  },
+  "2354be5e4e6bdf6cb420621595097fd19dec3b8ab63153014a63fccfb7b418c3": {
+    "metric_name": "answer_correctness_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"missing_points\": [],\n  \"incorrect_points\": [],\n  \"reason\": \"Đáp án hoàn toàn chính xác và đầy đủ, nêu rõ lĩnh vực quy định của Thông tư 05/2026/TT-VKSTC và cung cấp thêm thông tin chi tiết về nội dung và cấu trúc của thông tư.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "missing_points": [],
+      "incorrect_points": [],
+      "reason": "Đáp án hoàn toàn chính xác và đầy đủ, nêu rõ lĩnh vực quy định của Thông tư 05/2026/TT-VKSTC và cung cấp thêm thông tin chi tiết về nội dung và cấu trúc của thông tư."
+    }
+  },
+  "e9505119c8cd29e838a1358b96ba917e85b30aba4fc6fdca0a9b62f5921e7f6b": {
+    "metric_name": "faithfulness_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"unsupported_claims\": [],\n  \"reason\": \"Mọi claim quan trọng trong câu trả lời đều được hỗ trợ bởi context, cụ thể là nội dung của Điều 6 trong Thông tư 05/2026/TT-VKSTC.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "unsupported_claims": [],
+      "reason": "Mọi claim quan trọng trong câu trả lời đều được hỗ trợ bởi context, cụ thể là nội dung của Điều 6 trong Thông tư 05/2026/TT-VKSTC."
+    }
+  },
+  "18a9b24f51e70a3a721498b0bb08cb387a6c2ff39613fa35b615a9d1015e7e62": {
+    "metric_name": "answer_relevancy_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"reason\": \"Answer trả lời trực tiếp đúng câu hỏi về hình thức tổ chức thi đua theo Thông tư 05/2026/TT-VKSTC, liệt kê rõ hai hình thức chính là 'Thi đua thường xuyên' và 'Thi đua theo chuyên đề'.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "reason": "Answer trả lời trực tiếp đúng câu hỏi về hình thức tổ chức thi đua theo Thông tư 05/2026/TT-VKSTC, liệt kê rõ hai hình thức chính là 'Thi đua thường xuyên' và 'Thi đua theo chuyên đề'."
+    }
+  },
+  "04590e55657c23494f85841dd62fd30041fc385a0d3179a5a34638bdc7a5c7b8": {
+    "metric_name": "answer_correctness_lite",
+    "raw_response": "```json\n{\n  \"score\": 1.0,\n  \"missing_points\": [],\n  \"incorrect_points\": [],\n  \"reason\": \"Câu trả lời đúng đầy đủ, nêu rõ hai hình thức thi đua theo đúng nội dung của Ground truth.\"\n}\n```",
+    "parsed_response": {
+      "score": 1.0,
+      "missing_points": [],
+      "incorrect_points": [],
+      "reason": "Câu trả lời đúng đầy đủ, nêu rõ hai hình thức thi đua theo đúng nội dung của Ground truth."
+    }
+  },
+  "61eaf3ec10a8538f8edd7701342ee63b6128e3610311185e0958c419444d8fd9": {
+    "metric_name": "faithfulness_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"unsupported_claims\": [],\n  \"reason\": \"Mọi claim quan trọng trong câu trả lời đều được hỗ trợ bởi các context, đặc biệt là thông tin về việc bãi bỏ Quyết định số 01/2008/QĐ-KTNN và nội dung của Thông tư 06/2026/TT-KTNN.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "unsupported_claims": [],
+      "reason": "Mọi claim quan trọng trong câu trả lời đều được hỗ trợ bởi các context, đặc biệt là thông tin về việc bãi bỏ Quyết định số 01/2008/QĐ-KTNN và nội dung của Thông tư 06/2026/TT-KTNN."
+    }
+  },
+  "2c59b594c28e4cc2aff076cb85851e0c03e72ad301a144c95168bddc93579cbd": {
+    "metric_name": "answer_relevancy_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"reason\": \"Câu trả lời trực tiếp xác định văn bản bị bãi bỏ là Quyết định số 01/2008/QĐ-KTNN, đồng thời cung cấp thông tin cụ thể về nội dung và căn cứ của Thông tư 06/2026/TT-KTNN.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "reason": "Câu trả lời trực tiếp xác định văn bản bị bãi bỏ là Quyết định số 01/2008/QĐ-KTNN, đồng thời cung cấp thông tin cụ thể về nội dung và căn cứ của Thông tư 06/2026/TT-KTNN."
+    }
+  },
+  "0bd4631ef4ca1dc09783e0244d3cedcf2b8e0f45f56328c309b3c9f050577078": {
+    "metric_name": "answer_correctness_lite",
+    "raw_response": "```json\n{\n  \"score\": 1.0,\n  \"missing_points\": [],\n  \"incorrect_points\": [],\n  \"reason\": \"Answer hoàn toàn chính xác và đầy đủ, không có sai sót nào.\"\n}\n```",
+    "parsed_response": {
+      "score": 1.0,
+      "missing_points": [],
+      "incorrect_points": [],
+      "reason": "Answer hoàn toàn chính xác và đầy đủ, không có sai sót nào."
+    }
+  },
+  "c7a48850d0c5cd192d7345013fd9a2ff4ee020e57a034c79f9b8d748caf9f7a3": {
+    "metric_name": "faithfulness_lite",
+    "raw_response": "{\n  \"score\": 0.8,\n  \"unsupported_claims\": [\"nội dung cụ thể của nguyên tắc này không được nêu rõ trong ngữ cảnh đã cung cấp\"],\n  \"reason\": \"Câu trả lời đề cập đến việc Thông tư 06/2026/TT-VKSTC quy định nguyên tắc chuyển đổi giữa Kiểm sát viên và Điều tra viên, điều này được hỗ trợ bởi context. Tuy nhiên, việc nói rằng nội dung cụ thể của nguyên tắc không được nêu rõ là một claim không được hỗ trợ bởi context, vì mặc dù không có chi tiết cụ thể, nhưng nguyên tắc đã được xác định là có trong Điều 4.\"\n}",
+    "parsed_response": {
+      "score": 0.8,
+      "unsupported_claims": [
+        "nội dung cụ thể của nguyên tắc này không được nêu rõ trong ngữ cảnh đã cung cấp"
+      ],
+      "reason": "Câu trả lời đề cập đến việc Thông tư 06/2026/TT-VKSTC quy định nguyên tắc chuyển đổi giữa Kiểm sát viên và Điều tra viên, điều này được hỗ trợ bởi context. Tuy nhiên, việc nói rằng nội dung cụ thể của nguyên tắc không được nêu rõ là một claim không được hỗ trợ bởi context, vì mặc dù không có chi tiết cụ thể, nhưng nguyên tắc đã được xác định là có trong Điều 4."
+    }
+  },
+  "75205a17c5a3f5fe3b118d24f66a154f0ad3b4f7053194fbcaad721a04cd6e03": {
+    "metric_name": "answer_relevancy_lite",
+    "raw_response": "{\n  \"score\": 0.8,\n  \"reason\": \"Answer trả lời đúng trọng tâm về việc Thông tư 06/2026/TT-VKSTC quy định nguyên tắc chuyển đổi giữa Kiểm sát viên và Điều tra viên, nhưng thiếu thông tin cụ thể về nội dung của nguyên tắc này.\"\n}",
+    "parsed_response": {
+      "score": 0.8,
+      "reason": "Answer trả lời đúng trọng tâm về việc Thông tư 06/2026/TT-VKSTC quy định nguyên tắc chuyển đổi giữa Kiểm sát viên và Điều tra viên, nhưng thiếu thông tin cụ thể về nội dung của nguyên tắc này."
+    }
+  },
+  "8aedc623e577250393616e75f115189e95d66641ca2fb6b31d5aa06d417d13df": {
+    "metric_name": "answer_correctness_lite",
+    "raw_response": "{\n  \"score\": 0.2,\n  \"missing_points\": [\"Nội dung cụ thể của nguyên tắc chuyển đổi giữa Kiểm sát viên và Điều tra viên\"],\n  \"incorrect_points\": [\"Không nêu rõ nguyên tắc chuyển đổi theo đúng nội dung của Ground truth\"],\n  \"reason\": \"Mặc dù có đề cập đến việc chuyển đổi giữa Kiểm sát viên và Điều tra viên, nhưng câu trả lời không cung cấp đầy đủ nội dung nguyên tắc theo Ground truth, dẫn đến việc thiếu thông tin quan trọng và không chính xác về nội dung pháp lý.\"\n}",
+    "parsed_response": {
+      "score": 0.2,
+      "missing_points": [
+        "Nội dung cụ thể của nguyên tắc chuyển đổi giữa Kiểm sát viên và Điều tra viên"
+      ],
+      "incorrect_points": [
+        "Không nêu rõ nguyên tắc chuyển đổi theo đúng nội dung của Ground truth"
+      ],
+      "reason": "Mặc dù có đề cập đến việc chuyển đổi giữa Kiểm sát viên và Điều tra viên, nhưng câu trả lời không cung cấp đầy đủ nội dung nguyên tắc theo Ground truth, dẫn đến việc thiếu thông tin quan trọng và không chính xác về nội dung pháp lý."
+    }
+  },
+  "421aaa3d070e693c749ebf4d55426f9405d7496e90a874b662165607073c8470": {
+    "metric_name": "faithfulness_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"unsupported_claims\": [],\n  \"reason\": \"Mọi claim trong câu trả lời đều được hỗ trợ bởi các context, đặc biệt là thông tin về Kiểm sát viên sơ cấp tương ứng với Điều tra viên sơ cấp được nêu rõ trong Context 5.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "unsupported_claims": [],
+      "reason": "Mọi claim trong câu trả lời đều được hỗ trợ bởi các context, đặc biệt là thông tin về Kiểm sát viên sơ cấp tương ứng với Điều tra viên sơ cấp được nêu rõ trong Context 5."
+    }
+  },
+  "3c341e5a254bbece702491db66bc52f53fa7c5ead7598f4059db54fb7f5a07ed": {
+    "metric_name": "answer_relevancy_lite",
+    "raw_response": "{\n  \"score\": 0.8,\n  \"reason\": \"Answer trả lời đúng trọng tâm về việc Kiểm sát viên sơ cấp tương ứng với chức danh Điều tra viên sơ cấp khi chuyển đổi. Tuy nhiên, phần sau của câu trả lời có vẻ hơi lan man và không cần thiết, vì nó không trực tiếp liên quan đến câu hỏi chính.\"\n}",
+    "parsed_response": {
+      "score": 0.8,
+      "reason": "Answer trả lời đúng trọng tâm về việc Kiểm sát viên sơ cấp tương ứng với chức danh Điều tra viên sơ cấp khi chuyển đổi. Tuy nhiên, phần sau của câu trả lời có vẻ hơi lan man và không cần thiết, vì nó không trực tiếp liên quan đến câu hỏi chính."
+    }
+  },
+  "c8a8544200d019ea6178dfc698e80dbcba95f01e8e65aeb9247d440a00566ed6": {
+    "metric_name": "answer_correctness_lite",
+    "raw_response": "```json\n{\n  \"score\": 0.8,\n  \"missing_points\": [],\n  \"incorrect_points\": [\"Thông tin về việc không cung cấp thông tin cụ thể về các cấp bậc hoặc chức danh tương ứng cho từng loại Kiểm sát viên và Điều tra viên là không chính xác.\"],\n  \"reason\": \"Câu trả lời đúng ý chính về việc Kiểm sát viên sơ cấp tương ứng với Điều tra viên sơ cấp, nhưng phần cuối của câu trả lời không chính xác khi nói rằng thông tư không cung cấp thông tin cụ thể về các cấp bậc hoặc chức danh tương ứng.\"\n}\n```",
+    "parsed_response": {
+      "score": 0.8,
+      "missing_points": [],
+      "incorrect_points": [
+        "Thông tin về việc không cung cấp thông tin cụ thể về các cấp bậc hoặc chức danh tương ứng cho từng loại Kiểm sát viên và Điều tra viên là không chính xác."
+      ],
+      "reason": "Câu trả lời đúng ý chính về việc Kiểm sát viên sơ cấp tương ứng với Điều tra viên sơ cấp, nhưng phần cuối của câu trả lời không chính xác khi nói rằng thông tư không cung cấp thông tin cụ thể về các cấp bậc hoặc chức danh tương ứng."
+    }
+  },
+  "91dd33e47092fab00a17ae1b598f282e583db34c5f4af1b6f2bd8e9585fd3152": {
+    "metric_name": "faithfulness_lite",
+    "raw_response": "{\n  \"score\": 0.0,\n  \"unsupported_claims\": [\"Ngữ cảnh truy xuất hiện tại chưa đủ căn cứ để trả lời chính xác câu hỏi này.\"],\n  \"reason\": \"Câu trả lời không cung cấp thông tin nào từ ngữ cảnh và không có căn cứ nào để xác nhận rằng ngữ cảnh không đủ để trả lời câu hỏi.\"\n}",
+    "parsed_response": {
+      "score": 0.0,
+      "unsupported_claims": [
+        "Ngữ cảnh truy xuất hiện tại chưa đủ căn cứ để trả lời chính xác câu hỏi này."
+      ],
+      "reason": "Câu trả lời không cung cấp thông tin nào từ ngữ cảnh và không có căn cứ nào để xác nhận rằng ngữ cảnh không đủ để trả lời câu hỏi."
+    }
+  },
+  "dee5122494a272b65ec581bbf2dbd7344d69176667036c134d6172bcbde14bb6": {
+    "metric_name": "answer_relevancy_lite",
+    "raw_response": "{\n  \"score\": 0.0,\n  \"reason\": \"Không có thông tin nào trong câu trả lời liên quan đến nội dung của Chỉ thị 06/CT-BCT hoặc vấn đề mà nó ứng phó.\"\n}",
+    "parsed_response": {
+      "score": 0.0,
+      "reason": "Không có thông tin nào trong câu trả lời liên quan đến nội dung của Chỉ thị 06/CT-BCT hoặc vấn đề mà nó ứng phó."
+    }
+  },
+  "61648bd58ecc8056392ef2f85c0ac5eccb529ff72889ee90991308b556455b72": {
+    "metric_name": "answer_correctness_lite",
+    "raw_response": "{\n  \"score\": 0.0,\n  \"missing_points\": [\"Nội dung về việc tăng cường các giải pháp bảo đảm an ninh năng lượng\", \"Diễn biến phức tạp của cuộc xung đột quân sự tại Trung Đông\"],\n  \"incorrect_points\": [\"Không có thông tin nào liên quan đến Chỉ thị 06/CT-BCT\"],\n  \"reason\": \"Câu trả lời không cung cấp thông tin nào liên quan đến nội dung của Chỉ thị 06/CT-BCT, do đó hoàn toàn sai.\"\n}",
+    "parsed_response": {
+      "score": 0.0,
+      "missing_points": [
+        "Nội dung về việc tăng cường các giải pháp bảo đảm an ninh năng lượng",
+        "Diễn biến phức tạp của cuộc xung đột quân sự tại Trung Đông"
+      ],
+      "incorrect_points": [
+        "Không có thông tin nào liên quan đến Chỉ thị 06/CT-BCT"
+      ],
+      "reason": "Câu trả lời không cung cấp thông tin nào liên quan đến nội dung của Chỉ thị 06/CT-BCT, do đó hoàn toàn sai."
+    }
+  },
+  "12f8125273e74f8b6a54066d50840bf602c526ff2cf99795e537ef7beb6df3c8": {
+    "metric_name": "faithfulness_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"unsupported_claims\": [],\n  \"reason\": \"Mọi claim trong câu trả lời đều được hỗ trợ bởi các thông tin trong ngữ cảnh, đặc biệt là việc quy định phạm vi phối hợp giữa Viện kiểm sát nhân dân và Tòa án nhân dân trong thi hành Luật Tố tụng hành chính.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "unsupported_claims": [],
+      "reason": "Mọi claim trong câu trả lời đều được hỗ trợ bởi các thông tin trong ngữ cảnh, đặc biệt là việc quy định phạm vi phối hợp giữa Viện kiểm sát nhân dân và Tòa án nhân dân trong thi hành Luật Tố tụng hành chính."
+    }
+  },
+  "84102934080db4ede5e683587858e29eaf74579985b4334a7e6a6dd4e75b15a6": {
+    "metric_name": "answer_relevancy_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"reason\": \"Trả lời trực tiếp đúng câu hỏi về phạm vi phối hợp giữa Viện kiểm sát nhân dân và Tòa án nhân dân, không lan man và cung cấp thông tin cụ thể liên quan đến nội dung của Thông tư.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "reason": "Trả lời trực tiếp đúng câu hỏi về phạm vi phối hợp giữa Viện kiểm sát nhân dân và Tòa án nhân dân, không lan man và cung cấp thông tin cụ thể liên quan đến nội dung của Thông tư."
+    }
+  },
+  "5a28d524101adb9d77d091393cb0ee05f0b250f0e6ab9d4b42d64c4d9db5da80": {
+    "metric_name": "answer_correctness_lite",
+    "raw_response": "```json\n{\n  \"score\": 1.0,\n  \"missing_points\": [],\n  \"incorrect_points\": [],\n  \"reason\": \"Đáp án hoàn toàn chính xác và đầy đủ, đúng với nội dung của ground truth.\"\n}\n```",
+    "parsed_response": {
+      "score": 1.0,
+      "missing_points": [],
+      "incorrect_points": [],
+      "reason": "Đáp án hoàn toàn chính xác và đầy đủ, đúng với nội dung của ground truth."
+    }
+  },
+  "4f9d84509f1c2aacf4321d4a84583375253f5d17e52138bd13e1f7257fc78551": {
+    "metric_name": "faithfulness_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"unsupported_claims\": [],\n  \"reason\": \"Mọi claim quan trọng trong câu trả lời đều được hỗ trợ bởi context, cụ thể là nội dung Điều 3 của Thông tư liên tịch 08/2026/TTLT-VKSNDTC-TANDTC.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "unsupported_claims": [],
+      "reason": "Mọi claim quan trọng trong câu trả lời đều được hỗ trợ bởi context, cụ thể là nội dung Điều 3 của Thông tư liên tịch 08/2026/TTLT-VKSNDTC-TANDTC."
+    }
+  },
+  "cdeb17f8ddc92ef5a98c60bde61eed901e2896c39635422b549704ee725f2331": {
+    "metric_name": "answer_relevancy_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"reason\": \"Trả lời trực tiếp đúng câu hỏi về ai có thể ký quyết định kháng nghị theo Thông tư liên tịch 08/2026/TTLT-VKSNDTC-TANDTC, cung cấp thông tin chi tiết và cụ thể.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "reason": "Trả lời trực tiếp đúng câu hỏi về ai có thể ký quyết định kháng nghị theo Thông tư liên tịch 08/2026/TTLT-VKSNDTC-TANDTC, cung cấp thông tin chi tiết và cụ thể."
+    }
+  },
+  "4cbbbb5320f8fc48886a08c5983386c0b5135dce87377a561edd77b73106ae4b": {
+    "metric_name": "answer_correctness_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"missing_points\": [],\n  \"incorrect_points\": [],\n  \"reason\": \"Đáp án đúng đầy đủ, nêu rõ các đối tượng có thể ký quyết định kháng nghị và cách thức ký, phù hợp với nội dung của ground truth.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "missing_points": [],
+      "incorrect_points": [],
+      "reason": "Đáp án đúng đầy đủ, nêu rõ các đối tượng có thể ký quyết định kháng nghị và cách thức ký, phù hợp với nội dung của ground truth."
+    }
+  },
+  "49c4007b40e2b49587b38750766a300dbdf63a5294fdd12acd5b5c548b6009cf": {
+    "metric_name": "faithfulness_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"unsupported_claims\": [],\n  \"reason\": \"Mọi claim quan trọng trong câu trả lời đều được hỗ trợ bởi các context, đặc biệt là thông tin về việc thành lập Quỹ phòng thủ dân sự trung ương và mục đích của nó được nêu rõ trong Điều 1 của Quyết định 09/2026/QĐ-TTg.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "unsupported_claims": [],
+      "reason": "Mọi claim quan trọng trong câu trả lời đều được hỗ trợ bởi các context, đặc biệt là thông tin về việc thành lập Quỹ phòng thủ dân sự trung ương và mục đích của nó được nêu rõ trong Điều 1 của Quyết định 09/2026/QĐ-TTg."
+    }
+  },
+  "196e06cdf6ea5dbb5b6d5a5e501b7128fd2b030f2b867edbee284cb1d74d2c15": {
+    "metric_name": "answer_relevancy_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"reason\": \"Câu trả lời trực tiếp xác định rõ ràng quỹ được thành lập theo Quyết định 09/2026/QĐ-TTg là Quỹ phòng thủ dân sự trung ương, đồng thời cung cấp thông tin bổ sung liên quan đến mục đích và nguồn lực của quỹ, phù hợp với câu hỏi.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "reason": "Câu trả lời trực tiếp xác định rõ ràng quỹ được thành lập theo Quyết định 09/2026/QĐ-TTg là Quỹ phòng thủ dân sự trung ương, đồng thời cung cấp thông tin bổ sung liên quan đến mục đích và nguồn lực của quỹ, phù hợp với câu hỏi."
+    }
+  },
+  "7586d73dda863e22d4a0547cf7adc1d0836075917fd5d3ea9d04341b4d545d6d": {
+    "metric_name": "answer_correctness_lite",
+    "raw_response": "```json\n{\n  \"score\": 1.0,\n  \"missing_points\": [],\n  \"incorrect_points\": [],\n  \"reason\": \"Answer đúng đầy đủ, cung cấp thông tin chính xác về việc thành lập Quỹ phòng thủ dân sự trung ương và các nguồn tài chính liên quan.\"\n}\n```",
+    "parsed_response": {
+      "score": 1.0,
+      "missing_points": [],
+      "incorrect_points": [],
+      "reason": "Answer đúng đầy đủ, cung cấp thông tin chính xác về việc thành lập Quỹ phòng thủ dân sự trung ương và các nguồn tài chính liên quan."
+    }
+  },
+  "6d6aaccdc984fd3903f85155cf528349ee2980389d92a4141ce34a9782624016": {
+    "metric_name": "faithfulness_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"unsupported_claims\": [],\n  \"reason\": \"Mọi claim trong câu trả lời đều được hỗ trợ bởi context, cụ thể là thông tin về cơ quan quản lý Quỹ phòng thủ dân sự trung ương và trách nhiệm của Ban Thường trực Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam được nêu rõ trong Điều 11 của Quyết định 09/2026/QĐ-TTg.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "unsupported_claims": [],
+      "reason": "Mọi claim trong câu trả lời đều được hỗ trợ bởi context, cụ thể là thông tin về cơ quan quản lý Quỹ phòng thủ dân sự trung ương và trách nhiệm của Ban Thường trực Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam được nêu rõ trong Điều 11 của Quyết định 09/2026/QĐ-TTg."
+    }
+  },
+  "5c27a2235616aab12c5d24de80392b052a9bb178854b8ed0db88fd7ecd0fecb2": {
+    "metric_name": "answer_relevancy_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"reason\": \"Trả lời trực tiếp đúng câu hỏi về cơ quan được giao quản lý Quỹ phòng thủ dân sự trung ương theo Quyết định 09/2026/QĐ-TTg và cung cấp thông tin cụ thể từ văn bản.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "reason": "Trả lời trực tiếp đúng câu hỏi về cơ quan được giao quản lý Quỹ phòng thủ dân sự trung ương theo Quyết định 09/2026/QĐ-TTg và cung cấp thông tin cụ thể từ văn bản."
+    }
+  },
+  "a595b85c2174873f4c89f752c46789db6301a9d59de79fab7e8e3cd5ee4fcc7b": {
+    "metric_name": "answer_correctness_lite",
+    "raw_response": "```json\n{\n  \"score\": 0.0,\n  \"missing_points\": [],\n  \"incorrect_points\": [\n    \"Cơ quan được giao quản lý Quỹ phòng thủ dân sự trung ương không phải là Ban Thường trực Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam.\",\n    \"Thông tin về trách nhiệm của Ban Thường trực Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam không đúng với nội dung của Quyết định 09/2026/QĐ-TTg.\"\n  ],\n  \"reason\": \"Câu trả lời hoàn toàn sai về cơ quan được giao quản lý Quỹ phòng thủ dân sự trung ương, không đúng với nội dung của Quyết định 09/2026/QĐ-TTg.\"\n}\n```",
+    "parsed_response": {
+      "score": 0.0,
+      "missing_points": [],
+      "incorrect_points": [
+        "Cơ quan được giao quản lý Quỹ phòng thủ dân sự trung ương không phải là Ban Thường trực Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam.",
+        "Thông tin về trách nhiệm của Ban Thường trực Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam không đúng với nội dung của Quyết định 09/2026/QĐ-TTg."
+      ],
+      "reason": "Câu trả lời hoàn toàn sai về cơ quan được giao quản lý Quỹ phòng thủ dân sự trung ương, không đúng với nội dung của Quyết định 09/2026/QĐ-TTg."
+    }
+  },
+  "ddc404722286bd81c2bd76623e9a55d8bfadb72b387a862c1aaab1464e0d6c23": {
+    "metric_name": "faithfulness_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"unsupported_claims\": [],\n  \"reason\": \"Mọi claim quan trọng trong câu trả lời đều được hỗ trợ bởi các context, cụ thể là nội dung trong Điều 1 của Nghị quyết 10/2026/NQ-CP.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "unsupported_claims": [],
+      "reason": "Mọi claim quan trọng trong câu trả lời đều được hỗ trợ bởi các context, cụ thể là nội dung trong Điều 1 của Nghị quyết 10/2026/NQ-CP."
+    }
+  },
+  "1aa994b6eb01da28bb5268b08d20257732fd47d43ad5561dca1de9948453dbc7": {
+    "metric_name": "answer_relevancy_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"reason\": \"Câu trả lời trực tiếp trả lời đúng trọng tâm câu hỏi về việc tiếp tục áp dụng loại văn bản nào theo Nghị quyết 10/2026/NQ-CP.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "reason": "Câu trả lời trực tiếp trả lời đúng trọng tâm câu hỏi về việc tiếp tục áp dụng loại văn bản nào theo Nghị quyết 10/2026/NQ-CP."
+    }
+  },
+  "baec89899bc9d43d7ca8f826ec1c78288d38f92f1ea7461b07201e8fd51a8ef1": {
+    "metric_name": "answer_correctness_lite",
+    "raw_response": "```json\n{\n  \"score\": 0.8,\n  \"missing_points\": [],\n  \"incorrect_points\": [],\n  \"reason\": \"Answer đúng ý chính nhưng thiếu thông tin về thời hạn áp dụng cụ thể từ ngày 01 tháng 01 năm 2026 và từ ngày 01 tháng 3 năm 2026. Tuy nhiên, nội dung chính vẫn được nêu rõ.\"\n}\n```",
+    "parsed_response": {
+      "score": 0.8,
+      "missing_points": [],
+      "incorrect_points": [],
+      "reason": "Answer đúng ý chính nhưng thiếu thông tin về thời hạn áp dụng cụ thể từ ngày 01 tháng 01 năm 2026 và từ ngày 01 tháng 3 năm 2026. Tuy nhiên, nội dung chính vẫn được nêu rõ."
+    }
+  },
+  "9046cc4e6c8f731043af1d9db02c9d5725fb08840b33e1fcdda6edea676a29bc": {
+    "metric_name": "faithfulness_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"unsupported_claims\": [],\n  \"reason\": \"Mọi claim quan trọng trong câu trả lời đều được hỗ trợ bởi các context, đặc biệt là thông tin về trách nhiệm của Bộ Tài chính và Bộ Giáo dục và Đào tạo trong việc trình văn bản trước ngày 01 tháng 4 năm 2026.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "unsupported_claims": [],
+      "reason": "Mọi claim quan trọng trong câu trả lời đều được hỗ trợ bởi các context, đặc biệt là thông tin về trách nhiệm của Bộ Tài chính và Bộ Giáo dục và Đào tạo trong việc trình văn bản trước ngày 01 tháng 4 năm 2026."
+    }
+  },
+  "9c851c47b09a07a75ff851c4dec64d8901aa1a1f72b00bd9907664e6684a6483": {
+    "metric_name": "answer_relevancy_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"reason\": \"Câu trả lời cung cấp thông tin chính xác và trực tiếp về thời hạn mà Bộ Tài chính và Bộ Giáo dục và Đào tạo phải trình văn bản thay thế hoặc bãi bỏ theo Nghị quyết 10/2026/NQ-CP.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "reason": "Câu trả lời cung cấp thông tin chính xác và trực tiếp về thời hạn mà Bộ Tài chính và Bộ Giáo dục và Đào tạo phải trình văn bản thay thế hoặc bãi bỏ theo Nghị quyết 10/2026/NQ-CP."
+    }
+  },
+  "d915ee8c85c09acde67bd7f6c8bb66503c141a5d8dd0128052de758f9e8a5953": {
+    "metric_name": "answer_correctness_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"missing_points\": [],\n  \"incorrect_points\": [],\n  \"reason\": \"Answer hoàn toàn chính xác và đầy đủ, đúng với nội dung của ground truth.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "missing_points": [],
+      "incorrect_points": [],
+      "reason": "Answer hoàn toàn chính xác và đầy đủ, đúng với nội dung của ground truth."
+    }
+  },
+  "e2f0aa518079b50a1a58f0d0684041e537928ac458db41b66ddd6c68407e11fc": {
+    "metric_name": "faithfulness_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"unsupported_claims\": [],\n  \"reason\": \"Mọi claim quan trọng trong câu trả lời đều được hỗ trợ bởi các đoạn trong ngữ cảnh, đặc biệt là nội dung về bồi thường, hỗ trợ, tái định cư và trách nhiệm của các cơ quan, đơn vị liên quan được nêu rõ trong Điều 26.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "unsupported_claims": [],
+      "reason": "Mọi claim quan trọng trong câu trả lời đều được hỗ trợ bởi các đoạn trong ngữ cảnh, đặc biệt là nội dung về bồi thường, hỗ trợ, tái định cư và trách nhiệm của các cơ quan, đơn vị liên quan được nêu rõ trong Điều 26."
+    }
+  },
+  "f7fadea4a76c40ed94f2ceb2ac41d8100c55262534115e58c056899392736710": {
+    "metric_name": "answer_relevancy_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"reason\": \"Câu trả lời đã trả lời trực tiếp đúng câu hỏi về nội dung của Quyết định 11/2026/QĐ-UBND của TP.HCM, cung cấp thông tin cụ thể về quy định bồi thường, hỗ trợ, tái định cư và trách nhiệm của các cơ quan liên quan.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "reason": "Câu trả lời đã trả lời trực tiếp đúng câu hỏi về nội dung của Quyết định 11/2026/QĐ-UBND của TP.HCM, cung cấp thông tin cụ thể về quy định bồi thường, hỗ trợ, tái định cư và trách nhiệm của các cơ quan liên quan."
+    }
+  },
+  "076ffb97dafa4f9f2e905bd4d8bdaf40bf6b274616dfa70d4a554b86a9e13763": {
+    "metric_name": "answer_correctness_lite",
+    "raw_response": "```json\n{\n  \"score\": 1.0,\n  \"missing_points\": [],\n  \"incorrect_points\": [],\n  \"reason\": \"Answer hoàn toàn đúng với nội dung của ground_truth, cung cấp thông tin đầy đủ về quy định và trách nhiệm của các cơ quan liên quan.\"\n}\n```",
+    "parsed_response": {
+      "score": 1.0,
+      "missing_points": [],
+      "incorrect_points": [],
+      "reason": "Answer hoàn toàn đúng với nội dung của ground_truth, cung cấp thông tin đầy đủ về quy định và trách nhiệm của các cơ quan liên quan."
+    }
+  },
+  "222ec5feb9e9e203acd6f9eee9f225dd5cc98e891e050c5f602aea2ca2b4e26d": {
+    "metric_name": "faithfulness_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"unsupported_claims\": [],\n  \"reason\": \"Mọi claim quan trọng trong câu trả lời đều được hỗ trợ bởi context, cụ thể là thông tin về Quyết định số 42/2024/QĐ-UBND của Ủy ban nhân dân tỉnh Bình Dương được nêu rõ trong Điều 2, Khoản 2, Điểm c của văn bản.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "unsupported_claims": [],
+      "reason": "Mọi claim quan trọng trong câu trả lời đều được hỗ trợ bởi context, cụ thể là thông tin về Quyết định số 42/2024/QĐ-UBND của Ủy ban nhân dân tỉnh Bình Dương được nêu rõ trong Điều 2, Khoản 2, Điểm c của văn bản."
+    }
+  },
+  "e1d5cd91592781cb7da230d6d4cd3148b3e8b141e91a6ddfcc2b1fc014658449": {
+    "metric_name": "answer_relevancy_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"reason\": \"Câu trả lời trực tiếp và chính xác xác định địa phương thay thế là Ủy ban nhân dân tỉnh Bình Dương, đúng trọng tâm câu hỏi.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "reason": "Câu trả lời trực tiếp và chính xác xác định địa phương thay thế là Ủy ban nhân dân tỉnh Bình Dương, đúng trọng tâm câu hỏi."
+    }
+  },
+  "6ae6a8e07d178c2ead12452c2aa245db2b309016abc4c71ba79ef4f2f6f782b5": {
+    "metric_name": "answer_correctness_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"missing_points\": [],\n  \"incorrect_points\": [],\n  \"reason\": \"Answer chính xác và đầy đủ, bao gồm thông tin về Quyết định thay thế, đối tượng và ngày tháng cụ thể.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "missing_points": [],
+      "incorrect_points": [],
+      "reason": "Answer chính xác và đầy đủ, bao gồm thông tin về Quyết định thay thế, đối tượng và ngày tháng cụ thể."
+    }
+  },
+  "213964b768611315b25adeddfb0fc5161df261efdd9a98415ef23c34491fc26d": {
+    "metric_name": "faithfulness_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"unsupported_claims\": [],\n  \"reason\": \"Mọi claim quan trọng trong câu trả lời đều được hỗ trợ bởi các context, bao gồm thông tin về các văn bản cụ thể bị bãi bỏ theo Thông tư 12/2026/TT-BCT.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "unsupported_claims": [],
+      "reason": "Mọi claim quan trọng trong câu trả lời đều được hỗ trợ bởi các context, bao gồm thông tin về các văn bản cụ thể bị bãi bỏ theo Thông tư 12/2026/TT-BCT."
+    }
+  },
+  "06c0faf39a868f30d57a54f410ddd9abf96e90aa31aeccc6a4a06179ac847c70": {
+    "metric_name": "answer_relevancy_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"reason\": \"Câu trả lời đã trả lời trực tiếp đúng câu hỏi về việc Thông tư 12/2026/TT-BCT bãi bỏ nhóm văn bản nào, liệt kê cụ thể các văn bản bị bãi bỏ và nêu rõ nguồn gốc của thông tin.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "reason": "Câu trả lời đã trả lời trực tiếp đúng câu hỏi về việc Thông tư 12/2026/TT-BCT bãi bỏ nhóm văn bản nào, liệt kê cụ thể các văn bản bị bãi bỏ và nêu rõ nguồn gốc của thông tin."
+    }
+  },
+  "299bc12c54c2665bef98d5eea189e429bbe8f956aa29223c93387e905dc6f5f8": {
+    "metric_name": "answer_correctness_lite",
+    "raw_response": "{\n  \"score\": 1.0,\n  \"missing_points\": [],\n  \"incorrect_points\": [],\n  \"reason\": \"Answer hoàn toàn chính xác và đầy đủ, nêu rõ thông tin về việc bãi bỏ các văn bản quy phạm pháp luật thuộc thẩm quyền của Bộ trưởng Bộ Công Thương, cùng với các ví dụ cụ thể về các văn bản bị bãi bỏ.\"\n}",
+    "parsed_response": {
+      "score": 1.0,
+      "missing_points": [],
+      "incorrect_points": [],
+      "reason": "Answer hoàn toàn chính xác và đầy đủ, nêu rõ thông tin về việc bãi bỏ các văn bản quy phạm pháp luật thuộc thẩm quyền của Bộ trưởng Bộ Công Thương, cùng với các ví dụ cụ thể về các văn bản bị bãi bỏ."
+    }
+  }
+}

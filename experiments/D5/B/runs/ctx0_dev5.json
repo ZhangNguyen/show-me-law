@@ -1,0 +1,6595 @@
+[
+{
+"id": "nodoc_001",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 38,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4122
+},
+"D": {
+"suff": true,
+"tok": 4122
+},
+"K20": {
+"suff": true,
+"tok": 12788
+}
+},
+{
+"id": "nodoc_002",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 32,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4554
+},
+"D": {
+"suff": true,
+"tok": 4964
+},
+"K20": {
+"suff": true,
+"tok": 13175
+}
+},
+{
+"id": "nodoc_003",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 33,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 8221
+},
+"D": {
+"suff": true,
+"tok": 8221
+},
+"K20": {
+"suff": true,
+"tok": 15198
+}
+},
+{
+"id": "nodoc_004",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 21,
+"nsub": 0,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 7309
+},
+"D": {
+"suff": true,
+"tok": 7309
+},
+"K20": {
+"suff": true,
+"tok": 15728
+}
+},
+{
+"id": "nodoc_005",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 31,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 5163
+},
+"D": {
+"suff": true,
+"tok": 5163
+},
+"K20": {
+"suff": true,
+"tok": 12140
+}
+},
+{
+"id": "nodoc_006",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 33,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 1817
+},
+"D": {
+"suff": true,
+"tok": 1817
+},
+"K20": {
+"suff": true,
+"tok": 1817
+}
+},
+{
+"id": "nodoc_007",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 16,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 1996
+},
+"D": {
+"suff": true,
+"tok": 1996
+},
+"K20": {
+"suff": true,
+"tok": 1996
+}
+},
+{
+"id": "nodoc_008",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 23,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 2005
+},
+"D": {
+"suff": true,
+"tok": 4230
+},
+"K20": {
+"suff": true,
+"tok": 2005
+}
+},
+{
+"id": "nodoc_009",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 15,
+"nsub": 0,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 2883
+},
+"D": {
+"suff": true,
+"tok": 3380
+},
+"K20": {
+"suff": true,
+"tok": 3380
+}
+},
+{
+"id": "nodoc_010",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 28,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 5709
+},
+"D": {
+"suff": true,
+"tok": 7599
+},
+"K20": {
+"suff": true,
+"tok": 6459
+}
+},
+{
+"id": "nodoc_011",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 20,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 3926
+},
+"D": {
+"suff": true,
+"tok": 5222
+},
+"K20": {
+"suff": true,
+"tok": 9183
+}
+},
+{
+"id": "nodoc_012",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 23,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 3570
+},
+"D": {
+"suff": true,
+"tok": 4439
+},
+"K20": {
+"suff": true,
+"tok": 7261
+}
+},
+{
+"id": "nodoc_013",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 26,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 3569
+},
+"D": {
+"suff": true,
+"tok": 3569
+},
+"N": {
+"suff": true,
+"tok": 3569,
+"q": [
+"Nghị định 78/2021/NĐ-CP khoản 1, khoản 3 Điều 12 đối tượng mức đóng góp",
+"Nghị định 63/2025/NĐ-CP khoản 7 Điều 1 mức đóng góp"
+]
+},
+"K20": {
+"suff": true,
+"tok": 7132
+}
+},
+{
+"id": "nodoc_014",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 42,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 3777
+},
+"D": {
+"suff": true,
+"tok": 5045
+},
+"K20": {
+"suff": true,
+"tok": 8879
+}
+},
+{
+"id": "nodoc_015",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 24,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 3776
+},
+"D": {
+"suff": true,
+"tok": 3776
+},
+"K20": {
+"suff": true,
+"tok": 6175
+}
+},
+{
+"id": "nodoc_016",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 22,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4472
+},
+"D": {
+"suff": true,
+"tok": 4472
+},
+"K20": {
+"suff": true,
+"tok": 5791
+}
+},
+{
+"id": "nodoc_017",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 27,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 10979
+},
+"D": {
+"suff": true,
+"tok": 10979
+},
+"K20": {
+"suff": true,
+"tok": 27157
+}
+},
+{
+"id": "nodoc_018",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 26,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 11729
+},
+"D": {
+"suff": true,
+"tok": 11729
+},
+"K20": {
+"suff": true,
+"tok": 27461
+}
+},
+{
+"id": "nodoc_019",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 19,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 11415
+},
+"D": {
+"suff": true,
+"tok": 11415
+},
+"K20": {
+"suff": true,
+"tok": 32021
+}
+},
+{
+"id": "nodoc_020",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 21,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 10068
+},
+"D": {
+"suff": true,
+"tok": 10068
+},
+"K20": {
+"suff": true,
+"tok": 20833
+}
+},
+{
+"id": "nodoc_021",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 19,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 8141
+},
+"D": {
+"suff": true,
+"tok": 8141
+},
+"K20": {
+"suff": true,
+"tok": 22131
+}
+},
+{
+"id": "nodoc_022",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 23,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 13207
+},
+"D": {
+"suff": true,
+"tok": 13207
+},
+"K20": {
+"suff": true,
+"tok": 25781
+}
+},
+{
+"id": "nodoc_023",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 23,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 13428
+},
+"D": {
+"suff": true,
+"tok": 13428
+},
+"K20": {
+"suff": true,
+"tok": 24496
+}
+},
+{
+"id": "nodoc_024",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 13,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4111
+},
+"D": {
+"suff": true,
+"tok": 4111
+},
+"K20": {
+"suff": true,
+"tok": 17510
+}
+},
+{
+"id": "nodoc_025",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 11,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 8587
+},
+"D": {
+"suff": true,
+"tok": 8587
+},
+"K20": {
+"suff": true,
+"tok": 17969
+}
+},
+{
+"id": "nodoc_026",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 29,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 5413
+},
+"D": {
+"suff": true,
+"tok": 5413
+},
+"K20": {
+"suff": true,
+"tok": 13253
+}
+},
+{
+"id": "nodoc_027",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 31,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 10887
+},
+"D": {
+"suff": true,
+"tok": 11171
+},
+"K20": {
+"suff": true,
+"tok": 27073
+}
+},
+{
+"id": "nodoc_028",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 32,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 9106
+},
+"D": {
+"suff": true,
+"tok": 9651
+},
+"K20": {
+"suff": true,
+"tok": 22665
+}
+},
+{
+"id": "nodoc_029",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 24,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 5926
+},
+"D": {
+"suff": true,
+"tok": 5926
+},
+"K20": {
+"suff": true,
+"tok": 9947
+}
+},
+{
+"id": "nodoc_030",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 22,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 11002
+},
+"D": {
+"suff": true,
+"tok": 11002
+},
+"K20": {
+"suff": true,
+"tok": 22564
+}
+},
+{
+"id": "nodoc_031",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 26,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4861
+},
+"D": {
+"suff": true,
+"tok": 4861
+},
+"K20": {
+"suff": true,
+"tok": 13635
+}
+},
+{
+"id": "nodoc_032",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 40,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 10271
+},
+"D": {
+"suff": true,
+"tok": 10271
+},
+"K20": {
+"suff": true,
+"tok": 22891
+}
+},
+{
+"id": "nodoc_033",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 26,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4593
+},
+"D": {
+"suff": true,
+"tok": 4593
+},
+"K20": {
+"suff": true,
+"tok": 9197
+}
+},
+{
+"id": "nodoc_034",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 29,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 3207
+},
+"D": {
+"suff": true,
+"tok": 3207
+},
+"K20": {
+"suff": true,
+"tok": 8145
+}
+},
+{
+"id": "nodoc_035",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 28,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6693
+},
+"D": {
+"suff": true,
+"tok": 6693
+},
+"K20": {
+"suff": true,
+"tok": 9876
+}
+},
+{
+"id": "nodoc_036",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 29,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 7134
+},
+"D": {
+"suff": true,
+"tok": 7134
+},
+"K20": {
+"suff": true,
+"tok": 12358
+}
+},
+{
+"id": "nodoc_037",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 36,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 11464
+},
+"D": {
+"suff": true,
+"tok": 12780
+},
+"K20": {
+"suff": true,
+"tok": 21840
+}
+},
+{
+"id": "nodoc_038",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 27,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 7972
+},
+"D": {
+"suff": true,
+"tok": 9631
+},
+"K20": {
+"suff": true,
+"tok": 9073
+}
+},
+{
+"id": "nodoc_039",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 23,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6985
+},
+"D": {
+"suff": true,
+"tok": 6985
+},
+"K20": {
+"suff": true,
+"tok": 11243
+}
+},
+{
+"id": "nodoc_040",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 11,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 7725
+},
+"D": {
+"suff": true,
+"tok": 7725
+},
+"K20": {
+"suff": true,
+"tok": 22383
+}
+},
+{
+"id": "nodoc_041",
+"sub": "dev4",
+"cat": "no_doc_number",
+"answerable": true,
+"qlen": 26,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4537
+},
+"D": {
+"suff": true,
+"tok": 4537
+},
+"K20": {
+"suff": true,
+"tok": 6377
+}
+},
+{
+"id": "valid_001",
+"sub": "dev4",
+"cat": "validity",
+"answerable": true,
+"qlen": 32,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 1820
+},
+"D": {
+"suff": true,
+"tok": 1820
+},
+"K20": {
+"suff": true,
+"tok": 1820
+}
+},
+{
+"id": "valid_002",
+"sub": "dev4",
+"cat": "validity",
+"answerable": true,
+"qlen": 26,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 2181
+},
+"D": {
+"suff": true,
+"tok": 2181
+},
+"K20": {
+"suff": true,
+"tok": 2181
+}
+},
+{
+"id": "valid_003",
+"sub": "dev4",
+"cat": "validity",
+"answerable": true,
+"qlen": 20,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 2005
+},
+"D": {
+"suff": true,
+"tok": 2005
+},
+"K20": {
+"suff": true,
+"tok": 2005
+}
+},
+{
+"id": "valid_004",
+"sub": "dev4",
+"cat": "validity",
+"answerable": true,
+"qlen": 22,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 3856
+},
+"D": {
+"suff": true,
+"tok": 3856
+},
+"K20": {
+"suff": true,
+"tok": 4800
+}
+},
+{
+"id": "valid_005",
+"sub": "dev4",
+"cat": "validity",
+"answerable": true,
+"qlen": 13,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 1448
+},
+"D": {
+"suff": true,
+"tok": 1448
+},
+"K20": {
+"suff": true,
+"tok": 1448
+}
+},
+{
+"id": "valid_006",
+"sub": "dev4",
+"cat": "validity",
+"answerable": true,
+"qlen": 24,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 1469
+},
+"D": {
+"suff": true,
+"tok": 1469
+},
+"K20": {
+"suff": true,
+"tok": 1469
+}
+},
+{
+"id": "valid_007",
+"sub": "dev4",
+"cat": "validity",
+"answerable": true,
+"qlen": 30,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 1554
+},
+"D": {
+"suff": true,
+"tok": 1554
+},
+"K20": {
+"suff": true,
+"tok": 1554
+}
+},
+{
+"id": "valid_008",
+"sub": "dev4",
+"cat": "validity",
+"answerable": true,
+"qlen": 33,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 2780
+},
+"D": {
+"suff": true,
+"tok": 2780
+},
+"K20": {
+"suff": true,
+"tok": 2780
+}
+},
+{
+"id": "valid_009",
+"sub": "dev4",
+"cat": "validity",
+"answerable": true,
+"qlen": 29,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 3720
+},
+"D": {
+"suff": true,
+"tok": 3720
+},
+"K20": {
+"suff": true,
+"tok": 3720
+}
+},
+{
+"id": "valid_010",
+"sub": "dev4",
+"cat": "validity",
+"answerable": true,
+"qlen": 30,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 7990
+},
+"D": {
+"suff": true,
+"tok": 7990
+},
+"K20": {
+"suff": true,
+"tok": 9206
+}
+},
+{
+"id": "valid_011",
+"sub": "dev4",
+"cat": "validity",
+"answerable": true,
+"qlen": 36,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 9773
+},
+"D": {
+"suff": false,
+"tok": 9773
+},
+"K20": {
+"suff": true,
+"tok": 12392
+}
+},
+{
+"id": "valid_012",
+"sub": "dev4",
+"cat": "validity",
+"answerable": true,
+"qlen": 40,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 5906
+},
+"D": {
+"suff": true,
+"tok": 6776
+},
+"K20": {
+"suff": true,
+"tok": 12614
+}
+},
+{
+"id": "valid_013",
+"sub": "dev4",
+"cat": "validity",
+"answerable": true,
+"qlen": 41,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 5146
+},
+"D": {
+"suff": true,
+"tok": 5146
+},
+"K20": {
+"suff": true,
+"tok": 16075
+}
+},
+{
+"id": "valid_014",
+"sub": "dev4",
+"cat": "validity",
+"answerable": true,
+"qlen": 31,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6014
+},
+"D": {
+"suff": true,
+"tok": 6588
+},
+"K20": {
+"suff": true,
+"tok": 15645
+}
+},
+{
+"id": "valid_015",
+"sub": "dev4",
+"cat": "validity",
+"answerable": true,
+"qlen": 25,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6051
+},
+"D": {
+"suff": true,
+"tok": 8008
+},
+"K20": {
+"suff": true,
+"tok": 23996
+}
+},
+{
+"id": "valid_016",
+"sub": "dev4",
+"cat": "validity",
+"answerable": true,
+"qlen": 26,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6723
+},
+"D": {
+"suff": true,
+"tok": 6723
+},
+"K20": {
+"suff": true,
+"tok": 10536
+}
+},
+{
+"id": "valid_017",
+"sub": "dev4",
+"cat": "validity",
+"answerable": true,
+"qlen": 25,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6026
+},
+"D": {
+"suff": true,
+"tok": 6026
+},
+"K20": {
+"suff": true,
+"tok": 14426
+}
+},
+{
+"id": "valid_018",
+"sub": "dev4",
+"cat": "validity",
+"answerable": true,
+"qlen": 16,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 5741
+},
+"D": {
+"suff": true,
+"tok": 5741
+},
+"K20": {
+"suff": true,
+"tok": 10696
+}
+},
+{
+"id": "valid_019",
+"sub": "dev4",
+"cat": "validity",
+"answerable": true,
+"qlen": 22,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 15850
+},
+"D": {
+"suff": true,
+"tok": 16658
+},
+"K20": {
+"suff": true,
+"tok": 30801
+}
+},
+{
+"id": "valid_020",
+"sub": "dev4",
+"cat": "validity",
+"answerable": true,
+"qlen": 27,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 6391
+},
+"D": {
+"suff": false,
+"tok": 6391
+},
+"K20": {
+"suff": true,
+"tok": 13674
+}
+},
+{
+"id": "valid_021",
+"sub": "dev4",
+"cat": "validity",
+"answerable": true,
+"qlen": 21,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 8083
+},
+"D": {
+"suff": true,
+"tok": 9129
+},
+"K20": {
+"suff": true,
+"tok": 11184
+}
+},
+{
+"id": "valid_022",
+"sub": "dev4",
+"cat": "validity",
+"answerable": true,
+"qlen": 24,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 1491
+},
+"D": {
+"suff": true,
+"tok": 1491
+},
+"K20": {
+"suff": true,
+"tok": 1491
+}
+},
+{
+"id": "valid_023",
+"sub": "dev4",
+"cat": "validity",
+"answerable": true,
+"qlen": 28,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 3756
+},
+"D": {
+"suff": true,
+"tok": 3756
+},
+"K20": {
+"suff": true,
+"tok": 7500
+}
+},
+{
+"id": "valid_024",
+"sub": "dev4",
+"cat": "validity",
+"answerable": true,
+"qlen": 30,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4546
+},
+"D": {
+"suff": true,
+"tok": 4546
+},
+"K20": {
+"suff": true,
+"tok": 9542
+}
+},
+{
+"id": "valid_025",
+"sub": "dev4",
+"cat": "validity",
+"answerable": true,
+"qlen": 35,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 8363
+},
+"D": {
+"suff": true,
+"tok": 8363
+},
+"K20": {
+"suff": true,
+"tok": 9255
+}
+},
+{
+"id": "valid_026",
+"sub": "dev4",
+"cat": "validity",
+"answerable": true,
+"qlen": 31,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 5290
+},
+"D": {
+"suff": true,
+"tok": 5308
+},
+"K20": {
+"suff": true,
+"tok": 10007
+}
+},
+{
+"id": "valid_027",
+"sub": "dev4",
+"cat": "validity",
+"answerable": true,
+"qlen": 24,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6179
+},
+"D": {
+"suff": true,
+"tok": 6179
+},
+"K20": {
+"suff": true,
+"tok": 6179
+}
+},
+{
+"id": "cx_md_01",
+"sub": "dev4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 46,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4091
+},
+"D": {
+"suff": true,
+"tok": 6649
+},
+"K20": {
+"suff": true,
+"tok": 4091
+}
+},
+{
+"id": "cx_md_02",
+"sub": "dev4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 25,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 2260
+},
+"D": {
+"suff": true,
+"tok": 2260
+},
+"K20": {
+"suff": true,
+"tok": 2260
+}
+},
+{
+"id": "cx_md_03",
+"sub": "dev4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 47,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6423
+},
+"D": {
+"suff": true,
+"tok": 6423
+},
+"K20": {
+"suff": true,
+"tok": 13934
+}
+},
+{
+"id": "cx_md_04",
+"sub": "dev4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 43,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4721
+},
+"D": {
+"suff": true,
+"tok": 5025
+},
+"K20": {
+"suff": true,
+"tok": 8940
+}
+},
+{
+"id": "cx_md_05",
+"sub": "dev4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 45,
+"nsub": 4,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6726
+},
+"D": {
+"suff": true,
+"tok": 8516
+},
+"K20": {
+"suff": true,
+"tok": 8724
+}
+},
+{
+"id": "cx_md_06",
+"sub": "dev4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 43,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 3854
+},
+"D": {
+"suff": true,
+"tok": 3854
+},
+"K20": {
+"suff": true,
+"tok": 3854
+}
+},
+{
+"id": "cx_mh_01",
+"sub": "dev4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 43,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 15709
+},
+"D": {
+"suff": true,
+"tok": 16466
+},
+"K20": {
+"suff": true,
+"tok": 26812
+}
+},
+{
+"id": "cx_mh_02",
+"sub": "dev4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 48,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 13727
+},
+"D": {
+"suff": true,
+"tok": 15625
+},
+"K20": {
+"suff": true,
+"tok": 26933
+}
+},
+{
+"id": "cx_mh_03",
+"sub": "dev4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 36,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 5093
+},
+"D": {
+"suff": true,
+"tok": 5093
+},
+"K20": {
+"suff": true,
+"tok": 10706
+}
+},
+{
+"id": "cx_mh_04",
+"sub": "dev4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 39,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 2869
+},
+"D": {
+"suff": true,
+"tok": 4036
+},
+"N": {
+"suff": true,
+"tok": 3632,
+"q": [
+"Điều 31 Luật Tố cáo: giải quyết tố cáo tiếp quá hạn"
+]
+},
+"K20": {
+"suff": true,
+"tok": 11054
+}
+},
+{
+"id": "cx_mh_05",
+"sub": "dev4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 39,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 9034
+},
+"D": {
+"suff": true,
+"tok": 9034
+},
+"K20": {
+"suff": true,
+"tok": 14424
+}
+},
+{
+"id": "cx_mh_06",
+"sub": "dev4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 48,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6691
+},
+"D": {
+"suff": true,
+"tok": 6691
+},
+"K20": {
+"suff": true,
+"tok": 16246
+}
+},
+{
+"id": "cx_ta_01",
+"sub": "dev4",
+"cat": "table_appendix",
+"answerable": true,
+"qlen": 32,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4017
+},
+"D": {
+"suff": true,
+"tok": 5053
+},
+"K20": {
+"suff": true,
+"tok": 4017
+}
+},
+{
+"id": "cx_ta_02",
+"sub": "dev4",
+"cat": "table_appendix",
+"answerable": true,
+"qlen": 41,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4940
+},
+"D": {
+"suff": true,
+"tok": 4940
+},
+"K20": {
+"suff": true,
+"tok": 5530
+}
+},
+{
+"id": "cx_ta_03",
+"sub": "dev4",
+"cat": "table_appendix",
+"answerable": true,
+"qlen": 41,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 3937
+},
+"D": {
+"suff": true,
+"tok": 3937
+},
+"K20": {
+"suff": true,
+"tok": 3937
+}
+},
+{
+"id": "cx_ta_04",
+"sub": "dev4",
+"cat": "table_appendix",
+"answerable": true,
+"qlen": 28,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6896
+},
+"D": {
+"suff": true,
+"tok": 9262
+},
+"K20": {
+"suff": true,
+"tok": 11145
+}
+},
+{
+"id": "cx_ta_05",
+"sub": "dev4",
+"cat": "table_appendix",
+"answerable": true,
+"qlen": 29,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4849
+},
+"D": {
+"suff": true,
+"tok": 7059
+},
+"K20": {
+"suff": true,
+"tok": 8211
+}
+},
+{
+"id": "cx_pp_01",
+"sub": "dev4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 34,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 11767
+},
+"D": {
+"suff": true,
+"tok": 12465
+},
+"K20": {
+"suff": true,
+"tok": 18407
+}
+},
+{
+"id": "cx_pp_02",
+"sub": "dev4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 34,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6501
+},
+"D": {
+"suff": true,
+"tok": 8287
+},
+"K20": {
+"suff": true,
+"tok": 9328
+}
+},
+{
+"id": "cx_pp_03",
+"sub": "dev4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 33,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 12919
+},
+"D": {
+"suff": true,
+"tok": 12919
+},
+"N": {
+"suff": true,
+"tok": 12919,
+"q": [
+"quy định chi tiết hoạt động vận tải nội bộ bằng xe ô tô đưa đón trẻ em mầm non",
+"quy định hoạt động kinh doanh vận tải bằng xe ô tô đưa đón trẻ em mầm non"
+]
+},
+"K20": {
+"suff": true,
+"tok": 27023
+}
+},
+{
+"id": "cx_pp_04",
+"sub": "dev4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 40,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4005
+},
+"D": {
+"suff": true,
+"tok": 4005
+},
+"K20": {
+"suff": true,
+"tok": 9159
+}
+},
+{
+"id": "cx_pp_05",
+"sub": "dev4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 24,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6936
+},
+"D": {
+"suff": true,
+"tok": 7668
+},
+"K20": {
+"suff": true,
+"tok": 10046
+}
+},
+{
+"id": "cx_vr_01",
+"sub": "dev4",
+"cat": "validity_reasoning",
+"answerable": true,
+"qlen": 52,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 7148
+},
+"D": {
+"suff": true,
+"tok": 9599
+},
+"K20": {
+"suff": true,
+"tok": 7148
+}
+},
+{
+"id": "cx_vr_02",
+"sub": "dev4",
+"cat": "validity_reasoning",
+"answerable": true,
+"qlen": 43,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 10730
+},
+"D": {
+"suff": true,
+"tok": 10957
+},
+"K20": {
+"suff": true,
+"tok": 11715
+}
+},
+{
+"id": "cx_vr_03",
+"sub": "dev4",
+"cat": "validity_reasoning",
+"answerable": true,
+"qlen": 32,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 8121
+},
+"D": {
+"suff": true,
+"tok": 8121
+},
+"K20": {
+"suff": true,
+"tok": 10638
+}
+},
+{
+"id": "cx_vr_04",
+"sub": "dev4",
+"cat": "validity_reasoning",
+"answerable": true,
+"qlen": 52,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6783
+},
+"D": {
+"suff": true,
+"tok": 8123
+},
+"K20": {
+"suff": true,
+"tok": 14298
+}
+},
+{
+"id": "cx_vr_05",
+"sub": "dev4",
+"cat": "validity_reasoning",
+"answerable": true,
+"qlen": 37,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 1462
+},
+"D": {
+"suff": true,
+"tok": 4288
+},
+"K20": {
+"suff": true,
+"tok": 1462
+}
+},
+{
+"id": "cx_un_01",
+"sub": "dev4",
+"cat": "unanswerable",
+"answerable": false,
+"qlen": 23,
+"nsub": 1,
+"gate": "anchor not in selected docs: ['Quân y 103'] (s1=0.557)",
+"base": {
+"suff": false,
+"tok": 6117
+},
+"D": {
+"suff": false,
+"tok": 6117
+},
+"K20": {
+"suff": false,
+"tok": 7500
+}
+},
+{
+"id": "cx_un_02",
+"sub": "dev4",
+"cat": "unanswerable",
+"answerable": false,
+"qlen": 16,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 14559
+},
+"D": {
+"suff": false,
+"tok": 15261
+},
+"N": {
+"suff": false,
+"tok": 14559,
+"q": [
+"Quyết định 39/2017/QĐ-UBND Lai Châu mức bồi dưỡng mỗi ngày"
+]
+},
+"K20": {
+"suff": false,
+"tok": 15170
+}
+},
+{
+"id": "cx_un_03",
+"sub": "dev4",
+"cat": "unanswerable",
+"answerable": false,
+"qlen": 25,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 26022
+},
+"D": {
+"suff": false,
+"tok": 27787
+},
+"N": {
+"suff": false,
+"tok": 28285,
+"q": [
+"thủ tục cấp phép bay flycam, tàu bay không người lái",
+"thời hạn nộp hồ sơ đề nghị cấp phép bay tàu bay không người lái"
+]
+},
+"K20": {
+"suff": false,
+"tok": 33388
+}
+},
+{
+"id": "cx_un_04",
+"sub": "dev4",
+"cat": "unanswerable",
+"answerable": false,
+"qlen": 27,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 11370
+},
+"D": {
+"suff": false,
+"tok": 11370
+},
+"N": {
+"suff": false,
+"tok": 11370,
+"q": [
+"Hà Nội hỗ trợ tiền thuê nhà tạm cư khi Nhà nước thu hồi đất mức bao nhiêu"
+]
+},
+"K20": {
+"suff": false,
+"tok": 23479
+}
+},
+{
+"id": "ho_md_01",
+"sub": "dev4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 33,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4579
+},
+"D": {
+"suff": true,
+"tok": 5615
+},
+"N": {
+"suff": true,
+"tok": 4579,
+"q": [
+"mức tăng giá cơ sở xăng dầu trong ngày so với kỳ điều hành trước liền kề",
+"quy định xử lý vi phạm khi ngừng bán xăng dầu không có lý do chính đáng"
+]
+},
+"K20": {
+"suff": true,
+"tok": 6263
+}
+},
+{
+"id": "ho_md_02",
+"sub": "dev4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 48,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 7475
+},
+"D": {
+"suff": false,
+"tok": 8298
+},
+"K20": {
+"suff": false,
+"tok": 15622
+}
+},
+{
+"id": "ho_md_03",
+"sub": "dev4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 47,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6030
+},
+"D": {
+"suff": true,
+"tok": 7251
+},
+"K20": {
+"suff": true,
+"tok": 6030
+}
+},
+{
+"id": "ho_md_04",
+"sub": "dev4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 35,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 9490
+},
+"D": {
+"suff": true,
+"tok": 9490
+},
+"K20": {
+"suff": true,
+"tok": 16893
+}
+},
+{
+"id": "ho_md_05",
+"sub": "dev4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 56,
+"nsub": 4,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 8028
+},
+"D": {
+"suff": false,
+"tok": 8702
+},
+"K20": {
+"suff": true,
+"tok": 10346
+}
+},
+{
+"id": "ho_md_06",
+"sub": "dev4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 37,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 3186
+},
+"D": {
+"suff": false,
+"tok": 5081
+},
+"K20": {
+"suff": false,
+"tok": 6513
+}
+},
+{
+"id": "ho_mh_01",
+"sub": "dev4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 40,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 8174
+},
+"D": {
+"suff": true,
+"tok": 8566
+},
+"K20": {
+"suff": true,
+"tok": 17873
+}
+},
+{
+"id": "ho_mh_02",
+"sub": "dev4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 39,
+"nsub": 0,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 10423
+},
+"D": {
+"suff": true,
+"tok": 10423
+},
+"K20": {
+"suff": true,
+"tok": 20625
+}
+},
+{
+"id": "ho_mh_03",
+"sub": "dev4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 42,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 7932
+},
+"D": {
+"suff": true,
+"tok": 8516
+},
+"K20": {
+"suff": true,
+"tok": 20279
+}
+},
+{
+"id": "ho_mh_04",
+"sub": "dev4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 56,
+"nsub": 4,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 5718
+},
+"D": {
+"suff": false,
+"tok": 5718
+},
+"K20": {
+"suff": true,
+"tok": 17626
+}
+},
+{
+"id": "ho_mh_05",
+"sub": "dev4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 54,
+"nsub": 4,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 10239
+},
+"D": {
+"suff": true,
+"tok": 11239
+},
+"K20": {
+"suff": true,
+"tok": 19705
+}
+},
+{
+"id": "ho_ta_01",
+"sub": "dev4",
+"cat": "table_appendix",
+"answerable": true,
+"qlen": 46,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 2554
+},
+"D": {
+"suff": true,
+"tok": 2554
+},
+"K20": {
+"suff": true,
+"tok": 2554
+}
+},
+{
+"id": "ho_ta_02",
+"sub": "dev4",
+"cat": "table_appendix",
+"answerable": true,
+"qlen": 30,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 3488
+},
+"D": {
+"suff": false,
+"tok": 3488
+},
+"N": {
+"suff": false,
+"tok": 5406,
+"q": [
+"Humalog Mix50 Kwikpen số đăng ký hiệu lực GĐKLH"
+]
+},
+"K20": {
+"suff": false,
+"tok": 3488
+}
+},
+{
+"id": "ho_ta_03",
+"sub": "dev4",
+"cat": "table_appendix",
+"answerable": true,
+"qlen": 34,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 1616
+},
+"D": {
+"suff": true,
+"tok": 2419
+},
+"K20": {
+"suff": true,
+"tok": 1616
+}
+},
+{
+"id": "ho_ta_04",
+"sub": "dev4",
+"cat": "table_appendix",
+"answerable": true,
+"qlen": 36,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6182
+},
+"D": {
+"suff": true,
+"tok": 8192
+},
+"K20": {
+"suff": true,
+"tok": 8823
+}
+},
+{
+"id": "ho_ta_05",
+"sub": "dev4",
+"cat": "table_appendix",
+"answerable": true,
+"qlen": 38,
+"nsub": 4,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 3379
+},
+"D": {
+"suff": false,
+"tok": 4988
+},
+"N": {
+"suff": true,
+"tok": 3735,
+"q": [
+"750/QĐ-BNNMT ngày có hiệu lực thi hành",
+"Thông tư 11/2026/TT-BNNMT ngày có hiệu lực thi hành"
+]
+},
+"K20": {
+"suff": false,
+"tok": 3379
+}
+},
+{
+"id": "ho_pp_01",
+"sub": "dev4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 22,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6839
+},
+"D": {
+"suff": true,
+"tok": 9353
+},
+"K20": {
+"suff": true,
+"tok": 13517
+}
+},
+{
+"id": "ho_pp_02",
+"sub": "dev4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 16,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6456
+},
+"D": {
+"suff": true,
+"tok": 6456
+},
+"K20": {
+"suff": true,
+"tok": 8943
+}
+},
+{
+"id": "ho_pp_03",
+"sub": "dev4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 33,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 1369
+},
+"D": {
+"suff": true,
+"tok": 3411
+},
+"K20": {
+"suff": true,
+"tok": 1369
+}
+},
+{
+"id": "ho_pp_04",
+"sub": "dev4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 34,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 3850
+},
+"D": {
+"suff": true,
+"tok": 3850
+},
+"K20": {
+"suff": true,
+"tok": 7156
+}
+},
+{
+"id": "ho_pp_05",
+"sub": "dev4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 43,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 16547
+},
+"D": {
+"suff": true,
+"tok": 16547
+},
+"K20": {
+"suff": true,
+"tok": 30656
+}
+},
+{
+"id": "ho_vr_01",
+"sub": "dev4",
+"cat": "validity_reasoning",
+"answerable": true,
+"qlen": 41,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4008
+},
+"D": {
+"suff": true,
+"tok": 4008
+},
+"K20": {
+"suff": true,
+"tok": 16844
+}
+},
+{
+"id": "ho_vr_02",
+"sub": "dev4",
+"cat": "validity_reasoning",
+"answerable": true,
+"qlen": 42,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 2797
+},
+"D": {
+"suff": true,
+"tok": 2797
+},
+"K20": {
+"suff": true,
+"tok": 2797
+}
+},
+{
+"id": "ho_vr_03",
+"sub": "dev4",
+"cat": "validity_reasoning",
+"answerable": true,
+"qlen": 39,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 3922
+},
+"D": {
+"suff": true,
+"tok": 3922
+},
+"K20": {
+"suff": true,
+"tok": 6193
+}
+},
+{
+"id": "ho_vr_04",
+"sub": "dev4",
+"cat": "validity_reasoning",
+"answerable": true,
+"qlen": 27,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 3834
+},
+"D": {
+"suff": true,
+"tok": 3834
+},
+"K20": {
+"suff": true,
+"tok": 4858
+}
+},
+{
+"id": "ho_vr_05",
+"sub": "dev4",
+"cat": "validity_reasoning",
+"answerable": true,
+"qlen": 57,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 3848
+},
+"D": {
+"suff": true,
+"tok": 4666
+},
+"K20": {
+"suff": true,
+"tok": 3848
+}
+},
+{
+"id": "ho_un_01",
+"sub": "dev4",
+"cat": "unanswerable",
+"answerable": false,
+"qlen": 24,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 3508
+},
+"D": {
+"suff": false,
+"tok": 5155
+},
+"N": {
+"suff": false,
+"tok": 3508,
+"q": [
+"\"Humalog Mix25 Kwikpen\" danh mục thuốc biệt dược gốc",
+"\"Humalog Mix25 Kwikpen\" hiệu lực giấy đăng ký lưu hành"
+]
+},
+"K20": {
+"suff": false,
+"tok": 3508
+}
+},
+{
+"id": "ho_un_02",
+"sub": "dev4",
+"cat": "unanswerable",
+"answerable": false,
+"qlen": 19,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 13056
+},
+"D": {
+"suff": false,
+"tok": 13056
+},
+"N": {
+"suff": false,
+"tok": 13056,
+"q": [
+"quy chế tuyển sinh và đào tạo trình độ thạc sĩ năm 2026",
+"số lượng nguyện vọng đăng ký xét tuyển trình độ thạc sĩ năm 2026"
+]
+},
+"K20": {
+"suff": false,
+"tok": 19458
+}
+},
+{
+"id": "ho_un_03",
+"sub": "dev4",
+"cat": "unanswerable",
+"answerable": false,
+"qlen": 22,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 5591
+},
+"D": {
+"suff": false,
+"tok": 5679
+},
+"N": {
+"suff": false,
+"tok": 5679,
+"q": [
+"thủ tục nhập khẩu thuốc lá điện tử",
+"thủ tục nhập khẩu thuốc lá nung nóng"
+]
+},
+"K20": {
+"suff": false,
+"tok": 5591
+}
+},
+{
+"id": "ho_un_04",
+"sub": "dev4",
+"cat": "unanswerable",
+"answerable": false,
+"qlen": 25,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 5095
+},
+"D": {
+"suff": false,
+"tok": 6029
+},
+"K20": {
+"suff": false,
+"tok": 6029
+}
+},
+{
+"id": "ho_sg_01",
+"sub": "dev4",
+"cat": "single",
+"answerable": true,
+"qlen": 39,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 3917
+},
+"D": {
+"suff": true,
+"tok": 3917
+},
+"K20": {
+"suff": true,
+"tok": 4653
+}
+},
+{
+"id": "ho_sg_02",
+"sub": "dev4",
+"cat": "single",
+"answerable": true,
+"qlen": 29,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 5164
+},
+"D": {
+"suff": true,
+"tok": 5164
+},
+"K20": {
+"suff": true,
+"tok": 19982
+}
+},
+{
+"id": "ho_sg_03",
+"sub": "dev4",
+"cat": "single",
+"answerable": true,
+"qlen": 34,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 2538
+},
+"D": {
+"suff": true,
+"tok": 3490
+},
+"K20": {
+"suff": true,
+"tok": 2538
+}
+},
+{
+"id": "ho_sg_04",
+"sub": "dev4",
+"cat": "single",
+"answerable": true,
+"qlen": 32,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 3154
+},
+"D": {
+"suff": true,
+"tok": 3838
+},
+"K20": {
+"suff": true,
+"tok": 3154
+}
+},
+{
+"id": "h2_pa_01",
+"sub": "dev4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 36,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 15710
+},
+"D": {
+"suff": true,
+"tok": 16590
+},
+"K20": {
+"suff": true,
+"tok": 31143
+}
+},
+{
+"id": "h2_pa_02",
+"sub": "dev4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 31,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 16899
+},
+"D": {
+"suff": true,
+"tok": 19312
+},
+"K20": {
+"suff": true,
+"tok": 32373
+}
+},
+{
+"id": "h2_pa_03",
+"sub": "dev4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 33,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 10561
+},
+"D": {
+"suff": true,
+"tok": 10561
+},
+"K20": {
+"suff": true,
+"tok": 23292
+}
+},
+{
+"id": "h2_pa_04",
+"sub": "dev4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 30,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4453
+},
+"D": {
+"suff": true,
+"tok": 4453
+},
+"K20": {
+"suff": true,
+"tok": 13844
+}
+},
+{
+"id": "h2_pa_05",
+"sub": "dev4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 43,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 11142
+},
+"D": {
+"suff": true,
+"tok": 11142
+},
+"K20": {
+"suff": true,
+"tok": 19074
+}
+},
+{
+"id": "h2_pa_06",
+"sub": "dev4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 39,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 5507
+},
+"D": {
+"suff": true,
+"tok": 6307
+},
+"K20": {
+"suff": true,
+"tok": 9967
+}
+},
+{
+"id": "h2_pa_07",
+"sub": "dev4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 38,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 7872
+},
+"D": {
+"suff": true,
+"tok": 7872
+},
+"K20": {
+"suff": true,
+"tok": 16217
+}
+},
+{
+"id": "h2_pa_08",
+"sub": "dev4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 36,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 2838
+},
+"D": {
+"suff": true,
+"tok": 3291
+},
+"K20": {
+"suff": true,
+"tok": 6888
+}
+},
+{
+"id": "h2_pa_09",
+"sub": "dev4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 21,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 8432
+},
+"D": {
+"suff": true,
+"tok": 8432
+},
+"K20": {
+"suff": true,
+"tok": 21509
+}
+},
+{
+"id": "h2_pa_10",
+"sub": "dev4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 28,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 16449
+},
+"D": {
+"suff": false,
+"tok": 16449
+},
+"N": {
+"suff": false,
+"tok": 18106,
+"q": [
+"điều kiện xét giao trực tiếp nhiệm vụ khoa học và công nghệ",
+"quy định kiểm tra trùng lặp đề tài nghiên cứu khoa học"
+]
+},
+"K20": {
+"suff": false,
+"tok": 27020
+}
+},
+{
+"id": "h2_pa_11",
+"sub": "dev4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 39,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4099
+},
+"D": {
+"suff": true,
+"tok": 4099
+},
+"K20": {
+"suff": true,
+"tok": 4099
+}
+},
+{
+"id": "h2_pa_12",
+"sub": "dev4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 29,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 9038
+},
+"D": {
+"suff": true,
+"tok": 10859
+},
+"K20": {
+"suff": true,
+"tok": 11393
+}
+},
+{
+"id": "h2_vr_01",
+"sub": "dev4",
+"cat": "validity_reasoning",
+"answerable": true,
+"qlen": 48,
+"nsub": 0,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 7755
+},
+"D": {
+"suff": true,
+"tok": 7755
+},
+"N": {
+"suff": true,
+"tok": 7997,
+"q": [
+"Nghị định số 107/2013/NĐ-CP quy định xử phạt an toàn bức xạ phòng chụp X-quang"
+]
+},
+"K20": {
+"suff": true,
+"tok": 17956
+}
+},
+{
+"id": "h2_vr_02",
+"sub": "dev4",
+"cat": "validity_reasoning",
+"answerable": true,
+"qlen": 35,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 7489
+},
+"D": {
+"suff": true,
+"tok": 8175
+},
+"K20": {
+"suff": true,
+"tok": 17067
+}
+},
+{
+"id": "h2_vr_03",
+"sub": "dev4",
+"cat": "validity_reasoning",
+"answerable": true,
+"qlen": 31,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6909
+},
+"D": {
+"suff": true,
+"tok": 6909
+},
+"K20": {
+"suff": true,
+"tok": 6909
+}
+},
+{
+"id": "h2_vr_04",
+"sub": "dev4",
+"cat": "validity_reasoning",
+"answerable": true,
+"qlen": 39,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 7140
+},
+"D": {
+"suff": false,
+"tok": 7207
+},
+"K20": {
+"suff": false,
+"tok": 20942
+}
+},
+{
+"id": "h2_vr_05",
+"sub": "dev4",
+"cat": "validity_reasoning",
+"answerable": true,
+"qlen": 27,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 5796
+},
+"D": {
+"suff": true,
+"tok": 5796
+},
+"K20": {
+"suff": true,
+"tok": 12468
+}
+},
+{
+"id": "h2_vr_06",
+"sub": "dev4",
+"cat": "validity_reasoning",
+"answerable": true,
+"qlen": 32,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6837
+},
+"D": {
+"suff": true,
+"tok": 6837
+},
+"K20": {
+"suff": true,
+"tok": 11401
+}
+},
+{
+"id": "h2_vr_07",
+"sub": "dev4",
+"cat": "validity_reasoning",
+"answerable": true,
+"qlen": 42,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 3548
+},
+"D": {
+"suff": true,
+"tok": 4816
+},
+"K20": {
+"suff": true,
+"tok": 3548
+}
+},
+{
+"id": "h2_vr_08",
+"sub": "dev4",
+"cat": "validity_reasoning",
+"answerable": true,
+"qlen": 27,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 7617
+},
+"D": {
+"suff": true,
+"tok": 9793
+},
+"K20": {
+"suff": true,
+"tok": 17668
+}
+},
+{
+"id": "h2_md_01",
+"sub": "dev4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 55,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6369
+},
+"D": {
+"suff": true,
+"tok": 8613
+},
+"K20": {
+"suff": true,
+"tok": 6369
+}
+},
+{
+"id": "h2_md_02",
+"sub": "dev4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 52,
+"nsub": 4,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4533
+},
+"D": {
+"suff": true,
+"tok": 5003
+},
+"K20": {
+"suff": true,
+"tok": 10141
+}
+},
+{
+"id": "h2_md_03",
+"sub": "dev4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 53,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4748
+},
+"D": {
+"suff": true,
+"tok": 7510
+},
+"K20": {
+"suff": true,
+"tok": 9627
+}
+},
+{
+"id": "h2_md_04",
+"sub": "dev4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 64,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 5741
+},
+"D": {
+"suff": true,
+"tok": 8521
+},
+"K20": {
+"suff": true,
+"tok": 9800
+}
+},
+{
+"id": "h2_md_05",
+"sub": "dev4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 65,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6049
+},
+"D": {
+"suff": true,
+"tok": 6049
+},
+"K20": {
+"suff": true,
+"tok": 13720
+}
+},
+{
+"id": "h2_md_06",
+"sub": "dev4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 36,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 8609
+},
+"D": {
+"suff": false,
+"tok": 8609
+},
+"N": {
+"suff": false,
+"tok": 8609,
+"q": [
+"97/TB-VPCP mục tiêu tăng trưởng GRDP Đà Nẵng năm 2026"
+]
+},
+"K20": {
+"suff": true,
+"tok": 11522
+}
+},
+{
+"id": "h2_ta_01",
+"sub": "dev4",
+"cat": "table_appendix",
+"answerable": true,
+"qlen": 29,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 3439
+},
+"D": {
+"suff": true,
+"tok": 5025
+},
+"K20": {
+"suff": true,
+"tok": 3439
+}
+},
+{
+"id": "h2_ta_02",
+"sub": "dev4",
+"cat": "table_appendix",
+"answerable": true,
+"qlen": 39,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 2926
+},
+"D": {
+"suff": true,
+"tok": 4478
+},
+"K20": {
+"suff": true,
+"tok": 2926
+}
+},
+{
+"id": "h2_ta_03",
+"sub": "dev4",
+"cat": "table_appendix",
+"answerable": true,
+"qlen": 41,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4373
+},
+"D": {
+"suff": true,
+"tok": 4373
+},
+"K20": {
+"suff": true,
+"tok": 4373
+}
+},
+{
+"id": "h2_ta_04",
+"sub": "dev4",
+"cat": "table_appendix",
+"answerable": true,
+"qlen": 33,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 14443
+},
+"D": {
+"suff": true,
+"tok": 14855
+},
+"K20": {
+"suff": true,
+"tok": 26622
+}
+},
+{
+"id": "h2_ta_05",
+"sub": "dev4",
+"cat": "table_appendix",
+"answerable": true,
+"qlen": 34,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 3997
+},
+"D": {
+"suff": true,
+"tok": 3997
+},
+"K20": {
+"suff": true,
+"tok": 3997
+}
+},
+{
+"id": "h2_mh_01",
+"sub": "dev4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 31,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 7105
+},
+"D": {
+"suff": false,
+"tok": 7105
+},
+"K20": {
+"suff": false,
+"tok": 15423
+}
+},
+{
+"id": "h2_mh_02",
+"sub": "dev4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 48,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 11652
+},
+"D": {
+"suff": false,
+"tok": 14650
+},
+"K20": {
+"suff": false,
+"tok": 28261
+}
+},
+{
+"id": "h2_mh_03",
+"sub": "dev4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 44,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 10260
+},
+"D": {
+"suff": true,
+"tok": 12868
+},
+"K20": {
+"suff": true,
+"tok": 23896
+}
+},
+{
+"id": "h2_mh_04",
+"sub": "dev4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 39,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 9527
+},
+"D": {
+"suff": false,
+"tok": 9527
+},
+"N": {
+"suff": true,
+"tok": 10407,
+"q": [
+"Điều 45 khoản 1–7 Luật Quy hoạch đô thị và nông thôn điều kiện điều chỉnh quy hoạch khi sắp xếp đơn vị hành chính"
+]
+},
+"K20": {
+"suff": true,
+"tok": 21189
+}
+},
+{
+"id": "h2_mh_05",
+"sub": "dev4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 42,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 7007
+},
+"D": {
+"suff": false,
+"tok": 7007
+},
+"N": {
+"suff": false,
+"tok": 8568,
+"q": [
+"đối tượng tại điểm đ, e, g, h, i, k khoản 2 Điều 2 Thông tư 17/2026/TT-BQP"
+]
+},
+"K20": {
+"suff": false,
+"tok": 10190
+}
+},
+{
+"id": "h2_un_01",
+"sub": "dev4",
+"cat": "unanswerable",
+"answerable": false,
+"qlen": 16,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 5431
+},
+"D": {
+"suff": false,
+"tok": 5431
+},
+"N": {
+"suff": false,
+"tok": 5431,
+"q": [
+"giá dịch vụ lọc màng bụng chu kỳ Bệnh viện Quân y 103"
+]
+},
+"K20": {
+"suff": false,
+"tok": 6616
+}
+},
+{
+"id": "h2_un_02",
+"sub": "dev4",
+"cat": "unanswerable",
+"answerable": false,
+"qlen": 24,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 4168
+},
+"D": {
+"suff": false,
+"tok": 4905
+},
+"N": {
+"suff": false,
+"tok": 4240,
+"q": [
+"mức đóng góp Quỹ phòng, chống thiên tai của tổ chức kinh tế tại Đà Nẵng",
+"cơ quan quản lý Quỹ phòng, chống thiên tai thành phố Đà Nẵng"
+]
+},
+"K20": {
+"suff": false,
+"tok": 10768
+}
+},
+{
+"id": "h2_un_03",
+"sub": "dev4",
+"cat": "unanswerable",
+"answerable": false,
+"qlen": 27,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 10099
+},
+"D": {
+"suff": false,
+"tok": 10099
+},
+"N": {
+"suff": false,
+"tok": 10099,
+"q": [
+"Quảng Ngãi chỉ tiêu đến năm 2030 câu lạc bộ liên thế hệ tự giúp nhau xã người cao tuổi"
+]
+},
+"K20": {
+"suff": false,
+"tok": 16672
+}
+},
+{
+"id": "h2_un_04",
+"sub": "dev4",
+"cat": "unanswerable",
+"answerable": false,
+"qlen": 20,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 9109
+},
+"D": {
+"suff": false,
+"tok": 9109
+},
+"N": {
+"suff": false,
+"tok": 9109,
+"q": [
+"quy chế quản lý, khai thác và vận hành Trung tâm dữ liệu thành phố Huế: chu kỳ sao lưu dữ liệu"
+]
+},
+"K20": {
+"suff": false,
+"tok": 20822
+}
+},
+{
+"id": "h3_mh_01",
+"sub": "holdout3",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 47,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6305
+},
+"D": {
+"suff": true,
+"tok": 7886
+},
+"K20": {
+"suff": true,
+"tok": 17539
+}
+},
+{
+"id": "h3_mh_02",
+"sub": "holdout3",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 55,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 12552
+},
+"D": {
+"suff": true,
+"tok": 12552
+},
+"K20": {
+"suff": true,
+"tok": 25429
+}
+},
+{
+"id": "h3_mh_03",
+"sub": "holdout3",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 45,
+"nsub": 4,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 9960
+},
+"D": {
+"suff": true,
+"tok": 12159
+},
+"K20": {
+"suff": true,
+"tok": 22242
+}
+},
+{
+"id": "h3_mh_04",
+"sub": "holdout3",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 57,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 9541
+},
+"D": {
+"suff": true,
+"tok": 9541
+},
+"K20": {
+"suff": true,
+"tok": 22889
+}
+},
+{
+"id": "h3_mh_05",
+"sub": "holdout3",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 56,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 5431
+},
+"D": {
+"suff": true,
+"tok": 7650
+},
+"K20": {
+"suff": true,
+"tok": 11807
+}
+},
+{
+"id": "h3_mh_06",
+"sub": "holdout3",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 40,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4151
+},
+"D": {
+"suff": true,
+"tok": 4745
+},
+"K20": {
+"suff": true,
+"tok": 10087
+}
+},
+{
+"id": "h3_mh_07",
+"sub": "holdout3",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 35,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6349
+},
+"D": {
+"suff": true,
+"tok": 6349
+},
+"K20": {
+"suff": true,
+"tok": 13629
+}
+},
+{
+"id": "h3_mh_08",
+"sub": "holdout3",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 29,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 2556
+},
+"D": {
+"suff": true,
+"tok": 3103
+},
+"K20": {
+"suff": true,
+"tok": 7496
+}
+},
+{
+"id": "h3_mh_09",
+"sub": "holdout3",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 38,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 3263
+},
+"D": {
+"suff": true,
+"tok": 3263
+},
+"K20": {
+"suff": true,
+"tok": 11441
+}
+},
+{
+"id": "h3_mh_10",
+"sub": "holdout3",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 68,
+"nsub": 0,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6591
+},
+"D": {
+"suff": true,
+"tok": 6591
+},
+"K20": {
+"suff": true,
+"tok": 16996
+}
+},
+{
+"id": "h3_mh_11",
+"sub": "holdout3",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 47,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 18159
+},
+"D": {
+"suff": false,
+"tok": 18159
+},
+"K20": {
+"suff": false,
+"tok": 33544
+}
+},
+{
+"id": "h3_mh_12",
+"sub": "holdout3",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 46,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 11223
+},
+"D": {
+"suff": true,
+"tok": 12616
+},
+"K20": {
+"suff": true,
+"tok": 29861
+}
+},
+{
+"id": "h3_md_01",
+"sub": "holdout3",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 57,
+"nsub": 6,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 12995
+},
+"D": {
+"suff": true,
+"tok": 15980
+},
+"K20": {
+"suff": true,
+"tok": 22429
+}
+},
+{
+"id": "h3_md_02",
+"sub": "holdout3",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 60,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6484
+},
+"D": {
+"suff": true,
+"tok": 6484
+},
+"K20": {
+"suff": true,
+"tok": 6923
+}
+},
+{
+"id": "h3_md_03",
+"sub": "holdout3",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 41,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 7896
+},
+"D": {
+"suff": true,
+"tok": 8015
+},
+"K20": {
+"suff": true,
+"tok": 14260
+}
+},
+{
+"id": "h3_md_04",
+"sub": "holdout3",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 44,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6025
+},
+"D": {
+"suff": true,
+"tok": 6025
+},
+"K20": {
+"suff": true,
+"tok": 6025
+}
+},
+{
+"id": "h3_md_05",
+"sub": "holdout3",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 52,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6366
+},
+"D": {
+"suff": true,
+"tok": 6366
+},
+"K20": {
+"suff": true,
+"tok": 6366
+}
+},
+{
+"id": "h3_md_06",
+"sub": "holdout3",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 61,
+"nsub": 4,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 11561
+},
+"D": {
+"suff": true,
+"tok": 13327
+},
+"K20": {
+"suff": true,
+"tok": 20276
+}
+},
+{
+"id": "h3_md_07",
+"sub": "holdout3",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 55,
+"nsub": 5,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4475
+},
+"D": {
+"suff": true,
+"tok": 6672
+},
+"K20": {
+"suff": true,
+"tok": 6560
+}
+},
+{
+"id": "h3_md_08",
+"sub": "holdout3",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 49,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 9093
+},
+"D": {
+"suff": true,
+"tok": 9093
+},
+"K20": {
+"suff": true,
+"tok": 15878
+}
+},
+{
+"id": "h3_md_09",
+"sub": "holdout3",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 42,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 7944
+},
+"D": {
+"suff": true,
+"tok": 9160
+},
+"K20": {
+"suff": true,
+"tok": 19360
+}
+},
+{
+"id": "h3_md_10",
+"sub": "holdout3",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 60,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 8826
+},
+"D": {
+"suff": true,
+"tok": 11463
+},
+"K20": {
+"suff": true,
+"tok": 10555
+}
+},
+{
+"id": "h3_pa_01",
+"sub": "holdout3",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 53,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 7691
+},
+"D": {
+"suff": true,
+"tok": 9456
+},
+"K20": {
+"suff": true,
+"tok": 7691
+}
+},
+{
+"id": "h3_pa_02",
+"sub": "holdout3",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 59,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 3495
+},
+"D": {
+"suff": true,
+"tok": 4408
+},
+"K20": {
+"suff": true,
+"tok": 6169
+}
+},
+{
+"id": "h3_pa_03",
+"sub": "holdout3",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 38,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 8595
+},
+"D": {
+"suff": true,
+"tok": 8595
+},
+"K20": {
+"suff": true,
+"tok": 9747
+}
+},
+{
+"id": "h3_pa_04",
+"sub": "holdout3",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 47,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6992
+},
+"D": {
+"suff": true,
+"tok": 8522
+},
+"K20": {
+"suff": true,
+"tok": 15986
+}
+},
+{
+"id": "h3_pa_05",
+"sub": "holdout3",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 53,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 5206
+},
+"D": {
+"suff": false,
+"tok": 6010
+},
+"K20": {
+"suff": true,
+"tok": 10455
+}
+},
+{
+"id": "h3_pa_06",
+"sub": "holdout3",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 42,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 10728
+},
+"D": {
+"suff": true,
+"tok": 10728
+},
+"K20": {
+"suff": true,
+"tok": 20901
+}
+},
+{
+"id": "h3_pa_07",
+"sub": "holdout3",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 46,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 7530
+},
+"D": {
+"suff": true,
+"tok": 8515
+},
+"K20": {
+"suff": true,
+"tok": 14988
+}
+},
+{
+"id": "h3_pa_08",
+"sub": "holdout3",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 44,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 10119
+},
+"D": {
+"suff": true,
+"tok": 10119
+},
+"K20": {
+"suff": true,
+"tok": 12688
+}
+},
+{
+"id": "h3_ta_01",
+"sub": "holdout3",
+"cat": "table_appendix",
+"answerable": true,
+"qlen": 70,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 5871
+},
+"D": {
+"suff": true,
+"tok": 6617
+},
+"K20": {
+"suff": true,
+"tok": 9208
+}
+},
+{
+"id": "h3_ta_02",
+"sub": "holdout3",
+"cat": "table_appendix",
+"answerable": true,
+"qlen": 39,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 3758
+},
+"D": {
+"suff": true,
+"tok": 3758
+},
+"K20": {
+"suff": true,
+"tok": 6096
+}
+},
+{
+"id": "h3_ta_03",
+"sub": "holdout3",
+"cat": "table_appendix",
+"answerable": true,
+"qlen": 40,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 5347
+},
+"D": {
+"suff": true,
+"tok": 6537
+},
+"K20": {
+"suff": true,
+"tok": 9682
+}
+},
+{
+"id": "h3_ta_04",
+"sub": "holdout3",
+"cat": "table_appendix",
+"answerable": true,
+"qlen": 41,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 7050
+},
+"D": {
+"suff": true,
+"tok": 7050
+},
+"K20": {
+"suff": true,
+"tok": 7050
+}
+},
+{
+"id": "h3_ta_05",
+"sub": "holdout3",
+"cat": "table_appendix",
+"answerable": true,
+"qlen": 36,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 7106
+},
+"D": {
+"suff": true,
+"tok": 7106
+},
+"K20": {
+"suff": true,
+"tok": 15025
+}
+},
+{
+"id": "h3_ta_06",
+"sub": "holdout3",
+"cat": "table_appendix",
+"answerable": true,
+"qlen": 39,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6931
+},
+"D": {
+"suff": true,
+"tok": 6931
+},
+"K20": {
+"suff": true,
+"tok": 8545
+}
+},
+{
+"id": "h3_vr_01",
+"sub": "holdout3",
+"cat": "validity_reasoning",
+"answerable": true,
+"qlen": 58,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 9061
+},
+"D": {
+"suff": true,
+"tok": 9061
+},
+"K20": {
+"suff": true,
+"tok": 10891
+}
+},
+{
+"id": "h3_vr_02",
+"sub": "holdout3",
+"cat": "validity_reasoning",
+"answerable": true,
+"qlen": 56,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 9829
+},
+"D": {
+"suff": true,
+"tok": 12246
+},
+"K20": {
+"suff": true,
+"tok": 10990
+}
+},
+{
+"id": "h3_vr_03",
+"sub": "holdout3",
+"cat": "validity_reasoning",
+"answerable": true,
+"qlen": 34,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4595
+},
+"D": {
+"suff": true,
+"tok": 5588
+},
+"K20": {
+"suff": true,
+"tok": 8564
+}
+},
+{
+"id": "h3_vr_04",
+"sub": "holdout3",
+"cat": "validity_reasoning",
+"answerable": true,
+"qlen": 36,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6649
+},
+"D": {
+"suff": true,
+"tok": 7448
+},
+"K20": {
+"suff": true,
+"tok": 17502
+}
+},
+{
+"id": "h3_vr_05",
+"sub": "holdout3",
+"cat": "validity_reasoning",
+"answerable": true,
+"qlen": 36,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 5383
+},
+"D": {
+"suff": true,
+"tok": 5383
+},
+"K20": {
+"suff": true,
+"tok": 12049
+}
+},
+{
+"id": "h3_vr_06",
+"sub": "holdout3",
+"cat": "validity_reasoning",
+"answerable": true,
+"qlen": 66,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 12163
+},
+"D": {
+"suff": true,
+"tok": 12163
+},
+"K20": {
+"suff": true,
+"tok": 23733
+}
+},
+{
+"id": "h3_un_01",
+"sub": "holdout3",
+"cat": "unanswerable",
+"answerable": false,
+"qlen": 31,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 8737
+},
+"D": {
+"suff": false,
+"tok": 8737
+},
+"K20": {
+"suff": false,
+"tok": 9835
+}
+},
+{
+"id": "h3_un_02",
+"sub": "holdout3",
+"cat": "unanswerable",
+"answerable": false,
+"qlen": 26,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 5113
+},
+"D": {
+"suff": false,
+"tok": 6026
+},
+"K20": {
+"suff": false,
+"tok": 9693
+}
+},
+{
+"id": "h3_un_03",
+"sub": "holdout3",
+"cat": "unanswerable",
+"answerable": false,
+"qlen": 19,
+"nsub": 1,
+"gate": "province ['An Giang'] vs selected local docs ['Đồng Tháp', 'Hồ Chí Minh']",
+"base": {
+"suff": false,
+"tok": 7739
+},
+"D": {
+"suff": false,
+"tok": 8751
+},
+"K20": {
+"suff": false,
+"tok": 12345
+}
+},
+{
+"id": "h3_un_04",
+"sub": "holdout3",
+"cat": "unanswerable",
+"answerable": false,
+"qlen": 32,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 9225
+},
+"D": {
+"suff": false,
+"tok": 9225
+},
+"K20": {
+"suff": false,
+"tok": 16330
+}
+},
+{
+"id": "h3_un_05",
+"sub": "holdout3",
+"cat": "unanswerable",
+"answerable": false,
+"qlen": 21,
+"nsub": 1,
+"gate": "province ['Đồng Nai'] vs selected local docs ['Hồ Chí Minh']",
+"base": {
+"suff": false,
+"tok": 3926
+},
+"D": {
+"suff": false,
+"tok": 3926
+},
+"K20": {
+"suff": false,
+"tok": 8692
+}
+},
+{
+"id": "h3_un_06",
+"sub": "holdout3",
+"cat": "unanswerable",
+"answerable": false,
+"qlen": 19,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 3277
+},
+"D": {
+"suff": false,
+"tok": 3277
+},
+"K20": {
+"suff": false,
+"tok": 3277
+}
+},
+{
+"id": "h4_sg_01",
+"sub": "holdout4",
+"cat": "single",
+"answerable": true,
+"qlen": 33,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 2356
+},
+"D": {
+"suff": true,
+"tok": 3189
+},
+"K20": {
+"suff": true,
+"tok": 7498
+}
+},
+{
+"id": "h4_sg_02",
+"sub": "holdout4",
+"cat": "single",
+"answerable": true,
+"qlen": 38,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 8797
+},
+"D": {
+"suff": true,
+"tok": 8797
+},
+"K20": {
+"suff": true,
+"tok": 22632
+}
+},
+{
+"id": "h4_sg_03",
+"sub": "holdout4",
+"cat": "single",
+"answerable": true,
+"qlen": 40,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 12670
+},
+"D": {
+"suff": true,
+"tok": 12670
+},
+"K20": {
+"suff": true,
+"tok": 25010
+}
+},
+{
+"id": "h4_sg_04",
+"sub": "holdout4",
+"cat": "single",
+"answerable": true,
+"qlen": 28,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 8387
+},
+"D": {
+"suff": true,
+"tok": 8387
+},
+"K20": {
+"suff": true,
+"tok": 18041
+}
+},
+{
+"id": "h4_sg_05",
+"sub": "holdout4",
+"cat": "single",
+"answerable": true,
+"qlen": 32,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 9050
+},
+"D": {
+"suff": true,
+"tok": 10006
+},
+"K20": {
+"suff": true,
+"tok": 27457
+}
+},
+{
+"id": "h4_sg_06",
+"sub": "holdout4",
+"cat": "single",
+"answerable": true,
+"qlen": 38,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 5891
+},
+"D": {
+"suff": true,
+"tok": 5891
+},
+"K20": {
+"suff": true,
+"tok": 8947
+}
+},
+{
+"id": "h4_sg_07",
+"sub": "holdout4",
+"cat": "single",
+"answerable": true,
+"qlen": 33,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 7610
+},
+"D": {
+"suff": true,
+"tok": 7610
+},
+"K20": {
+"suff": true,
+"tok": 19690
+}
+},
+{
+"id": "h4_sg_08",
+"sub": "holdout4",
+"cat": "single",
+"answerable": true,
+"qlen": 32,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 7694
+},
+"D": {
+"suff": true,
+"tok": 7694
+},
+"K20": {
+"suff": true,
+"tok": 10986
+}
+},
+{
+"id": "h4_sg_09",
+"sub": "holdout4",
+"cat": "single",
+"answerable": true,
+"qlen": 44,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 7407
+},
+"D": {
+"suff": true,
+"tok": 7407
+},
+"K20": {
+"suff": true,
+"tok": 9402
+}
+},
+{
+"id": "h4_sg_10",
+"sub": "holdout4",
+"cat": "single",
+"answerable": true,
+"qlen": 42,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 9082
+},
+"D": {
+"suff": true,
+"tok": 9082
+},
+"K20": {
+"suff": true,
+"tok": 16284
+}
+},
+{
+"id": "h4_sg_11",
+"sub": "holdout4",
+"cat": "single",
+"answerable": true,
+"qlen": 46,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 7690
+},
+"D": {
+"suff": false,
+"tok": 8382
+},
+"N": {
+"suff": false,
+"tok": 8741,
+"q": [
+"xử lý thành viên Đội kiểm tra liên ngành 178 vi phạm pháp luật khi thi hành nhiệm vụ",
+"báo cáo hành vi vi phạm của thành viên Đội kiểm tra liên ngành 178"
+]
+},
+"K20": {
+"suff": true,
+"tok": 12248
+}
+},
+{
+"id": "h4_sg_12",
+"sub": "holdout4",
+"cat": "single",
+"answerable": true,
+"qlen": 38,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4424
+},
+"D": {
+"suff": true,
+"tok": 4424
+},
+"K20": {
+"suff": true,
+"tok": 11698
+}
+},
+{
+"id": "h4_sg_13",
+"sub": "holdout4",
+"cat": "single",
+"answerable": true,
+"qlen": 37,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 7404
+},
+"D": {
+"suff": true,
+"tok": 7404
+},
+"K20": {
+"suff": true,
+"tok": 17218
+}
+},
+{
+"id": "h4_sg_14",
+"sub": "holdout4",
+"cat": "single",
+"answerable": true,
+"qlen": 45,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 9843
+},
+"D": {
+"suff": true,
+"tok": 9843
+},
+"K20": {
+"suff": true,
+"tok": 13885
+}
+},
+{
+"id": "h4_pa_01",
+"sub": "holdout4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 29,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6814
+},
+"D": {
+"suff": true,
+"tok": 6814
+},
+"N": {
+"suff": true,
+"tok": 8513,
+"q": [
+"Bộ luật Dân sự bồi thường thiệt hại do sự kiện bất khả kháng"
+]
+},
+"K20": {
+"suff": true,
+"tok": 15262
+}
+},
+{
+"id": "h4_pa_02",
+"sub": "holdout4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 27,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 5170
+},
+"D": {
+"suff": true,
+"tok": 5170
+},
+"N": {
+"suff": true,
+"tok": 5603,
+"q": [
+"điều kiện kinh doanh vận tải hành khách bằng xe gắn máy, xe mô tô hai bánh"
+]
+},
+"K20": {
+"suff": true,
+"tok": 11243
+}
+},
+{
+"id": "h4_pa_03",
+"sub": "holdout4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 53,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4596
+},
+"D": {
+"suff": true,
+"tok": 4784
+},
+"K20": {
+"suff": true,
+"tok": 11078
+}
+},
+{
+"id": "h4_pa_04",
+"sub": "holdout4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 30,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 4871
+},
+"D": {
+"suff": false,
+"tok": 4871
+},
+"N": {
+"suff": false,
+"tok": 6125,
+"q": [
+"Bộ luật Lao động đơn phương chấm dứt hợp đồng lao động do tố cáo",
+"biện pháp bảo vệ việc làm người tố cáo tại doanh nghiệp tư nhân"
+]
+},
+"K20": {
+"suff": true,
+"tok": 10946
+}
+},
+{
+"id": "h4_pa_05",
+"sub": "holdout4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 24,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 11098
+},
+"D": {
+"suff": true,
+"tok": 13861
+},
+"K20": {
+"suff": true,
+"tok": 23325
+}
+},
+{
+"id": "h4_pa_06",
+"sub": "holdout4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 43,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 9175
+},
+"D": {
+"suff": true,
+"tok": 11520
+},
+"K20": {
+"suff": true,
+"tok": 16644
+}
+},
+{
+"id": "h4_pa_07",
+"sub": "holdout4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 35,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 11994
+},
+"D": {
+"suff": true,
+"tok": 14920
+},
+"K20": {
+"suff": true,
+"tok": 20479
+}
+},
+{
+"id": "h4_pa_08",
+"sub": "holdout4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 33,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 12894
+},
+"D": {
+"suff": true,
+"tok": 15464
+},
+"K20": {
+"suff": true,
+"tok": 22075
+}
+},
+{
+"id": "h4_pa_09",
+"sub": "holdout4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 31,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 7196
+},
+"D": {
+"suff": true,
+"tok": 7196
+},
+"N": {
+"suff": true,
+"tok": 7196,
+"q": [
+"mức phạt sử dụng thiết bị X-quang chẩn đoán y tế khi giấy phép hết hạn"
+]
+},
+"K20": {
+"suff": true,
+"tok": 17176
+}
+},
+{
+"id": "h4_pa_10",
+"sub": "holdout4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 39,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 9531
+},
+"D": {
+"suff": true,
+"tok": 9531
+},
+"K20": {
+"suff": true,
+"tok": 17639
+}
+},
+{
+"id": "h4_pa_11",
+"sub": "holdout4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 38,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 11020
+},
+"D": {
+"suff": true,
+"tok": 12107
+},
+"K20": {
+"suff": true,
+"tok": 27510
+}
+},
+{
+"id": "h4_pa_12",
+"sub": "holdout4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 47,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 13937
+},
+"D": {
+"suff": true,
+"tok": 13937
+},
+"K20": {
+"suff": true,
+"tok": 22484
+}
+},
+{
+"id": "h4_pa_13",
+"sub": "holdout4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 46,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 12017
+},
+"D": {
+"suff": true,
+"tok": 12017
+},
+"K20": {
+"suff": true,
+"tok": 14165
+}
+},
+{
+"id": "h4_pa_14",
+"sub": "holdout4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 33,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4910
+},
+"D": {
+"suff": true,
+"tok": 4910
+},
+"K20": {
+"suff": true,
+"tok": 13887
+}
+},
+{
+"id": "h4_pa_15",
+"sub": "holdout4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 36,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 5138
+},
+"D": {
+"suff": true,
+"tok": 5138
+},
+"K20": {
+"suff": true,
+"tok": 17275
+}
+},
+{
+"id": "h4_pa_16",
+"sub": "holdout4",
+"cat": "paraphrase",
+"answerable": true,
+"qlen": 41,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 5018
+},
+"D": {
+"suff": true,
+"tok": 5018
+},
+"K20": {
+"suff": true,
+"tok": 11027
+}
+},
+{
+"id": "h4_mh_01",
+"sub": "holdout4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 46,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 11499
+},
+"D": {
+"suff": true,
+"tok": 14336
+},
+"K20": {
+"suff": true,
+"tok": 28028
+}
+},
+{
+"id": "h4_mh_02",
+"sub": "holdout4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 46,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 6609
+},
+"D": {
+"suff": false,
+"tok": 8470
+},
+"K20": {
+"suff": true,
+"tok": 13599
+}
+},
+{
+"id": "h4_mh_03",
+"sub": "holdout4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 42,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 5144
+},
+"D": {
+"suff": true,
+"tok": 5267
+},
+"K20": {
+"suff": true,
+"tok": 14612
+}
+},
+{
+"id": "h4_mh_04",
+"sub": "holdout4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 48,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6552
+},
+"D": {
+"suff": true,
+"tok": 6552
+},
+"K20": {
+"suff": true,
+"tok": 16874
+}
+},
+{
+"id": "h4_mh_05",
+"sub": "holdout4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 42,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 9276
+},
+"D": {
+"suff": true,
+"tok": 9651
+},
+"K20": {
+"suff": true,
+"tok": 16644
+}
+},
+{
+"id": "h4_mh_06",
+"sub": "holdout4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 51,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 5400
+},
+"D": {
+"suff": true,
+"tok": 5477
+},
+"K20": {
+"suff": true,
+"tok": 14279
+}
+},
+{
+"id": "h4_mh_07",
+"sub": "holdout4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 54,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 9761
+},
+"D": {
+"suff": true,
+"tok": 11161
+},
+"K20": {
+"suff": true,
+"tok": 28705
+}
+},
+{
+"id": "h4_mh_08",
+"sub": "holdout4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 43,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 9097
+},
+"D": {
+"suff": true,
+"tok": 9097
+},
+"K20": {
+"suff": true,
+"tok": 15839
+}
+},
+{
+"id": "h4_mh_09",
+"sub": "holdout4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 63,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 9918
+},
+"D": {
+"suff": true,
+"tok": 9918
+},
+"K20": {
+"suff": true,
+"tok": 22811
+}
+},
+{
+"id": "h4_mh_10",
+"sub": "holdout4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 64,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 7087
+},
+"D": {
+"suff": true,
+"tok": 7328
+},
+"K20": {
+"suff": true,
+"tok": 20446
+}
+},
+{
+"id": "h4_mh_11",
+"sub": "holdout4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 60,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 3801
+},
+"D": {
+"suff": false,
+"tok": 4660
+},
+"N": {
+"suff": false,
+"tok": 4833,
+"q": [
+"cơ quan có thẩm quyền công bố danh sách người có ảnh hưởng vi phạm pháp luật"
+]
+},
+"K20": {
+"suff": true,
+"tok": 6397
+}
+},
+{
+"id": "h4_mh_12",
+"sub": "holdout4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 49,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6443
+},
+"D": {
+"suff": true,
+"tok": 6443
+},
+"K20": {
+"suff": true,
+"tok": 9597
+}
+},
+{
+"id": "h4_mh_13",
+"sub": "holdout4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 43,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 6184
+},
+"D": {
+"suff": false,
+"tok": 7186
+},
+"N": {
+"suff": true,
+"tok": 6384,
+"q": [
+"thẩm quyền quyết định kiểm tra đột xuất nội dung đăng ký kinh doanh Vĩnh Long"
+]
+},
+"K20": {
+"suff": true,
+"tok": 14604
+}
+},
+{
+"id": "h4_mh_14",
+"sub": "holdout4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 44,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4677
+},
+"D": {
+"suff": true,
+"tok": 6920
+},
+"K20": {
+"suff": true,
+"tok": 19428
+}
+},
+{
+"id": "h4_mh_15",
+"sub": "holdout4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 44,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 9443
+},
+"D": {
+"suff": true,
+"tok": 10246
+},
+"K20": {
+"suff": true,
+"tok": 19610
+}
+},
+{
+"id": "h4_mh_16",
+"sub": "holdout4",
+"cat": "multi_hop",
+"answerable": true,
+"qlen": 54,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 11140
+},
+"D": {
+"suff": true,
+"tok": 11659
+},
+"K20": {
+"suff": true,
+"tok": 14737
+}
+},
+{
+"id": "h4_md_01",
+"sub": "holdout4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 65,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 8041
+},
+"D": {
+"suff": false,
+"tok": 8041
+},
+"K20": {
+"suff": false,
+"tok": 14824
+}
+},
+{
+"id": "h4_md_02",
+"sub": "holdout4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 47,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 8549
+},
+"D": {
+"suff": true,
+"tok": 8549
+},
+"K20": {
+"suff": true,
+"tok": 11549
+}
+},
+{
+"id": "h4_md_03",
+"sub": "holdout4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 48,
+"nsub": 4,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6791
+},
+"D": {
+"suff": true,
+"tok": 8008
+},
+"K20": {
+"suff": true,
+"tok": 11304
+}
+},
+{
+"id": "h4_md_04",
+"sub": "holdout4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 39,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 8935
+},
+"D": {
+"suff": true,
+"tok": 9485
+},
+"N": {
+"suff": true,
+"tok": 9862,
+"q": [
+"mức phạt tối đa của Chủ tịch UBND cấp xã trong lĩnh vực bình đẳng giới"
+]
+},
+"K20": {
+"suff": false,
+"tok": 24283
+}
+},
+{
+"id": "h4_md_05",
+"sub": "holdout4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 62,
+"nsub": 4,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 8016
+},
+"D": {
+"suff": false,
+"tok": 10151
+},
+"K20": {
+"suff": false,
+"tok": 19770
+}
+},
+{
+"id": "h4_md_06",
+"sub": "holdout4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 75,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6031
+},
+"D": {
+"suff": true,
+"tok": 7126
+},
+"K20": {
+"suff": true,
+"tok": 16716
+}
+},
+{
+"id": "h4_md_07",
+"sub": "holdout4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 64,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 8166
+},
+"D": {
+"suff": true,
+"tok": 8166
+},
+"K20": {
+"suff": true,
+"tok": 24800
+}
+},
+{
+"id": "h4_md_08",
+"sub": "holdout4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 58,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 8446
+},
+"D": {
+"suff": true,
+"tok": 8972
+},
+"N": {
+"suff": true,
+"tok": 8918,
+"q": [
+"Luật Khiếu nại: thẩm quyền giải quyết khiếu nại quyết định kỷ luật công chức"
+]
+},
+"K20": {
+"suff": true,
+"tok": 15956
+}
+},
+{
+"id": "h4_md_09",
+"sub": "holdout4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 60,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 10813
+},
+"D": {
+"suff": true,
+"tok": 11082
+},
+"N": {
+"suff": true,
+"tok": 10813,
+"q": [
+"Nghị định số 78/2021/NĐ-CP thành lập Quỹ phòng, chống thiên tai"
+]
+},
+"K20": {
+"suff": true,
+"tok": 14576
+}
+},
+{
+"id": "h4_md_10",
+"sub": "holdout4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 82,
+"nsub": 4,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 9896
+},
+"D": {
+"suff": true,
+"tok": 12946
+},
+"K20": {
+"suff": true,
+"tok": 25014
+}
+},
+{
+"id": "h4_md_11",
+"sub": "holdout4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 81,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 9678
+},
+"D": {
+"suff": false,
+"tok": 10253
+},
+"N": {
+"suff": false,
+"tok": 9705,
+"q": [
+"1709/QĐ-BKHCN mua sắm tài sản năm 2026"
+]
+},
+"K20": {
+"suff": false,
+"tok": 18786
+}
+},
+{
+"id": "h4_md_12",
+"sub": "holdout4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 60,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4678
+},
+"D": {
+"suff": true,
+"tok": 4678
+},
+"K20": {
+"suff": true,
+"tok": 11374
+}
+},
+{
+"id": "h4_md_13",
+"sub": "holdout4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 53,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4515
+},
+"D": {
+"suff": true,
+"tok": 4515
+},
+"K20": {
+"suff": true,
+"tok": 4515
+}
+},
+{
+"id": "h4_md_14",
+"sub": "holdout4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 57,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 7562
+},
+"D": {
+"suff": true,
+"tok": 7562
+},
+"K20": {
+"suff": true,
+"tok": 16701
+}
+},
+{
+"id": "h4_md_15",
+"sub": "holdout4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 56,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 8331
+},
+"D": {
+"suff": true,
+"tok": 10406
+},
+"K20": {
+"suff": true,
+"tok": 25099
+}
+},
+{
+"id": "h4_md_16",
+"sub": "holdout4",
+"cat": "multi_doc",
+"answerable": true,
+"qlen": 72,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 14551
+},
+"D": {
+"suff": true,
+"tok": 15717
+},
+"K20": {
+"suff": true,
+"tok": 23602
+}
+},
+{
+"id": "h4_ta_01",
+"sub": "holdout4",
+"cat": "table_appendix",
+"answerable": true,
+"qlen": 43,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4873
+},
+"D": {
+"suff": true,
+"tok": 4873
+},
+"K20": {
+"suff": true,
+"tok": 6837
+}
+},
+{
+"id": "h4_ta_02",
+"sub": "holdout4",
+"cat": "table_appendix",
+"answerable": true,
+"qlen": 49,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 6677
+},
+"D": {
+"suff": true,
+"tok": 6677
+},
+"K20": {
+"suff": true,
+"tok": 8735
+}
+},
+{
+"id": "h4_ta_03",
+"sub": "holdout4",
+"cat": "table_appendix",
+"answerable": true,
+"qlen": 46,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 7106
+},
+"D": {
+"suff": true,
+"tok": 9762
+},
+"K20": {
+"suff": true,
+"tok": 7106
+}
+},
+{
+"id": "h4_ta_04",
+"sub": "holdout4",
+"cat": "table_appendix",
+"answerable": true,
+"qlen": 54,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 3972
+},
+"D": {
+"suff": true,
+"tok": 6028
+},
+"K20": {
+"suff": true,
+"tok": 3972
+}
+},
+{
+"id": "h4_ta_05",
+"sub": "holdout4",
+"cat": "table_appendix",
+"answerable": true,
+"qlen": 38,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 3453
+},
+"D": {
+"suff": true,
+"tok": 4439
+},
+"K20": {
+"suff": true,
+"tok": 3453
+}
+},
+{
+"id": "h4_ta_06",
+"sub": "holdout4",
+"cat": "table_appendix",
+"answerable": true,
+"qlen": 55,
+"nsub": 3,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 10935
+},
+"D": {
+"suff": true,
+"tok": 13929
+},
+"K20": {
+"suff": true,
+"tok": 15658
+}
+},
+{
+"id": "h4_vr_01",
+"sub": "holdout4",
+"cat": "validity_reasoning",
+"answerable": true,
+"qlen": 52,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 9488
+},
+"D": {
+"suff": true,
+"tok": 9488
+},
+"K20": {
+"suff": true,
+"tok": 18792
+}
+},
+{
+"id": "h4_vr_02",
+"sub": "holdout4",
+"cat": "validity_reasoning",
+"answerable": true,
+"qlen": 57,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 12494
+},
+"D": {
+"suff": false,
+"tok": 12494
+},
+"K20": {
+"suff": false,
+"tok": 26164
+}
+},
+{
+"id": "h4_vr_03",
+"sub": "holdout4",
+"cat": "validity_reasoning",
+"answerable": true,
+"qlen": 50,
+"nsub": 2,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 10766
+},
+"D": {
+"suff": true,
+"tok": 10766
+},
+"K20": {
+"suff": true,
+"tok": 22678
+}
+},
+{
+"id": "h4_vr_04",
+"sub": "holdout4",
+"cat": "validity_reasoning",
+"answerable": true,
+"qlen": 73,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 5694
+},
+"D": {
+"suff": true,
+"tok": 5694
+},
+"K20": {
+"suff": true,
+"tok": 12299
+}
+},
+{
+"id": "h4_vr_05",
+"sub": "holdout4",
+"cat": "validity_reasoning",
+"answerable": true,
+"qlen": 36,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 3402
+},
+"D": {
+"suff": true,
+"tok": 3402
+},
+"K20": {
+"suff": true,
+"tok": 4359
+}
+},
+{
+"id": "h4_vr_06",
+"sub": "holdout4",
+"cat": "validity_reasoning",
+"answerable": true,
+"qlen": 31,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": true,
+"tok": 4007
+},
+"D": {
+"suff": true,
+"tok": 4007
+},
+"K20": {
+"suff": true,
+"tok": 6280
+}
+},
+{
+"id": "h4_un_01",
+"sub": "holdout4",
+"cat": "unanswerable",
+"answerable": false,
+"qlen": 19,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 6628
+},
+"D": {
+"suff": false,
+"tok": 6628
+},
+"N": {
+"suff": false,
+"tok": 6628,
+"q": [
+"giá chụp cộng hưởng từ sọ não không in phim Bệnh viện Quân y 103"
+]
+},
+"K20": {
+"suff": false,
+"tok": 8687
+}
+},
+{
+"id": "h4_un_02",
+"sub": "holdout4",
+"cat": "unanswerable",
+"answerable": false,
+"qlen": 28,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 5505
+},
+"D": {
+"suff": false,
+"tok": 5505
+},
+"N": {
+"suff": false,
+"tok": 6286,
+"q": [
+"Quy chế quản lý, khai thác và vận hành Trung tâm dữ liệu thành phố Đà Nẵng",
+"Giới hạn số lần đăng nhập không thành công"
+]
+},
+"K20": {
+"suff": false,
+"tok": 17166
+}
+},
+{
+"id": "h4_un_03",
+"sub": "holdout4",
+"cat": "unanswerable",
+"answerable": false,
+"qlen": 26,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 12796
+},
+"D": {
+"suff": false,
+"tok": 12796
+},
+"N": {
+"suff": false,
+"tok": 12796,
+"q": [
+"Hà Nội bồi thường di dời mộ xây kiên cố"
+]
+},
+"K20": {
+"suff": false,
+"tok": 28037
+}
+},
+{
+"id": "h4_un_04",
+"sub": "holdout4",
+"cat": "unanswerable",
+"answerable": false,
+"qlen": 33,
+"nsub": 1,
+"gate": "province ['Cần Thơ'] vs selected local docs ['Vĩnh Long']",
+"base": {
+"suff": false,
+"tok": 4815
+},
+"D": {
+"suff": false,
+"tok": 4815
+},
+"K20": {
+"suff": false,
+"tok": 10031
+}
+},
+{
+"id": "h4_un_05",
+"sub": "holdout4",
+"cat": "unanswerable",
+"answerable": false,
+"qlen": 25,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 6814
+},
+"D": {
+"suff": false,
+"tok": 6814
+},
+"N": {
+"suff": false,
+"tok": 6814,
+"q": [
+"phiếu mời an điều dưỡng gia đình sĩ quan Công an nhân dân nghỉ hưu số thân nhân đi cùng"
+]
+},
+"K20": {
+"suff": false,
+"tok": 9997
+}
+},
+{
+"id": "h4_un_06",
+"sub": "holdout4",
+"cat": "unanswerable",
+"answerable": false,
+"qlen": 32,
+"nsub": 1,
+"gate": "",
+"base": {
+"suff": false,
+"tok": 8781
+},
+"D": {
+"suff": false,
+"tok": 8781
+},
+"N": {
+"suff": false,
+"tok": 8781,
+"q": [
+"Kế hoạch triển khai Chiến lược quốc gia về người cao tuổi tỉnh Quảng Ngãi tỷ lệ khám sức khỏe định kỳ"
+]
+},
+"K20": {
+"suff": false,
+"tok": 16860
+}
+}
+]

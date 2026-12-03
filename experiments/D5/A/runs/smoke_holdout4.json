@@ -1,0 +1,163 @@
+{
+"set": "holdout4",
+"tag": "smoke",
+"cfg": {
+"A_EFF": true,
+"A_TRANS": true,
+"XREF2": true,
+"XREF_MAX": 2,
+"XREF_CAP": 1500,
+"EXP_BUDGET": 4500,
+"XREF_RANK": true,
+"XREF_FULL": true,
+"A_DENSE1": true,
+"A_DEEP2": true,
+"DEEP_CAP": 1500,
+"A_TOPN2B": true,
+"TOPN2_CAP": 1500,
+"A_DOC2": true,
+"DOC2_D": 0.07
+},
+"base_cfg": {},
+"samples": 1,
+"per_sample": [
+{
+"n_changed": 2,
+"min": 3.3,
+"rows": [
+{
+"id": "h4_md_08",
+"cat": "multi_doc",
+"kind": "a",
+"base": 7.25,
+"cand": 8.583,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 25338,
+"in_c": 33238,
+"out_b": 861,
+"out_c": 1063,
+"cites_b": [
+{
+"doc_number": "28/VBHN-VPQH",
+"article": "Điều 49",
+"clause": "",
+"path": "Điều 49"
+},
+{
+"doc_number": "29/VBHN-VPQH",
+"article": "Điều 57",
+"clause": "Khoản 1",
+"path": "Điều 57"
+}
+],
+"cites_c": [
+{
+"doc_number": "28/VBHN-VPQH",
+"article": "Điều 49",
+"clause": "",
+"path": "Điều 49"
+},
+{
+"doc_number": "28/VBHN-VPQH",
+"article": "Điều 51",
+"clause": "Khoản 1",
+"path": "Điều 51"
+},
+{
+"doc_number": "29/VBHN-VPQH",
+"article": "Điều 57",
+"clause": "Khoản 1",
+"path": "Điều 57"
+}
+],
+"ans_b": "Đơn khiếu nại lần đầu gửi người đã ra quyết định kỷ luật; người đó giải quyết lần đầu. Nếu người bị kỷ luật là công chức, có thể tạm đình chỉ hoặc hủy bỏ quyết định kỷ luật xâm phạm quyền lợi; khôi phục vị trí công tác, thu nhập và lợi ích hợp pháp; bố trí công tác khác nếu người được bảo vệ đồng ý; xử lý người trả thù, trù dập, đe dọa.",
+"ans_c": "Đơn khiếu nại lần đầu gửi người đã ra quyết định kỷ luật; giải quyết lần đầu là người đứng đầu cơ quan, tổ chức có thẩm quyền quản lý công chức theo phân cấp, nếu chính người đó ban hành quyết định. Có thể tạm đình chỉ hoặc hủy bỏ quyết định kỷ luật xâm phạm quyền lợi; khôi phục vị trí, thu nhập và lợi ích hợp pháp; bố trí công tác khác nếu công chức đồng ý; xử lý hoặc kiến nghị xử lý người trả thù, trù dập, đe dọa.",
+"sel_b": [
+"29/VBHN-VPQH",
+"28/VBHN-VPQH"
+],
+"sel_c": [
+"29/VBHN-VPQH",
+"28/VBHN-VPQH"
+]
+},
+{
+"id": "h4_vr_02",
+"cat": "validity_reasoning",
+"kind": "a",
+"base": 8.5,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 37481,
+"in_c": 43883,
+"out_b": 716,
+"out_c": 676,
+"cites_b": [
+{
+"doc_number": "33/VBHN-VPQH",
+"article": "Điều 59",
+"clause": "Khoản 9",
+"path": "Điều 59"
+},
+{
+"doc_number": "33/VBHN-VPQH",
+"article": "Điều 4",
+"clause": "Khoản 1",
+"path": " › Điều 4"
+},
+{
+"doc_number": "33/VBHN-VPQH",
+"article": "Điều 58",
+"clause": "Khoản 1",
+"path": "Điều 58"
+}
+],
+"cites_c": [
+{
+"doc_number": "33/VBHN-VPQH",
+"article": "Điều 58",
+"clause": "Khoản 1",
+"path": "Điều 58"
+},
+{
+"doc_number": "33/VBHN-VPQH",
+"article": "Điều 59",
+"clause": "Khoản 9",
+"path": "Điều 59"
+},
+{
+"doc_number": "33/VBHN-VPQH",
+"article": "Điều 59",
+"clause": "Khoản 1",
+"path": "Điều 59"
+}
+],
+"ans_b": "Chứng chỉ cấp năm 2023 tiếp tục có hiệu lực đến hết hạn nếu tại ngày Luật có hiệu lực (01/07/2025) vẫn còn hiệu lực. Đồ án đã được phê duyệt năm 2024 tiếp tục có hiệu lực đến hết thời hạn quy hoạch; không phải lập lại chỉ vì Luật mới có hiệu lực.",
+"ans_c": "Chứng chỉ được tiếp tục dùng đến hết thời hạn ghi trên chứng chỉ, nếu tại thời điểm luật có hiệu lực (1/7/2025) chứng chỉ còn hiệu lực. Đồ án đô thị đã được phê duyệt năm 2024 không phải lập lại chỉ vì luật mới có hiệu lực; quy hoạch được tiếp tục có hiệu lực đến hết thời hạn quy hoạch.",
+"sel_b": [
+"33/VBHN-VPQH",
+"423/QĐ-TTg"
+],
+"sel_c": [
+"33/VBHN-VPQH",
+"423/QĐ-TTg"
+]
+}
+],
+"in_tok_mean": [
+7776.3083333333325,
+10071.8375
+],
+"t_det_p50": [
+76.0,
+87.6
+]
+}
+]
+}

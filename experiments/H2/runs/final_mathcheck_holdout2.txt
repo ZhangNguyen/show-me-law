@@ -1,0 +1,17 @@
+﻿{"frozen": "C:\\LegalRAG\\experiments\\H\\runs\\FROZEN_d4.json", "files_hashed": 18, "changed": [], "core_files_not_hashed": [], "configs": ["M2-A-final", "M4f", "M4g"]}
+
+== holdout2 (n=40) -> C:\LegalRAG\experiments\H2\runs\final_holdout2.json
+config | Perf[ĐO] | Cost[ƯT] | Time[ƯT] | Total gốc ± SE | Total-sửa (R1) | đủ ngữ cảnh[ĐO] | token ctx TB/p90 | Total mẫu
+M2-A-final | 7.979 | 7.411 | 7.739 | 7.777 ± 0.223 | 7.777 | 27/36 | [6632, 10943] | [7.783, 7.771]
+M4f | 7.892 | 8.126 | 8.238 | 8.037 ± 0.227 | 8.037 | 31/36 | [7215, 12303] | [7.968, 8.106]
+M4g | 7.882 | 8.1 | 8.323 | 8.047 ± 0.228 | 8.047 | 33/36 | [7810, 13002] | [7.983, 8.11]
+M4f vs M2-A-final: dPerf -0.087 ± 0.161 (tie (|d|<=2SE)); dTotal +0.26 ± 0.08 (better)
+M4g vs M2-A-final: dPerf -0.097 ± 0.158 (tie (|d|<=2SE)); dTotal +0.27 ± 0.079 (better)
+M4g vs M4f: dPerf -0.01 ± 0.084 (tie (|d|<=2SE)); dTotal +0.01 ± 0.042 (tie (|d|<=2SE))
+ALL {"n": 40, "n_ans": 36, "M2-A-final": {"perf_q_mean": 6.581, "A": 0.756, "J": 0.771, "suff": "27/36"}, "M4f": {"perf_q_mean": 6.503, "A": 0.745, "J": 0.764, "suff": "31/36"}, "M4g": {"perf_q_mean": 6.494, "A": 0.756, "J": 0.75, "suff": "33/36"}, "d_M4f": "-0.078 ± 0.144", "d_M4g": "-0.088 ± 0.142"}
+cat:multi_doc {"n": 6, "n_ans": 6, "M2-A-final": {"perf_q_mean": 5.875, "A": 0.583, "J": 0.583, "suff": "4/6"}, "M4f": {"perf_q_mean": 5.875, "A": 0.583, "J": 0.583, "suff": "4/6"}, "M4g": {"perf_q_mean": 6.208, "A": 0.667, "J": 0.583, "suff": "6/6"}, "d_M4f": "+0.000 ± 0.258", "d_M4g": "+0.333 ± 0.333"}
+cat:multi_hop {"n": 5, "n_ans": 5, "M2-A-final": {"perf_q_mean": 5.258, "A": 0.608, "J": 0.4, "suff": "2/5"}, "M4f": {"perf_q_mean": 5.708, "A": 0.633, "J": 0.5, "suff": "3/5"}, "M4g": {"perf_q_mean": 5.258, "A": 0.608, "J": 0.4, "suff": "3/5"}, "d_M4f": "+0.450 ± 0.450", "d_M4g": "+0.000 ± 0.000"}
+cat:paraphrase {"n": 12, "n_ans": 12, "M2-A-final": {"perf_q_mean": 7.917, "A": 0.917, "J": 0.792, "suff": "10/12"}, "M4f": {"perf_q_mean": 7.469, "A": 0.875, "J": 0.729, "suff": "11/12"}, "M4g": {"perf_q_mean": 7.458, "A": 0.875, "J": 0.729, "suff": "11/12"}, "d_M4f": "-0.448 ± 0.406", "d_M4g": "-0.458 ± 0.425"}
+cat:table_appendix {"n": 5, "n_ans": 5, "M2-A-final": {"perf_q_mean": 7.45, "A": 0.6, "J": 1.0, "suff": "5/5"}, "M4f": {"perf_q_mean": 7.45, "A": 0.6, "J": 1.0, "suff": "5/5"}, "M4g": {"perf_q_mean": 7.45, "A": 0.6, "J": 1.0, "suff": "5/5"}, "d_M4f": "+0.000 ± 0.000", "d_M4g": "+0.000 ± 0.000"}
+cat:unanswerable {"n": 4, "n_ans": 0, "M2-A-final": {"perf_q_mean": 0.75, "A": NaN, "J": NaN, "suff": "0/0"}, "M4f": {"perf_q_mean": 0.75, "A": NaN, "J": NaN, "suff": "0/0"}, "M4g": {"perf_q_mean": 0.75, "A": NaN, "J": NaN, "suff": "0/0"}, "d_M4f": "+0.000 ± 0.000", "d_M4g": "+0.000 ± 0.000"}
+cat:validity_reasoning {"n": 8, "n_ans": 8, "M2-A-final": {"perf_q_mean": 8.307, "A": 0.833, "J": 0.969, "suff": "6/8"}, "M4f": {"perf_q_mean": 8.307, "A": 0.833, "J": 0.969, "suff": "8/8"}, "M4g": {"perf_q_mean": 8.307, "A": 0.833, "J": 0.969, "suff": "8/8"}, "d_M4f": "+0.000 ± 0.165", "d_M4g": "+0.000 ± 0.165"}

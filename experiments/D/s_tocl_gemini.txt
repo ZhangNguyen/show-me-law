@@ -1,0 +1,1 @@
+{"variant": "tocl", "model": "google/gemini-3.1-flash-lite", "n": 25, "doc_hit": 1.0, "evidence_in_ctx": 0.88, "cite_article_hit": "17/22", "quote_verbatim": 1.0, "judge_mean": 0.9, "wall_p50": 4.93, "wall_max": 8.61, "avg_in_tokens": 3390, "pipeline_cost_usd": 0.02858, "judge_cost_usd": 0.00217}

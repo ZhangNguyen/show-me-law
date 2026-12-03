@@ -1,0 +1,392 @@
+{
+ "packs": [
+  {
+   "docs": [
+    "11/2026/QĐ-UBND",
+    "17/2026/TT-BNNMT",
+    "18/2026/QĐ-UBND",
+    "29/VBHN-VPQH",
+    "563/QĐ-BYT",
+    "732/QĐ-UBND",
+    "785/QĐ-VP",
+    "814/QĐ-BNNMT"
+   ],
+   "ids": [
+    "cx_md_05",
+    "cx_ta_01",
+    "cx_un_02",
+    "cx_mh_04",
+    "cx_mh_01",
+    "cx_mh_02",
+    "cx_ta_02",
+    "cx_vr_03",
+    "cx_vr_05",
+    "cx_un_01",
+    "cx_un_04"
+   ],
+   "chars": 398275,
+   "usage": {
+    "s": 123.9,
+    "in": 139439,
+    "out": 4489,
+    "reasoning": 2360,
+    "raw_len": 5710
+   },
+   "answers": {
+    "cx_md_05": {
+     "answer": "Nộp hồ sơ 01 bộ đến Cục Thủy sản và Kiểm ngư theo hình thức: trực tiếp tại Bộ phận Một cửa, qua Cổng Dịch vụ công quốc gia, qua dịch vụ bưu chính công ích, thuê dịch vụ doanh nghiệp/cá nhân hoặc ủy quyền. Thời hạn cấp mới là 28 ngày làm việc kể từ ngày nhận hồ sơ đầy đủ, hợp lệ (trước đây là 30 ngày, đã sửa thành 28 ngày).",
+     "citations": [
+      {
+       "so_hieu": "17/2026/TT-BNNMT",
+       "dieu": "Điều 3",
+       "khoan": "Khoản 3"
+      },
+      {
+       "so_hieu": "814/QĐ-BNNMT",
+       "dieu": "Phụ lục",
+       "khoan": "Phần II, A, 1, mục 1.4"
+      }
+     ],
+     "quote": "Thay thế cụm từ “30 ngày” bằng cụm từ “28 ngày” tại điểm d khoản 2 Điều 5... Thời hạn giải quyết: 28 ngày làm việc (đối với trường hợp cấp mới)"
+    },
+    "cx_ta_01": {
+     "answer": "Giá phẫu thuật tạo thông động - tĩnh mạch để chạy thận nhân tạo tại Bệnh viện Quân y 110 là 3.996.300 đồng. Mức giá này CHƯA bao gồm mạch máu nhân tạo, động mạch chủ nhân tạo.",
+     "citations": [
+      {
+       "so_hieu": "563/QĐ-BYT",
+       "dieu": "Phụ lục I",
+       "khoan": "STT 4"
+      }
+     ],
+     "quote": "Phẫu thuật tạo thông động - tĩnh mạch để chạy thận nhân tạo... 3.996.300... Chưa bao gồm mạch máu nhân tạo, động mạch chủ nhân tạo."
+    },
+    "cx_un_02": {
+     "answer": "Không có trong dữ liệu",
+     "citations": [],
+     "quote": ""
+    },
+    "cx_mh_04": {
+     "answer": "Cơ quan đã quá hạn giải quyết. Theo luật, thời hạn giải quyết tố cáo không quá 30 ngày từ ngày thụ lý, có thể gia hạn 1 lần (vụ phức tạp) hoặc 2 lần (vụ đặc biệt phức tạp) mỗi lần không quá 30 ngày, phải thông báo bằng văn bản. Quá 2 tháng không có kết quả cũng không báo gia hạn là vi phạm. Bạn có quyền tố cáo tiếp đến người đứng đầu cơ quan cấp trên trực tiếp của người giải quyết tố cáo (theo Điều 38 Luật Tố cáo).",
+     "citations": [
+      {
+       "so_hieu": "29/VBHN-VPQH",
+       "dieu": "Điều 30",
+       "khoan": "Khoản 1, 2, 3, 4"
+      },
+      {
+       "so_hieu": "29/VBHN-VPQH",
+       "dieu": "Điều 38",
+       "khoan": "Khoản 1"
+      }
+     ],
+     "quote": "Thời hạn giải quyết tố cáo là không quá 30 ngày kể từ ngày thụ lý tố cáo... Người tố cáo có quyền tố cáo tiếp với người đứng đầu cơ quan, tổ chức cấp trên trực tiếp của người giải quyết tố cáo."
+    },
+    "cx_mh_01": {
+     "answer": "Hộ 4 người ở phường Gò Vấp (thuộc Khu vực II) được hỗ trợ tiền thuê nhà tạm 7.000.000 đồng/hộ/tháng. Thời gian hỗ trợ: từ khi có biên bản bàn giao mặt bằng đến khi ký nhận biên bản bàn giao căn hộ chung cư hoặc nền đất tái định cư; nếu được bố trí nền đất thì hỗ trợ thêm 6 tháng sau khi nhận nền đất.",
+     "citations": [
+      {
+       "so_hieu": "11/2026/QĐ-UBND",
+       "dieu": "Điều 21",
+       "khoan": "Khoản 1, điểm b2; Khoản 2"
+      }
+     ],
+     "quote": "Khu vực II... Đối với hộ có từ 04 nhân khẩu trở xuống: 7.000.000 đồng/hộ/tháng... Thời gian hỗ trợ tạm cư được áp dụng kể từ khi có biên bản bàn giao mặt bằng đến khi ký nhận biên bản bàn giao căn hộ chung cư hoặc biên bản bàn giao nền đất tái định cư."
+    },
+    "cx_mh_02": {
+     "answer": "Có được hỗ trợ thêm 1 lần chi phí di chuyển theo mức tại khoản 3 Điều 9: 10.000.000 đồng/hộ nếu di chuyển trong TP.HCM; 20.000.000 đồng/hộ nếu di chuyển sang tỉnh khác. (Đặc khu Côn Đảo nhân hệ số 1,8).",
+     "citations": [
+      {
+       "so_hieu": "11/2026/QĐ-UBND",
+       "dieu": "Điều 20",
+       "khoan": "Khoản 17"
+      },
+      {
+       "so_hieu": "11/2026/QĐ-UBND",
+       "dieu": "Điều 9",
+       "khoan": "Khoản 3"
+      }
+     ],
+     "quote": "Hỗ trợ thêm 01 lần chi phí di chuyển với mức hỗ trợ theo quy định tại khoản 3 Điều 9... Đối với hộ gia đình, cá nhân tháo dỡ, di chuyển, lắp đặt đến cư trú tại các tỉnh, thành phố khác thì được bồi thường 20.000.000 đồng/hộ."
+    },
+    "cx_ta_02": {
+     "answer": "Sở Nội vụ Thanh Hóa giải quyết cấp giấy phép thành lập quỹ trong 45 ngày làm việc kể từ ngày nhận hồ sơ đầy đủ. Thủ tục quỹ tự giải thể mất 30 ngày làm việc kể từ ngày nhận hồ sơ đầy đủ.",
+     "citations": [
+      {
+       "so_hieu": "785/QĐ-VP",
+       "dieu": "Phụ lục",
+       "khoan": "I, A, STT 1"
+      },
+      {
+       "so_hieu": "785/QĐ-VP",
+       "dieu": "Phụ lục",
+       "khoan": "I, A, STT 6"
+      }
+     ],
+     "quote": "Thủ tục cấp giấy phép thành lập và công nhận điều lệ quỹ... 45 ngày làm việc... Thủ tục quỹ tự giải thể... 30 ngày làm việc"
+    },
+    "cx_vr_03": {
+     "answer": "Quyết định số 39/2017/QĐ-UBND về chế độ bồi dưỡng người tiếp công dân tại Lai Châu đã bị bãi bỏ toàn bộ theo Quyết định 18/2026/QĐ-UBND, do đó không còn hiệu lực.",
+     "citations": [
+      {
+       "so_hieu": "18/2026/QĐ-UBND",
+       "dieu": "Điều 1",
+       "khoan": "STT 5"
+      }
+     ],
+     "quote": "Quyết định số 39/2017/QĐ-UBND ngày 24 tháng 8 năm 2017... Quy định việc thực hiện chế độ bồi dưỡng đối với người làm nhiệm vụ tiếp công dân... (bị bãi bỏ)"
+    },
+    "cx_vr_05": {
+     "answer": "Quy định quản lý chất thải rắn sinh hoạt tại Thanh Hóa ban hành năm 2022 (kèm theo QĐ 13/2022) KHÔNG còn áp dụng nguyên vẹn. Bị bãi bỏ: khoản 3 Điều 4 và gạch đầu dòng thứ 5 khoản 2 Điều 5. Có hiệu lực từ ngày 16/3/2026 (ngày ký QĐ 732/2026).",
+     "citations": [
+      {
+       "so_hieu": "732/QĐ-UBND",
+       "dieu": "Điều 1",
+       "khoan": "Khoản 1, 2"
+      },
+      {
+       "so_hieu": "732/QĐ-UBND",
+       "dieu": "Điều 2",
+       "khoan": ""
+      }
+     ],
+     "quote": "Bãi bỏ khoản 3 Điều 4... Bãi bỏ gạch đầu dòng thứ 5 khoản 2 Điều 5... Quyết định này có hiệu lực thi hành kể từ ngày ký."
+    },
+    "cx_un_01": {
+     "answer": "Không có trong dữ liệu",
+     "citations": [],
+     "quote": ""
+    },
+    "cx_un_04": {
+     "answer": "Không có trong dữ liệu",
+     "citations": [],
+     "quote": ""
+    }
+   }
+  },
+  {
+   "docs": [
+    "12/VBHN-BXD",
+    "1314/QĐ-UBND",
+    "1563/HD-UBTVQH15",
+    "1784/QĐ-BKHCN",
+    "19/2026/QĐ-UBND",
+    "20/2026/QĐ-UBND",
+    "20/2026/TT-BTC",
+    "21/2026/TT-BTC",
+    "33/2026/QĐ-UBND",
+    "34/2026/QĐ-UBND",
+    "423/QĐ-TTg",
+    "478/QĐ-BTC",
+    "48/VBHN-VPQH",
+    "78/KH-UBND"
+   ],
+   "ids": [
+    "cx_vr_02",
+    "cx_un_03",
+    "cx_md_03",
+    "cx_mh_06",
+    "cx_mh_05",
+    "cx_vr_04",
+    "cx_mh_03",
+    "cx_pp_01",
+    "cx_pp_05",
+    "cx_pp_02",
+    "cx_pp_04",
+    "cx_ta_04",
+    "cx_md_02"
+   ],
+   "chars": 398956,
+   "usage": {
+    "s": 394.0,
+    "in": 123659,
+    "out": 13796,
+    "reasoning": 9782,
+    "raw_len": 11616
+   },
+   "answers": {
+    "cx_vr_02": {
+     "answer": "Doanh nghiệp nước ngoài có hợp đồng chuyển nhượng vốn ký trước ngày Nghị định 320/2025/NĐ-CP có hiệu lực phải khai thuế TNDN theo Mẫu số 05/TNDN ban hành kèm theo Thông tư 80/2021/TT-BTC (mẫu cũ). Thông tư 21/2026/TT-BTC có hiệu lực thi hành từ ngày 17/3/2026.",
+     "citations": [
+      {
+       "so_hieu": "21/2026/TT-BTC",
+       "dieu": "Điều 2",
+       "khoan": "Khoản 2"
+      },
+      {
+       "so_hieu": "21/2026/TT-BTC",
+       "dieu": "Điều 3",
+       "khoan": "Khoản 1"
+      }
+     ],
+     "quote": "Đối với trường hợp doanh nghiệp nước ngoài quy định tại các điểm b2, b3 và b4 khoản 1 Điều 2 Nghị định số 320/2025/NĐ-CP ngày 15/12/2025 của Chính phủ có hợp đồng chuyển nhượng vốn đã ký trước ngày Nghị định số 320/2025/NĐ-CP có hiệu lực thi hành, doanh nghiệp nước ngoài thực hiện khai thuế thu nhập doanh nghiệp đối với hoạt động chuyển nhượng vốn theo Mẫu số 05/TNDN ban hành kèm theo Thông tư số 80/2021/TT-BTC ngày 29/9/2021 của Bộ Tài chính. Thông tư này có hiệu lực thi hành kể từ ngày 17 tháng 3 năm 2026."
+    },
+    "cx_un_03": {
+     "answer": "Không có trong dữ liệu",
+     "citations": [],
+     "quote": ""
+    },
+    "cx_md_03": {
+     "answer": "Tại Vĩnh Long: một đợt kiểm tra hộ kinh doanh kéo dài tối đa 07 ngày làm việc (có thể gia hạn 03 ngày), một năm kiểm tra không quá 01 lần (trừ kiểm tra đột xuất). Tại TP.HCM: tối đa 10 ngày (gia hạn 05 ngày), một năm không quá 01 lần (trừ có dấu hiệu vi phạm). Do đó quy định không hoàn toàn giống nhau (thời hạn kiểm tra khác nhau).",
+     "citations": [
+      {
+       "so_hieu": "20/2026/QĐ-UBND",
+       "dieu": "Điều 6",
+       "khoan": "Khoản 2, điểm b"
+      },
+      {
+       "so_hieu": "20/2026/QĐ-UBND",
+       "dieu": "Điều 7",
+       "khoan": "Khoản 1"
+      },
+      {
+       "so_hieu": "78/KH-UBND",
+       "dieu": "Mục II.2",
+       "khoan": ""
+      }
+     ],
+     "quote": "Thời hạn kiểm tra không quá 07 ngày làm việc, trường hợp phức tạp hoặc địa bàn đi lại khó khăn thì được gia hạn một lần không quá 03 ngày làm việc. Số lần kiểm tra tại doanh nghiệp, đơn vị trực thuộc doanh nghiệp, hộ kinh doanh bao gồm cả kiểm tra liên ngành, không được quá 01 lần trong năm, trừ trường hợp kiểm tra đột xuất. Thời hạn kiểm tra không quá 10 ngày, trường hợp phức tạp hoặc địa bàn đi lại khó khăn thì được gia hạn một lần không quá 05 ngày. Số lần kiểm tra tại doanh nghiệp, hộ kinh doanh, tổ hợp tác, hợp tác xã, liên hiệp hợp tác xã, cá nhân kinh doanh (nếu có), bao gồm cả kiểm tra liên ngành, không được quá 01 lần trong năm, trừ trường hợp có dấu hiệu vi phạm rõ ràng."
+    },
+    "cx_mh_06": {
+     "answer": "Cần ít nhất 1/3 tổng số cán bộ, công chức, viên chức, người lao động của đơn vị cùng đề nghị để tổ chức hội nghị bất thường. Hội nghị hợp lệ khi có ít nhất 2/3 tổng số cán bộ, công chức, viên chức, người lao động hoặc 2/3 tổng số đại biểu được triệu tập có mặt.",
+     "citations": [
+      {
+       "so_hieu": "1784/QĐ-BKHCN",
+       "dieu": "Điều 11",
+       "khoan": "Khoản 1"
+      },
+      {
+       "so_hieu": "1784/QĐ-BKHCN",
+       "dieu": "Điều 13",
+       "khoan": "Khoản 3"
+      }
+     ],
+     "quote": "Cán bộ, công chức, viên chức, người lao động tại cơ quan, đơn vị bàn và quyết định các nội dung quy định tại Điều 11 của Quy chế này tại hội nghị cán bộ, công chức, viên chức, người lao động trên cơ sở đề xuất của người đứng đầu cơ quan, đơn vị hoặc khi có ít nhất một phần ba (1/3) tổng số cán bộ, công chức, viên chức, người lao động của cơ quan, đơn vị cùng đề nghị. Hội nghị được tổ chức hợp lệ khi có ít nhất là hai phần ba (2/3) tổng số cán bộ, công chức, viên chức, người lao động của cơ quan, đơn vị hoặc ít nhất là hai phần ba (2/3) tổng số đại biểu được triệu tập có mặt."
+    },
+    "cx_mh_05": {
+     "answer": "Có. Trưởng thôn được hưởng nguyên lương, phụ cấp; nếu xa nơi cư trú được bố trí nơi nghỉ, hỗ trợ phương tiện hoặc thanh toán tiền tàu, xe một lần đi, về và hỗ trợ tiền ăn do ngân sách nhà nước bảo đảm.",
+     "citations": [
+      {
+       "so_hieu": "48/VBHN-VPQH",
+       "dieu": "Điều 18",
+       "khoan": "Khoản 1"
+      },
+      {
+       "so_hieu": "48/VBHN-VPQH",
+       "dieu": "Điều 14",
+       "khoan": "Khoản 2, điểm d"
+      }
+     ],
+     "quote": "Đối tượng quy định tại khoản 2 Điều 14 của Luật này khi bồi dưỡng kiến thức quốc phòng và an ninh được hưởng nguyên lương, phụ cấp; trường hợp xa nơi cư trú được bố trí nơi nghỉ, hỗ trợ phương tiện hoặc thanh toán tiền tàu, xe một lần đi, về và hỗ trợ tiền ăn do ngân sách nhà nước bảo đảm. d) Trưởng thôn, làng, ấp, bản, buôn, phum, sóc, tổ dân phố (sau đây gọi là thôn); trưởng các đoàn thể ở thôn;"
+    },
+    "cx_vr_04": {
+     "answer": "Quy hoạch hệ thống trung tâm giáo dục quốc phòng an ninh phải phù hợp với quy hoạch mạng lưới cơ sở giáo dục đại học và giáo dục nghề nghiệp công lập. Cụm từ cũ \"mạng lưới cơ sở giáo dục đại học và sư phạm\" đã được thay thế bằng \"mạng lưới cơ sở giáo dục đại học và giáo dục nghề nghiệp công lập\" theo Luật Quy hoạch số 112/2025/QH15, có hiệu lực từ ngày 01/03/2026.",
+     "citations": [
+      {
+       "so_hieu": "48/VBHN-VPQH",
+       "dieu": "Điều 8",
+       "khoan": "Khoản 3"
+      }
+     ],
+     "quote": "Quy hoạch hệ thống trung tâm giáo dục quốc phòng và an ninh phải phù hợp với quy hoạch mạng lưới cơ sở giáo dục đại học và giáo dục nghề nghiệp công lập. Cụm từ “quy hoạch mạng lưới cơ sở giáo dục đại học và sư phạm” được thay thế bằng cụm từ “quy hoạch mạng lưới cơ sở giáo dục đại học và giáo dục nghề nghiệp công lập” theo quy định tại khoản 4 Điều 55 của Luật Quy hoạch số 112/2025/QH15, có hiệu lực kể từ ngày 01 tháng 3 năm 2026."
+    },
+    "cx_mh_03": {
+     "answer": "Theo quy định tại Vĩnh Long, hộ thoát nước gần nguồn tiếp nhận, nước thải đạt chuẩn, có Giấy phép môi trường và việc đấu nối gây gánh nặng kinh tế bất hợp lý thì được miễn đấu nối, nhưng phải được chủ sở hữu hệ thống thoát nước chấp thuận. Do đó không tự động miễn trừ; cần thỏa mãn điều kiện và được chấp thuận.",
+     "citations": [
+      {
+       "so_hieu": "19/2026/QĐ-UBND",
+       "dieu": "Điều 19",
+       "khoan": "Khoản 2, điểm a"
+      }
+     ],
+     "quote": "Các trường hợp được miễn đấu nối vào hệ thống thoát nước, gồm: a) Gần nguồn tiếp nhận mà chất lượng nước thải bảo đảm yêu cầu vệ sinh môi trường (có Giấy phép môi trường hoặc Giấy chứng nhận của cơ quan quản lý về môi trường theo thẩm quyền) và việc đấu nối vào hệ thống thoát nước chung có thể gây những gánh nặng bất hợp lý về kinh tế cho hộ thoát nước. Việc miễn trừ đấu nối trong trường hợp này phải được chủ sở hữu hệ thống thoát nước chấp thuận."
+    },
+    "cx_pp_01": {
+     "answer": "Khối lượng nước thải tính tiền là 8 m³/hộ/tháng. Việc thu tiền do đại diện chủ sở hữu hệ thống thoát nước, xử lý nước thải chủ trì phối hợp với các đơn vị có liên quan phê duyệt phương án thu trên cơ sở đề nghị của đơn vị thoát nước.",
+     "citations": [
+      {
+       "so_hieu": "19/2026/QĐ-UBND",
+       "dieu": "Điều 22",
+       "khoan": "Khoản 1, điểm b"
+      },
+      {
+       "so_hieu": "19/2026/QĐ-UBND",
+       "dieu": "Điều 23",
+       "khoan": "Khoản 1, điểm b"
+      }
+     ],
+     "quote": "Trường hợp các hộ thoát nước không sử dụng nước sạch từ hệ thống cấp nước tập trung, khối lượng nước thải xả vào điểm đấu nối được lấy bằng 8 m³/hộ/tháng. Đối với các hộ thoát nước không sử dụng nước sạch từ hệ thống cấp nước tập trung, đại diện chủ sở hữu hệ thống thoát nước, xử lý nước thải chủ trì, phối hợp với các đơn vị có liên quan phê duyệt phương án tổ chức thu tiền sử dụng dịch vụ hàng tháng trên cơ sở đề nghị của đơn vị thoát nước."
+    },
+    "cx_pp_05": {
+     "answer": "Đến năm 2050, tổng quy mô dân số thành phố Hải Phòng dự kiến khoảng 8,50 - 9,50 triệu người, trong đó dân số thực tế thường trú khoảng 7,50 - 8,00 triệu người.",
+     "citations": [
+      {
+       "so_hieu": "423/QĐ-TTg",
+       "dieu": "Điều 1",
+       "khoan": "Khoản 4, điểm a"
+      }
+     ],
+     "quote": "Dự kiến đến năm 2050: Tổng quy mô dân số toàn thành phố là khoảng 8,50 - 9,50 triệu người (trong đó dân số thực tế thường trú khoảng: 7,50 - 8,00 triệu người)."
+    },
+    "cx_pp_02": {
+     "answer": "Kỳ họp thứ nhất phải tổ chức chậm nhất 45 ngày kể từ ngày bầu cử đại biểu. Do Thường trực HĐND khóa trước triệu tập (hoặc Ủy ban Thường vụ Quốc hội/Thường trực HĐND cấp tỉnh chỉ định triệu tập viên nếu khuyết). Chủ tịch HĐND khóa trước chủ tọa; nếu khuyết thì Thường trực phân công Phó Chủ tịch chủ tọa; nếu khuyết Thường trực thì triệu tập viên chủ tọa.",
+     "citations": [
+      {
+       "so_hieu": "1563/HD-UBTVQH15",
+       "dieu": "Mục 1",
+       "khoan": ""
+      },
+      {
+       "so_hieu": "1563/HD-UBTVQH15",
+       "dieu": "Mục 2.a",
+       "khoan": ""
+      },
+      {
+       "so_hieu": "1563/HD-UBTVQH15",
+       "dieu": "Mục 2.b",
+       "khoan": ""
+      }
+     ],
+     "quote": "Kỳ họp thứ nhất của Hội đồng nhân dân khóa mới được tổ chức chậm nhất là 45 ngày kể từ ngày bầu cử đại biểu Hội đồng nhân dân. Kỳ họp thứ nhất của Hội đồng nhân dân các cấp do Thường trực Hội đồng nhân dân cùng cấp khóa trước triệu tập. Chủ tịch Hội đồng nhân dân khóa trước chủ tọa kỳ họp, trường hợp khuyết Chủ tịch Hội đồng nhân dân thì Thường trực Hội đồng nhân dân khóa trước phân công một Phó Chủ tịch Hội đồng nhân dân chủ tọa kỳ họp. Trường hợp khuyết Thường trực Hội đồng nhân dân thì triệu tập viên đã được chỉ định làm chủ tọa kỳ họp."
+    },
+    "cx_pp_04": {
+     "answer": "Nếu làm việc từ 20h đến 02h sáng hôm sau thì được nghỉ bù một buổi (một buổi làm việc) ngày hôm sau. Nếu làm việc từ 02h đến 04h sáng thì được nghỉ một ngày hôm sau.",
+     "citations": [
+      {
+       "so_hieu": "1314/QĐ-UBND",
+       "dieu": "Điều 11",
+       "khoan": "Khoản 1"
+      }
+     ],
+     "quote": "Thành viên tham gia Đội kiểm tra liên ngành 178 Thành phố được nghỉ bù một buổi làm việc vào ngày hôm sau nếu làm việc trong thời gian từ 20 giờ đến 02 giờ sáng hôm sau, được nghỉ một ngày hôm sau nếu phải tiếp tục làm việc từ 02 giờ sáng đến 04 giờ sáng hôm sau."
+    },
+    "cx_ta_04": {
+     "answer": "Ngân hàng do Nhà nước nắm 100% vốn phải nộp Báo cáo kế hoạch tài chính năm cho Bộ Tài chính và Ngân hàng Nhà nước Việt Nam, tần suất hàng năm.",
+     "citations": [
+      {
+       "so_hieu": "478/QĐ-BTC",
+       "dieu": "Phụ lục 2, Phần II, Mục 1",
+       "khoan": "1.2, 1.3"
+      }
+     ],
+     "quote": "1.2. Cơ quan nhận báo cáo: Bộ Tài chính, Ngân hàng Nhà nước Việt Nam; 1.3. Tần suất thực hiện báo cáo: hàng năm;"
+    },
+    "cx_md_02": {
+     "answer": "Ngày 12/3/2026, Ninh Bình đã bãi bỏ các Quyết định quy định chức năng, nhiệm vụ của: Sở Nội vụ (QĐ 06/2025), 03 Trung tâm Điều dưỡng/Nuôi dưỡng (QĐ 91, 94, 95/2025) và Văn phòng UBND tỉnh (QĐ 08/2025).",
+     "citations": [
+      {
+       "so_hieu": "33/2026/QĐ-UBND",
+       "dieu": "Điều 1",
+       "khoan": ""
+      },
+      {
+       "so_hieu": "34/2026/QĐ-UBND",
+       "dieu": "Điều 1",
+       "khoan": ""
+      }
+     ],
+     "quote": "1. Quyết định số 06/2025/QĐ-UBND ngày 01 tháng 7 năm 2025 của Ủy ban nhân dân tỉnh Ninh Bình ban hành Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Sở Nội vụ tỉnh Ninh Bình. 2. Quyết định số 91/2025/QĐ-UBND ... Trung tâm Điều dưỡng Người có công Ninh Bình ... 3. Quyết định số 94/2025/QĐ-UBND ... Trung tâm Nuôi dưỡng thương bệnh binh nặng và Điều dưỡng Người có công Hà Nam ... 4. Quyết định số 95/2025/QĐ-UBND ... Trung tâm Điều dưỡng Người có công Nam Định ... Bãi bỏ toàn bộ Quyết định số 08/2025/QĐ-UBND ngày 01 tháng 7 năm 2025 của Ủy ban nhân dân tỉnh Ninh Bình ban hành Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Văn phòng Ủy ban nhân dân tỉnh Ninh Bình."
+    }
+   }
+  }
+ ]
+}

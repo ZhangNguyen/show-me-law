@@ -1,0 +1,6322 @@
+{
+"set": "h34",
+"tag": "A2s0",
+"cfg": {
+"A_EFF": true,
+"A_TRANS": true,
+"XREF2": true,
+"XREF_MAX": 2,
+"XREF_CAP": 1500,
+"EXP_BUDGET": 4500,
+"XREF_RANK": true,
+"XREF_FULL": true,
+"A_DENSE1": true,
+"A_DEEP2": true,
+"DEEP_CAP": 1500,
+"A_TOPN2B": true,
+"TOPN2_CAP": 1500,
+"A_DOC2": true,
+"DOC2_D": 0.07
+},
+"base_cfg": {},
+"samples": 1,
+"per_sample": [
+{
+"n_changed": 117,
+"min": 30.4,
+"rows": [
+{
+"id": "h3_mh_01",
+"cat": "multi_hop",
+"kind": "a",
+"base": 8.5,
+"cand": 8.125,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 18914,
+"in_c": 24304,
+"out_b": 802,
+"out_c": 619,
+"cites_b": [
+{
+"doc_number": "10/VBHN-BXD",
+"article": "Điều 27",
+"clause": "Khoản 2",
+"path": "Điều 27"
+},
+{
+"doc_number": "10/VBHN-BXD",
+"article": "Điều 26",
+"clause": "Khoản 1",
+"path": "Điều 26"
+},
+{
+"doc_number": "10/VBHN-BXD",
+"article": "Điều 26",
+"clause": "Khoản 2",
+"path": "Điều 26"
+}
+],
+"cites_c": [
+{
+"doc_number": "10/VBHN-BXD",
+"article": "Điều 27",
+"clause": "Khoản 2",
+"path": "Điều 27"
+},
+{
+"doc_number": "10/VBHN-BXD",
+"article": "Điều 26",
+"clause": "Khoản 2",
+"path": "Điều 26"
+}
+],
+"ans_b": "Hồ sơ cần có danh sách trích ngang giáo viên và tài liệu giải trình việc đáp ứng yêu cầu tại Điều 25, Điều 26. Giáo viên chuyên ngành phải có chứng chỉ chuyên môn theo quy định hoặc 5 năm kinh nghiệm liên quan đến môn dạy, đồng thời có nghiệp vụ sư phạm theo pháp luật về giáo dục hoặc giáo dục nghề nghiệp. Cục Hàng không Việt Nam xử lý trong 18 ngày làm việc kể từ khi nhận đủ hồ sơ.",
+"ans_c": "Hồ sơ cần có tài liệu giải trình đáp ứng Điều 25, 26, trong đó nêu danh sách trích ngang giáo viên. Giáo viên chuyên ngành phải có chứng chỉ chuyên môn theo quy định hoặc 5 năm kinh nghiệm liên quan đến môn giảng dạy, và có nghiệp vụ sư phạm. Cục Hàng không Việt Nam xử lý trong 18 ngày làm việc kể từ khi nhận đủ hồ sơ.",
+"sel_b": [
+"10/VBHN-BXD",
+"618/QĐ-BGDĐT"
+],
+"sel_c": [
+"10/VBHN-BXD",
+"618/QĐ-BGDĐT"
+]
+},
+{
+"id": "h3_mh_02",
+"cat": "multi_hop",
+"kind": "a",
+"base": 8.5,
+"cand": 8.5,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 37657,
+"in_c": 54507,
+"out_b": 805,
+"out_c": 830,
+"cites_b": [
+{
+"doc_number": "11/VBHN-BXD",
+"article": "Điều 24",
+"clause": "Khoản 2",
+"path": "Điều 24"
+},
+{
+"doc_number": "11/VBHN-BXD",
+"article": "Điều 23",
+"clause": "Khoản 2",
+"path": "Điều 23"
+}
+],
+"cites_c": [
+{
+"doc_number": "11/VBHN-BXD",
+"article": "Điều 24",
+"clause": "Khoản 2",
+"path": "Điều 24"
+},
+{
+"doc_number": "11/VBHN-BXD",
+"article": "Điều 23",
+"clause": "Khoản 2",
+"path": "Điều 23"
+}
+],
+"ans_b": "Nộp trực tiếp hoặc qua bưu chính đến Cục Hàng không Việt Nam 01 bộ hồ sơ gồm bản chính văn bản đề nghị đăng ký thay đổi theo Mẫu số 10 và tài liệu liên quan đến nội dung thay đổi. Cục thẩm định trong 20 ngày làm việc kể từ khi nhận đủ hồ sơ; Cục Tác chiến trả lời trong 05 ngày làm việc kể từ khi nhận đề nghị, tức ít hơn 05 ngày so với lần cấp giấy lần đầu (10 ngày).",
+"ans_c": "Nộp 01 bộ hồ sơ đến Cục Hàng không Việt Nam: bản chính văn bản đề nghị đăng ký thay đổi theo Mẫu số 10 và tài liệu liên quan đến nội dung thay đổi. Cục thẩm định trong 20 ngày làm việc kể từ khi nhận đủ hồ sơ; Cục Tác chiến trả lời trong 05 ngày làm việc kể từ khi nhận văn bản đề nghị, tức ngắn hơn 05 ngày so với thời hạn 10 ngày khi cấp lần đầu.",
+"sel_b": [
+"11/VBHN-BXD",
+"10/VBHN-BXD"
+],
+"sel_c": [
+"11/VBHN-BXD",
+"10/VBHN-BXD",
+"12/VBHN-BXD"
+]
+},
+{
+"id": "h3_mh_03",
+"cat": "multi_hop",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 29879,
+"in_c": 40469,
+"out_b": 816,
+"out_c": 782,
+"cites_b": [
+{
+"doc_number": "12/VBHN-BXD",
+"article": "Điều 25",
+"clause": "",
+"path": "Điều 25"
+},
+{
+"doc_number": "12/VBHN-BXD",
+"article": "Điều 24",
+"clause": "Khoản 6",
+"path": "Điều 24"
+},
+{
+"doc_number": "12/VBHN-BXD",
+"article": "Điều 24",
+"clause": "Khoản 7",
+"path": "Điều 24"
+}
+],
+"cites_c": [
+{
+"doc_number": "12/VBHN-BXD",
+"article": "Điều 25",
+"clause": "",
+"path": "Điều 25"
+},
+{
+"doc_number": "12/VBHN-BXD",
+"article": "Điều 24",
+"clause": "Khoản 6",
+"path": "Điều 24"
+},
+{
+"doc_number": "12/VBHN-BXD",
+"article": "Điều 24",
+"clause": "Khoản 7",
+"path": "Điều 24"
+}
+],
+"ans_b": "Trong đường hàng không, người chủ trì hiệp đồng—kiểm soát viên không lưu theo Điều 24 khoản 7—chọn tiêu chuẩn phân cách theo Quy chế không lưu hàng không dân dụng hoặc Quy tắc bay của Bộ Quốc phòng, lấy tiêu chuẩn an toàn hơn. Ngoài các khu vực đó, chỉ huy bay quân sự chủ trì hiệp đồng.",
+"ans_c": "Trên đường hàng không, người chủ trì hiệp đồng—kiểm soát viên không lưu—chọn tiêu chuẩn phân cách giữa Quy chế không lưu hàng không dân dụng và Quy tắc bay của Bộ Quốc phòng, theo tiêu chuẩn an toàn hơn. Ngoài đường hàng không và khu vực bay, đường bay phục vụ hàng không chung, chỉ huy bay quân sự chủ trì hiệp đồng.",
+"sel_b": [
+"12/VBHN-BXD",
+"49/VBHN-VPQH"
+],
+"sel_c": [
+"12/VBHN-BXD",
+"49/VBHN-VPQH"
+]
+},
+{
+"id": "h3_mh_04",
+"cat": "multi_hop",
+"kind": "a",
+"base": 8.5,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 28623,
+"in_c": 38149,
+"out_b": 650,
+"out_c": 987,
+"cites_b": [
+{
+"doc_number": "13/VBHN-BXD",
+"article": "Điều 58",
+"clause": "Khoản 2",
+"path": "Điều 58"
+},
+{
+"doc_number": "13/VBHN-BXD",
+"article": "Điều 59",
+"clause": "Khoản 4",
+"path": "Điều 59"
+}
+],
+"cites_c": [
+{
+"doc_number": "13/VBHN-BXD",
+"article": "Điều 58",
+"clause": "Khoản 2",
+"path": "Điều 58"
+},
+{
+"doc_number": "13/VBHN-BXD",
+"article": "Điều 59",
+"clause": "Khoản 3",
+"path": "Điều 59"
+},
+{
+"doc_number": "13/VBHN-BXD",
+"article": "Điều 59",
+"clause": "Khoản 4",
+"path": "Điều 59"
+},
+{
+"doc_number": "13/VBHN-BXD",
+"article": "Điều 59",
+"clause": "Khoản 2",
+"path": "Điều 59"
+}
+],
+"ans_b": "Có thể nghiên cứu đề xuất điều chỉnh một phần đất thương mại, dịch vụ nếu khu công nghiệp đã hình thành, thiếu chỗ ở cho công nhân và phần đất đáp ứng yêu cầu an toàn môi trường; doanh nghiệp kinh doanh hạ tầng phải báo cáo UBND cấp tỉnh. Nhà lưu trú cần có lối đi, cổng riêng, tường rào cách ly và dải cây xanh cách ly rộng ít nhất 10 m với khu sản xuất.",
+"ans_c": "Có thể, nếu khu công nghiệp đã hình thành, chưa có hoặc chưa đủ chỗ ở cho công nhân, phần đất thương mại, dịch vụ còn lại bảo đảm an toàn môi trường. Doanh nghiệp hạ tầng có thể nghiên cứu, báo cáo UBND cấp tỉnh để điều chỉnh một phần đất sang làm nhà lưu trú. Khu nhà phải có lối đi và cổng riêng, tường rào cách ly với khu sản xuất, cùng dải cây xanh cách ly rộng ít nhất 10 m; cổng và lối đi phải bảo đảm an toàn phòng cháy, chữa cháy.",
+"sel_b": [
+"13/VBHN-BXD",
+"20/2026/TT-BTC"
+],
+"sel_c": [
+"13/VBHN-BXD",
+"20/2026/TT-BTC"
+]
+},
+{
+"id": "h3_mh_05",
+"cat": "multi_hop",
+"kind": "a",
+"base": 8.75,
+"cand": 8.75,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 16292,
+"in_c": 21025,
+"out_b": 907,
+"out_c": 1017,
+"cites_b": [
+{
+"doc_number": "1784/QĐ-BKHCN",
+"article": "Điều 14",
+"clause": "Khoản 1",
+"path": "QUY ĐỊNH CHUNG › Điều 14"
+},
+{
+"doc_number": "1784/QĐ-BKHCN",
+"article": "Điều 11",
+"clause": "Khoản 1",
+"path": "QUY ĐỊNH CHUNG › Điều 11"
+},
+{
+"doc_number": "1784/QĐ-BKHCN",
+"article": "Điều 11",
+"clause": "Khoản 2",
+"path": "QUY ĐỊNH CHUNG › Điều 11"
+},
+{
+"doc_number": "1784/QĐ-BKHCN",
+"article": "Điều 11",
+"clause": "Khoản 3",
+"path": "QUY ĐỊNH CHUNG › Điều 11"
+},
+{
+"doc_number": "1784/QĐ-BKHCN",
+"article": "Điều 11",
+"clause": "Khoản 4",
+"path": "QUY ĐỊNH CHUNG › Điều 11"
+}
+],
+"cites_c": [
+{
+"doc_number": "1784/QĐ-BKHCN",
+"article": "Điều 14",
+"clause": "Khoản 1",
+"path": "QUY ĐỊNH CHUNG › Điều 14"
+},
+{
+"doc_number": "1784/QĐ-BKHCN",
+"article": "Điều 11",
+"clause": "Khoản 1",
+"path": "QUY ĐỊNH CHUNG › Điều 11"
+},
+{
+"doc_number": "1784/QĐ-BKHCN",
+"article": "Điều 11",
+"clause": "Khoản 2",
+"path": "QUY ĐỊNH CHUNG › Điều 11"
+},
+{
+"doc_number": "1784/QĐ-BKHCN",
+"article": "Điều 11",
+"clause": "Khoản 3",
+"path": "QUY ĐỊNH CHUNG › Điều 11"
+},
+{
+"doc_number": "1784/QĐ-BKHCN",
+"article": "Điều 11",
+"clause": "Khoản 4",
+"path": "QUY ĐỊNH CHUNG › Điều 11"
+}
+],
+"ans_b": "Người đứng đầu phải kiểm tra, đánh giá kết quả thực hiện nghị quyết 6 tháng một lần. Tập thể người lao động được bàn và quyết định việc bầu hoặc cho thôi thành viên Ban Thanh tra nhân dân; các khoản đóng góp ngoài khoản luật định; nội dung nghị quyết hội nghị; và các công việc tự quản nội bộ hợp pháp, phù hợp đạo đức xã hội.",
+"ans_c": "Kiểm tra, đánh giá định kỳ 06 tháng một lần. Tập thể người lao động được bàn, quyết định việc bầu hoặc cho thôi làm thành viên Ban Thanh tra nhân dân; thu, chi, quản lý, sử dụng các khoản đóng góp ngoài khoản luật định; nội dung nghị quyết hội nghị; và các công việc tự quản nội bộ phù hợp pháp luật, đạo đức xã hội.",
+"sel_b": [
+"1784/QĐ-BKHCN"
+],
+"sel_c": [
+"1784/QĐ-BKHCN"
+]
+},
+{
+"id": "h3_mh_06",
+"cat": "multi_hop",
+"kind": "a",
+"base": 8.75,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 12452,
+"in_c": 18028,
+"out_b": 967,
+"out_c": 1069,
+"cites_b": [
+{
+"doc_number": "28/VBHN-VPQH",
+"article": "Điều 55",
+"clause": "Khoản 3",
+"path": "Điều 55"
+},
+{
+"doc_number": "28/VBHN-VPQH",
+"article": "Điều 53",
+"clause": "Khoản 2",
+"path": "Điều 53"
+},
+{
+"doc_number": "28/VBHN-VPQH",
+"article": "Điều 53",
+"clause": "Khoản 3",
+"path": "Điều 53"
+}
+],
+"cites_c": [
+{
+"doc_number": "28/VBHN-VPQH",
+"article": "Điều 55",
+"clause": "Khoản 3",
+"path": "Điều 55"
+},
+{
+"doc_number": "28/VBHN-VPQH",
+"article": "Điều 55",
+"clause": "Khoản 4",
+"path": "Điều 55"
+},
+{
+"doc_number": "28/VBHN-VPQH",
+"article": "Điều 53",
+"clause": "Khoản 2",
+"path": "Điều 53"
+},
+{
+"doc_number": "28/VBHN-VPQH",
+"article": "Điều 53",
+"clause": "Khoản 3",
+"path": "Điều 53"
+}
+],
+"ans_b": "Có. Người có thẩm quyền giải quyết lần hai phải chủ trì đối thoại với người khiếu nại; thành phần gồm người khiếu nại, người có trách nhiệm xác minh và người bị khiếu nại. Nêu rõ nội dung cần đối thoại và kết quả xác minh; người tham gia được trình bày ý kiến, đưa chứng cứ. Biên bản ghi ý kiến, kết quả đối thoại, chữ ký; nếu không ký thì ghi lý do, rồi lưu vào hồ sơ.",
+"ans_c": "Có. Người giải quyết khiếu nại lần hai phải chủ trì đối thoại với công chức khiếu nại; người có trách nhiệm xác minh và người bị khiếu nại cùng tham gia. Nội dung đối thoại gồm các nội dung tại khoản 2, 3 Điều 53: nêu nội dung cần đối thoại, kết quả xác minh; người tham gia được trình bày ý kiến và đưa chứng cứ liên quan. Biên bản ghi ý kiến, kết quả đối thoại, chữ ký; nếu không ký thì ghi rõ lý do, rồi lưu vào hồ sơ.",
+"sel_b": [
+"28/VBHN-VPQH",
+"1784/QĐ-BKHCN"
+],
+"sel_c": [
+"28/VBHN-VPQH",
+"1784/QĐ-BKHCN"
+]
+},
+{
+"id": "h3_mh_07",
+"cat": "multi_hop",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 19047,
+"in_c": 30723,
+"out_b": 603,
+"out_c": 596,
+"cites_b": [
+{
+"doc_number": "29/VBHN-VPQH",
+"article": "Điều 63",
+"clause": "",
+"path": "Điều 63"
+},
+{
+"doc_number": "29/VBHN-VPQH",
+"article": "Điều 64",
+"clause": "",
+"path": "Điều 64"
+}
+],
+"cites_c": [
+{
+"doc_number": "29/VBHN-VPQH",
+"article": "Điều 63",
+"clause": "",
+"path": "Điều 63"
+},
+{
+"doc_number": "29/VBHN-VPQH",
+"article": "Điều 64",
+"clause": "",
+"path": "Điều 64"
+}
+],
+"ans_b": "Người giải quyết tố cáo vi phạm quy định khi xử lý tố cáo, tùy tính chất, mức độ có thể bị kỷ luật hoặc truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường, bồi hoàn. Thủ trưởng có thẩm quyền không kịp thời áp dụng biện pháp cần thiết để xử lý người vi phạm cũng có thể bị kỷ luật hoặc truy cứu trách nhiệm hình sự.",
+"ans_c": "Nếu là người giải quyết tố cáo và vi phạm quy định khi giải quyết, tùy tính chất, mức độ có thể bị kỷ luật hoặc truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường, bồi hoàn. Người đứng đầu không áp dụng biện pháp cần thiết để xử lý kịp thời người đó cũng có thể bị kỷ luật hoặc truy cứu trách nhiệm hình sự.",
+"sel_b": [
+"29/VBHN-VPQH",
+"1784/QĐ-BKHCN"
+],
+"sel_c": [
+"29/VBHN-VPQH",
+"1784/QĐ-BKHCN",
+"28/VBHN-VPQH"
+]
+},
+{
+"id": "h3_mh_08",
+"cat": "multi_hop",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 7668,
+"in_c": 10946,
+"out_b": 533,
+"out_c": 485,
+"cites_b": [
+{
+"doc_number": "48/VBHN-VPQH",
+"article": "Điều 23",
+"clause": "Khoản 1",
+"path": "Điều 23"
+},
+{
+"doc_number": "48/VBHN-VPQH",
+"article": "Điều 25",
+"clause": "Khoản 2",
+"path": "Điều 25"
+}
+],
+"cites_c": [
+{
+"doc_number": "48/VBHN-VPQH",
+"article": "Điều 23",
+"clause": "Khoản 1",
+"path": "Điều 23"
+},
+{
+"doc_number": "48/VBHN-VPQH",
+"article": "Điều 25",
+"clause": "Khoản 2",
+"path": "Điều 25"
+}
+],
+"ans_b": "Giáo viên, giảng viên giáo dục quốc phòng và an ninh thuộc khoản 1 Điều 23—gồm người chuyên trách, thỉnh giảng và cán bộ quân đội, công an biệt phái—được bảo đảm chế độ trang phục, trừ cán bộ quân đội, công an biệt phái. Vì vậy, nhóm biệt phái không được hưởng chế độ này.",
+"ans_c": "Được cấp trang phục: giáo viên, giảng viên chuyên trách và thỉnh giảng môn giáo dục quốc phòng và an ninh. Không được hưởng chế độ này: cán bộ quân đội, công an biệt phái.",
+"sel_b": [
+"48/VBHN-VPQH"
+],
+"sel_c": [
+"48/VBHN-VPQH"
+]
+},
+{
+"id": "h3_mh_09",
+"cat": "multi_hop",
+"kind": "a",
+"base": 5.375,
+"cand": 7.5,
+"Jb": 0,
+"Jc": 1,
+"abs_b": false,
+"abs_c": false,
+"in_b": 9788,
+"in_c": 15809,
+"out_b": 986,
+"out_c": 1128,
+"cites_b": [
+{
+"doc_number": "49/VBHN-VPQH",
+"article": "Điều 60",
+"clause": "Khoản 2",
+"path": "Điều 60"
+},
+{
+"doc_number": "49/VBHN-VPQH",
+"article": "Điều 59",
+"clause": "Khoản 1",
+"path": "Điều 59"
+}
+],
+"cites_c": [
+{
+"doc_number": "49/VBHN-VPQH",
+"article": "Điều 59",
+"clause": "Khoản 3",
+"path": "Điều 59"
+},
+{
+"doc_number": "49/VBHN-VPQH",
+"article": "Điều 59",
+"clause": "Khoản 1",
+"path": "Điều 59"
+},
+{
+"doc_number": "49/VBHN-VPQH",
+"article": "Điều 60",
+"clause": "Khoản 2",
+"path": "Điều 60"
+}
+],
+"ans_b": "Hành khách không được mang động vật hoang dã, hàng có mùi hôi thối hoặc hàng hóa khác ảnh hưởng đến sức khỏe, môi trường. Tuy vậy, Điều 59 không nêu riêng việc vi phạm nghĩa vụ này là căn cứ để tài xế từ chối chở khách. Tài xế được từ chối người gây rối trật tự, cản trở công việc trên xe, gây ảnh hưởng đến tính mạng, sức khỏe, tài sản người khác, gian lận vé hoặc vi phạm điểm c khoản 2 Điều 60.",
+"ans_c": "Có. Hành khách không được mang động vật hoang dã, hàng có mùi hôi thối hoặc vật khác ảnh hưởng đến sức khỏe, môi trường. Tuy nhiên, tài xế chỉ được từ chối chở khách vì các lý do liệt kê tại khoản 1 Điều 59: gây rối trật tự công cộng; cản trở công việc của lái xe, nhân viên; ảnh hưởng đến tính mạng, sức khỏe, tài sản người khác; gian lận vé; hoặc vi phạm điểm c khoản 2 Điều 60. Việc mang các vật nêu trên là vi phạm nghĩa vụ, nhưng Điều 59 không nêu riêng đó là căn cứ để tài xế từ chối chở khách.",
+"sel_b": [
+"49/VBHN-VPQH"
+],
+"sel_c": [
+"49/VBHN-VPQH"
+]
+},
+{
+"id": "h3_mh_10",
+"cat": "multi_hop",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 19772,
+"in_c": 25292,
+"out_b": 659,
+"out_c": 716,
+"cites_b": [
+{
+"doc_number": "71/2026/NĐ-CP",
+"article": "Điều 43",
+"clause": "Khoản 1",
+"path": "Điều 43"
+},
+{
+"doc_number": "71/2026/NĐ-CP",
+"article": "Điều 43",
+"clause": "Khoản 2",
+"path": "Điều 43"
+},
+{
+"doc_number": "71/2026/NĐ-CP",
+"article": "Điều 44",
+"clause": "Khoản 1",
+"path": "Điều 44"
+}
+],
+"cites_c": [
+{
+"doc_number": "71/2026/NĐ-CP",
+"article": "Điều 43",
+"clause": "Khoản 1",
+"path": "Điều 43"
+},
+{
+"doc_number": "71/2026/NĐ-CP",
+"article": "Điều 43",
+"clause": "Khoản 2",
+"path": "Điều 43"
+},
+{
+"doc_number": "71/2026/NĐ-CP",
+"article": "Điều 44",
+"clause": "Khoản 1",
+"path": "Điều 44"
+},
+{
+"doc_number": "71/2026/NĐ-CP",
+"article": "Điều 55",
+"clause": "Khoản 1",
+"path": "Điều 55"
+}
+],
+"ans_b": "Xử phạt theo quy định riêng về báo cáo, nhập dữ liệu trong hoạt động dịch vụ hỗ trợ ứng dụng năng lượng nguyên tử tại điểm b khoản 1 Điều 43: phạt 12–24 triệu đồng và buộc nhập dữ liệu liều chiếu xạ nghề nghiệp. Điều 44 loại trừ hành vi đã bị xử phạt tại Điều 43.",
+"ans_c": "Áp dụng Điều 43 về báo cáo, nhập dữ liệu trong hoạt động dịch vụ. Phạt tiền 12–24 triệu đồng; buộc nhập dữ liệu liều chiếu xạ nghề nghiệp. Điều 44 loại trừ hành vi đã bị xử phạt theo Điều 43. Mức phạt nêu trên áp dụng từ 01/05/2026.",
+"sel_b": [
+"71/2026/NĐ-CP"
+],
+"sel_c": [
+"71/2026/NĐ-CP"
+]
+},
+{
+"id": "h3_mh_11",
+"cat": "multi_hop",
+"kind": "a",
+"base": 8.0,
+"cand": 8.0,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 54478,
+"in_c": 65792,
+"out_b": 617,
+"out_c": 903,
+"cites_b": [
+{
+"doc_number": "73/2026/NĐ-CP",
+"article": "Điều 19",
+"clause": "Khoản 1",
+"path": "Điều 19"
+},
+{
+"doc_number": "73/2026/NĐ-CP",
+"article": "Điều 21",
+"clause": "Khoản 7",
+"path": "Điều 21"
+}
+],
+"cites_c": [
+{
+"doc_number": "73/2026/NĐ-CP",
+"article": "Điều 19",
+"clause": "Khoản 1",
+"path": "Điều 19"
+},
+{
+"doc_number": "73/2026/NĐ-CP",
+"article": "Điều 13",
+"clause": "Khoản 3",
+"path": "Điều 13"
+},
+{
+"doc_number": "73/2026/NĐ-CP",
+"article": "Điều 21",
+"clause": "Khoản 7",
+"path": "Điều 21"
+}
+],
+"ans_b": "Có. Doanh nghiệp được giao quản lý tài sản theo hình thức không tính vào vốn nhà nước được phân bổ và giao dự toán để bảo trì. Là đơn vị sử dụng ngân sách, doanh nghiệp lập hồ sơ đề nghị Kho bạc thanh toán hoặc tạm ứng theo chế độ quy định.",
+"ans_c": "Có. Doanh nghiệp được giao quản lý tài sản theo hình thức không tính thành phần vốn nhà nước được phân bổ, giao dự toán để bảo trì; doanh nghiệp cũng tự lập dự toán kinh phí nhiệm vụ gửi cơ quan quản lý nhà nước chuyên môn để tổng hợp. Khi dự toán đã được giao, thủ trưởng đơn vị sử dụng ngân sách lập hồ sơ đề nghị chi gửi Kho bạc Nhà nước thanh toán hoặc tạm ứng theo chế độ.",
+"sel_b": [
+"74/2026/NĐ-CP",
+"73/2026/NĐ-CP",
+"49/VBHN-VPQH"
+],
+"sel_c": [
+"74/2026/NĐ-CP",
+"73/2026/NĐ-CP",
+"49/VBHN-VPQH"
+]
+},
+{
+"id": "h3_mh_12",
+"cat": "multi_hop",
+"kind": "a",
+"base": 8.5,
+"cand": 8.5,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 33668,
+"in_c": 43691,
+"out_b": 661,
+"out_c": 968,
+"cites_b": [
+{
+"doc_number": "74/2026/NĐ-CP",
+"article": "Điều 16",
+"clause": "Khoản 2",
+"path": "Điều 16"
+},
+{
+"doc_number": "74/2026/NĐ-CP",
+"article": "Điều 21",
+"clause": "Khoản 2",
+"path": "Điều 21"
+}
+],
+"cites_c": [
+{
+"doc_number": "74/2026/NĐ-CP",
+"article": "Điều 16",
+"clause": "Khoản 2",
+"path": "Điều 16"
+},
+{
+"doc_number": "74/2026/NĐ-CP",
+"article": "Điều 21",
+"clause": "Khoản 2",
+"path": "Điều 21"
+},
+{
+"doc_number": "74/2026/NĐ-CP",
+"article": "Điều 3",
+"clause": "Khoản 4",
+"path": "Điều 3"
+}
+],
+"ans_b": "Việc lắp đặt trạm phát sóng trên tài sản kết cấu hạ tầng thủy lợi không bị coi là khai thác tài sản theo Nghị định 74/2026/NĐ-CP. Việc xây dựng, lắp đặt phải theo pháp luật về viễn thông và thủy lợi; tiền thu được quản lý theo cơ chế tài chính áp dụng đối với cơ quan quản lý tài sản.",
+"ans_c": "Đặt trạm phát sóng trên bờ kênh, đập thủy lợi được xem là xây dựng, lắp đặt công trình viễn thông trên tài sản kết cấu hạ tầng thủy lợi; không thực hiện thủ tục khai thác tài sản theo Nghị định này, nên không phải là cho thuê quyền khai thác. Việc xây dựng, lắp đặt vẫn phải tuân thủ pháp luật về viễn thông và thủy lợi. Tiền thu được quản lý theo cơ chế tài chính áp dụng đối với cơ quan quản lý tài sản theo khoản 2 Điều 85 Luật Quản lý, sử dụng tài sản công.",
+"sel_b": [
+"74/2026/NĐ-CP",
+"49/VBHN-VPQH"
+],
+"sel_c": [
+"74/2026/NĐ-CP",
+"49/VBHN-VPQH"
+]
+},
+{
+"id": "h3_md_01",
+"cat": "multi_doc",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 38986,
+"in_c": 45377,
+"out_b": 530,
+"out_c": 552,
+"cites_b": [
+{
+"doc_number": "11/VBHN-BXD",
+"article": "Điều 29",
+"clause": "",
+"path": "Điều 29"
+},
+{
+"doc_number": "10/VBHN-BXD",
+"article": "Điều 31",
+"clause": "Khoản 1",
+"path": "Điều 31"
+},
+{
+"doc_number": "10/VBHN-BXD",
+"article": "Điều 31",
+"clause": "Khoản 2",
+"path": "Điều 31"
+}
+],
+"cites_c": [
+{
+"doc_number": "11/VBHN-BXD",
+"article": "Điều 29",
+"clause": "",
+"path": "Điều 29"
+},
+{
+"doc_number": "10/VBHN-BXD",
+"article": "Điều 31",
+"clause": "Khoản 1",
+"path": "Điều 31"
+},
+{
+"doc_number": "10/VBHN-BXD",
+"article": "Điều 31",
+"clause": "Khoản 2",
+"path": "Điều 31"
+}
+],
+"ans_b": "Nghị định 30/2013/NĐ-CP có hiệu lực từ 01/06/2013, thay thế Nghị định 76/2007/NĐ-CP. Điều 5–19 hiện không còn áp dụng vì bị Nghị định 92/2016/NĐ-CP bãi bỏ, có hiệu lực từ 01/07/2016.",
+"ans_c": "Nghị định 30/2013/NĐ-CP có hiệu lực từ ngày 01/06/2013, thay thế Nghị định 76/2007/NĐ-CP. Điều 5 đến Điều 19 hiện không còn áp dụng: Nghị định 92/2016/NĐ-CP đã bãi bỏ các điều này, hiệu lực từ 01/07/2016.",
+"sel_b": [
+"11/VBHN-BXD",
+"10/VBHN-BXD"
+],
+"sel_c": [
+"11/VBHN-BXD",
+"10/VBHN-BXD"
+]
+},
+{
+"id": "h3_md_03",
+"cat": "multi_doc",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 23687,
+"in_c": 26593,
+"out_b": 478,
+"out_c": 464,
+"cites_b": [
+{
+"doc_number": "20/2026/QĐ-UBND",
+"article": "Điều 4",
+"clause": "Khoản 2",
+"path": "QUY ĐỊNH CHUNG › Điều 4"
+},
+{
+"doc_number": "78/KH-UBND",
+"article": "",
+"clause": "",
+"path": "III",
+"section": "III"
+}
+],
+"cites_c": [
+{
+"doc_number": "20/2026/QĐ-UBND",
+"article": "Điều 4",
+"clause": "Khoản 2",
+"path": "QUY ĐỊNH CHUNG › Điều 4"
+},
+{
+"doc_number": "78/KH-UBND",
+"article": "",
+"clause": "",
+"path": "III",
+"section": "III"
+}
+],
+"ans_b": "Ở Vĩnh Long, Chủ tịch UBND cấp xã có thẩm quyền kiểm tra việc đăng ký kinh doanh của hộ kinh doanh. Ở TP. Hồ Chí Minh, Phòng Kinh tế thực hiện tại xã; Phòng Kinh tế, Hạ tầng và Đô thị thực hiện tại phường.",
+"ans_c": "Ở Vĩnh Long, Chủ tịch UBND cấp xã có thẩm quyền kiểm tra việc đăng ký hộ kinh doanh. Ở TP. Hồ Chí Minh, Phòng Kinh tế thực hiện tại xã; Phòng Kinh tế, Hạ tầng và Đô thị thực hiện tại phường.",
+"sel_b": [
+"20/2026/QĐ-UBND",
+"78/KH-UBND"
+],
+"sel_c": [
+"20/2026/QĐ-UBND",
+"78/KH-UBND"
+]
+},
+{
+"id": "h3_md_06",
+"cat": "multi_doc",
+"kind": "a",
+"base": 8.25,
+"cand": 8.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 34684,
+"in_c": 58696,
+"out_b": 798,
+"out_c": 731,
+"cites_b": [
+{
+"doc_number": "12/VBHN-BXD",
+"article": "Điều 11",
+"clause": "",
+"path": "Điều 11"
+},
+{
+"doc_number": "12/VBHN-BXD",
+"article": "Điều 11",
+"clause": "Khoản 2",
+"path": "Điều 11"
+},
+{
+"doc_number": "11/VBHN-BXD",
+"article": "Điều 23",
+"clause": "",
+"path": "Điều 23"
+}
+],
+"cites_c": [
+{
+"doc_number": "12/VBHN-BXD",
+"article": "Điều 11",
+"clause": "",
+"path": "Điều 11"
+},
+{
+"doc_number": "12/VBHN-BXD",
+"article": "Điều 11",
+"clause": "Khoản 2",
+"path": "Điều 11"
+},
+{
+"doc_number": "11/VBHN-BXD",
+"article": "Điều 23",
+"clause": "",
+"path": "Điều 23"
+}
+],
+"ans_b": "Cục Tác chiến trình Tổng tham mưu trưởng quyết định thiết lập khu vực bay, đường bay; Cục Hàng không Việt Nam công bố. Khi xét cấp Giấy chứng nhận đăng ký, Cục Hàng không Việt Nam lấy ý kiến Cục Tác chiến (Bộ Quốc phòng); thời hạn thẩm định là 20 ngày làm việc kể từ khi nhận đủ hồ sơ.",
+"ans_c": "Cục Tác chiến trình Tổng tham mưu trưởng quyết định thiết lập khu vực bay, đường bay; Cục Hàng không Việt Nam công bố. Khi thẩm định hồ sơ đăng ký, Cục Hàng không Việt Nam lấy ý kiến Cục Tác chiến (Bộ Quốc phòng); thời hạn thẩm định và lấy ý kiến là 20 ngày làm việc kể từ khi nhận đủ hồ sơ.",
+"sel_b": [
+"12/VBHN-BXD",
+"11/VBHN-BXD"
+],
+"sel_c": [
+"12/VBHN-BXD",
+"11/VBHN-BXD",
+"10/VBHN-BXD"
+]
+},
+{
+"id": "h3_md_07",
+"cat": "multi_doc",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 13425,
+"in_c": 15299,
+"out_b": 815,
+"out_c": 790,
+"cites_b": [
+{
+"doc_number": "427/QĐ-TTg",
+"article": "Điều 1",
+"clause": "Khoản 1",
+"path": "Điều 1"
+},
+{
+"doc_number": "427/QĐ-TTg",
+"article": "Điều 1",
+"clause": "Khoản 2",
+"path": "Điều 1"
+},
+{
+"doc_number": "426/QĐ-TTg",
+"article": "Điều 4",
+"clause": "Khoản 1",
+"path": "Điều 4"
+},
+{
+"doc_number": "426/QĐ-TTg",
+"article": "Điều 4",
+"clause": "Khoản 2",
+"path": "Điều 4"
+}
+],
+"cites_c": [
+{
+"doc_number": "427/QĐ-TTg",
+"article": "Điều 1",
+"clause": "Khoản 1",
+"path": "Điều 1"
+},
+{
+"doc_number": "427/QĐ-TTg",
+"article": "Điều 1",
+"clause": "Khoản 2",
+"path": "Điều 1"
+},
+{
+"doc_number": "426/QĐ-TTg",
+"article": "Điều 4",
+"clause": "Khoản 1",
+"path": "Điều 4"
+},
+{
+"doc_number": "426/QĐ-TTg",
+"article": "Điều 4",
+"clause": "Khoản 2",
+"path": "Điều 4"
+}
+],
+"ans_b": "Chủ tịch Ủy ban Quốc gia về trẻ em là Phó Thủ tướng Lê Thành Long; Phó Chủ tịch thường trực là Bộ trưởng Y tế Đào Hồng Lan. Bộ máy giúp việc Ủy ban sông Mê Công Việt Nam là Văn phòng Thường trực, đặt tại Bộ Nông nghiệp và Môi trường, có văn phòng đại diện tại Thành phố Hồ Chí Minh và không quá 03 Phó Chánh Văn phòng chuyên trách.",
+"ans_c": "Chủ tịch Ủy ban Quốc gia về trẻ em là Phó Thủ tướng Lê Thành Long; Phó Chủ tịch thường trực là Bộ trưởng Y tế Đào Hồng Lan. Bộ máy giúp việc của Ủy ban sông Mê Công Việt Nam đặt tại Bộ Nông nghiệp và Môi trường, có văn phòng đại diện tại Thành phố Hồ Chí Minh và tối đa 03 Phó Chánh Văn phòng chuyên trách.",
+"sel_b": [
+"426/QĐ-TTg",
+"427/QĐ-TTg"
+],
+"sel_c": [
+"426/QĐ-TTg",
+"427/QĐ-TTg"
+]
+},
+{
+"id": "h3_md_08",
+"cat": "multi_doc",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 27280,
+"in_c": 27479,
+"out_b": 505,
+"out_c": 505,
+"cites_b": [
+{
+"doc_number": "447/QĐ-BCT",
+"article": "Điều 1",
+"clause": "",
+"path": "KẾ HOẠCH › I",
+"appendix": "KẾ HOẠCH",
+"section": "I"
+},
+{
+"doc_number": "405/QĐ-BCT",
+"article": "Điều 1",
+"clause": "",
+"path": "KẾ HOẠCH › I › 2",
+"appendix": "KẾ HOẠCH",
+"section": "I › 2"
+}
+],
+"cites_c": [
+{
+"doc_number": "447/QĐ-BCT",
+"article": "Điều 1",
+"clause": "",
+"path": "KẾ HOẠCH › I",
+"appendix": "KẾ HOẠCH",
+"section": "I"
+},
+{
+"doc_number": "405/QĐ-BCT",
+"article": "Điều 1",
+"clause": "",
+"path": "KẾ HOẠCH › I › 2",
+"appendix": "KẾ HOẠCH",
+"section": "I › 2"
+}
+],
+"ans_b": "Đến hết năm 2025, 100% giao dịch trên Cổng Dịch vụ công của Bộ được xác thực điện tử, trừ dịch vụ bắt buộc phải hiện diện theo pháp luật. Giai đoạn 2026–2030, Bộ đặt mục tiêu 100% sử dụng dịch vụ điện toán đám mây do doanh nghiệp trong nước cung cấp.",
+"ans_c": "Đến hết năm 2025, 100% giao dịch trên Cổng Dịch vụ công của Bộ được xác thực điện tử, trừ dịch vụ yêu cầu hiện diện bắt buộc theo pháp luật. Giai đoạn 2026–2030, mục tiêu là sử dụng 100% dịch vụ điện toán đám mây do doanh nghiệp trong nước cung cấp.",
+"sel_b": [
+"447/QĐ-BCT",
+"405/QĐ-BCT"
+],
+"sel_c": [
+"447/QĐ-BCT",
+"405/QĐ-BCT"
+]
+},
+{
+"id": "h3_md_09",
+"cat": "multi_doc",
+"kind": "a",
+"base": 8.75,
+"cand": 8.75,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 23833,
+"in_c": 32009,
+"out_b": 637,
+"out_c": 677,
+"cites_b": [
+{
+"doc_number": "75/2026/NĐ-CP",
+"article": "Điều 11",
+"clause": "Khoản 2",
+"path": "Điều 11"
+},
+{
+"doc_number": "73/2026/NĐ-CP",
+"article": "Điều 21",
+"clause": "Khoản 2",
+"path": "Điều 21"
+}
+],
+"cites_c": [
+{
+"doc_number": "75/2026/NĐ-CP",
+"article": "Điều 11",
+"clause": "Khoản 2",
+"path": "Điều 11"
+},
+{
+"doc_number": "73/2026/NĐ-CP",
+"article": "Điều 21",
+"clause": "Khoản 2",
+"path": "Điều 21"
+}
+],
+"ans_b": "Khi rút dự toán, phải ghi rõ nội dung chi thuộc nguồn kinh phí được giao tự chủ hay không giao tự chủ. Kho bạc có quyền từ chối thanh toán khoản chi không có trong dự toán, trừ trường hợp tạm cấp ngân sách, hoặc theo quy định về thủ tục hành chính Kho bạc và quản lý, thanh toán, quyết toán dự án đầu tư công.",
+"ans_c": "Khi rút dự toán, phải ghi rõ nội dung chi thuộc nguồn kinh phí giao thực hiện chế độ tự chủ hay nguồn kinh phí không giao thực hiện chế độ tự chủ. Kho bạc có quyền từ chối thanh toán khoản chi không có trong dự toán, trừ trường hợp tạm cấp ngân sách; hoặc từ chối theo quy định về thủ tục Kho bạc và quản lý, thanh toán, quyết toán dự án đầu tư công.",
+"sel_b": [
+"75/2026/NĐ-CP",
+"73/2026/NĐ-CP"
+],
+"sel_c": [
+"75/2026/NĐ-CP",
+"73/2026/NĐ-CP"
+]
+},
+{
+"id": "h3_md_10",
+"cat": "multi_doc",
+"kind": "a",
+"base": 1.0,
+"cand": 9.25,
+"Jb": null,
+"Jc": 2,
+"abs_b": true,
+"abs_c": false,
+"in_b": 26477,
+"in_c": 29233,
+"out_b": 329,
+"out_c": 536,
+"cites_b": [],
+"cites_c": [
+{
+"doc_number": "17/2026/TT-BNNMT",
+"article": "Điều 2",
+"clause": "Khoản 2",
+"path": "Điều 2"
+},
+{
+"doc_number": "814/QĐ-BNNMT",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục › 2",
+"appendix": "Phụ lục",
+"section": "2",
+"row": "STT 2"
+}
+],
+"ans_b": "Ngữ cảnh không nêu thời hạn cấp phép cho trường hợp không phải đánh giá rủi ro; mã TTHC và cơ quan thực hiện được nêu là 1.003790 và Cục Thủy sản và Kiểm ngư.",
+"ans_c": "Giấy phép được cấp trong 07 ngày làm việc kể từ khi nhận đủ hồ sơ hợp lệ. Thủ tục có mã TTHC 1.003790 và do Cục Thủy sản và Kiểm ngư thực hiện.",
+"sel_b": [
+"814/QĐ-BNNMT",
+"17/2026/TT-BNNMT"
+],
+"sel_c": [
+"814/QĐ-BNNMT",
+"17/2026/TT-BNNMT"
+]
+},
+{
+"id": "h3_pa_03",
+"cat": "paraphrase",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 25785,
+"in_c": 36278,
+"out_b": 364,
+"out_c": 362,
+"cites_b": [
+{
+"doc_number": "98/TB-VPCP",
+"article": "",
+"clause": "",
+"path": "IV",
+"section": "IV"
+}
+],
+"cites_c": [
+{
+"doc_number": "98/TB-VPCP",
+"article": "",
+"clause": "",
+"path": "IV",
+"section": "IV"
+}
+],
+"ans_b": "Phải lựa chọn xong tư vấn trong Quý II năm 2026. Các địa phương và EVN phải báo cáo nhu cầu vốn năm 2026 trước ngày 20 tháng 3 năm 2026.",
+"ans_c": "Phải chọn xong đơn vị tư vấn trong Quý II năm 2026. Các địa phương phải báo cáo nhu cầu vốn năm 2026 trước ngày 20 tháng 3 năm 2026.",
+"sel_b": [
+"98/TB-VPCP",
+"99/TB-VPCP"
+],
+"sel_c": [
+"98/TB-VPCP",
+"99/TB-VPCP",
+"42/NQ-CP"
+]
+},
+{
+"id": "h3_pa_04",
+"cat": "paraphrase",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 20975,
+"in_c": 21061,
+"out_b": 499,
+"out_c": 486,
+"cites_b": [
+{
+"doc_number": "441/QĐ-TTg",
+"article": "Điều 1",
+"clause": "",
+"path": "KẾ HOẠCH › II › 6",
+"appendix": "KẾ HOẠCH",
+"section": "II › 6"
+},
+{
+"doc_number": "441/QĐ-TTg",
+"article": "Điều 1",
+"clause": "",
+"path": "KẾ HOẠCH › II › 4",
+"appendix": "KẾ HOẠCH",
+"section": "II › 4"
+}
+],
+"cites_c": [
+{
+"doc_number": "441/QĐ-TTg",
+"article": "Điều 1",
+"clause": "",
+"path": "KẾ HOẠCH › II › 6",
+"appendix": "KẾ HOẠCH",
+"section": "II › 6"
+},
+{
+"doc_number": "441/QĐ-TTg",
+"article": "Điều 1",
+"clause": "",
+"path": "KẾ HOẠCH › II › 4",
+"appendix": "KẾ HOẠCH",
+"section": "II › 4"
+}
+],
+"ans_b": "Viện trợ không hoàn lại từ phía Mỹ được ưu tiên hỗ trợ giải quyết hậu quả chiến tranh và nạn nhân chất độc màu da cam vì lý do nhân đạo, lịch sử. Vốn vay ưu đãi không được dùng cho chi thường xuyên; chỉ dùng cho chi đầu tư phát triển.",
+"ans_c": "Khoản hỗ trợ từ Hoa Kỳ được ưu tiên cho giải quyết hậu quả chiến tranh và hỗ trợ nạn nhân chất độc màu da cam vì lý do nhân đạo, lịch sử. Vốn vay ưu đãi chỉ dùng cho chi đầu tư phát triển, không dùng cho chi thường xuyên.",
+"sel_b": [
+"441/QĐ-TTg",
+"10/2026/NQ-CP"
+],
+"sel_c": [
+"441/QĐ-TTg",
+"10/2026/NQ-CP"
+]
+},
+{
+"id": "h3_pa_05",
+"cat": "paraphrase",
+"kind": "a",
+"base": 1.0,
+"cand": 1.0,
+"Jb": null,
+"Jc": null,
+"abs_b": true,
+"abs_c": true,
+"in_b": 15618,
+"in_c": 22435,
+"out_b": 513,
+"out_c": 509,
+"cites_b": [],
+"cites_c": [],
+"ans_b": "Đến năm 2030, tỉnh đặt mục tiêu độ che phủ rừng khoảng 48,5%; 100% xã duy trì, kiện toàn Ban Chỉ huy Phòng thủ dân sự và lực lượng xung kích phòng, chống thiên tai hoạt động hiệu quả. Các khối ngữ cảnh không nêu ngôn ngữ phát tin cảnh báo đến bà con.",
+"ans_c": "Đến năm 2030, tỉnh đặt mục tiêu độ che phủ rừng khoảng 48,5%. Mỗi xã phải duy trì, kiện toàn Ban Chỉ huy Phòng thủ dân sự và lực lượng xung kích phòng, chống thiên tai hoạt động hiệu quả. Ngữ cảnh không nêu các ngôn ngữ dùng để phát tin cảnh báo.",
+"sel_b": [
+"58/KH-UBND"
+],
+"sel_c": [
+"58/KH-UBND",
+"631/QĐ-BYT"
+]
+},
+{
+"id": "h3_pa_06",
+"cat": "paraphrase",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 32184,
+"in_c": 36699,
+"out_b": 451,
+"out_c": 498,
+"cites_b": [
+{
+"doc_number": "75/2026/NĐ-CP",
+"article": "Điều 11",
+"clause": "Khoản 3",
+"path": "Điều 11"
+},
+{
+"doc_number": "75/2026/NĐ-CP",
+"article": "Điều 10",
+"clause": "Khoản 1",
+"path": "Điều 10"
+}
+],
+"cites_c": [
+{
+"doc_number": "75/2026/NĐ-CP",
+"article": "Điều 11",
+"clause": "Khoản 3",
+"path": "Điều 11"
+},
+{
+"doc_number": "75/2026/NĐ-CP",
+"article": "Điều 10",
+"clause": "Khoản 1",
+"path": "Điều 10"
+},
+{
+"doc_number": "75/2026/NĐ-CP",
+"article": "Điều 10",
+"clause": "",
+"path": "Điều 10"
+}
+],
+"ans_b": "Tạm chi trước thu nhập tăng thêm theo quý tối đa là 60% quỹ tiền lương thực tế của một quý, không gồm phụ cấp và các khoản đóng góp theo lương. Kinh phí mua ô tô phục vụ công tác được bố trí ngoài phần kinh phí khoán, thuộc kinh phí không giao tự chủ.",
+"ans_c": "Mức tạm chi trước thu nhập tăng thêm tối đa là 60% quỹ tiền lương thực tế của quý (không gồm phụ cấp và các khoản đóng góp theo lương). Kinh phí mua ô tô công vụ không thuộc phần kinh phí khoán tự chủ; được bố trí riêng, không giao tự chủ.",
+"sel_b": [
+"75/2026/NĐ-CP",
+"1709/QĐ-BKHCN"
+],
+"sel_c": [
+"75/2026/NĐ-CP",
+"1709/QĐ-BKHCN"
+]
+},
+{
+"id": "h3_pa_07",
+"cat": "paraphrase",
+"kind": "a",
+"base": 8.25,
+"cand": 8.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 22591,
+"in_c": 26737,
+"out_b": 393,
+"out_c": 475,
+"cites_b": [
+{
+"doc_number": "580/QĐ-BYT",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục II › II › 6",
+"appendix": "Phụ lục II",
+"section": "II › 6",
+"row": "STT 1"
+},
+{
+"doc_number": "580/QĐ-BYT",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục I",
+"appendix": "Phụ lục I",
+"row": "STT 1"
+}
+],
+"cites_c": [
+{
+"doc_number": "580/QĐ-BYT",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục II › II › 6",
+"appendix": "Phụ lục II",
+"section": "II › 6",
+"row": "STT 1"
+},
+{
+"doc_number": "580/QĐ-BYT",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục I",
+"appendix": "Phụ lục I",
+"row": "STT 1"
+},
+{
+"doc_number": "580/QĐ-BYT",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục II › II › 3",
+"appendix": "Phụ lục II",
+"section": "II › 3"
+}
+],
+"ans_b": "Theo phương án, không phải đính kèm bản chụp thẻ BHYT nếu hệ thống khai thác được dữ liệu. Hồ sơ do cơ quan Bảo hiểm xã hội giải quyết, cấp tỉnh hoặc cơ sở theo phân cấp.",
+"ans_c": "Không phải đính kèm ảnh thẻ BHYT nếu hệ thống khai thác được dữ liệu. Thủ tục do cơ quan Bảo hiểm xã hội giải quyết, cấp tỉnh hoặc cơ sở theo phân cấp của BHXH Việt Nam.",
+"sel_b": [
+"580/QĐ-BYT",
+"10/VBHN-BYT",
+"586/QĐ-BYT"
+],
+"sel_c": [
+"580/QĐ-BYT",
+"10/VBHN-BYT",
+"586/QĐ-BYT"
+]
+},
+{
+"id": "h3_pa_08",
+"cat": "paraphrase",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 30358,
+"in_c": 31173,
+"out_b": 478,
+"out_c": 497,
+"cites_b": [
+{
+"doc_number": "10/VBHN-BYT",
+"article": "Điều 1",
+"clause": "Khoản 2",
+"path": "Điều 1"
+},
+{
+"doc_number": "10/VBHN-BYT",
+"article": "Điều 2",
+"clause": "Khoản 2",
+"path": "Điều 2"
+}
+],
+"cites_c": [
+{
+"doc_number": "10/VBHN-BYT",
+"article": "Điều 1",
+"clause": "Khoản 2",
+"path": "Điều 1"
+},
+{
+"doc_number": "10/VBHN-BYT",
+"article": "Điều 2",
+"clause": "Khoản 2",
+"path": "Điều 2"
+}
+],
+"ans_b": "Thông thường, hồ sơ do Cục Quản lý Khám, chữa bệnh xử lý. Nếu giấy phép hành nghề là về y học cổ truyền (đông y), hồ sơ do Cục Quản lý Y, Dược cổ truyền xử lý.",
+"ans_c": "Giấy phép hành nghề nước ngoài thông thường do Cục Quản lý Khám, chữa bệnh xử lý việc thừa nhận. Nếu là giấy phép hành nghề y học cổ truyền, Cục Quản lý Y, Dược cổ truyền xử lý.",
+"sel_b": [
+"10/VBHN-BYT",
+"658/QĐ-BYT"
+],
+"sel_c": [
+"10/VBHN-BYT",
+"658/QĐ-BYT"
+]
+},
+{
+"id": "h3_ta_01",
+"cat": "table_appendix",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 17613,
+"in_c": 17715,
+"out_b": 464,
+"out_c": 476,
+"cites_b": [
+{
+"doc_number": "34/NQ-CP",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục",
+"appendix": "Phụ lục",
+"row": "STT 4"
+},
+{
+"doc_number": "34/NQ-CP",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục",
+"appendix": "Phụ lục",
+"row": "STT 2"
+}
+],
+"cites_c": [
+{
+"doc_number": "34/NQ-CP",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục",
+"appendix": "Phụ lục",
+"row": "STT 4"
+},
+{
+"doc_number": "34/NQ-CP",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục",
+"appendix": "Phụ lục",
+"row": "STT 2"
+}
+],
+"ans_b": "Bộ Tài chính chủ trì cả hai nhiệm vụ: trình Thông tư trong năm 2026; trình Thủ tướng Chính phủ quyết định giao kế hoạch đầu tư công trung hạn trong Quý II/2026.",
+"ans_c": "Bộ Tài chính chủ trì trình Thông tư trong năm 2026. Quyết định giao kế hoạch đầu tư công trung hạn cũng do Bộ Tài chính chủ trì trình Thủ tướng Chính phủ trong Quý II/2026.",
+"sel_b": [
+"34/NQ-CP",
+"41/NQ-CP"
+],
+"sel_c": [
+"34/NQ-CP",
+"41/NQ-CP"
+]
+},
+{
+"id": "h3_ta_03",
+"cat": "table_appendix",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 16042,
+"in_c": 19757,
+"out_b": 267,
+"out_c": 318,
+"cites_b": [
+{
+"doc_number": "779/QĐ-UBND",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục",
+"appendix": "Phụ lục"
+}
+],
+"cites_c": [
+{
+"doc_number": "779/QĐ-UBND",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục",
+"appendix": "Phụ lục"
+}
+],
+"ans_b": "Tổng chiều dài là 678,177 km; nhóm đường tỉnh phía Bắc dài 409,39 km.",
+"ans_c": "Tổng chiều dài các tuyến đường tỉnh được xếp loại là 678.177 km; nhóm đường tỉnh phía Bắc dài 409.39 km.",
+"sel_b": [
+"779/QĐ-UBND",
+"49/VBHN-VPQH"
+],
+"sel_c": [
+"779/QĐ-UBND",
+"49/VBHN-VPQH"
+]
+},
+{
+"id": "h3_ta_04",
+"cat": "table_appendix",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 21149,
+"in_c": 21244,
+"out_b": 279,
+"out_c": 256,
+"cites_b": [
+{
+"doc_number": "142/QĐ-QLD",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục",
+"appendix": "Phụ lục",
+"row": "STT 3"
+}
+],
+"cites_c": [
+{
+"doc_number": "142/QĐ-QLD",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục",
+"appendix": "Phụ lục",
+"row": "STT 3"
+}
+],
+"ans_b": "Thuốc tên thương mại Eliquis, số đăng ký 539110436423; hạn hiệu lực giấy đăng ký lưu hành đến 27/10/2028.",
+"ans_c": "Tên thương mại: Eliquis; số đăng ký: 539110436423; hạn hiệu lực GĐKLH: 27/10/2028.",
+"sel_b": [
+"142/QĐ-QLD",
+"403/QĐ-BCT"
+],
+"sel_c": [
+"142/QĐ-QLD",
+"403/QĐ-BCT"
+]
+},
+{
+"id": "h3_ta_05",
+"cat": "table_appendix",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 21319,
+"in_c": 22273,
+"out_b": 368,
+"out_c": 409,
+"cites_b": [
+{
+"doc_number": "1377/QĐ-UBND",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục I › 2",
+"appendix": "Phụ lục I",
+"section": "2"
+},
+{
+"doc_number": "1377/QĐ-UBND",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục I › 3",
+"appendix": "Phụ lục I",
+"section": "3"
+}
+],
+"cites_c": [
+{
+"doc_number": "1377/QĐ-UBND",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục I › 2",
+"appendix": "Phụ lục I",
+"section": "2"
+},
+{
+"doc_number": "1377/QĐ-UBND",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục I › 3",
+"appendix": "Phụ lục I",
+"section": "3"
+}
+],
+"ans_b": "Cá tra nuôi: bệnh gan thận mủ (ESC) và bệnh xuất huyết. Ngao/nghêu, tu hài, hàu: bệnh do Perkinsus (tác nhân P. marinus, P. olseni).",
+"ans_c": "Với cá tra nuôi, ưu tiên phòng, khống chế bệnh gan thận mủ (ESC) và bệnh xuất huyết. Với ngao/nghêu, tu hài, hàu, ưu tiên bệnh do Perkinsus (tác nhân P. marinus, P. olseni).",
+"sel_b": [
+"1377/QĐ-UBND",
+"631/QĐ-BYT"
+],
+"sel_c": [
+"1377/QĐ-UBND",
+"631/QĐ-BYT"
+]
+},
+{
+"id": "h3_ta_06",
+"cat": "table_appendix",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 20792,
+"in_c": 21573,
+"out_b": 353,
+"out_c": 328,
+"cites_b": [
+{
+"doc_number": "478/QĐ-BTC",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục 1",
+"appendix": "Phụ lục 1",
+"row": "STT 2"
+}
+],
+"cites_c": [
+{
+"doc_number": "478/QĐ-BTC",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục 1",
+"appendix": "Phụ lục 1",
+"row": "STT 2"
+}
+],
+"ans_b": "Có. Chế độ báo cáo định kỳ này nằm trong danh mục bị bãi bỏ tại Phụ lục 1 Quyết định 478/QĐ-BTC. Trước đây, nó được quy định tại Điều 11 Thông tư 19/2018/TT-BTC.",
+"ans_c": "Có. Chế độ báo cáo định kỳ này bị liệt kê trong danh mục báo cáo bị bãi bỏ; trước đây được quy định tại Điều 11 Thông tư 19/2018/TT-BTC.",
+"sel_b": [
+"478/QĐ-BTC",
+"440/QĐ-BTC"
+],
+"sel_c": [
+"478/QĐ-BTC",
+"440/QĐ-BTC"
+]
+},
+{
+"id": "h3_vr_01",
+"cat": "validity_reasoning",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 27183,
+"in_c": 29939,
+"out_b": 754,
+"out_c": 548,
+"cites_b": [
+{
+"doc_number": "17/2026/TT-BNNMT",
+"article": "Điều 5",
+"clause": "Khoản 1",
+"path": "Điều 5"
+},
+{
+"doc_number": "17/2026/TT-BNNMT",
+"article": "Điều 5",
+"clause": "Khoản 2",
+"path": "Điều 5"
+},
+{
+"doc_number": "17/2026/TT-BNNMT",
+"article": "Điều 4",
+"clause": "",
+"path": "Điều 4"
+}
+],
+"cites_c": [
+{
+"doc_number": "17/2026/TT-BNNMT",
+"article": "Điều 5",
+"clause": "Khoản 1",
+"path": "Điều 5"
+},
+{
+"doc_number": "17/2026/TT-BNNMT",
+"article": "Điều 5",
+"clause": "Khoản 2",
+"path": "Điều 5"
+}
+],
+"ans_b": "Hồ sơ đã được tiếp nhận trước ngày 10/3/2026 nhưng chưa có kết quả thì tiếp tục được giải quyết theo quy định tại thời điểm tiếp nhận, trừ khi công ty đề nghị áp dụng quy định mới. Giấy phép đã cấp trước ngày này vẫn được sử dụng đến hết thời hạn ghi trên giấy phép, nếu chưa hết hiệu lực.",
+"ans_c": "Hồ sơ đã được tiếp nhận trước ngày 10/3/2026 nhưng chưa có kết quả sẽ tiếp tục được giải quyết theo quy định tại thời điểm tiếp nhận, trừ khi công ty đề nghị áp dụng quy định mới. Giấy phép đã cấp trước đó tiếp tục được sử dụng đến hết thời hạn ghi trên giấy phép, nếu chưa hết hiệu lực hoặc thời hạn.",
+"sel_b": [
+"814/QĐ-BNNMT",
+"17/2026/TT-BNNMT"
+],
+"sel_c": [
+"814/QĐ-BNNMT",
+"17/2026/TT-BNNMT"
+]
+},
+{
+"id": "h3_vr_02",
+"cat": "validity_reasoning",
+"kind": "a",
+"base": 8.75,
+"cand": 8.75,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 29487,
+"in_c": 31028,
+"out_b": 466,
+"out_c": 428,
+"cites_b": [
+{
+"doc_number": "12/2026/TT-BCT",
+"article": "Điều 2",
+"clause": "Khoản 1",
+"path": "Điều 2"
+},
+{
+"doc_number": "12/2026/TT-BCT",
+"article": "Điều 2",
+"clause": "Khoản 2",
+"path": "Điều 2"
+},
+{
+"doc_number": "12/2026/TT-BCT",
+"article": "Điều 3",
+"clause": "Khoản 1",
+"path": "Điều 3"
+}
+],
+"cites_c": [
+{
+"doc_number": "12/2026/TT-BCT",
+"article": "Điều 2",
+"clause": "Khoản 1",
+"path": "Điều 2"
+},
+{
+"doc_number": "12/2026/TT-BCT",
+"article": "Điều 2",
+"clause": "Khoản 2",
+"path": "Điều 2"
+},
+{
+"doc_number": "12/2026/TT-BCT",
+"article": "Điều 3",
+"clause": "Khoản 1",
+"path": "Điều 3"
+}
+],
+"ans_b": "Không. Khoản 2 Điều 9 của cả Thông tư 28/2024/TT-BCT (bia, đồ uống không cồn) và Thông tư 29/2024/TT-BCT (nhựa) bị bãi bỏ từ ngày 01/05/2026, khi Thông tư 12/2026/TT-BCT có hiệu lực.",
+"ans_c": "Cả hai khoản 2 Điều 9 đều bị bãi bỏ, kể từ ngày 01/05/2026, khi Thông tư 12/2026/TT-BCT có hiệu lực. Vì vậy, chúng không còn áp dụng từ ngày đó.",
+"sel_b": [
+"12/2026/TT-BCT",
+"10/2026/QĐ-TTg"
+],
+"sel_c": [
+"12/2026/TT-BCT",
+"10/2026/QĐ-TTg"
+]
+},
+{
+"id": "h3_vr_03",
+"cat": "validity_reasoning",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 13784,
+"in_c": 20270,
+"out_b": 306,
+"out_c": 266,
+"cites_b": [
+{
+"doc_number": "972/QĐ-UBND",
+"article": "Điều 2",
+"clause": "",
+"path": "Điều 2"
+},
+{
+"doc_number": "972/QĐ-UBND",
+"article": "",
+"path": "phần đầu",
+"clause": ""
+}
+],
+"cites_c": [
+{
+"doc_number": "972/QĐ-UBND",
+"article": "Điều 2",
+"clause": "",
+"path": "Điều 2"
+}
+],
+"ans_b": "Không. Quyết định số 972/QĐ-UBND thay thế Quyết định năm 2017 và có hiệu lực từ ngày ký, tức 06/03/2026.",
+"ans_c": "Không. Quyết định số 972/QĐ-UBND thay thế Quyết định năm 2017 và có hiệu lực từ ngày ký, tức ngày 6/3/2026.",
+"sel_b": [
+"972/QĐ-UBND",
+"1314/QĐ-UBND"
+],
+"sel_c": [
+"972/QĐ-UBND",
+"1314/QĐ-UBND"
+]
+},
+{
+"id": "h3_vr_04",
+"cat": "validity_reasoning",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 19947,
+"in_c": 27217,
+"out_b": 361,
+"out_c": 355,
+"cites_b": [
+{
+"doc_number": "19/2026/QĐ-UBND",
+"article": "Điều 2",
+"clause": "Khoản 1",
+"path": "Điều 2"
+},
+{
+"doc_number": "19/2026/QĐ-UBND",
+"article": "Điều 2",
+"clause": "Khoản 2",
+"path": "Điều 2"
+}
+],
+"cites_c": [
+{
+"doc_number": "19/2026/QĐ-UBND",
+"article": "Điều 2",
+"clause": "Khoản 1",
+"path": "Điều 2"
+},
+{
+"doc_number": "19/2026/QĐ-UBND",
+"article": "Điều 2",
+"clause": "Khoản 2",
+"path": "Điều 2"
+}
+],
+"ans_b": "Không. Quyết định số 19/2026/QĐ-UBND bãi bỏ Quyết định năm 2016 kể từ ngày 22/3/2026, ngày quyết định mới có hiệu lực.",
+"ans_c": "Không. Quyết định năm 2016 bị bãi bỏ kể từ ngày 22 tháng 3 năm 2026, khi Quyết định 19/2026/QĐ-UBND có hiệu lực.",
+"sel_b": [
+"19/2026/QĐ-UBND",
+"74/2026/NĐ-CP"
+],
+"sel_c": [
+"19/2026/QĐ-UBND",
+"74/2026/NĐ-CP"
+]
+},
+{
+"id": "h3_vr_05",
+"cat": "validity_reasoning",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 16148,
+"in_c": 18287,
+"out_b": 527,
+"out_c": 408,
+"cites_b": [
+{
+"doc_number": "1314/QĐ-UBND",
+"article": "Điều 2",
+"clause": "",
+"path": "Điều 2"
+}
+],
+"cites_c": [
+{
+"doc_number": "1314/QĐ-UBND",
+"article": "Điều 2",
+"clause": "",
+"path": "Điều 2"
+}
+],
+"ans_b": "Không. Quyết định số 1314/QĐ-UBND ngày 06/03/2026 quy định Quyết định số 2531/QĐ-UBND năm 2022 của tỉnh Bình Dương hết hiệu lực kể từ ngày Quyết định 1314 có hiệu lực; Quyết định 1314 có hiệu lực từ ngày ký.",
+"ans_c": "Không. Quyết định 1314/QĐ-UBND ngày 06/3/2026 quy định Quyết định 2531/QĐ-UBND năm 2022 của tỉnh Bình Dương hết hiệu lực kể từ ngày Quyết định 1314 có hiệu lực, tức ngày ký.",
+"sel_b": [
+"1314/QĐ-UBND",
+"1377/QĐ-UBND"
+],
+"sel_c": [
+"1314/QĐ-UBND",
+"1377/QĐ-UBND"
+]
+},
+{
+"id": "h3_vr_06",
+"cat": "validity_reasoning",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 36489,
+"in_c": 44191,
+"out_b": 1143,
+"out_c": 551,
+"cites_b": [
+{
+"doc_number": "74/2026/NĐ-CP",
+"article": "Điều 31",
+"clause": "Khoản 3",
+"path": "Điều 31"
+},
+{
+"doc_number": "74/2026/NĐ-CP",
+"article": "Điều 31",
+"clause": "Khoản 6",
+"path": "Điều 31"
+},
+{
+"doc_number": "74/2026/NĐ-CP",
+"article": "Điều 32",
+"clause": "Khoản 1",
+"path": "Điều 32"
+}
+],
+"cites_c": [
+{
+"doc_number": "74/2026/NĐ-CP",
+"article": "Điều 31",
+"clause": "Khoản 3",
+"path": "Điều 31"
+},
+{
+"doc_number": "74/2026/NĐ-CP",
+"article": "Điều 31",
+"clause": "Khoản 6",
+"path": "Điều 31"
+}
+],
+"ans_b": "Không phải ký lại: hợp đồng khai thác được ký hợp lệ trước ngày Nghị định có hiệu lực tiếp tục thực hiện theo hợp đồng đến hết hạn. Thủ tục giao tài sản đang làm dở thì phần việc chưa hoàn thành thực hiện theo Nghị định mới; nếu đổi đối tượng hoặc thẩm quyền, chuyển toàn bộ hồ sơ, tài liệu và kết quả đã có cho bên tiếp nhận. Nghị định có hiệu lực ngày 14/3/2026.",
+"ans_c": "Không phải ký lại: hợp đồng đã ký hợp lệ tiếp tục được thực hiện theo hợp đồng đến hết thời hạn. Thủ tục giao tài sản đang làm dở tiếp tục theo Nghị định 74/2026/NĐ-CP; nếu thay đổi đối tượng thực hiện hoặc thẩm quyền, phải chuyển giao hồ sơ, tài liệu và kết quả đã có cho bên tiếp nhận.",
+"sel_b": [
+"74/2026/NĐ-CP",
+"49/VBHN-VPQH"
+],
+"sel_c": [
+"74/2026/NĐ-CP",
+"49/VBHN-VPQH"
+]
+},
+{
+"id": "h3_un_01",
+"cat": "unanswerable",
+"kind": "u",
+"base": 0.75,
+"cand": 0.75,
+"Jb": null,
+"Jc": null,
+"abs_b": true,
+"abs_c": true,
+"in_b": 26210,
+"in_c": 29925,
+"out_b": 175,
+"out_c": 45,
+"cites_b": [],
+"cites_c": [],
+"ans_b": "Không đủ ngữ cảnh để xác định hạn nộp của các trường tại Hà Nội. Văn bản về báo cáo 6 tháng là kế hoạch của Thành phố Hồ Chí Minh.",
+"ans_c": "",
+"sel_b": [
+"1781/KH-SGDĐT",
+"49/VBHN-VPQH"
+],
+"sel_c": [
+"1781/KH-SGDĐT",
+"49/VBHN-VPQH"
+]
+},
+{
+"id": "h3_un_02",
+"cat": "unanswerable",
+"kind": "u",
+"base": 0.75,
+"cand": 0.75,
+"Jb": null,
+"Jc": null,
+"abs_b": true,
+"abs_c": true,
+"in_b": 15340,
+"in_c": 20239,
+"out_b": 45,
+"out_c": 45,
+"cites_b": [],
+"cites_c": [],
+"ans_b": "",
+"ans_c": "",
+"sel_b": [
+"779/QĐ-UBND",
+"49/VBHN-VPQH"
+],
+"sel_c": [
+"779/QĐ-UBND",
+"49/VBHN-VPQH"
+]
+},
+{
+"id": "h3_un_04",
+"cat": "unanswerable",
+"kind": "u",
+"base": 0.75,
+"cand": 0.75,
+"Jb": null,
+"Jc": null,
+"abs_b": true,
+"abs_c": true,
+"in_b": 27674,
+"in_c": 31805,
+"out_b": 226,
+"out_c": 164,
+"cites_b": [],
+"cites_c": [],
+"ans_b": "Không đủ ngữ cảnh để xác định quy định của tỉnh Cà Mau. Khối liên quan nêu quy định của tỉnh Vĩnh Long: đoàn kiểm tra tự giải tán trong 05 ngày làm việc kể từ khi ban hành kết luận.",
+"ans_c": "Ngữ cảnh chỉ quy định tỉnh Vĩnh Long, không phải tỉnh Cà Mau; vì vậy chưa đủ thông tin để xác định quy định của Cà Mau.",
+"sel_b": [
+"20/2026/QĐ-UBND",
+"10/VBHN-BXD"
+],
+"sel_c": [
+"20/2026/QĐ-UBND",
+"10/VBHN-BXD"
+]
+},
+{
+"id": "h3_un_06",
+"cat": "unanswerable",
+"kind": "u",
+"base": 0.75,
+"cand": 0.75,
+"Jb": null,
+"Jc": null,
+"abs_b": true,
+"abs_c": true,
+"in_b": 9831,
+"in_c": 9925,
+"out_b": 170,
+"out_c": 139,
+"cites_b": [],
+"cites_c": [],
+"ans_b": "Không đủ ngữ cảnh để xác định danh mục thuốc biệt dược gốc đợt 2 năm 2026. Tài liệu được cung cấp là danh mục đợt 1 năm 2026.",
+"ans_c": "Ngữ cảnh không có danh mục thuốc biệt dược gốc Đợt 2 năm 2026; chỉ có danh mục Đợt 1 năm 2026.",
+"sel_b": [
+"142/QĐ-QLD"
+],
+"sel_c": [
+"142/QĐ-QLD"
+]
+},
+{
+"id": "h4_sg_01",
+"cat": "single",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 7068,
+"in_c": 10481,
+"out_b": 293,
+"out_c": 283,
+"cites_b": [
+{
+"doc_number": "48/VBHN-VPQH",
+"article": "Điều 27",
+"clause": "",
+"path": "Điều 27"
+}
+],
+"cites_c": [
+{
+"doc_number": "48/VBHN-VPQH",
+"article": "Điều 27",
+"clause": "",
+"path": "Điều 27"
+}
+],
+"ans_b": "Chủ tịch Ủy ban nhân dân cấp xã xem xét, quyết định công nhận; việc công nhận căn cứ vào tiêu chuẩn do Bộ trưởng Bộ Quốc phòng quy định.",
+"ans_c": "Chủ tịch Ủy ban nhân dân cấp xã xem xét, quyết định công nhận tuyên truyền viên; việc công nhận căn cứ vào tiêu chuẩn do Bộ trưởng Bộ Quốc phòng quy định.",
+"sel_b": [
+"48/VBHN-VPQH"
+],
+"sel_c": [
+"48/VBHN-VPQH"
+]
+},
+{
+"id": "h4_sg_02",
+"cat": "single",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 26390,
+"in_c": 32853,
+"out_b": 448,
+"out_c": 451,
+"cites_b": [
+{
+"doc_number": "13/VBHN-BXD",
+"article": "Điều 26",
+"clause": "Khoản 2",
+"path": "Điều 26"
+},
+{
+"doc_number": "13/VBHN-BXD",
+"article": "Điều 26",
+"clause": "Khoản 3",
+"path": "Điều 26"
+}
+],
+"cites_c": [
+{
+"doc_number": "13/VBHN-BXD",
+"article": "Điều 26",
+"clause": "Khoản 2",
+"path": "Điều 26"
+},
+{
+"doc_number": "13/VBHN-BXD",
+"article": "Điều 26",
+"clause": "Khoản 3",
+"path": "Điều 26"
+}
+],
+"ans_b": "Vay tối đa 70% tổng mức đầu tư dự án hoặc phương án sử dụng vốn, đồng thời không vượt quá 70% giá trị tài sản bảo đảm tiền vay. Thời hạn vay tối đa 20 năm kể từ ngày giải ngân khoản vay đầu tiên.",
+"ans_c": "Mức vay tối đa bằng 70% tổng mức đầu tư dự án hoặc phương án sử dụng vốn, đồng thời không vượt quá 70% giá trị tài sản bảo đảm. Thời hạn vay tối đa là 20 năm kể từ ngày giải ngân khoản vay đầu tiên.",
+"sel_b": [
+"13/VBHN-BXD",
+"795/QĐ-UBND"
+],
+"sel_c": [
+"13/VBHN-BXD",
+"795/QĐ-UBND"
+]
+},
+{
+"id": "h4_sg_03",
+"cat": "single",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 38011,
+"in_c": 47225,
+"out_b": 523,
+"out_c": 436,
+"cites_b": [
+{
+"doc_number": "11/2026/QĐ-UBND",
+"article": "Điều 14",
+"clause": "Khoản 1",
+"path": "QUY ĐỊNH CHUNG › Điều 14"
+},
+{
+"doc_number": "11/2026/QĐ-UBND",
+"article": "Điều 14",
+"clause": "Khoản 2",
+"path": "QUY ĐỊNH CHUNG › Điều 14"
+}
+],
+"cites_c": [
+{
+"doc_number": "11/2026/QĐ-UBND",
+"article": "Điều 14",
+"clause": "Khoản 1",
+"path": "QUY ĐỊNH CHUNG › Điều 14"
+},
+{
+"doc_number": "11/2026/QĐ-UBND",
+"article": "Điều 14",
+"clause": "Khoản 2",
+"path": "QUY ĐỊNH CHUNG › Điều 14"
+}
+],
+"ans_b": "Nếu bị thu hồi toàn bộ đất, hộ gia đình được thưởng bằng số tiền bồi thường, hỗ trợ về đất, tối đa 50 triệu đồng/hộ. Nếu chỉ thu hồi một phần diện tích thuộc dự án, mức thưởng bằng 50% mức đó: tối đa 25 triệu đồng.",
+"ans_c": "Thu hồi toàn bộ: tối đa 50.000.000 đồng/hộ. Thu hồi một phần diện tích thuộc dự án: bằng 50% mức đó, tối đa 25.000.000 đồng/hộ.",
+"sel_b": [
+"11/2026/QĐ-UBND",
+"13/VBHN-BXD"
+],
+"sel_c": [
+"11/2026/QĐ-UBND",
+"13/VBHN-BXD"
+]
+},
+{
+"id": "h4_sg_04",
+"cat": "single",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 25161,
+"in_c": 32574,
+"out_b": 877,
+"out_c": 849,
+"cites_b": [
+{
+"doc_number": "75/2026/NĐ-CP",
+"article": "Điều 8",
+"clause": "Khoản 1",
+"path": "Điều 8"
+}
+],
+"cites_c": [
+{
+"doc_number": "75/2026/NĐ-CP",
+"article": "Điều 8",
+"clause": "Khoản 1",
+"path": "Điều 8"
+}
+],
+"ans_b": "Tổng kinh phí được xem xét điều chỉnh khi: điều chỉnh biên chế hành chính hoặc nhiệm vụ theo quyết định của cấp có thẩm quyền; thay đổi định mức phân bổ dự toán chi hoặc tỷ lệ phân bổ ngân sách cho lĩnh vực chi quản lý hành chính; Nhà nước thay đổi chính sách tiền lương, phụ cấp; hoặc điều chỉnh dự toán ngân sách nhà nước trong trường hợp cần thiết theo Luật Ngân sách nhà nước.",
+"ans_c": "Tổng kinh phí được xem xét điều chỉnh khi: thay đổi biên chế hành chính hoặc nhiệm vụ theo quyết định cấp có thẩm quyền; thay đổi định mức phân bổ dự toán chi hoặc tỷ lệ phân bổ ngân sách cho lĩnh vực quản lý hành chính; Nhà nước thay đổi chính sách tiền lương, phụ cấp; hoặc điều chỉnh dự toán ngân sách nhà nước khi cần thiết theo Luật Ngân sách nhà nước.",
+"sel_b": [
+"75/2026/NĐ-CP",
+"73/2026/NĐ-CP"
+],
+"sel_c": [
+"75/2026/NĐ-CP",
+"73/2026/NĐ-CP"
+]
+},
+{
+"id": "h4_sg_05",
+"cat": "single",
+"kind": "a",
+"base": 7.5,
+"cand": 7.5,
+"Jb": 1,
+"Jc": 1,
+"abs_b": false,
+"abs_c": false,
+"in_b": 27150,
+"in_c": 42697,
+"out_b": 843,
+"out_c": 521,
+"cites_b": [
+{
+"doc_number": "73/2026/NĐ-CP",
+"article": "Điều 23",
+"clause": "Khoản 1",
+"path": "Điều 23"
+}
+],
+"cites_c": [
+{
+"doc_number": "73/2026/NĐ-CP",
+"article": "Điều 23",
+"clause": "Khoản 1",
+"path": "Điều 23"
+}
+],
+"ans_b": "Tối đa 30% tổng dự toán chi của chương trình, nhiệm vụ, dự án; nếu thuộc kế hoạch đầu tư công trung hạn, còn phải trong giới hạn vốn kế hoạch trung hạn đã giao trừ phần dự toán hằng năm đã giải ngân. Khi phân bổ dự toán năm sau phải bố trí thu hồi đủ vốn đã ứng; nếu không bố trí đủ thì không được ứng tiếp cho đơn vị còn dư ứng trước.",
+"ans_c": "Mức ứng trước tối đa là 30% tổng dự toán chi của chương trình, nhiệm vụ, dự án. Khi phân bổ dự toán năm sau, phải bố trí thu hồi đủ vốn đã ứng; nếu không bố trí hoặc bố trí thiếu để thu hồi hết thì không được ứng tiếp cho đơn vị còn dư ứng trước.",
+"sel_b": [
+"73/2026/NĐ-CP",
+"1709/QĐ-BKHCN"
+],
+"sel_c": [
+"73/2026/NĐ-CP",
+"1709/QĐ-BKHCN",
+"441/QĐ-TTg"
+]
+},
+{
+"id": "h4_sg_06",
+"cat": "single",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 17674,
+"in_c": 20601,
+"out_b": 616,
+"out_c": 599,
+"cites_b": [
+{
+"doc_number": "20/2026/TT-BTC",
+"article": "Điều 8",
+"clause": "Khoản 1",
+"path": "Điều 8"
+},
+{
+"doc_number": "20/2026/TT-BTC",
+"article": "Điều 8",
+"clause": "Khoản 2",
+"path": "Điều 8"
+}
+],
+"cites_c": [
+{
+"doc_number": "20/2026/TT-BTC",
+"article": "Điều 8",
+"clause": "Khoản 1",
+"path": "Điều 8"
+},
+{
+"doc_number": "20/2026/TT-BTC",
+"article": "Điều 8",
+"clause": "Khoản 2",
+"path": "Điều 8"
+}
+],
+"ans_b": "Doanh nghiệp gửi văn bản cho cơ quan thuế quản lý trực tiếp cùng thời điểm nộp Tờ khai quyết toán thuế thu nhập doanh nghiệp, chậm nhất trong năm thực hiện dự án mở rộng, để thông báo số vốn đăng ký. Nếu thay đổi số vốn trong quá trình thực hiện dự án, doanh nghiệp phải thông báo lại với cơ quan thuế.",
+"ans_c": "Khi triển khai dự án, doanh nghiệp gửi văn bản báo số vốn cho cơ quan thuế quản lý trực tiếp cùng thời điểm nộp tờ khai quyết toán thuế TNDN, chậm nhất trong năm thực hiện dự án. Nếu vốn đã đăng ký thay đổi trong quá trình thực hiện, doanh nghiệp phải thông báo lại với cơ quan thuế.",
+"sel_b": [
+"20/2026/TT-BTC"
+],
+"sel_c": [
+"20/2026/TT-BTC"
+]
+},
+{
+"id": "h4_sg_07",
+"cat": "single",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 22831,
+"in_c": 24947,
+"out_b": 362,
+"out_c": 363,
+"cites_b": [
+{
+"doc_number": "26/2026/QĐ-UBND",
+"article": "Điều 11",
+"clause": "Khoản 6",
+"path": "QUY ĐỊNH CHUNG › Điều 11"
+},
+{
+"doc_number": "26/2026/QĐ-UBND",
+"article": "Điều 11",
+"clause": "Khoản 7",
+"path": "QUY ĐỊNH CHUNG › Điều 11"
+}
+],
+"cites_c": [
+{
+"doc_number": "26/2026/QĐ-UBND",
+"article": "Điều 11",
+"clause": "Khoản 6",
+"path": "QUY ĐỊNH CHUNG › Điều 11"
+},
+{
+"doc_number": "26/2026/QĐ-UBND",
+"article": "Điều 11",
+"clause": "Khoản 7",
+"path": "QUY ĐỊNH CHUNG › Điều 11"
+}
+],
+"ans_b": "Cả dữ liệu hình ảnh camera giám sát và nhật ký hệ thống kiểm soát ra vào phải được lưu trữ tối thiểu 90 ngày.",
+"ans_c": "Cả dữ liệu hình ảnh camera giám sát và nhật ký hệ thống kiểm soát ra vào phải được lưu trữ tối thiểu 90 ngày.",
+"sel_b": [
+"26/2026/QĐ-UBND",
+"422/QĐ-TTg"
+],
+"sel_c": [
+"26/2026/QĐ-UBND",
+"422/QĐ-TTg"
+]
+},
+{
+"id": "h4_sg_08",
+"cat": "single",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 23083,
+"in_c": 25163,
+"out_b": 356,
+"out_c": 356,
+"cites_b": [
+{
+"doc_number": "423/QĐ-BVHTTDL",
+"article": "Điều 6",
+"clause": "Khoản 3",
+"path": "QUY ĐỊNH CHUNG › Điều 6"
+}
+],
+"cites_c": [
+{
+"doc_number": "423/QĐ-BVHTTDL",
+"article": "Điều 6",
+"clause": "Khoản 3",
+"path": "QUY ĐỊNH CHUNG › Điều 6"
+}
+],
+"ans_b": "Nền tảng phải cung cấp công cụ báo cáo vi phạm rõ ràng, dễ sử dụng và có cơ chế phản hồi sau khi tiếp nhận báo cáo hoặc khiếu nại, theo quy định về bảo vệ người tiêu dùng.",
+"ans_c": "Nền tảng phải cung cấp cơ chế và công cụ báo cáo vi phạm rõ ràng, dễ sử dụng, đồng thời có cơ chế phản hồi sau khi tiếp nhận báo cáo hoặc khiếu nại theo pháp luật về bảo vệ người tiêu dùng.",
+"sel_b": [
+"423/QĐ-BVHTTDL",
+"405/QĐ-BCT"
+],
+"sel_c": [
+"423/QĐ-BVHTTDL",
+"405/QĐ-BCT"
+]
+},
+{
+"id": "h4_sg_09",
+"cat": "single",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 22220,
+"in_c": 26080,
+"out_b": 486,
+"out_c": 497,
+"cites_b": [
+{
+"doc_number": "17/2026/TT-BQP",
+"article": "Điều 5",
+"clause": "Khoản 1",
+"path": "Điều 5"
+}
+],
+"cites_c": [
+{
+"doc_number": "17/2026/TT-BQP",
+"article": "Điều 5",
+"clause": "Khoản 1",
+"path": "Điều 5"
+}
+],
+"ans_b": "Ban Chỉ huy quân sự cấp xã phải gửi trước ngày 15 tháng 01 năm sau; Bộ Chỉ huy quân sự cấp tỉnh gửi về Cục Chính trị Quân khu trước ngày 20 tháng 01 năm sau.",
+"ans_c": "Ban Chỉ huy quân sự cấp xã phải gửi báo cáo trước ngày 15 tháng 01; Bộ Chỉ huy quân sự cấp tỉnh gửi báo cáo lên Cục Chính trị Quân khu trước ngày 20 tháng 01 năm sau.",
+"sel_b": [
+"17/2026/TT-BQP"
+],
+"sel_c": [
+"17/2026/TT-BQP"
+]
+},
+{
+"id": "h4_sg_10",
+"cat": "single",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 27245,
+"in_c": 30591,
+"out_b": 609,
+"out_c": 539,
+"cites_b": [
+{
+"doc_number": "20/2026/QĐ-UBND",
+"article": "Điều 14",
+"clause": "Khoản 1",
+"path": "QUY ĐỊNH CHUNG › Điều 14"
+},
+{
+"doc_number": "20/2026/QĐ-UBND",
+"article": "Điều 14",
+"clause": "Khoản 2",
+"path": "QUY ĐỊNH CHUNG › Điều 14"
+}
+],
+"cites_c": [
+{
+"doc_number": "20/2026/QĐ-UBND",
+"article": "Điều 14",
+"clause": "Khoản 1",
+"path": "QUY ĐỊNH CHUNG › Điều 14"
+},
+{
+"doc_number": "20/2026/QĐ-UBND",
+"article": "Điều 14",
+"clause": "Khoản 2",
+"path": "QUY ĐỊNH CHUNG › Điều 14"
+}
+],
+"ans_b": "Người ra quyết định kiểm tra phải ban hành kết luận trong 15 ngày kể từ ngày đoàn kiểm tra trình báo cáo kết quả. Kết luận được gửi cho đối tượng kiểm tra và các cơ quan, tổ chức, đơn vị, cá nhân có liên quan; đồng thời được công khai theo hình thức phù hợp quy định pháp luật.",
+"ans_c": "Người ra quyết định kiểm tra phải ban hành kết luận trong 15 ngày kể từ ngày đoàn kiểm tra trình báo cáo. Kết luận được gửi cho đối tượng kiểm tra và các cơ quan, tổ chức, đơn vị, cá nhân có liên quan; đồng thời được công khai bằng hình thức phù hợp theo pháp luật.",
+"sel_b": [
+"20/2026/QĐ-UBND",
+"78/KH-UBND"
+],
+"sel_c": [
+"20/2026/QĐ-UBND",
+"78/KH-UBND"
+]
+},
+{
+"id": "h4_sg_11",
+"cat": "single",
+"kind": "a",
+"base": 1.0,
+"cand": 9.25,
+"Jb": null,
+"Jc": 2,
+"abs_b": true,
+"abs_c": false,
+"in_b": 23069,
+"in_c": 26784,
+"out_b": 187,
+"out_c": 734,
+"cites_b": [],
+"cites_c": [
+{
+"doc_number": "1314/QĐ-UBND",
+"article": "Điều 13",
+"clause": "",
+"path": "QUY CHẾ › Điều 13"
+}
+],
+"ans_b": "Ngữ cảnh không quy định ai phải báo cáo khi thành viên vi phạm pháp luật trong lúc thi hành nhiệm vụ, cũng không nêu hình thức xử lý người đó.",
+"ans_c": "Đội trưởng phải báo cáo bằng văn bản cho Thủ trưởng cơ quan quản lý trực tiếp của thành viên và Chủ tịch UBND Thành phố xem xét. Tùy mức độ, thành viên có thể bị xử phạt vi phạm hành chính, kỷ luật hoặc truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường theo pháp luật.",
+"sel_b": [
+"1314/QĐ-UBND",
+"78/KH-UBND"
+],
+"sel_c": [
+"1314/QĐ-UBND",
+"78/KH-UBND"
+]
+},
+{
+"id": "h4_sg_12",
+"cat": "single",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 13273,
+"in_c": 15584,
+"out_b": 467,
+"out_c": 500,
+"cites_b": [
+{
+"doc_number": "1784/QĐ-BKHCN",
+"article": "Điều 23",
+"clause": "Khoản 3",
+"path": "QUY ĐỊNH CHUNG › Điều 23"
+},
+{
+"doc_number": "1784/QĐ-BKHCN",
+"article": "Điều 23",
+"clause": "Khoản 6",
+"path": "QUY ĐỊNH CHUNG › Điều 23"
+}
+],
+"cites_c": [
+{
+"doc_number": "1784/QĐ-BKHCN",
+"article": "Điều 23",
+"clause": "Khoản 3",
+"path": "QUY ĐỊNH CHUNG › Điều 23"
+},
+{
+"doc_number": "1784/QĐ-BKHCN",
+"article": "Điều 23",
+"clause": "Khoản 6",
+"path": "QUY ĐỊNH CHUNG › Điều 23"
+}
+],
+"ans_b": "Có. Ban được yêu cầu người đứng đầu cung cấp thông tin, tài liệu liên quan để xác minh, kiểm tra, giám sát; được dự các cuộc họp có nội dung liên quan đến nhiệm vụ kiểm tra, giám sát của Ban.",
+"ans_c": "Có. Ban Thanh tra nhân dân có quyền yêu cầu người đứng đầu cung cấp thông tin, tài liệu liên quan để xác minh, kiểm tra, giám sát; được dự các cuộc họp có nội dung liên quan đến nhiệm vụ kiểm tra, giám sát của Ban.",
+"sel_b": [
+"1784/QĐ-BKHCN"
+],
+"sel_c": [
+"1784/QĐ-BKHCN"
+]
+},
+{
+"id": "h4_sg_13",
+"cat": "single",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 22213,
+"in_c": 30264,
+"out_b": 558,
+"out_c": 526,
+"cites_b": [
+{
+"doc_number": "19/2026/QĐ-UBND",
+"article": "Điều 18",
+"clause": "Khoản 1",
+"path": "QUY ĐỊNH ĐẤU NỐI HỆ THỐNG THOÁT NƯỚC › Điều 18"
+},
+{
+"doc_number": "19/2026/QĐ-UBND",
+"article": "Điều 18",
+"clause": "Khoản 2",
+"path": "QUY ĐỊNH ĐẤU NỐI HỆ THỐNG THOÁT NƯỚC › Điều 18"
+},
+{
+"doc_number": "19/2026/QĐ-UBND",
+"article": "Điều 18",
+"clause": "Khoản 3",
+"path": "QUY ĐỊNH ĐẤU NỐI HỆ THỐNG THOÁT NƯỚC › Điều 18"
+}
+],
+"cites_c": [
+{
+"doc_number": "19/2026/QĐ-UBND",
+"article": "Điều 18",
+"clause": "Khoản 1",
+"path": "QUY ĐỊNH ĐẤU NỐI HỆ THỐNG THOÁT NƯỚC › Điều 18"
+},
+{
+"doc_number": "19/2026/QĐ-UBND",
+"article": "Điều 18",
+"clause": "Khoản 2",
+"path": "QUY ĐỊNH ĐẤU NỐI HỆ THỐNG THOÁT NƯỚC › Điều 18"
+},
+{
+"doc_number": "19/2026/QĐ-UBND",
+"article": "Điều 18",
+"clause": "Khoản 3",
+"path": "QUY ĐỊNH ĐẤU NỐI HỆ THỐNG THOÁT NƯỚC › Điều 18"
+}
+],
+"ans_b": "Chủ sở hữu hệ thống thoát nước bỏ tiền xây hộp đấu nối. Hộ thoát nước tự đầu tư đường ống từ khuôn viên nhà đến hộp và trả chi phí thi công đấu nối tại hộp; đơn vị thoát nước thi công hoặc giám sát.",
+"ans_c": "Chủ sở hữu hệ thống thoát nước bỏ tiền xây hộp đấu nối; hộ thoát nước đầu tư đường ống từ khuôn viên nhà đến hộp; hộ thoát nước trả kinh phí thi công đấu nối tại hộp.",
+"sel_b": [
+"19/2026/QĐ-UBND",
+"49/VBHN-VPQH"
+],
+"sel_c": [
+"19/2026/QĐ-UBND",
+"49/VBHN-VPQH"
+]
+},
+{
+"id": "h4_sg_14",
+"cat": "single",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 29529,
+"in_c": 30344,
+"out_b": 518,
+"out_c": 553,
+"cites_b": [
+{
+"doc_number": "10/VBHN-BYT",
+"article": "Điều 4",
+"clause": "Khoản 2",
+"path": "Điều 4"
+}
+],
+"cites_c": [
+{
+"doc_number": "10/VBHN-BYT",
+"article": "Điều 4",
+"clause": "Khoản 2",
+"path": "Điều 4"
+}
+],
+"ans_b": "Nộp hồ sơ tại Sở Y tế của tỉnh, thành phố nơi bệnh viện tư nhân hoạt động. Mức tăng khoảng 20% thuộc diện điều chỉnh; tổng số giường điều chỉnh không được vượt quá 100 giường.",
+"ans_c": "Nộp hồ sơ tại Sở Y tế tỉnh, thành phố nơi bệnh viện hoạt động. Mức tăng 20% thuộc trường hợp điều chỉnh từ 10% đến dưới 50%; tổng số giường điều chỉnh không được vượt quá 100 giường.",
+"sel_b": [
+"10/VBHN-BYT",
+"658/QĐ-BYT"
+],
+"sel_c": [
+"10/VBHN-BYT",
+"658/QĐ-BYT"
+]
+},
+{
+"id": "h4_pa_01",
+"cat": "paraphrase",
+"kind": "a",
+"base": 8.75,
+"cand": 8.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 20442,
+"in_c": 24158,
+"out_b": 502,
+"out_c": 372,
+"cites_b": [
+{
+"doc_number": "49/VBHN-VPQH",
+"article": "Điều 68",
+"clause": "Khoản 6",
+"path": "Điều 68"
+},
+{
+"doc_number": "49/VBHN-VPQH",
+"article": "Điều 68",
+"clause": "Khoản 7",
+"path": "Điều 68"
+}
+],
+"cites_c": [
+{
+"doc_number": "49/VBHN-VPQH",
+"article": "Điều 68",
+"clause": "Khoản 7",
+"path": "Điều 68"
+}
+],
+"ans_b": "Nếu đây là hàng ký gửi theo xe kinh doanh vận tải hành khách, nhà xe được miễn bồi thường khi hư hỏng do nguyên nhân bất khả kháng. Vì vậy, nếu bão lũ gây hư hỏng và được xác định là bất khả kháng thì không phải đền; nếu không, việc bồi thường theo pháp luật dân sự và quy định liên quan.",
+"ans_c": "Nếu đây là hàng ký gửi theo xe kinh doanh vận tải hành khách và bão lũ là nguyên nhân bất khả kháng, nhà xe được miễn bồi thường. Nếu không thuộc trường hợp miễn này, việc bồi thường thực hiện theo pháp luật dân sự và quy định liên quan; cần làm rõ nguyên nhân, thỏa thuận và chứng từ gửi hàng.",
+"sel_b": [
+"49/VBHN-VPQH",
+"99/TB-VPCP"
+],
+"sel_c": [
+"49/VBHN-VPQH",
+"99/TB-VPCP"
+]
+},
+{
+"id": "h4_pa_02",
+"cat": "paraphrase",
+"kind": "a",
+"base": 6.75,
+"cand": 8.5,
+"Jb": 1,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 15510,
+"in_c": 18736,
+"out_b": 393,
+"out_c": 400,
+"cites_b": [
+{
+"doc_number": "49/VBHN-VPQH",
+"article": "Điều 78",
+"clause": "Khoản 2",
+"path": "Điều 78"
+}
+],
+"cites_c": [
+{
+"doc_number": "49/VBHN-VPQH",
+"article": "Điều 78",
+"clause": "Khoản 2",
+"path": "Điều 78"
+}
+],
+"ans_b": "Không được dùng ô tô 5 chỗ thuê tự lái để chở khách lấy tiền. Với xe máy thì được: quy định cấm này có ngoại lệ cho xe gắn máy và xe mô tô hai bánh.",
+"ans_c": "Không được dùng ô tô 5 chỗ thuê tự lái để chở khách lấy tiền. Xe máy thì được, nếu là xe gắn máy hoặc mô tô hai bánh; ngoại lệ này không nêu mô tô ba bánh.",
+"sel_b": [
+"49/VBHN-VPQH"
+],
+"sel_c": [
+"49/VBHN-VPQH"
+]
+},
+{
+"id": "h4_pa_03",
+"cat": "paraphrase",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 13789,
+"in_c": 20089,
+"out_b": 343,
+"out_c": 544,
+"cites_b": [
+{
+"doc_number": "28/VBHN-VPQH",
+"article": "Điều 48",
+"clause": "",
+"path": "Điều 48"
+}
+],
+"cites_c": [
+{
+"doc_number": "28/VBHN-VPQH",
+"article": "Điều 48",
+"clause": "",
+"path": "Điều 48"
+}
+],
+"ans_b": "Nếu quyết định là buộc thôi việc, thời hiệu khiếu nại lần hai là 30 ngày kể từ ngày nhận quyết định giải quyết lần đầu. Nếu bị cảnh cáo, thời hiệu là 10 ngày kể từ ngày nhận quyết định đó.",
+"ans_c": "Trong 30 ngày kể từ khi nhận quyết định giải quyết khiếu nại lần đầu, bạn có thể khiếu nại lần hai lên người có thẩm quyền. Nếu chỉ bị cảnh cáo thì hạn là 10 ngày.",
+"sel_b": [
+"28/VBHN-VPQH",
+"29/VBHN-VPQH"
+],
+"sel_c": [
+"28/VBHN-VPQH",
+"29/VBHN-VPQH"
+]
+},
+{
+"id": "h4_pa_04",
+"cat": "paraphrase",
+"kind": "a",
+"base": 4.25,
+"cand": 9.25,
+"Jb": 0,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 14613,
+"in_c": 16300,
+"out_b": 668,
+"out_c": 714,
+"cites_b": [
+{
+"doc_number": "29/VBHN-VPQH",
+"article": "Điều 47",
+"clause": "Khoản 3",
+"path": "Điều 47"
+},
+{
+"doc_number": "29/VBHN-VPQH",
+"article": "Điều 50",
+"clause": "Khoản 1",
+"path": "Điều 50"
+},
+{
+"doc_number": "29/VBHN-VPQH",
+"article": "Điều 57",
+"clause": "Khoản 1",
+"path": "Điều 57"
+}
+],
+"cites_c": [
+{
+"doc_number": "29/VBHN-VPQH",
+"article": "Điều 47",
+"clause": "Khoản 3",
+"path": "Điều 47"
+},
+{
+"doc_number": "29/VBHN-VPQH",
+"article": "Điều 50",
+"clause": "Khoản 1",
+"path": "Điều 50"
+},
+{
+"doc_number": "29/VBHN-VPQH",
+"article": "Điều 57",
+"clause": "Khoản 2",
+"path": "Điều 57"
+}
+],
+"ans_b": "Luật Tố cáo cho phép bảo vệ việc làm khi có căn cứ bạn bị trù dập hoặc phân biệt đối xử vì tố cáo; bạn có thể đề nghị người giải quyết tố cáo áp dụng biện pháp bảo vệ. Tuy nhiên, biện pháp khôi phục việc làm tại trích đoạn này chỉ quy định cho cán bộ, công chức, viên chức, nên chưa đủ căn cứ xác định quyền khôi phục việc làm của nhân viên công ty tư nhân.",
+"ans_c": "Nếu việc tố cáo thuộc Luật Tố cáo và có căn cứ bạn bị trù dập, có thể đề nghị người giải quyết tố cáo bảo vệ. Với người làm theo hợp đồng lao động, biện pháp có thể gồm yêu cầu công ty chấm dứt vi phạm, khôi phục việc làm, thu nhập và lợi ích hợp pháp; cơ quan có thẩm quyền có thể xử lý hành vi vi phạm. Luật không bảo đảm tự động được nhận lại: cần xem căn cứ và hoàn cảnh cụ thể.",
+"sel_b": [
+"29/VBHN-VPQH"
+],
+"sel_c": [
+"29/VBHN-VPQH"
+]
+},
+{
+"id": "h4_pa_05",
+"cat": "paraphrase",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 33295,
+"in_c": 41508,
+"out_b": 596,
+"out_c": 622,
+"cites_b": [
+{
+"doc_number": "33/VBHN-VPQH",
+"article": "Điều 37",
+"clause": "Khoản 7",
+"path": "Điều 37"
+}
+],
+"cites_c": [
+{
+"doc_number": "33/VBHN-VPQH",
+"article": "Điều 37",
+"clause": "Khoản 7",
+"path": "Điều 37"
+}
+],
+"ans_b": "Bà con có thể góp ý bằng văn bản sau khi nhận tài liệu, hoặc góp ý tại nơi công cộng nơi niêm yết, trưng bày tài liệu; cũng có thể dùng hình thức khác theo pháp luật về dân chủ ở cơ sở. Thời gian góp ý từ 20 đến 30 ngày kể từ ngày công khai nội dung lấy ý kiến.",
+"ans_c": "Bà con có thể góp ý bằng cách gửi hồ sơ, tài liệu để nêu ý kiến bằng văn bản; xem hồ sơ niêm yết hoặc trưng bày nơi công cộng để gửi ý kiến; hoặc dùng hình thức khác theo pháp luật về thực hiện dân chủ ở cơ sở. Thời gian lấy ý kiến từ 20 đến 30 ngày kể từ ngày công khai nội dung lấy ý kiến.",
+"sel_b": [
+"33/VBHN-VPQH",
+"19/2026/QĐ-UBND"
+],
+"sel_c": [
+"33/VBHN-VPQH",
+"19/2026/QĐ-UBND"
+]
+},
+{
+"id": "h4_pa_06",
+"cat": "paraphrase",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 27525,
+"in_c": 35347,
+"out_b": 595,
+"out_c": 550,
+"cites_b": [
+{
+"doc_number": "76/2026/NĐ-CP",
+"article": "Điều 5",
+"clause": "",
+"path": "Điều 5"
+},
+{
+"doc_number": "76/2026/NĐ-CP",
+"article": "Điều 5",
+"clause": "Khoản 3",
+"path": "Điều 5"
+},
+{
+"doc_number": "76/2026/NĐ-CP",
+"article": "Điều 14",
+"clause": "",
+"path": "Điều 14"
+}
+],
+"cites_c": [
+{
+"doc_number": "76/2026/NĐ-CP",
+"article": "Điều 5",
+"clause": "",
+"path": "Điều 5"
+},
+{
+"doc_number": "76/2026/NĐ-CP",
+"article": "Điều 5",
+"clause": "Khoản 3",
+"path": "Điều 5"
+},
+{
+"doc_number": "76/2026/NĐ-CP",
+"article": "Điều 14",
+"clause": "",
+"path": "Điều 14"
+}
+],
+"ans_b": "Có thể bị phạt 5–10 triệu đồng nếu cản trở vợ đi làm vì lý do giới tính. Dùng vũ lực cản trở vợ đủ điều kiện cùng quyết định tài sản chung của hộ gia đình vì lý do giới tính thì phạt 12–15 triệu đồng. Nghị định có hiệu lực từ 1/5/2026.",
+"ans_c": "Có. Cản trở vợ tạo thu nhập vì lý do giới tính bị phạt 5–10 triệu đồng. Dùng vũ lực ngăn vợ đủ điều kiện tham gia quyết định tài sản chung của hộ gia đình vì lý do giới tính bị phạt 12–15 triệu đồng. Mức sửa đổi này có hiệu lực từ 1/5/2026.",
+"sel_b": [
+"76/2026/NĐ-CP",
+"11/2026/QĐ-UBND"
+],
+"sel_c": [
+"76/2026/NĐ-CP",
+"11/2026/QĐ-UBND"
+]
+},
+{
+"id": "h4_pa_07",
+"cat": "paraphrase",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 35981,
+"in_c": 50247,
+"out_b": 574,
+"out_c": 761,
+"cites_b": [
+{
+"doc_number": "69/2026/NĐ-CP",
+"article": "Điều 12",
+"clause": "Khoản 2",
+"path": "Điều 12"
+},
+{
+"doc_number": "69/2026/NĐ-CP",
+"article": "Điều 12",
+"clause": "Khoản 5",
+"path": "Điều 12"
+},
+{
+"doc_number": "69/2026/NĐ-CP",
+"article": "Điều 23",
+"clause": "Khoản 1",
+"path": "Điều 23"
+}
+],
+"cites_c": [
+{
+"doc_number": "69/2026/NĐ-CP",
+"article": "Điều 12",
+"clause": "Khoản 2",
+"path": "Điều 12"
+},
+{
+"doc_number": "69/2026/NĐ-CP",
+"article": "Điều 12",
+"clause": "Khoản 5",
+"path": "Điều 12"
+},
+{
+"doc_number": "69/2026/NĐ-CP",
+"article": "Điều 23",
+"clause": "Khoản 1",
+"path": "Điều 23"
+},
+{
+"doc_number": "69/2026/NĐ-CP",
+"article": "Điều 24",
+"clause": "Khoản 1",
+"path": "Điều 24"
+}
+],
+"ans_b": "Mức phạt là 20–25 triệu đồng và buộc duy trì khoảng cách phòng cháy, chữa cháy. Mức phạt này áp dụng theo quy định sửa đổi có hiệu lực từ ngày 20/4/2026.",
+"ans_c": "Phạt từ 20.000.000 đến 25.000.000 đồng và buộc duy trì khoảng cách phòng cháy, chữa cháy. Mức này áp dụng theo quy định có hiệu lực từ 20/4/2026; nếu vi phạm đang tiếp diễn sau ngày đó thì áp dụng quy định mới.",
+"sel_b": [
+"69/2026/NĐ-CP",
+"13/VBHN-BXD",
+"71/2026/NĐ-CP"
+],
+"sel_c": [
+"69/2026/NĐ-CP",
+"13/VBHN-BXD",
+"71/2026/NĐ-CP"
+]
+},
+{
+"id": "h4_pa_08",
+"cat": "paraphrase",
+"kind": "a",
+"base": 9.25,
+"cand": 8.5,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 38683,
+"in_c": 47628,
+"out_b": 712,
+"out_c": 523,
+"cites_b": [
+{
+"doc_number": "75/2026/NĐ-CP",
+"article": "Điều 9",
+"clause": "Khoản 3",
+"path": "Điều 9"
+},
+{
+"doc_number": "75/2026/NĐ-CP",
+"article": "Điều 9",
+"clause": "Khoản 4",
+"path": "Điều 9"
+}
+],
+"cites_c": [
+{
+"doc_number": "75/2026/NĐ-CP",
+"article": "Điều 9",
+"clause": "Khoản 4",
+"path": "Điều 9"
+}
+],
+"ans_b": "Có, nếu sở thuộc diện thực hiện chế độ tự chủ và khoản dư được xác định là kinh phí tiết kiệm sau khi hoàn thành nhiệm vụ. Có thể chi thu nhập tăng thêm cho công chức; mức tối đa là hệ số 1,0 lần quỹ tiền lương thực tế, không gồm phụ cấp và các khoản đóng góp theo lương. Phương án chi phải gắn với hiệu quả, kết quả công việc.",
+"ans_c": "Có. Nếu đã hoàn thành nhiệm vụ và phần dư thuộc kinh phí tự chủ tiết kiệm được, sở có thể chi thu nhập tăng thêm cho công chức; mức chi tối đa bằng 1 lần quỹ tiền lương thực tế, không gồm phụ cấp và các khoản đóng góp theo lương. Việc phân phối phải gắn với hiệu quả, kết quả công việc.",
+"sel_b": [
+"75/2026/NĐ-CP",
+"73/2026/NĐ-CP"
+],
+"sel_c": [
+"75/2026/NĐ-CP",
+"73/2026/NĐ-CP"
+]
+},
+{
+"id": "h4_pa_09",
+"cat": "paraphrase",
+"kind": "a",
+"base": 1.0,
+"cand": 1.0,
+"Jb": null,
+"Jc": null,
+"abs_b": true,
+"abs_c": true,
+"in_b": 21588,
+"in_c": 27108,
+"out_b": 321,
+"out_c": 309,
+"cites_b": [],
+"cites_c": [],
+"ans_b": "Ngữ cảnh không đủ để xác định khung phạt cho phòng khám nha khoa dùng 3 máy X-quang khi giấy phép hết hạn: Điều 6 chỉ nêu mức cụ thể cho thiết bị bức xạ không gắn nguồn phóng xạ, nhưng không xác định máy X-quang thuộc trường hợp đó hay mức tính cho 3 máy trong tình huống này.",
+"ans_c": "Ngữ cảnh không xác định mức phạt cho phòng khám dùng 3 máy X-quang khi giấy phép hết hạn: mức 30–40 triệu áp dụng cho thiết bị bức xạ không gắn nguồn phóng xạ, nhưng thiếu căn cứ xác định loại máy và hành vi thuộc quy định đó. Vì vậy chưa thể chốt khung tiền phạt.",
+"sel_b": [
+"71/2026/NĐ-CP",
+"563/QĐ-BYT"
+],
+"sel_c": [
+"71/2026/NĐ-CP",
+"563/QĐ-BYT"
+]
+},
+{
+"id": "h4_pa_10",
+"cat": "paraphrase",
+"kind": "a",
+"base": 9.25,
+"cand": 7.5,
+"Jb": 2,
+"Jc": 1,
+"abs_b": false,
+"abs_c": false,
+"in_b": 28592,
+"in_c": 38710,
+"out_b": 724,
+"out_c": 848,
+"cites_b": [
+{
+"doc_number": "71/2026/NĐ-CP",
+"article": "Điều 13",
+"clause": "Khoản 2",
+"path": "Điều 13"
+},
+{
+"doc_number": "71/2026/NĐ-CP",
+"article": "Điều 13",
+"clause": "Khoản 1",
+"path": "Điều 13"
+},
+{
+"doc_number": "71/2026/NĐ-CP",
+"article": "Điều 4",
+"clause": "Khoản 2",
+"path": "Điều 4"
+}
+],
+"cites_c": [
+{
+"doc_number": "71/2026/NĐ-CP",
+"article": "Điều 13",
+"clause": "Khoản 1",
+"path": "Điều 13"
+},
+{
+"doc_number": "71/2026/NĐ-CP",
+"article": "Điều 13",
+"clause": "Khoản 2",
+"path": "Điều 13"
+},
+{
+"doc_number": "71/2026/NĐ-CP",
+"article": "Điều 4",
+"clause": "Khoản 2",
+"path": "Điều 4"
+}
+],
+"ans_b": "Bệnh viện sử dụng X-quang can thiệp mà không trang bị đủ phương tiện bảo hộ cá nhân có thể bị phạt 5–10 triệu đồng; cơ sở bức xạ thông thường bị phạt 2–4 triệu đồng. Mức nêu trên áp dụng cho cá nhân; với tổ chức, tiền phạt gấp đôi.",
+"ans_c": "Bệnh viện dùng thiết bị X-quang can thiệp mà không trang bị đủ áo chì, tạp dề chì cho nhân viên thì bị phạt 5–10 triệu đồng. Ở cơ sở bức xạ thông thường, mức phạt là 2–4 triệu đồng. Đây là mức phạt áp dụng cho cá nhân; với tổ chức, mức phạt gấp đôi: lần lượt 10–20 triệu và 4–8 triệu đồng.",
+"sel_b": [
+"71/2026/NĐ-CP",
+"563/QĐ-BYT"
+],
+"sel_c": [
+"71/2026/NĐ-CP",
+"563/QĐ-BYT"
+]
+},
+{
+"id": "h4_pa_11",
+"cat": "paraphrase",
+"kind": "a",
+"base": 7.0,
+"cand": 7.0,
+"Jb": 1,
+"Jc": 1,
+"abs_b": false,
+"abs_c": false,
+"in_b": 33061,
+"in_c": 43473,
+"out_b": 482,
+"out_c": 490,
+"cites_b": [
+{
+"doc_number": "13/VBHN-BXD",
+"article": "Điều 36",
+"clause": "Khoản 2",
+"path": "Điều 36"
+},
+{
+"doc_number": "13/VBHN-BXD",
+"article": "Điều 36",
+"clause": "Khoản 3",
+"path": "Điều 36"
+}
+],
+"cites_c": [
+{
+"doc_number": "13/VBHN-BXD",
+"article": "Điều 36",
+"clause": "Khoản 2",
+"path": "Điều 36"
+},
+{
+"doc_number": "13/VBHN-BXD",
+"article": "Điều 36",
+"clause": "Khoản 3",
+"path": "Điều 36"
+}
+],
+"ans_b": "Có. Hộ cận nghèo được giảm 60% tiền thuê nhà ở xã hội thuộc tài sản công; mức giảm tính cho cả hộ gia đình, không tính theo từng người.",
+"ans_c": "Có. Hộ cận nghèo thuê nhà ở xã hội thuộc tài sản công được giảm 60% tiền thuê phải nộp. Mức giảm tính cho cả hộ gia đình, không tính theo từng thành viên.",
+"sel_b": [
+"13/VBHN-BXD",
+"11/2026/QĐ-UBND"
+],
+"sel_c": [
+"13/VBHN-BXD",
+"11/2026/QĐ-UBND"
+]
+},
+{
+"id": "h4_pa_12",
+"cat": "paraphrase",
+"kind": "a",
+"base": 9.25,
+"cand": 8.5,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 41811,
+"in_c": 51595,
+"out_b": 1422,
+"out_c": 597,
+"cites_b": [
+{
+"doc_number": "11/2026/QĐ-UBND",
+"article": "Điều 10",
+"clause": "Khoản 1",
+"path": "QUY ĐỊNH CHUNG › Điều 10"
+},
+{
+"doc_number": "11/2026/QĐ-UBND",
+"article": "Điều 10",
+"clause": "Khoản 2",
+"path": "QUY ĐỊNH CHUNG › Điều 10"
+},
+{
+"doc_number": "11/2026/QĐ-UBND",
+"article": "Điều 10",
+"clause": "Khoản 3",
+"path": "QUY ĐỊNH CHUNG › Điều 10"
+}
+],
+"cites_c": [
+{
+"doc_number": "11/2026/QĐ-UBND",
+"article": "Điều 10",
+"clause": "Khoản 1",
+"path": "QUY ĐỊNH CHUNG › Điều 10"
+}
+],
+"ans_b": "Mộ xây kiên cố: 10.000.000 đồng chi phí đào, bốc, di dời; thêm 19.872.000 đồng xây mới và 3.000.000 đồng cải táng mỗi thi hài (hài cốt cải táng được 50% mức này). Nếu gia đình tự thu xếp di dời, có thể được hỗ trợ thêm về đất theo diện tích thực tế, tối đa 4 m²/mộ; mức phụ thuộc loại đất. Hỏa táng được hỗ trợ thêm 4.200.000 đồng/thi hài; gửi tro tại cơ sở lưu giữ tro cốt được hỗ trợ 600.000 đồng/cốt/năm trong 5 năm. Chùa chỉ được tính nếu là cơ sở lưu giữ tro cốt.",
+"ans_c": "Mộ xây kiên cố được bồi thường 10.000.000 đồng/mộ chi phí đào, bốc, di dời; chi phí xây mới 19.872.000 đồng/mộ và chi phí cải táng 3.000.000 đồng/thi hài (hài cốt cải táng bằng 50%). Nếu gia đình tự thu xếp di dời, có thể được hỗ trợ thêm về đất theo điều kiện và mức quy định. Hỏa táng được hỗ trợ thêm 4.200.000 đồng/thi hài; lưu giữ tro cốt tại cơ sở lưu giữ tro cốt được hỗ trợ 600.000 đồng/cốt/năm trong 5 năm. Ngữ cảnh không xác định liệu chùa đáp ứng tiêu chí cơ sở lưu giữ tro cốt.",
+"sel_b": [
+"11/2026/QĐ-UBND",
+"13/VBHN-BXD"
+],
+"sel_c": [
+"11/2026/QĐ-UBND",
+"13/VBHN-BXD"
+]
+},
+{
+"id": "h4_pa_13",
+"cat": "paraphrase",
+"kind": "a",
+"base": 7.5,
+"cand": 9.25,
+"Jb": 1,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 36051,
+"in_c": 42765,
+"out_b": 836,
+"out_c": 1009,
+"cites_b": [
+{
+"doc_number": "20/2026/TT-BTC",
+"article": "Điều 3",
+"clause": "Khoản 3",
+"path": "Điều 3"
+}
+],
+"cites_c": [
+{
+"doc_number": "20/2026/TT-BTC",
+"article": "Điều 3",
+"clause": "Khoản 3",
+"path": "Điều 3"
+},
+{
+"doc_number": "20/2026/TT-BTC",
+"article": "Điều 3",
+"clause": "",
+"path": "Điều 3"
+}
+],
+"ans_b": "Lưu: (1) hợp đồng lao động, thỏa ước lao động tập thể hoặc quy chế tài chính có quy định khoản chi đào tạo; (2) quyết định phê duyệt danh sách nhân viên được cử đi học; (3) bản sao hồ sơ đăng ký học; (4) văn bằng/chứng chỉ kết quả học tập. Nếu không có bằng hoặc chứng chỉ, thay bằng giấy xác nhận của cơ sở đào tạo hoặc danh sách nhân viên đã tham gia học.",
+"ans_c": "Hồ sơ gồm: hợp đồng lao động, thỏa ước lao động tập thể hoặc quy chế tài chính có quy định khoản chi; quyết định phê duyệt danh sách người được cử đi học; bản sao hồ sơ đăng ký học; và văn bằng, chứng chỉ xác nhận kết quả học tập. Nếu không có văn bằng, chứng chỉ, dùng giấy xác nhận của cơ sở đào tạo hoặc danh sách người lao động đã tham gia đào tạo. Khoản chi còn phải có đủ hóa đơn, chứng từ theo quy định.",
+"sel_b": [
+"20/2026/TT-BTC",
+"13/VBHN-BXD"
+],
+"sel_c": [
+"20/2026/TT-BTC",
+"13/VBHN-BXD"
+]
+},
+{
+"id": "h4_pa_15",
+"cat": "paraphrase",
+"kind": "a",
+"base": 9.25,
+"cand": 7.5,
+"Jb": 2,
+"Jc": 1,
+"abs_b": false,
+"abs_c": false,
+"in_b": 15414,
+"in_c": 19899,
+"out_b": 572,
+"out_c": 549,
+"cites_b": [
+{
+"doc_number": "1784/QĐ-BKHCN",
+"article": "Điều 22",
+"clause": "Khoản 1",
+"path": "QUY ĐỊNH CHUNG › Điều 22"
+},
+{
+"doc_number": "1784/QĐ-BKHCN",
+"article": "Điều 22",
+"clause": "Khoản 2",
+"path": "QUY ĐỊNH CHUNG › Điều 22"
+}
+],
+"cites_c": [
+{
+"doc_number": "1784/QĐ-BKHCN",
+"article": "Điều 22",
+"clause": "Khoản 1",
+"path": "QUY ĐỊNH CHUNG › Điều 22"
+},
+{
+"doc_number": "1784/QĐ-BKHCN",
+"article": "Điều 22",
+"clause": "Khoản 2",
+"path": "QUY ĐỊNH CHUNG › Điều 22"
+}
+],
+"ans_b": "Nếu đó là một đơn vị thuộc Bộ, với 6 người thì không bắt buộc phải lập Ban Thanh tra nhân dân: người đứng đầu báo cáo cấp trên việc không tổ chức. Kế toán trưởng của đơn vị không được là thành viên Ban.",
+"ans_c": "Có. Với 6 nhân viên, đơn vị thuộc diện từ 7 người trở xuống nên người đứng đầu báo cáo cấp trên việc không tổ chức Ban Thanh tra nhân dân. Kế toán trưởng không được là thành viên Ban này.",
+"sel_b": [
+"1784/QĐ-BKHCN",
+"1709/QĐ-BKHCN"
+],
+"sel_c": [
+"1784/QĐ-BKHCN",
+"1709/QĐ-BKHCN"
+]
+},
+{
+"id": "h4_pa_16",
+"cat": "paraphrase",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 15054,
+"in_c": 19897,
+"out_b": 473,
+"out_c": 486,
+"cites_b": [
+{
+"doc_number": "19/2026/QĐ-UBND",
+"article": "Điều 20",
+"clause": "Khoản 1",
+"path": "QUY ĐỊNH ĐẤU NỐI HỆ THỐNG THOÁT NƯỚC › Điều 20"
+},
+{
+"doc_number": "19/2026/QĐ-UBND",
+"article": "Điều 20",
+"clause": "Khoản 4",
+"path": "QUY ĐỊNH ĐẤU NỐI HỆ THỐNG THOÁT NƯỚC › Điều 20"
+}
+],
+"cites_c": [
+{
+"doc_number": "19/2026/QĐ-UBND",
+"article": "Điều 20",
+"clause": "Khoản 1",
+"path": "QUY ĐỊNH ĐẤU NỐI HỆ THỐNG THOÁT NƯỚC › Điều 20"
+},
+{
+"doc_number": "19/2026/QĐ-UBND",
+"article": "Điều 20",
+"clause": "Khoản 4",
+"path": "QUY ĐỊNH ĐẤU NỐI HỆ THỐNG THOÁT NƯỚC › Điều 20"
+}
+],
+"ans_b": "Hộ trong phạm vi cung cấp dịch vụ phải đề xuất thỏa thuận đấu nối trong tối đa 06 tháng kể từ ngày đường ống thu gom nước thải vận hành. Nếu muốn nối sớm, liên hệ đơn vị thoát nước.",
+"ans_c": "Nhà thuộc phạm vi cung cấp dịch vụ phải đề xuất thỏa thuận đấu nối trong tối đa 6 tháng kể từ ngày mạng lưới cống thu gom nước thải vận hành. Nếu muốn đấu nối sớm hơn, liên hệ đơn vị thoát nước.",
+"sel_b": [
+"19/2026/QĐ-UBND"
+],
+"sel_c": [
+"19/2026/QĐ-UBND"
+]
+},
+{
+"id": "h4_mh_01",
+"cat": "multi_hop",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 34496,
+"in_c": 45530,
+"out_b": 1223,
+"out_c": 1080,
+"cites_b": [
+{
+"doc_number": "49/VBHN-VPQH",
+"article": "Điều 18",
+"clause": "Khoản 5",
+"path": "Điều 18"
+},
+{
+"doc_number": "49/VBHN-VPQH",
+"article": "Điều 18",
+"clause": "Khoản 2",
+"path": "Điều 18"
+},
+{
+"doc_number": "49/VBHN-VPQH",
+"article": "Điều 18",
+"clause": "Khoản 3",
+"path": "Điều 18"
+},
+{
+"doc_number": "49/VBHN-VPQH",
+"article": "Điều 18",
+"clause": "Khoản 4",
+"path": "Điều 18"
+}
+],
+"cites_c": [
+{
+"doc_number": "49/VBHN-VPQH",
+"article": "Điều 18",
+"clause": "Khoản 5",
+"path": "Điều 18"
+},
+{
+"doc_number": "49/VBHN-VPQH",
+"article": "Điều 18",
+"clause": "Khoản 2",
+"path": "Điều 18"
+},
+{
+"doc_number": "49/VBHN-VPQH",
+"article": "Điều 18",
+"clause": "Khoản 3",
+"path": "Điều 18"
+},
+{
+"doc_number": "49/VBHN-VPQH",
+"article": "Điều 18",
+"clause": "Khoản 4",
+"path": "Điều 18"
+}
+],
+"ans_b": "Pano tuyên truyền chính trị phải không che khuất báo hiệu, không cản tầm nhìn, không ảnh hưởng đến khai thác, bảo trì đường bộ, công trình và an toàn giao thông; phải lắp đặt bền vững, an toàn, được thiết kế, thẩm định và xây dựng theo quy định. Cần có chấp thuận bằng văn bản của cơ quan quản lý đường bộ về vị trí, quy mô, kích thước và phương án thi công. Khi có yêu cầu tháo dỡ, không được bồi thường; việc tháo dỡ không được làm ảnh hưởng đến kết cấu hạ tầng đường bộ.",
+"ans_c": "Phải bảo đảm không che khuất báo hiệu, không cản tầm nhìn, không ảnh hưởng việc quản lý, khai thác, bảo trì đường bộ, an toàn công trình và giao thông; pano phải bền vững, an toàn, được thiết kế, thẩm định, xây dựng theo quy định liên quan. Phải được cơ quan quản lý đường bộ chấp thuận bằng văn bản về vị trí, quy mô, kích thước và phương án thi công. Khi có yêu cầu tháo dỡ, không được làm ảnh hưởng kết cấu hạ tầng và không được bồi thường.",
+"sel_b": [
+"49/VBHN-VPQH",
+"11/2026/QĐ-UBND"
+],
+"sel_c": [
+"49/VBHN-VPQH",
+"11/2026/QĐ-UBND"
+]
+},
+{
+"id": "h4_mh_02",
+"cat": "multi_hop",
+"kind": "a",
+"base": 6.4,
+"cand": 6.4,
+"Jb": 1,
+"Jc": 1,
+"abs_b": false,
+"abs_c": false,
+"in_b": 19827,
+"in_c": 27696,
+"out_b": 967,
+"out_c": 793,
+"cites_b": [
+{
+"doc_number": "28/VBHN-VPQH",
+"article": "Điều 10",
+"clause": "Khoản 1",
+"path": "Điều 10"
+},
+{
+"doc_number": "28/VBHN-VPQH",
+"article": "Điều 11a",
+"clause": "Khoản 2",
+"path": "Điều 11a"
+},
+{
+"doc_number": "28/VBHN-VPQH",
+"article": "Điều 10",
+"clause": "Khoản 3",
+"path": "Điều 10"
+}
+],
+"cites_c": [
+{
+"doc_number": "28/VBHN-VPQH",
+"article": "Điều 10",
+"clause": "Khoản 1",
+"path": "Điều 10"
+},
+{
+"doc_number": "28/VBHN-VPQH",
+"article": "Điều 11a",
+"clause": "Khoản 2",
+"path": "Điều 11a"
+},
+{
+"doc_number": "28/VBHN-VPQH",
+"article": "Điều 10",
+"clause": "Khoản 3",
+"path": "Điều 10"
+}
+],
+"ans_b": "Bạn có thể rút toàn bộ khiếu nại bất cứ lúc nào trong quá trình giải quyết, bằng đơn rút khiếu nại hoặc biên bản ghi nhận ý kiến khi làm việc với người giải quyết khiếu nại hoặc người xác minh. Văn bản phải có chữ ký hoặc điểm chỉ và gửi người có thẩm quyền giải quyết. Cơ quan sẽ đình chỉ giải quyết khiếu nại. Nội dung đã rút không được xem xét, giải quyết lại, trừ khi có căn cứ bạn bị ép buộc hoặc đe dọa khi rút.",
+"ans_c": "Nộp đơn rút khiếu nại hoặc lập biên bản ghi nhận ý kiến khi làm việc với người giải quyết khiếu nại hay người xác minh; phải ký hoặc điểm chỉ và gửi người có thẩm quyền. Rút toàn bộ thì cơ quan đình chỉ giải quyết. Nội dung đã rút không được xem xét lại, trừ khi có căn cứ cho rằng việc rút do bị ép buộc hoặc đe dọa.",
+"sel_b": [
+"28/VBHN-VPQH",
+"29/VBHN-VPQH"
+],
+"sel_c": [
+"28/VBHN-VPQH",
+"29/VBHN-VPQH"
+]
+},
+{
+"id": "h4_mh_03",
+"cat": "multi_hop",
+"kind": "a",
+"base": 5.5,
+"cand": 9.25,
+"Jb": 1,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 15431,
+"in_c": 30175,
+"out_b": 553,
+"out_c": 661,
+"cites_b": [
+{
+"doc_number": "28/VBHN-VPQH",
+"article": "Điều 11",
+"clause": "Khoản 5",
+"path": "Điều 11"
+}
+],
+"cites_c": [
+{
+"doc_number": "28/VBHN-VPQH",
+"article": "Điều 8",
+"clause": "Khoản 2",
+"path": "Điều 8"
+},
+{
+"doc_number": "28/VBHN-VPQH",
+"article": "Điều 11",
+"clause": "Khoản 5",
+"path": "Điều 11"
+},
+{
+"doc_number": "28/VBHN-VPQH",
+"article": "Điều 27",
+"clause": "",
+"path": "Điều 27"
+}
+],
+"ans_b": "Không. Đơn khiếu nại không có chữ ký hoặc điểm chỉ thuộc trường hợp không được thụ lý giải quyết. Nếu bạn nộp đơn hợp lệ, cơ quan có thẩm quyền phải thụ lý và thông báo cho bạn trong 7 ngày làm việc kể từ ngày nhận đơn.",
+"ans_c": "Không. Đơn khiếu nại phải có chữ ký hoặc điểm chỉ; đơn thiếu cả hai thuộc trường hợp không được thụ lý. Nếu đơn hợp lệ, thuộc thẩm quyền và không thuộc trường hợp bị loại trừ, phải thụ lý trong 07 ngày làm việc từ khi nhận đơn và thông báo bằng văn bản cho bạn biết.",
+"sel_b": [
+"28/VBHN-VPQH",
+"29/VBHN-VPQH"
+],
+"sel_c": [
+"28/VBHN-VPQH",
+"29/VBHN-VPQH",
+"780/QĐ-UBND"
+]
+},
+{
+"id": "h4_mh_04",
+"cat": "multi_hop",
+"kind": "a",
+"base": 7.125,
+"cand": 7.125,
+"Jb": 1,
+"Jc": 1,
+"abs_b": false,
+"abs_c": false,
+"in_b": 19655,
+"in_c": 28116,
+"out_b": 961,
+"out_c": 831,
+"cites_b": [
+{
+"doc_number": "29/VBHN-VPQH",
+"article": "Điều 33",
+"clause": "Khoản 2",
+"path": "Điều 33"
+},
+{
+"doc_number": "29/VBHN-VPQH",
+"article": "Điều 34",
+"clause": "Khoản 3",
+"path": "Điều 34"
+},
+{
+"doc_number": "29/VBHN-VPQH",
+"article": "Điều 33",
+"clause": "Khoản 3",
+"path": "Điều 33"
+}
+],
+"cites_c": [
+{
+"doc_number": "29/VBHN-VPQH",
+"article": "Điều 33",
+"clause": "Khoản 2",
+"path": "Điều 33"
+},
+{
+"doc_number": "29/VBHN-VPQH",
+"article": "Điều 34",
+"clause": "Khoản 3",
+"path": "Điều 34"
+},
+{
+"doc_number": "29/VBHN-VPQH",
+"article": "Điều 33",
+"clause": "Khoản 3",
+"path": "Điều 33"
+}
+],
+"ans_b": "Một người trong năm người rút tố cáo thì vụ việc vẫn tiếp tục được giải quyết. Nếu tất cả rút toàn bộ nội dung, người giải quyết ra quyết định đình chỉ, trừ khi hành vi có dấu hiệu vi phạm pháp luật, có căn cứ việc rút do bị đe dọa hoặc mua chuộc, hoặc có việc lợi dụng tố cáo để vu khống, xúc phạm, gây thiệt hại; khi đó vẫn phải giải quyết tiếp.",
+"ans_c": "Một người xin rút thì vụ việc vẫn tiếp tục được giải quyết. Nếu cả năm người rút toàn bộ nội dung, người giải quyết ra quyết định đình chỉ. Tuy nhiên, vẫn phải giải quyết nếu hành vi bị tố cáo có dấu hiệu vi phạm pháp luật, việc rút do bị đe dọa hoặc mua chuộc, hoặc có căn cứ người tố cáo lợi dụng việc tố cáo để vu khống, xúc phạm hay gây thiệt hại.",
+"sel_b": [
+"29/VBHN-VPQH",
+"28/VBHN-VPQH"
+],
+"sel_c": [
+"29/VBHN-VPQH",
+"28/VBHN-VPQH"
+]
+},
+{
+"id": "h4_mh_05",
+"cat": "multi_hop",
+"kind": "a",
+"base": 8.875,
+"cand": 8.875,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 27828,
+"in_c": 35724,
+"out_b": 1114,
+"out_c": 1256,
+"cites_b": [
+{
+"doc_number": "29/VBHN-VPQH",
+"article": "Điều 47",
+"clause": "Khoản 3",
+"path": "Điều 47"
+},
+{
+"doc_number": "29/VBHN-VPQH",
+"article": "Điều 50",
+"clause": "Khoản 3",
+"path": "Điều 50"
+},
+{
+"doc_number": "29/VBHN-VPQH",
+"article": "Điều 50",
+"clause": "Khoản 2",
+"path": "Điều 50"
+}
+],
+"cites_c": [
+{
+"doc_number": "29/VBHN-VPQH",
+"article": "Điều 50",
+"clause": "Khoản 3",
+"path": "Điều 50"
+},
+{
+"doc_number": "29/VBHN-VPQH",
+"article": "Điều 47",
+"clause": "Khoản 3",
+"path": "Điều 47"
+},
+{
+"doc_number": "29/VBHN-VPQH",
+"article": "Điều 50",
+"clause": "Khoản 2",
+"path": "Điều 50"
+},
+{
+"doc_number": "29/VBHN-VPQH",
+"article": "Điều 49",
+"clause": "Khoản 3",
+"path": "Điều 49"
+}
+],
+"ans_b": "Có. Nếu tính mạng đang bị xâm hại hoặc có nguy cơ bị xâm hại ngay tức khắc do việc tố cáo, người tố cáo có thể gọi điện đề nghị người giải quyết tố cáo áp dụng biện pháp bảo vệ ngay; sau đó phải thể hiện đề nghị bằng văn bản. Văn bản cần ghi ngày tháng năm; họ tên, địa chỉ người tố cáo và người cần bảo vệ; lý do, nội dung đề nghị; chữ ký hoặc điểm chỉ. Căn cứ: khoản 3 Điều 47 và Điều 50 Luật Tố cáo.",
+"ans_c": "Có. Khi tính mạng đang bị đe dọa do tố cáo, người tố cáo có thể gọi điện cho người giải quyết tố cáo đề nghị áp dụng biện pháp bảo vệ ngay; sau đó phải thể hiện đề nghị bằng văn bản. Căn cứ là nguy cơ tính mạng bị xâm hại ngay tức khắc do việc tố cáo. Văn bản cần ghi ngày đề nghị; họ tên, địa chỉ người tố cáo và người cần bảo vệ; lý do, nội dung đề nghị; chữ ký hoặc điểm chỉ. [Bảo vệ tính mạng do Công an chủ trì.]",
+"sel_b": [
+"29/VBHN-VPQH",
+"11/2026/QĐ-UBND"
+],
+"sel_c": [
+"29/VBHN-VPQH",
+"11/2026/QĐ-UBND"
+]
+},
+{
+"id": "h4_mh_06",
+"cat": "multi_hop",
+"kind": "a",
+"base": 8.75,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 16200,
+"in_c": 22596,
+"out_b": 757,
+"out_c": 739,
+"cites_b": [
+{
+"doc_number": "48/VBHN-VPQH",
+"article": "Điều 15",
+"clause": "Khoản 1",
+"path": "Điều 15"
+},
+{
+"doc_number": "48/VBHN-VPQH",
+"article": "Điều 18",
+"clause": "Khoản 2",
+"path": "Điều 18"
+}
+],
+"cites_c": [
+{
+"doc_number": "48/VBHN-VPQH",
+"article": "Điều 15",
+"clause": "Khoản 1",
+"path": "Điều 15"
+},
+{
+"doc_number": "48/VBHN-VPQH",
+"article": "Điều 15",
+"clause": "Khoản 4",
+"path": "Điều 15"
+},
+{
+"doc_number": "48/VBHN-VPQH",
+"article": "Điều 18",
+"clause": "Khoản 2",
+"path": "Điều 18"
+}
+],
+"ans_b": "Có. Là người quản lý doanh nghiệp tư nhân quy mô vừa, ông thuộc diện phải bồi dưỡng kiến thức quốc phòng và an ninh. Khi đi học, doanh nghiệp bảo đảm nguyên lương, phụ cấp, phương tiện hoặc tiền tàu xe một lượt đi về và tiền ăn; ngân sách nhà nước bảo đảm chi phí bồi dưỡng, cùng nơi nghỉ nếu học xa nơi cư trú.",
+"ans_c": "Có. Nếu bạn là người Việt Nam quản lý một doanh nghiệp tư nhân quy mô vừa, bạn thuộc diện phải bồi dưỡng. Doanh nghiệp bảo đảm nguyên lương, phụ cấp, phương tiện hoặc tiền tàu xe khứ hồi và tiền ăn; ngân sách nhà nước bảo đảm chi phí lớp bồi dưỡng và nơi nghỉ nếu bạn ở xa nơi cư trú.",
+"sel_b": [
+"48/VBHN-VPQH",
+"17/2026/TT-BQP"
+],
+"sel_c": [
+"48/VBHN-VPQH",
+"17/2026/TT-BQP"
+]
+},
+{
+"id": "h4_mh_07",
+"cat": "multi_hop",
+"kind": "a",
+"base": 8.5,
+"cand": 6.75,
+"Jb": 2,
+"Jc": 1,
+"abs_b": false,
+"abs_c": false,
+"in_b": 29284,
+"in_c": 40003,
+"out_b": 867,
+"out_c": 1020,
+"cites_b": [
+{
+"doc_number": "33/VBHN-VPQH",
+"article": "Điều 52",
+"clause": "Khoản 1",
+"path": "Điều 52"
+},
+{
+"doc_number": "33/VBHN-VPQH",
+"article": "Điều 52",
+"clause": "Khoản 3",
+"path": "Điều 52"
+},
+{
+"doc_number": "33/VBHN-VPQH",
+"article": "Điều 55",
+"clause": "Khoản 1",
+"path": "Điều 55"
+}
+],
+"cites_c": [
+{
+"doc_number": "33/VBHN-VPQH",
+"article": "Điều 52",
+"clause": "Khoản 1",
+"path": "Điều 52"
+},
+{
+"doc_number": "33/VBHN-VPQH",
+"article": "Điều 52",
+"clause": "Khoản 2",
+"path": "Điều 52"
+},
+{
+"doc_number": "33/VBHN-VPQH",
+"article": "Điều 52",
+"clause": "Khoản 3",
+"path": "Điều 52"
+},
+{
+"doc_number": "33/VBHN-VPQH",
+"article": "Điều 55",
+"clause": "Khoản 1",
+"path": "Điều 55"
+}
+],
+"ans_b": "Theo quy hoạch chi tiết, mốc gồm chỉ giới đường đỏ, chỉ giới xây dựng, cốt xây dựng và ranh giới khu vực cấm xây dựng. Hồ sơ cắm mốc được cơ quan chuyên môn về quy hoạch đô thị và nông thôn cấp tỉnh hoặc cấp xã, hoặc cơ quan/tổ chức quản lý khu chức năng lưu giữ. Bạn có quyền yêu cầu họ cung cấp thông tin liên quan đến mốc giới và thông tin quy hoạch đã được phê duyệt. Các điều khoản nêu loại mốc và nơi lưu hồ sơ nhưng không xác định tọa độ lộ giới trước nhà bạn; cần tra hồ sơ cụ thể.",
+"ans_c": "Theo quy hoạch chi tiết, cắm mốc chỉ giới đường đỏ, chỉ giới xây dựng, cốt xây dựng và ranh giới khu vực cấm xây dựng; việc cắm mốc có thể thực hiện ngoài thực địa hoặc bằng công nghệ thông tin. Hồ sơ đã duyệt do cơ quan chuyên môn về quy hoạch thuộc UBND cấp tỉnh/cấp xã hoặc cơ quan, tổ chức quản lý khu chức năng lưu giữ. Cá nhân có quyền yêu cầu cung cấp thông tin về mốc giới và quy hoạch đã duyệt. Không có dữ liệu địa điểm hay hồ sơ cụ thể để xác định chính xác mốc trước nhà bạn.",
+"sel_b": [
+"33/VBHN-VPQH",
+"49/VBHN-VPQH"
+],
+"sel_c": [
+"33/VBHN-VPQH",
+"49/VBHN-VPQH"
+]
+},
+{
+"id": "h4_mh_08",
+"cat": "multi_hop",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 27292,
+"in_c": 34023,
+"out_b": 463,
+"out_c": 428,
+"cites_b": [
+{
+"doc_number": "76/2026/NĐ-CP",
+"article": "Điều 4",
+"clause": "Khoản 4",
+"path": "Điều 4"
+},
+{
+"doc_number": "76/2026/NĐ-CP",
+"article": "Điều 4",
+"clause": "Khoản 5",
+"path": "Điều 4"
+}
+],
+"cites_c": [
+{
+"doc_number": "76/2026/NĐ-CP",
+"article": "Điều 4",
+"clause": "Khoản 4",
+"path": "Điều 4"
+},
+{
+"doc_number": "76/2026/NĐ-CP",
+"article": "Điều 4",
+"clause": "Khoản 5",
+"path": "Điều 4"
+}
+],
+"ans_b": "Nhà xuất bản có thể bị tước quyền sử dụng giấy phép hoạt động từ 03 đến 06 tháng. Biện pháp khắc phục là buộc tháo dỡ, sửa đổi, thay thế hoặc đính chính cuốn sách; nếu không thực hiện thì buộc tiêu hủy.",
+"ans_c": "Có thể bị tước quyền sử dụng giấy phép hoạt động từ 03 đến 06 tháng. Biện pháp khắc phục hậu quả: buộc tháo dỡ, sửa đổi, thay thế hoặc đính chính tác phẩm; nếu không thực hiện thì buộc tiêu hủy.",
+"sel_b": [
+"76/2026/NĐ-CP",
+"71/2026/NĐ-CP"
+],
+"sel_c": [
+"76/2026/NĐ-CP",
+"71/2026/NĐ-CP"
+]
+},
+{
+"id": "h4_mh_09",
+"cat": "multi_hop",
+"kind": "a",
+"base": 6.583,
+"cand": 8.75,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 29753,
+"in_c": 39030,
+"out_b": 501,
+"out_c": 366,
+"cites_b": [
+{
+"doc_number": "11/2026/QĐ-UBND",
+"article": "Điều 23",
+"clause": "",
+"path": "QUY ĐỊNH CHUNG › Điều 23"
+}
+],
+"cites_c": [
+{
+"doc_number": "11/2026/QĐ-UBND",
+"article": "Điều 23",
+"clause": "",
+"path": "QUY ĐỊNH CHUNG › Điều 23"
+},
+{
+"doc_number": "11/2026/QĐ-UBND",
+"article": "Điều 22",
+"clause": "Khoản 3",
+"path": "QUY ĐỊNH CHUNG › Điều 22"
+}
+],
+"ans_b": "Ngoài tiền bồi thường, hỗ trợ về đất bằng tiền, hộ đủ điều kiện hỗ trợ tái định cư được nhận thêm khoản tự lo chỗ ở bằng 5% giá trị bồi thường, hỗ trợ về đất ở. Nếu chọn căn hộ tái định cư, suất tối thiểu là 30 m².",
+"ans_c": "Được hỗ trợ thêm bằng tiền bằng 5% giá trị bồi thường, hỗ trợ về đất ở. Nếu chọn căn hộ tái định cư, suất tối thiểu là 30 m².",
+"sel_b": [
+"11/2026/QĐ-UBND",
+"13/VBHN-BXD"
+],
+"sel_c": [
+"11/2026/QĐ-UBND",
+"13/VBHN-BXD"
+]
+},
+{
+"id": "h4_mh_10",
+"cat": "multi_hop",
+"kind": "a",
+"base": 5.667,
+"cand": 8.75,
+"Jb": 1,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 21261,
+"in_c": 26746,
+"out_b": 659,
+"out_c": 931,
+"cites_b": [
+{
+"doc_number": "26/2026/QĐ-UBND",
+"article": "Điều 20",
+"clause": "Khoản 3",
+"path": "QUY ĐỊNH CHUNG › Điều 20"
+},
+{
+"doc_number": "26/2026/QĐ-UBND",
+"article": "Điều 17",
+"clause": "Khoản 3",
+"path": "QUY ĐỊNH CHUNG › Điều 17"
+}
+],
+"cites_c": [
+{
+"doc_number": "26/2026/QĐ-UBND",
+"article": "Điều 21",
+"clause": "Khoản 5",
+"path": "QUY ĐỊNH CHUNG › Điều 21"
+},
+{
+"doc_number": "26/2026/QĐ-UBND",
+"article": "Điều 20",
+"clause": "Khoản 3",
+"path": "QUY ĐỊNH CHUNG › Điều 20"
+},
+{
+"doc_number": "26/2026/QĐ-UBND",
+"article": "Điều 17",
+"clause": "Khoản 3",
+"path": "QUY ĐỊNH CHUNG › Điều 17"
+}
+],
+"ans_b": "Người dùng cần báo ngay cho cán bộ kỹ thuật của cơ quan quản lý, vận hành. Với sự cố nghiêm trọng, cơ quan quản lý, vận hành phải báo cáo lãnh đạo trong vòng 24 giờ kể từ khi phát hiện. Nếu vượt quá khả năng tự xử lý, phải thông báo VNCERT để phối hợp ngăn chặn, khắc phục.",
+"ans_c": "Người dùng phải báo cho cán bộ kỹ thuật tại cơ quan để được hướng dẫn, hỗ trợ xử lý tại chỗ; đồng thời, Điều 20 yêu cầu thông báo ngay cho cán bộ kỹ thuật của cơ quan quản lý, vận hành. Với sự cố nghiêm trọng, cơ quan quản lý, vận hành lập báo cáo trong 24 giờ kể từ khi phát hiện. Nếu vượt khả năng tự xử lý, thông báo VNCERT phối hợp khắc phục.",
+"sel_b": [
+"26/2026/QĐ-UBND",
+"422/QĐ-TTg"
+],
+"sel_c": [
+"26/2026/QĐ-UBND",
+"422/QĐ-TTg"
+]
+},
+{
+"id": "h4_mh_11",
+"cat": "multi_hop",
+"kind": "a",
+"base": 1.0,
+"cand": 1.0,
+"Jb": null,
+"Jc": null,
+"abs_b": true,
+"abs_c": true,
+"in_b": 11404,
+"in_c": 13992,
+"out_b": 349,
+"out_c": 373,
+"cites_b": [],
+"cites_c": [],
+"ans_b": "Công ty cần chủ động kiểm soát nội dung quảng cáo và cân nhắc việc hợp tác với người có ảnh hưởng vi phạm pháp luật. Ngữ cảnh không nêu cơ quan nào có thể công bố danh sách những người này.",
+"ans_c": "Công ty nên cân nhắc việc hợp tác với người có ảnh hưởng đã vi phạm pháp luật. Các khối ngữ cảnh được cung cấp không nêu cơ quan nào có thể công bố danh sách những người này, nên chưa đủ căn cứ để trả lời phần đó.",
+"sel_b": [
+"423/QĐ-BVHTTDL"
+],
+"sel_c": [
+"423/QĐ-BVHTTDL"
+]
+},
+{
+"id": "h4_mh_12",
+"cat": "multi_hop",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 19329,
+"in_c": 22704,
+"out_b": 571,
+"out_c": 817,
+"cites_b": [
+{
+"doc_number": "17/2026/TT-BQP",
+"article": "Điều 3",
+"clause": "Khoản 2",
+"path": "Điều 3"
+},
+{
+"doc_number": "17/2026/TT-BQP",
+"article": "Điều 9",
+"clause": "",
+"path": "Điều 9"
+}
+],
+"cites_c": [
+{
+"doc_number": "17/2026/TT-BQP",
+"article": "Điều 3",
+"clause": "Khoản 2",
+"path": "Điều 3"
+},
+{
+"doc_number": "17/2026/TT-BQP",
+"article": "Điều 9",
+"clause": "",
+"path": "Điều 9"
+}
+],
+"ans_b": "Dừng chi trả tiền an điều dưỡng năm 2026 nếu chưa chi; nếu đã chi trước khi quyết định kỷ luật có hiệu lực thì thu hồi và nộp ngân sách nhà nước. Quy định này áp dụng cho giai đoạn trước khi Thông tư có hiệu lực.",
+"ans_c": "Quyết định có hiệu lực trong Quý I/2026 nên nếu tiền chưa chi thì dừng chi trả; nếu đã chi trước ngày quyết định có hiệu lực thì thu hồi và nộp ngân sách nhà nước. Quy định chuyển tiếp áp dụng cho giai đoạn trước khi Thông tư có hiệu lực.",
+"sel_b": [
+"17/2026/TT-BQP"
+],
+"sel_c": [
+"17/2026/TT-BQP"
+]
+},
+{
+"id": "h4_mh_13",
+"cat": "multi_hop",
+"kind": "a",
+"base": 7.917,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 18552,
+"in_c": 21345,
+"out_b": 589,
+"out_c": 874,
+"cites_b": [
+{
+"doc_number": "20/2026/QĐ-UBND",
+"article": "Điều 5",
+"clause": "Khoản 1",
+"path": "QUY ĐỊNH CHUNG › Điều 5"
+},
+{
+"doc_number": "20/2026/QĐ-UBND",
+"article": "Điều 5",
+"clause": "Khoản 2",
+"path": "QUY ĐỊNH CHUNG › Điều 5"
+}
+],
+"cites_c": [
+{
+"doc_number": "20/2026/QĐ-UBND",
+"article": "Điều 5",
+"clause": "Khoản 1",
+"path": "QUY ĐỊNH CHUNG › Điều 5"
+},
+{
+"doc_number": "20/2026/QĐ-UBND",
+"article": "Điều 9",
+"clause": "Khoản 2",
+"path": "QUY ĐỊNH CHUNG › Điều 9"
+},
+{
+"doc_number": "20/2026/QĐ-UBND",
+"article": "Điều 5",
+"clause": "Khoản 2",
+"path": "QUY ĐỊNH CHUNG › Điều 5"
+}
+],
+"ans_b": "Kiểm tra đột xuất được tiến hành khi có dấu hiệu vi phạm pháp luật, theo yêu cầu quản lý nhà nước hoặc theo quyết định của cơ quan có thẩm quyền. Có thể kiểm tra gián tiếp qua hồ sơ, tài liệu và dữ liệu điện tử nếu thu thập đủ thông tin mà không cần kiểm tra trực tiếp.",
+"ans_c": "Kiểm tra đột xuất được tiến hành khi có dấu hiệu vi phạm pháp luật, theo yêu cầu quản lý nhà nước hoặc quyết định của cơ quan có thẩm quyền; quyết định kiểm tra cũng có thể căn cứ vào sự cố, sự kiện bất thường hoặc yêu cầu, đề nghị, chỉ đạo của cơ quan có thẩm quyền. Có thể chỉ kiểm tra qua hồ sơ, tài liệu, dữ liệu điện tử nếu thu thập đủ thông tin mà không cần kiểm tra trực tiếp.",
+"sel_b": [
+"20/2026/QĐ-UBND",
+"78/KH-UBND"
+],
+"sel_c": [
+"20/2026/QĐ-UBND",
+"78/KH-UBND"
+]
+},
+{
+"id": "h4_mh_14",
+"cat": "multi_hop",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 14030,
+"in_c": 33240,
+"out_b": 944,
+"out_c": 915,
+"cites_b": [
+{
+"doc_number": "73/2026/NĐ-CP",
+"article": "Điều 33",
+"clause": "Khoản 2",
+"path": "Điều 33"
+},
+{
+"doc_number": "73/2026/NĐ-CP",
+"article": "Điều 10",
+"clause": "Khoản 1",
+"path": "Điều 10"
+}
+],
+"cites_c": [
+{
+"doc_number": "73/2026/NĐ-CP",
+"article": "Điều 33",
+"clause": "Khoản 2",
+"path": "Điều 33"
+},
+{
+"doc_number": "73/2026/NĐ-CP",
+"article": "Điều 10",
+"clause": "Khoản 1",
+"path": "Điều 10"
+}
+],
+"ans_b": "Sau khi HĐND phê chuẩn quyết toán, kết dư cấp tỉnh trước hết dùng trả nợ gốc và lãi các khoản vay chưa bố trí đủ nguồn trong năm xử lý. Phần còn lại: 50% vào quỹ dự trữ tài chính cùng cấp, 50% thu ngân sách năm sau; nếu quỹ đã đạt 25% dự toán chi hằng năm thì toàn bộ phần còn lại vào thu ngân sách năm sau. Chủ tài khoản quỹ là Chủ tịch UBND tỉnh hoặc người được ủy quyền là Giám đốc Sở Tài chính.",
+"ans_c": "Kết dư cấp tỉnh trước hết dùng trả nợ gốc và lãi các khoản vay chưa đủ nguồn chi trong năm xử lý. Phần còn lại: 50% vào quỹ dự trữ tài chính cùng cấp, 50% vào thu ngân sách năm sau; nếu quỹ đã đạt mức 25% dự toán chi hằng năm thì toàn bộ phần còn lại vào thu ngân sách năm sau. Chủ tài khoản quỹ là Chủ tịch UBND cấp tỉnh hoặc người được ủy quyền là Giám đốc Sở Tài chính.",
+"sel_b": [
+"73/2026/NĐ-CP"
+],
+"sel_c": [
+"73/2026/NĐ-CP",
+"75/2026/NĐ-CP"
+]
+},
+{
+"id": "h4_mh_15",
+"cat": "multi_hop",
+"kind": "a",
+"base": 8.75,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 28328,
+"in_c": 36040,
+"out_b": 1078,
+"out_c": 1067,
+"cites_b": [
+{
+"doc_number": "75/2026/NĐ-CP",
+"article": "Điều 5",
+"clause": "",
+"path": "Điều 5"
+},
+{
+"doc_number": "75/2026/NĐ-CP",
+"article": "Điều 5",
+"clause": "Khoản 2",
+"path": "Điều 5"
+},
+{
+"doc_number": "75/2026/NĐ-CP",
+"article": "Điều 6",
+"clause": "Khoản 1",
+"path": "Điều 6"
+}
+],
+"cites_c": [
+{
+"doc_number": "75/2026/NĐ-CP",
+"article": "Điều 5",
+"clause": "Khoản 1",
+"path": "Điều 5"
+},
+{
+"doc_number": "75/2026/NĐ-CP",
+"article": "Điều 5",
+"clause": "Khoản 2",
+"path": "Điều 5"
+},
+{
+"doc_number": "75/2026/NĐ-CP",
+"article": "Điều 6",
+"clause": "Khoản 1",
+"path": "Điều 6"
+}
+],
+"ans_b": "Gồm nguồn ngân sách nhà nước cấp chi quản lý hành chính và các nguồn thu hợp pháp. Phần ngân sách nhà nước gồm khoán quỹ tiền lương, khoán chi hoạt động thường xuyên và các khoản chi nghiệp vụ đặc thù thường xuyên đủ điều kiện. Quỹ lương khoán tính theo biên chế được giao, trên cơ sở vị trí việc làm và cơ cấu ngạch công chức; gồm lương, phụ cấp và các khoản đóng góp theo quy định.",
+"ans_c": "Kinh phí gồm ngân sách nhà nước cấp chi quản lý hành chính và các nguồn thu hợp pháp khác, trừ trường hợp pháp luật quy định khác. Phần ngân sách cấp gồm khoán quỹ tiền lương, khoán chi hoạt động thường xuyên và các khoản chi nghiệp vụ đặc thù thường xuyên đã có dự toán chi tiết, chính sách, chế độ, tiêu chuẩn, định mức. Quỹ lương khoán tính theo biên chế được giao trên cơ sở vị trí việc làm và cơ cấu ngạch công chức; gồm lương ngạch, bậc, chức vụ, phụ cấp lương và các khoản đóng góp theo quy định.",
+"sel_b": [
+"75/2026/NĐ-CP",
+"73/2026/NĐ-CP"
+],
+"sel_c": [
+"75/2026/NĐ-CP",
+"73/2026/NĐ-CP"
+]
+},
+{
+"id": "h4_mh_16",
+"cat": "multi_hop",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 33421,
+"in_c": 34236,
+"out_b": 590,
+"out_c": 567,
+"cites_b": [
+{
+"doc_number": "10/VBHN-BYT",
+"article": "Điều 1",
+"clause": "Khoản 12",
+"path": "Điều 1"
+},
+{
+"doc_number": "10/VBHN-BYT",
+"article": "Điều 2",
+"clause": "Khoản 12",
+"path": "Điều 2"
+}
+],
+"cites_c": [
+{
+"doc_number": "10/VBHN-BYT",
+"article": "Điều 1",
+"clause": "Khoản 12",
+"path": "Điều 1"
+},
+{
+"doc_number": "10/VBHN-BYT",
+"article": "Điều 2",
+"clause": "Khoản 12",
+"path": "Điều 2"
+}
+],
+"ans_b": "Cục Quản lý Khám, chữa bệnh thành lập đoàn thẩm định cấp mới cho bệnh viện tư nhân trong giai đoạn chuyển tiếp, trừ bệnh viện y học cổ truyền tư nhân. Với bệnh viện y học cổ truyền tư nhân, việc này thuộc Cục Quản lý Y, Dược cổ truyền. Giai đoạn chuyển tiếp kết thúc trước ngày 01/01/2027.",
+"ans_c": "Bệnh viện tư nhân: Cục Quản lý Khám, chữa bệnh thành lập đoàn thẩm định cấp mới trong giai đoạn chuyển tiếp đến trước 01/01/2027. Bệnh viện y học cổ truyền tư nhân: Cục Quản lý Y, Dược cổ truyền thực hiện việc này, trong giai đoạn từ 01/01/2024 đến trước 01/01/2027.",
+"sel_b": [
+"10/VBHN-BYT",
+"658/QĐ-BYT"
+],
+"sel_c": [
+"10/VBHN-BYT",
+"658/QĐ-BYT"
+]
+},
+{
+"id": "h4_md_01",
+"cat": "multi_doc",
+"kind": "a",
+"base": 7.0,
+"cand": 7.0,
+"Jb": 1,
+"Jc": 1,
+"abs_b": false,
+"abs_c": false,
+"in_b": 24124,
+"in_c": 25263,
+"out_b": 541,
+"out_c": 616,
+"cites_b": [
+{
+"doc_number": "658/QĐ-BYT",
+"article": "Điều 1",
+"clause": "",
+"path": "DANH MỤC THỦ TỤC HÀNH CHÍNH › 1",
+"appendix": "DANH MỤC THỦ TỤC HÀNH CHÍNH",
+"section": "1",
+"row": "STT 1"
+},
+{
+"doc_number": "10/VBHN-BYT",
+"article": "Điều 2a",
+"clause": "",
+"path": "Điều 2a"
+},
+{
+"doc_number": "658/QĐ-BYT",
+"article": "Điều 1",
+"clause": "",
+"path": "DANH MỤC THỦ TỤC HÀNH CHÍNH › 1",
+"appendix": "DANH MỤC THỦ TỤC HÀNH CHÍNH",
+"section": "1"
+}
+],
+"cites_c": [
+{
+"doc_number": "658/QĐ-BYT",
+"article": "Điều 1",
+"clause": "",
+"path": "DANH MỤC THỦ TỤC HÀNH CHÍNH › 1",
+"appendix": "DANH MỤC THỦ TỤC HÀNH CHÍNH",
+"section": "1",
+"row": "STT 1"
+},
+{
+"doc_number": "10/VBHN-BYT",
+"article": "Điều 2a",
+"clause": "",
+"path": "Điều 2a"
+},
+{
+"doc_number": "658/QĐ-BYT",
+"article": "Điều 1",
+"clause": "",
+"path": "DANH MỤC THỦ TỤC HÀNH CHÍNH › 1",
+"appendix": "DANH MỤC THỦ TỤC HÀNH CHÍNH",
+"section": "1"
+}
+],
+"ans_b": "Hồ sơ nộp cho Cục Quản lý Khám, chữa bệnh. Đoàn thẩm định do Cục Bà mẹ và Trẻ em lập. Nếu cần thẩm định thực tế, biên bản phải được lập trong 60 ngày kể từ ngày nhận đủ hồ sơ.",
+"ans_c": "Nộp hồ sơ cho Cục Bà mẹ và Trẻ em thuộc Bộ Y tế. Cục này được phân cấp thành lập đoàn thẩm định đối với cơ sở trực thuộc Bộ Y tế thực hiện kỹ thuật hỗ trợ sinh sản. Nếu thẩm định thực tế, biên bản phải được lập trong 60 ngày kể từ ngày nhận đủ hồ sơ.",
+"sel_b": [
+"10/VBHN-BYT",
+"658/QĐ-BYT"
+],
+"sel_c": [
+"10/VBHN-BYT",
+"658/QĐ-BYT"
+]
+},
+{
+"id": "h4_md_02",
+"cat": "multi_doc",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 25646,
+"in_c": 33180,
+"out_b": 1175,
+"out_c": 998,
+"cites_b": [
+{
+"doc_number": "48/VBHN-VPQH",
+"article": "Điều 29",
+"clause": "Khoản 2",
+"path": "Điều 29"
+},
+{
+"doc_number": "20/2026/TT-BTC",
+"article": "Điều 3",
+"clause": "Khoản 1",
+"path": "Điều 3"
+},
+{
+"doc_number": "20/2026/TT-BTC",
+"article": "Điều 3",
+"clause": "",
+"path": "Điều 3"
+},
+{
+"doc_number": "20/2026/TT-BTC",
+"article": "Điều 3",
+"clause": "Khoản 15",
+"path": "Điều 3"
+}
+],
+"cites_c": [
+{
+"doc_number": "48/VBHN-VPQH",
+"article": "Điều 29",
+"clause": "Khoản 2",
+"path": "Điều 29"
+},
+{
+"doc_number": "20/2026/TT-BTC",
+"article": "Điều 3",
+"clause": "Khoản 1",
+"path": "Điều 3"
+},
+{
+"doc_number": "20/2026/TT-BTC",
+"article": "Điều 3",
+"clause": "Khoản 15",
+"path": "Điều 3"
+}
+],
+"ans_b": "Có. Kinh phí doanh nghiệp bảo đảm để thực hiện giáo dục quốc phòng và an ninh theo Luật được tính vào chi phí được trừ. Hồ sơ gồm: hóa đơn, chứng từ theo quy định; quyết định của người có thẩm quyền tại doanh nghiệp về việc thực hiện nhiệm vụ; và văn bản xác nhận của cơ quan có thẩm quyền chuyên ngành rằng doanh nghiệp đã thực hiện nhiệm vụ. Doanh nghiệp phải lưu giữ hồ sơ để phục vụ thanh tra, kiểm tra, kiểm toán.",
+"ans_c": "Được trừ nếu khoản chi là để thực hiện giáo dục quốc phòng và an ninh theo Luật và đáp ứng yêu cầu về hóa đơn, chứng từ. Hồ sơ gồm quyết định của người có thẩm quyền tại doanh nghiệp và văn bản xác nhận của cơ quan có thẩm quyền chuyên ngành rằng doanh nghiệp đã thực hiện nhiệm vụ. Doanh nghiệp phải lưu giữ, cung cấp hồ sơ khi được yêu cầu.",
+"sel_b": [
+"20/2026/TT-BTC",
+"48/VBHN-VPQH"
+],
+"sel_c": [
+"20/2026/TT-BTC",
+"48/VBHN-VPQH"
+]
+},
+{
+"id": "h4_md_03",
+"cat": "multi_doc",
+"kind": "a",
+"base": 5.5,
+"cand": 5.5,
+"Jb": 1,
+"Jc": 1,
+"abs_b": false,
+"abs_c": false,
+"in_b": 20374,
+"in_c": 25195,
+"out_b": 664,
+"out_c": 627,
+"cites_b": [
+{
+"doc_number": "423/QĐ-TTg",
+"article": "Điều 1",
+"clause": "Khoản 1",
+"path": "Điều 1"
+},
+{
+"doc_number": "423/QĐ-TTg",
+"article": "",
+"path": "phần đầu",
+"clause": ""
+}
+],
+"cites_c": [
+{
+"doc_number": "423/QĐ-TTg",
+"article": "Điều 1",
+"clause": "Khoản 1",
+"path": "Điều 1"
+},
+{
+"doc_number": "423/QĐ-TTg",
+"article": "",
+"path": "phần đầu",
+"clause": ""
+}
+],
+"ans_b": "Quy hoạch được lập với giai đoạn dài hạn đến năm 2050, tầm nhìn đến năm 2075; diện tích khoảng 3.194,72 km². Theo Điều 22 khoản 3, thời hạn quy hoạch chung thành phố là 20–25 năm, tầm nhìn đến 50 năm. Tính từ năm 2026, mốc 2050 là 24 năm và tầm nhìn 2075 là 49 năm, nên nằm trong khung luật định.",
+"ans_c": "Quy hoạch có giai đoạn ngắn hạn đến năm 2040, dài hạn đến năm 2050, tầm nhìn đến năm 2075; diện tích lập quy hoạch khoảng 3.194,72 km². Thời hạn đến 2050 nằm trong khung luật định 20–25 năm nếu tính từ năm 2026, thời điểm nhiệm vụ được phê duyệt.",
+"sel_b": [
+"423/QĐ-TTg",
+"33/VBHN-VPQH"
+],
+"sel_c": [
+"423/QĐ-TTg",
+"33/VBHN-VPQH"
+]
+},
+{
+"id": "h4_md_04",
+"cat": "multi_doc",
+"kind": "a",
+"base": 1.0,
+"cand": 8.75,
+"Jb": null,
+"Jc": 2,
+"abs_b": true,
+"abs_c": false,
+"in_b": 26804,
+"in_c": 41127,
+"out_b": 390,
+"out_c": 522,
+"cites_b": [],
+"cites_c": [
+{
+"doc_number": "69/2026/NĐ-CP",
+"article": "Điều 14",
+"clause": "",
+"path": "Điều 14"
+},
+{
+"doc_number": "71/2026/NĐ-CP",
+"article": "Điều 48",
+"clause": "",
+"path": "Điều 48"
+},
+{
+"doc_number": "76/2026/NĐ-CP",
+"article": "Điều 7",
+"clause": "Khoản 1",
+"path": "Điều 7"
+}
+],
+"ans_b": "Chủ tịch UBND xã, phường được phạt tiền tối đa: phòng cháy, chữa cháy và cứu nạn, cứu hộ 25 triệu đồng; năng lượng nguyên tử 500 triệu đồng. Ngữ cảnh không nêu mức phạt tối đa trong lĩnh vực bình đẳng giới nên chưa đủ căn cứ xác định.",
+"ans_c": "Phòng cháy, chữa cháy và cứu nạn, cứu hộ: 25.000.000 đồng; năng lượng nguyên tử: 500.000.000 đồng; bình đẳng giới: 15.000.000 đồng.",
+"sel_b": [
+"71/2026/NĐ-CP",
+"69/2026/NĐ-CP"
+],
+"sel_c": [
+"71/2026/NĐ-CP",
+"69/2026/NĐ-CP",
+"76/2026/NĐ-CP"
+]
+},
+{
+"id": "h4_md_05",
+"cat": "multi_doc",
+"kind": "a",
+"base": 7.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 24048,
+"in_c": 34189,
+"out_b": 564,
+"out_c": 550,
+"cites_b": [
+{
+"doc_number": "36/NQ-CP",
+"article": "",
+"clause": "",
+"path": "III",
+"section": "III"
+},
+{
+"doc_number": "72/2026/NĐ-CP",
+"article": "Điều 2",
+"clause": "Khoản 2",
+"path": "Điều 2"
+}
+],
+"cites_c": [
+{
+"doc_number": "22/CĐ-TTg",
+"article": "",
+"path": "toàn văn",
+"clause": ""
+},
+{
+"doc_number": "72/2026/NĐ-CP",
+"article": "Điều 2",
+"clause": "Khoản 2",
+"path": "Điều 2"
+}
+],
+"ans_b": "Bộ Tài chính chủ trì thực hiện chính sách thuế. Nếu cần kéo dài thời hạn áp dụng mức thuế nhập khẩu ưu đãi tạm thời, Bộ Công Thương đề xuất, Bộ Tài chính tổng hợp và trình Chính phủ; Chính phủ ban hành Nghị quyết quy phạm pháp luật.",
+"ans_c": "Bộ Tài chính chủ trì thực hiện chính sách thuế đối với xăng dầu. Nếu cần kéo dài thời hạn áp dụng mức thuế nhập khẩu ưu đãi tạm thời, Bộ Công Thương đề xuất gửi Bộ Tài chính chủ trì tổng hợp, trình Chính phủ ban hành nghị quyết quy phạm pháp luật.",
+"sel_b": [
+"36/NQ-CP",
+"72/2026/NĐ-CP"
+],
+"sel_c": [
+"36/NQ-CP",
+"72/2026/NĐ-CP",
+"22/CĐ-TTg"
+]
+},
+{
+"id": "h4_md_06",
+"cat": "multi_doc",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 18092,
+"in_c": 25378,
+"out_b": 717,
+"out_c": 700,
+"cites_b": [
+{
+"doc_number": "26/2026/QĐ-UBND",
+"article": "Điều 11",
+"clause": "Khoản 4",
+"path": "QUY ĐỊNH CHUNG › Điều 11"
+},
+{
+"doc_number": "26/2026/QĐ-UBND",
+"article": "Điều 11",
+"clause": "Khoản 5",
+"path": "QUY ĐỊNH CHUNG › Điều 11"
+},
+{
+"doc_number": "69/2026/NĐ-CP",
+"article": "Điều 8",
+"clause": "Khoản 2",
+"path": "Điều 8"
+}
+],
+"cites_c": [
+{
+"doc_number": "26/2026/QĐ-UBND",
+"article": "Điều 11",
+"clause": "Khoản 4",
+"path": "QUY ĐỊNH CHUNG › Điều 11"
+},
+{
+"doc_number": "26/2026/QĐ-UBND",
+"article": "Điều 11",
+"clause": "Khoản 5",
+"path": "QUY ĐỊNH CHUNG › Điều 11"
+},
+{
+"doc_number": "69/2026/NĐ-CP",
+"article": "Điều 8",
+"clause": "Khoản 2",
+"path": "Điều 8"
+}
+],
+"ans_b": "Hệ thống phòng cháy, chữa cháy phải được kiểm tra, thẩm định cấp giấy phép và bảo đảm yêu cầu phòng, chống cháy nổ. Hệ thống điện phải có máy phát điện dự phòng và UPS để duy trì hoạt động khi nguồn điện chính gặp sự cố. Cơ sở vi phạm bị buộc trang bị phương tiện chữa cháy, cứu nạn, cứu hộ cơ giới bảo đảm quy định.",
+"ans_c": "Hệ thống phòng cháy, chữa cháy phải được kiểm tra, thẩm định cấp giấy phép và bảo đảm yêu cầu phòng, chống cháy nổ cho Trung tâm dữ liệu. Hệ thống điện phải có máy phát điện dự phòng và UPS để duy trì hoạt động khi nguồn điện chính gặp sự cố. Cơ sở vi phạm phải trang bị phương tiện chữa cháy, cứu nạn, cứu hộ cơ giới bảo đảm theo quy định.",
+"sel_b": [
+"26/2026/QĐ-UBND",
+"69/2026/NĐ-CP"
+],
+"sel_c": [
+"26/2026/QĐ-UBND",
+"69/2026/NĐ-CP"
+]
+},
+{
+"id": "h4_md_07",
+"cat": "multi_doc",
+"kind": "a",
+"base": 8.75,
+"cand": 7.0,
+"Jb": 2,
+"Jc": 1,
+"abs_b": false,
+"abs_c": false,
+"in_b": 24499,
+"in_c": 32519,
+"out_b": 1022,
+"out_c": 1001,
+"cites_b": [
+{
+"doc_number": "438/QĐ-TTg",
+"article": "Điều 1",
+"clause": "Khoản 3",
+"path": "Điều 1"
+},
+{
+"doc_number": "71/2026/NĐ-CP",
+"article": "Điều 30",
+"clause": "Khoản 1",
+"path": "Điều 30"
+},
+{
+"doc_number": "71/2026/NĐ-CP",
+"article": "Điều 30",
+"clause": "Khoản 3",
+"path": "Điều 30"
+}
+],
+"cites_c": [
+{
+"doc_number": "438/QĐ-TTg",
+"article": "Điều 1",
+"clause": "Khoản 3",
+"path": "Điều 1"
+},
+{
+"doc_number": "71/2026/NĐ-CP",
+"article": "Điều 30",
+"clause": "Khoản 1",
+"path": "Điều 30"
+},
+{
+"doc_number": "71/2026/NĐ-CP",
+"article": "Điều 30",
+"clause": "Khoản 3",
+"path": "Điều 30"
+}
+],
+"ans_b": "Định hướng là khai thác hiệu quả Trung tâm Nghiên cứu khoa học công nghệ hạt nhân ở Đồng Nai và lò phản ứng nghiên cứu Đà Lạt làm trung tâm nghiên cứu, đào tạo, thực hành cấp quốc gia phục vụ điện hạt nhân và ứng dụng năng lượng nguyên tử. Với tổ chức, xây dựng không phép bị phạt 300–500 triệu đồng; vận hành thử hoặc vận hành không phép bị phạt 800 triệu–1 tỷ đồng.",
+"ans_c": "Chiến lược định hướng khai thác hiệu quả Trung tâm Nghiên cứu khoa học công nghệ hạt nhân tại Đồng Nai và cơ sở lò phản ứng nghiên cứu Đà Lạt, làm trung tâm nghiên cứu, đào tạo, thực hành cấp quốc gia phục vụ điện hạt nhân và ứng dụng năng lượng nguyên tử. Xây dựng không phép: phạt 300–500 triệu đồng; vận hành không phép: 800 triệu–1 tỷ đồng.",
+"sel_b": [
+"71/2026/NĐ-CP",
+"438/QĐ-TTg"
+],
+"sel_c": [
+"71/2026/NĐ-CP",
+"438/QĐ-TTg"
+]
+},
+{
+"id": "h4_md_08",
+"cat": "multi_doc",
+"kind": "a",
+"base": 7.25,
+"cand": 8.583,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 25338,
+"in_c": 33238,
+"out_b": 861,
+"out_c": 1063,
+"cites_b": [
+{
+"doc_number": "28/VBHN-VPQH",
+"article": "Điều 49",
+"clause": "",
+"path": "Điều 49"
+},
+{
+"doc_number": "29/VBHN-VPQH",
+"article": "Điều 57",
+"clause": "Khoản 1",
+"path": "Điều 57"
+}
+],
+"cites_c": [
+{
+"doc_number": "28/VBHN-VPQH",
+"article": "Điều 49",
+"clause": "",
+"path": "Điều 49"
+},
+{
+"doc_number": "28/VBHN-VPQH",
+"article": "Điều 51",
+"clause": "Khoản 1",
+"path": "Điều 51"
+},
+{
+"doc_number": "29/VBHN-VPQH",
+"article": "Điều 57",
+"clause": "Khoản 1",
+"path": "Điều 57"
+}
+],
+"ans_b": "Đơn khiếu nại lần đầu gửi người đã ra quyết định kỷ luật; người đó giải quyết lần đầu. Nếu người bị kỷ luật là công chức, có thể tạm đình chỉ hoặc hủy bỏ quyết định kỷ luật xâm phạm quyền lợi; khôi phục vị trí công tác, thu nhập và lợi ích hợp pháp; bố trí công tác khác nếu người được bảo vệ đồng ý; xử lý người trả thù, trù dập, đe dọa.",
+"ans_c": "Đơn khiếu nại lần đầu gửi người đã ra quyết định kỷ luật; giải quyết lần đầu là người đứng đầu cơ quan, tổ chức có thẩm quyền quản lý công chức theo phân cấp, nếu chính người đó ban hành quyết định. Có thể tạm đình chỉ hoặc hủy bỏ quyết định kỷ luật xâm phạm quyền lợi; khôi phục vị trí, thu nhập và lợi ích hợp pháp; bố trí công tác khác nếu công chức đồng ý; xử lý hoặc kiến nghị xử lý người trả thù, trù dập, đe dọa.",
+"sel_b": [
+"29/VBHN-VPQH",
+"28/VBHN-VPQH"
+],
+"sel_c": [
+"29/VBHN-VPQH",
+"28/VBHN-VPQH"
+]
+},
+{
+"id": "h4_md_09",
+"cat": "multi_doc",
+"kind": "a",
+"base": 7.5,
+"cand": 8.75,
+"Jb": 1,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 32438,
+"in_c": 38377,
+"out_b": 1086,
+"out_c": 807,
+"cites_b": [
+{
+"doc_number": "972/QĐ-UBND",
+"article": "Điều 12",
+"clause": "Khoản 3",
+"path": "QUY ĐỊNH CHUNG › Điều 12"
+},
+{
+"doc_number": "972/QĐ-UBND",
+"article": "Điều 12",
+"clause": "Khoản 2",
+"path": "QUY ĐỊNH CHUNG › Điều 12"
+},
+{
+"doc_number": "20/2026/TT-BTC",
+"article": "Điều 3",
+"clause": "Khoản 12",
+"path": "Điều 3"
+}
+],
+"cites_c": [
+{
+"doc_number": "972/QĐ-UBND",
+"article": "Điều 12",
+"clause": "Khoản 3",
+"path": "QUY ĐỊNH CHUNG › Điều 12"
+},
+{
+"doc_number": "20/2026/TT-BTC",
+"article": "Điều 3",
+"clause": "Khoản 12",
+"path": "Điều 3"
+},
+{
+"doc_number": "20/2026/TT-BTC",
+"article": "Điều 3",
+"clause": "",
+"path": "Điều 3"
+}
+],
+"ans_b": "Doanh nghiệp thu khoản của mình và người lao động rồi chuyển vào tài khoản Quỹ trên địa bàn cấp xã nơi đặt trụ sở chính; xã mở tài khoản tại Kho bạc Nhà nước trên địa bàn. Hồ sơ tính vào chi phí được trừ gồm quy định của Chính phủ về thành lập Quỹ và biên bản xác nhận doanh nghiệp đóng góp (nếu có).",
+"ans_c": "Doanh nghiệp phải thu khoản của mình và người lao động rồi chuyển vào tài khoản Quỹ tại Kho bạc Nhà nước trên địa bàn cấp xã nơi đặt trụ sở chính (hoặc chi nhánh). Để tính vào chi phí được trừ, cần đủ hóa đơn, chứng từ theo quy định; hồ sơ gồm quyết định của Thủ tướng hoặc quy định của Chính phủ về thành lập Quỹ và biên bản xác nhận doanh nghiệp đóng góp (nếu có).",
+"sel_b": [
+"972/QĐ-UBND",
+"20/2026/TT-BTC"
+],
+"sel_c": [
+"972/QĐ-UBND",
+"20/2026/TT-BTC"
+]
+},
+{
+"id": "h4_md_10",
+"cat": "multi_doc",
+"kind": "a",
+"base": 6.625,
+"cand": 8.75,
+"Jb": 1,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 29689,
+"in_c": 39364,
+"out_b": 1209,
+"out_c": 1265,
+"cites_b": [
+{
+"doc_number": "74/2026/NĐ-CP",
+"article": "Điều 30",
+"clause": "Khoản 1",
+"path": "Điều 30"
+},
+{
+"doc_number": "74/2026/NĐ-CP",
+"article": "Điều 30",
+"clause": "Khoản 2",
+"path": "Điều 30"
+},
+{
+"doc_number": "1709/QĐ-BKHCN",
+"article": "Điều 1",
+"clause": "",
+"path": "CHƯƠNG TRÌNH TIẾT KIỆM, CHỐNG LÃNG PHÍ NĂM 2026 CỦA BỘ KHOA  › II › 4",
+"appendix": "CHƯƠNG TRÌNH TIẾT KIỆM, CHỐNG LÃNG PHÍ NĂM 2026 CỦA BỘ KHOA",
+"section": "II › 4"
+}
+],
+"cites_c": [
+{
+"doc_number": "74/2026/NĐ-CP",
+"article": "Điều 30",
+"clause": "Khoản 1",
+"path": "Điều 30"
+},
+{
+"doc_number": "74/2026/NĐ-CP",
+"article": "Điều 30",
+"clause": "Khoản 2",
+"path": "Điều 30"
+},
+{
+"doc_number": "74/2026/NĐ-CP",
+"article": "Điều 30",
+"clause": "Khoản 3",
+"path": "Điều 30"
+},
+{
+"doc_number": "1709/QĐ-BKHCN",
+"article": "Điều 1",
+"clause": "",
+"path": "CHƯƠNG TRÌNH TIẾT KIỆM, CHỐNG LÃNG PHÍ NĂM 2026 CỦA BỘ KHOA  › II › 4",
+"appendix": "CHƯƠNG TRÌNH TIẾT KIỆM, CHỐNG LÃNG PHÍ NĂM 2026 CỦA BỘ KHOA",
+"section": "II › 4"
+}
+],
+"ans_b": "Cơ sở dữ liệu tài sản kết cấu hạ tầng thủy lợi là một thành phần của Cơ sở dữ liệu quốc gia về tài sản công, được xây dựng, quản lý thống nhất toàn quốc và tích hợp vào cơ sở dữ liệu quốc gia. Bộ Tài chính chủ trì xây dựng, quản lý, phối hợp với Bộ Nông nghiệp và Môi trường, UBND cấp tỉnh. Với tài sản địa phương quản lý, UBND cấp tỉnh chỉ đạo cơ quan, đơn vị quản lý tài sản địa phương và cơ quan liên quan báo cáo kê khai, nhập, duyệt dữ liệu. Năm 2026, Bộ KH&CN yêu cầu 100% cơ quan, đơn vị thuộc Bộ cập nhật đầy đủ thông tin tài sản vào cơ sở dữ liệu quốc gia.",
+"ans_c": "Cơ sở dữ liệu tài sản kết cấu hạ tầng thủy lợi là một thành phần của Cơ sở dữ liệu quốc gia về tài sản công, được quản lý thống nhất toàn quốc và tích hợp vào cơ sở dữ liệu quốc gia. Bộ Tài chính chủ trì xây dựng, quản lý, phối hợp với Bộ Nông nghiệp và Môi trường và UBND cấp tỉnh. Với tài sản địa phương quản lý, UBND cấp tỉnh chỉ đạo cơ quan, đơn vị quản lý tài sản địa phương và cơ quan liên quan kê khai, nhập, duyệt dữ liệu. Năm 2026, Bộ KH&CN yêu cầu 100% cơ quan, đơn vị thuộc Bộ cập nhật đầy đủ thông tin tài sản vào cơ sở dữ liệu quốc gia theo quy định.",
+"sel_b": [
+"74/2026/NĐ-CP",
+"1709/QĐ-BKHCN"
+],
+"sel_c": [
+"74/2026/NĐ-CP",
+"1709/QĐ-BKHCN"
+]
+},
+{
+"id": "h4_md_11",
+"cat": "multi_doc",
+"kind": "a",
+"base": 0.667,
+"cand": 0.667,
+"Jb": null,
+"Jc": null,
+"abs_b": true,
+"abs_c": true,
+"in_b": 29035,
+"in_c": 51862,
+"out_b": 1089,
+"out_c": 736,
+"cites_b": [],
+"cites_c": [],
+"ans_b": "Trong kinh phí tự chủ, mua sắm, thay thế trang thiết bị, phương tiện làm việc cho công chức thuộc khoản chi trong định mức phân bổ dự toán chi thường xuyên. Tiêu chuẩn, định mức là căn cứ bắt buộc; Thủ trưởng cơ quan quyết định mức chi cụ thể phù hợp đặc thù, nhưng không vượt chế độ, tiêu chuẩn, định mức hiện hành. Bộ KH&CN yêu cầu gì về mua sắm tài sản trong chương trình năm 2026 thì ngữ cảnh không nêu.",
+"ans_c": "Khoản này thuộc chi mua sắm, thay thế trang thiết bị, phương tiện làm việc trong định mức dự toán chi thường xuyên giao tự chủ. Số lượng và mức giá theo tiêu chuẩn, định mức là mức tối đa; Thủ trưởng cơ quan, tổ chức, đơn vị quyết định cụ thể theo nhiệm vụ, nhu cầu và kinh phí. Ngữ cảnh không nêu yêu cầu mua sắm tài sản trong chương trình tiết kiệm năm 2026 của Bộ KH&CN, nên phần này chưa đủ căn cứ trả lời.",
+"sel_b": [
+"75/2026/NĐ-CP",
+"1709/QĐ-BKHCN"
+],
+"sel_c": [
+"75/2026/NĐ-CP",
+"1709/QĐ-BKHCN",
+"10/2026/QĐ-TTg"
+]
+},
+{
+"id": "h4_md_12",
+"cat": "multi_doc",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 14035,
+"in_c": 20088,
+"out_b": 604,
+"out_c": 579,
+"cites_b": [
+{
+"doc_number": "423/QĐ-BVHTTDL",
+"article": "Điều 8",
+"clause": "Khoản 2",
+"path": "QUY ĐỊNH CHUNG › Điều 8"
+},
+{
+"doc_number": "76/2026/NĐ-CP",
+"article": "Điều 4",
+"clause": "Khoản 6",
+"path": "Điều 4"
+}
+],
+"cites_c": [
+{
+"doc_number": "423/QĐ-BVHTTDL",
+"article": "Điều 8",
+"clause": "Khoản 2",
+"path": "QUY ĐỊNH CHUNG › Điều 8"
+},
+{
+"doc_number": "76/2026/NĐ-CP",
+"article": "Điều 4",
+"clause": "Khoản 6",
+"path": "Điều 4"
+}
+],
+"ans_b": "Theo Bộ Quy tắc, công ty quảng cáo có trách nhiệm chủ động kiểm soát nội dung quảng cáo trên môi trường số. Hành vi quảng cáo có định kiến giới bị xử phạt theo nghị định về xử phạt vi phạm hành chính trong lĩnh vực văn hóa, quảng cáo.",
+"ans_c": "Công ty quảng cáo có trách nhiệm chủ động kiểm soát nội dung quảng cáo trên môi trường số. Quảng cáo có định kiến giới bị xử phạt theo nghị định về xử phạt vi phạm hành chính trong lĩnh vực văn hóa, quảng cáo.",
+"sel_b": [
+"423/QĐ-BVHTTDL",
+"76/2026/NĐ-CP"
+],
+"sel_c": [
+"423/QĐ-BVHTTDL",
+"76/2026/NĐ-CP"
+]
+},
+{
+"id": "h4_md_13",
+"cat": "multi_doc",
+"kind": "a",
+"base": 9.25,
+"cand": 7.5,
+"Jb": 2,
+"Jc": 1,
+"abs_b": false,
+"abs_c": false,
+"in_b": 13545,
+"in_c": 18246,
+"out_b": 804,
+"out_c": 798,
+"cites_b": [
+{
+"doc_number": "18/2026/QĐ-UBND",
+"article": "Điều 1",
+"clause": "Khoản 8",
+"path": "Điều 1"
+},
+{
+"doc_number": "18/2026/QĐ-UBND",
+"article": "Điều 2",
+"clause": "Khoản 1",
+"path": "Điều 2"
+},
+{
+"doc_number": "789/QĐ-UBND",
+"article": "Điều 1",
+"clause": "Khoản 4",
+"path": "Điều 1"
+},
+{
+"doc_number": "789/QĐ-UBND",
+"article": "Điều 2",
+"clause": "",
+"path": "Điều 2"
+}
+],
+"cites_c": [
+{
+"doc_number": "18/2026/QĐ-UBND",
+"article": "Điều 1",
+"clause": "Khoản 8",
+"path": "Điều 1"
+},
+{
+"doc_number": "18/2026/QĐ-UBND",
+"article": "Điều 2",
+"clause": "Khoản 1",
+"path": "Điều 2"
+},
+{
+"doc_number": "789/QĐ-UBND",
+"article": "Điều 1",
+"clause": "Khoản 4",
+"path": "Điều 1"
+},
+{
+"doc_number": "789/QĐ-UBND",
+"article": "Điều 2",
+"clause": "",
+"path": "Điều 2"
+}
+],
+"ans_b": "Không còn hiệu lực: cả hai văn bản được bãi bỏ, có hiệu lực từ ngày ký quyết định bãi bỏ tương ứng: 13/3/2026 đối với quy chế Lai Châu và 9/3/2025 đối với quy định của Đài Quảng Bình.",
+"ans_c": "Cả hai quy định đã bị bãi bỏ, nên hiện không còn hiệu lực. Quyết định Lai Châu có hiệu lực từ ngày 13/3/2026; quyết định bãi bỏ của Quảng Trị có hiệu lực kể từ ngày ký 9/3/2025.",
+"sel_b": [
+"18/2026/QĐ-UBND",
+"789/QĐ-UBND",
+"794/QĐ-UBND"
+],
+"sel_c": [
+"18/2026/QĐ-UBND",
+"789/QĐ-UBND",
+"794/QĐ-UBND",
+"367/QĐ-UBND"
+]
+},
+{
+"id": "h4_md_14",
+"cat": "multi_doc",
+"kind": "a",
+"base": 8.75,
+"cand": 8.75,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 22685,
+"in_c": 29296,
+"out_b": 544,
+"out_c": 739,
+"cites_b": [
+{
+"doc_number": "12/2026/TT-BCT",
+"article": "Điều 1",
+"clause": "Khoản 14",
+"path": "Điều 1"
+},
+{
+"doc_number": "12/2026/TT-BCT",
+"article": "Điều 3",
+"clause": "Khoản 1",
+"path": "Điều 3"
+},
+{
+"doc_number": "1767/QĐ-BKHCN",
+"article": "Điều 1",
+"clause": "Khoản 3",
+"path": "Điều 1"
+},
+{
+"doc_number": "1767/QĐ-BKHCN",
+"article": "Điều 2",
+"clause": "",
+"path": "Điều 2"
+}
+],
+"cites_c": [
+{
+"doc_number": "12/2026/TT-BCT",
+"article": "Điều 1",
+"clause": "Khoản 14",
+"path": "Điều 1"
+},
+{
+"doc_number": "12/2026/TT-BCT",
+"article": "Điều 3",
+"clause": "Khoản 1",
+"path": "Điều 3"
+},
+{
+"doc_number": "1767/QĐ-BKHCN",
+"article": "Điều 1",
+"clause": "Khoản 3",
+"path": "Điều 1"
+},
+{
+"doc_number": "1767/QĐ-BKHCN",
+"article": "Điều 2",
+"clause": "",
+"path": "Điều 2"
+}
+],
+"ans_b": "Có. Thông tư 05/2021/TT-BCT bị bãi bỏ từ ngày 01/05/2026; Quyết định 1383/QĐ-BKHCN bị bãi bỏ từ ngày 15/04/2026. Tính đến 01/12/2026, cả hai không còn hiệu lực.",
+"ans_c": "Tính đến ngày 01/12/2026, cả hai văn bản đã bị bãi bỏ: Thông tư 05/2021/TT-BCT từ 01/05/2026 và Quyết định 1383/QĐ-BKHCN từ 15/04/2026.",
+"sel_b": [
+"12/2026/TT-BCT",
+"1767/QĐ-BKHCN",
+"447/QĐ-BCT",
+"405/QĐ-BCT"
+],
+"sel_c": [
+"12/2026/TT-BCT",
+"1767/QĐ-BKHCN",
+"447/QĐ-BCT",
+"405/QĐ-BCT",
+"71/2026/NĐ-CP"
+]
+},
+{
+"id": "h4_md_15",
+"cat": "multi_doc",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 24992,
+"in_c": 58303,
+"out_b": 855,
+"out_c": 867,
+"cites_b": [
+{
+"doc_number": "73/2026/NĐ-CP",
+"article": "Điều 20",
+"clause": "Khoản 1",
+"path": "Điều 20"
+},
+{
+"doc_number": "21/2026/TT-BTC",
+"article": "Điều 1",
+"clause": "Khoản 2",
+"path": "Điều 1"
+}
+],
+"cites_c": [
+{
+"doc_number": "73/2026/NĐ-CP",
+"article": "Điều 20",
+"clause": "Khoản 1",
+"path": "Điều 20"
+},
+{
+"doc_number": "21/2026/TT-BTC",
+"article": "Điều 1",
+"clause": "Khoản 2",
+"path": "Điều 1"
+}
+],
+"ans_b": "Tổ chức được ủy nhiệm phải nộp đầy đủ tiền thu vào Kho bạc Nhà nước đúng thời hạn theo quy định của Bộ trưởng Bộ Tài chính. Kinh phí ủy nhiệm thu bình quân tối đa 6% tổng số tiền thu được; Cục trưởng Cục Thuế quyết định mức cụ thể theo địa bàn. Khoản chi được bố trí ngoài định mức chi quản lý hành chính, trong dự toán chi hoạt động thường xuyên của Cơ quan Thuế.",
+"ans_c": "Tiền thu phải nộp đầy đủ, đúng hạn vào Kho bạc Nhà nước theo quy định của Bộ trưởng Bộ Tài chính. Kinh phí ủy nhiệm thu bình quân tối đa 6% tổng số tiền thu được; Cục trưởng Cục Thuế quyết định mức cụ thể theo địa bàn. Khoản chi được bố trí ngoài định mức chi quản lý hành chính, trong dự toán chi hoạt động thường xuyên của Cơ quan Thuế.",
+"sel_b": [
+"73/2026/NĐ-CP",
+"21/2026/TT-BTC"
+],
+"sel_c": [
+"73/2026/NĐ-CP",
+"21/2026/TT-BTC",
+"20/2026/TT-BTC"
+]
+},
+{
+"id": "h4_md_16",
+"cat": "multi_doc",
+"kind": "a",
+"base": 8.875,
+"cand": 7.125,
+"Jb": 2,
+"Jc": 1,
+"abs_b": false,
+"abs_c": false,
+"in_b": 43653,
+"in_c": 54346,
+"out_b": 554,
+"out_c": 714,
+"cites_b": [
+{
+"doc_number": "11/2026/QĐ-UBND",
+"article": "Điều 19",
+"clause": "Khoản 3",
+"path": "QUY ĐỊNH CHUNG › Điều 19"
+},
+{
+"doc_number": "13/VBHN-BXD",
+"article": "Điều 48",
+"clause": "Khoản 3",
+"path": "Điều 48"
+},
+{
+"doc_number": "13/VBHN-BXD",
+"article": "Điều 48",
+"clause": "Khoản 5",
+"path": "Điều 48"
+}
+],
+"cites_c": [
+{
+"doc_number": "11/2026/QĐ-UBND",
+"article": "Điều 19",
+"clause": "Khoản 3",
+"path": "QUY ĐỊNH CHUNG › Điều 19"
+},
+{
+"doc_number": "13/VBHN-BXD",
+"article": "Điều 48",
+"clause": "Khoản 5",
+"path": "Điều 48"
+},
+{
+"doc_number": "13/VBHN-BXD",
+"article": "Điều 48",
+"clause": "Khoản 3",
+"path": "Điều 48"
+}
+],
+"ans_b": "Nếu tự lo chỗ ở mới, được hỗ trợ bằng tiền bằng 60% giá trị đất và 60% giá trị nhà đang thuê. Khi mua hoặc thuê mua nhà ở xã hội bằng vốn vay Ngân hàng Chính sách xã hội, mức vay tối đa là 80% giá trị hợp đồng, thời hạn vay tối đa 25 năm.",
+"ans_c": "Nếu đáp ứng điều kiện không còn chỗ ở nào khác trong cùng xã, phường, đặc khu nơi có đất thu hồi, được hỗ trợ 60% giá trị đất và 60% giá trị nhà đang thuê. Vay mua nhà ở xã hội tại Ngân hàng Chính sách xã hội tối đa 80% giá trị hợp đồng, thời hạn tối đa 25 năm kể từ ngày giải ngân khoản vay đầu tiên.",
+"sel_b": [
+"11/2026/QĐ-UBND",
+"13/VBHN-BXD"
+],
+"sel_c": [
+"11/2026/QĐ-UBND",
+"13/VBHN-BXD"
+]
+},
+{
+"id": "h4_ta_02",
+"cat": "table_appendix",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 20030,
+"in_c": 20125,
+"out_b": 635,
+"out_c": 291,
+"cites_b": [
+{
+"doc_number": "563/QĐ-BYT",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục I",
+"appendix": "Phụ lục I",
+"row": "STT 346"
+},
+{
+"doc_number": "563/QĐ-BYT",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục I",
+"appendix": "Phụ lục I",
+"row": "STT 323"
+},
+{
+"doc_number": "563/QĐ-BYT",
+"article": "Điều 1",
+"clause": "Khoản 2",
+"path": "Điều 1"
+}
+],
+"cites_c": [
+{
+"doc_number": "563/QĐ-BYT",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục I",
+"appendix": "Phụ lục I",
+"row": "STT 334"
+},
+{
+"doc_number": "563/QĐ-BYT",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục I",
+"appendix": "Phụ lục I",
+"row": "STT 312"
+},
+{
+"doc_number": "563/QĐ-BYT",
+"article": "Điều 1",
+"clause": "Khoản 2",
+"path": "Điều 1"
+}
+],
+"ans_b": "Tại Bệnh viện Quân y 110, chụp cộng hưởng từ sọ não 0.2–1.5T không in phim giá 1.186.700 đồng nếu không tiêm và 2.021.100 đồng nếu có tiêm chất tương phản. Giá chưa bao gồm chi phí hệ thống PACS.",
+"ans_c": "Không tiêm thuốc cản quang: 1.186.700 đồng; có tiêm: 2.021.100 đồng. Mức giá không bao gồm chi phí hệ thống PACS.",
+"sel_b": [
+"563/QĐ-BYT",
+"586/QĐ-BYT"
+],
+"sel_c": [
+"563/QĐ-BYT",
+"586/QĐ-BYT"
+]
+},
+{
+"id": "h4_ta_03",
+"cat": "table_appendix",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 21318,
+"in_c": 21537,
+"out_b": 636,
+"out_c": 699,
+"cites_b": [
+{
+"doc_number": "750/QĐ-BNNMT",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục › 1.1",
+"appendix": "Phụ lục",
+"section": "1.1"
+},
+{
+"doc_number": "750/QĐ-BNNMT",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục › 1.4",
+"appendix": "Phụ lục",
+"section": "1.4"
+}
+],
+"cites_c": [
+{
+"doc_number": "750/QĐ-BNNMT",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục › 1.1",
+"appendix": "Phụ lục",
+"section": "1.1"
+},
+{
+"doc_number": "750/QĐ-BNNMT",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục › 1.4",
+"appendix": "Phụ lục",
+"section": "1.4"
+}
+],
+"ans_b": "Nộp 01 bộ hồ sơ tại Bộ phận Một cửa của Bộ Nông nghiệp và Môi trường (số 10 Tôn Thất Thuyết, Phường Cầu Giấy, Hà Nội), hoặc trực tuyến qua Cổng dịch vụ công quốc gia/Ứng dụng định danh quốc gia. Bộ thông báo tính hợp lệ trong 02 ngày làm việc; tổng thời hạn giải quyết là 07 ngày làm việc.",
+"ans_c": "Nộp 01 bộ hồ sơ tại Bộ phận Một cửa của Bộ Nông nghiệp và Môi trường (số 10 Tôn Thất Thuyết, Phường Cầu Giấy, Hà Nội), hoặc trực tuyến qua Cổng dịch vụ công quốc gia hay Ứng dụng định danh quốc gia. Bộ thông báo tính hợp lệ trong 02 ngày làm việc; tổng thời hạn giải quyết là 07 ngày làm việc.",
+"sel_b": [
+"750/QĐ-BNNMT",
+"1176/QĐ-BQP"
+],
+"sel_c": [
+"750/QĐ-BNNMT",
+"1176/QĐ-BQP"
+]
+},
+{
+"id": "h4_ta_04",
+"cat": "table_appendix",
+"kind": "a",
+"base": 8.25,
+"cand": 8.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 11917,
+"in_c": 12779,
+"out_b": 1002,
+"out_c": 1118,
+"cites_b": [
+{
+"doc_number": "846/QĐ-BNNMT",
+"article": "Điều 1",
+"clause": "",
+"path": "DANH MỤC THỦ TỤC HÀNH CHÍNH NỘI BỘ ĐƯỢC SỬA ĐỔI, BỔ SUNG › 2.3",
+"appendix": "DANH MỤC THỦ TỤC HÀNH CHÍNH NỘI BỘ ĐƯỢC SỬA ĐỔI, BỔ SUNG",
+"section": "2.3"
+},
+{
+"doc_number": "846/QĐ-BNNMT",
+"article": "Điều 1",
+"clause": "",
+"path": "DANH MỤC THỦ TỤC HÀNH CHÍNH NỘI BỘ ĐƯỢC SỬA ĐỔI, BỔ SUNG › 2.1",
+"appendix": "DANH MỤC THỦ TỤC HÀNH CHÍNH NỘI BỘ ĐƯỢC SỬA ĐỔI, BỔ SUNG",
+"section": "2.1"
+}
+],
+"cites_c": [
+{
+"doc_number": "846/QĐ-BNNMT",
+"article": "Điều 1",
+"clause": "",
+"path": "DANH MỤC THỦ TỤC HÀNH CHÍNH NỘI BỘ ĐƯỢC SỬA ĐỔI, BỔ SUNG › 2.3",
+"appendix": "DANH MỤC THỦ TỤC HÀNH CHÍNH NỘI BỘ ĐƯỢC SỬA ĐỔI, BỔ SUNG",
+"section": "2.3"
+},
+{
+"doc_number": "846/QĐ-BNNMT",
+"article": "Điều 1",
+"clause": "",
+"path": "DANH MỤC THỦ TỤC HÀNH CHÍNH NỘI BỘ ĐƯỢC SỬA ĐỔI, BỔ SUNG › 2.1",
+"appendix": "DANH MỤC THỦ TỤC HÀNH CHÍNH NỘI BỘ ĐƯỢC SỬA ĐỔI, BỔ SUNG",
+"section": "2.1"
+}
+],
+"ans_b": "UBND tỉnh gửi Bộ 01 bộ hồ sơ gồm: công văn đề nghị; ý kiến bằng văn bản của Sở Nông nghiệp và Môi trường; hồ sơ dự án thể hiện nội dung bảo đảm thoát lũ, an toàn đê điều, các quy hoạch liên quan và kết quả tính toán; tài liệu liên quan (nếu có); văn bản thẩm tra độc lập về ảnh hưởng công trình; và văn bản của tỉnh liên quan nếu công trình ảnh hưởng từ hai tỉnh trở lên. Bộ có ý kiến trong 15 ngày làm việc kể từ khi nhận đủ hồ sơ.",
+"ans_c": "UBND cấp tỉnh gửi 01 bộ hồ sơ gồm: công văn đề nghị; ý kiến bằng văn bản của Sở Nông nghiệp và Môi trường; hồ sơ dự án thể hiện các nội dung quy hoạch liên quan và kết quả tính toán an toàn đê điều, thoát lũ; văn bản thẩm tra độc lập; tài liệu liên quan khác (nếu có), và văn bản của tỉnh liên quan nếu công trình ảnh hưởng từ hai tỉnh trở lên. Bộ có ý kiến trong 15 ngày làm việc kể từ khi nhận đủ hồ sơ.",
+"sel_b": [
+"846/QĐ-BNNMT"
+],
+"sel_c": [
+"846/QĐ-BNNMT"
+]
+},
+{
+"id": "h4_ta_05",
+"cat": "table_appendix",
+"kind": "a",
+"base": 5.25,
+"cand": 5.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 10360,
+"in_c": 10529,
+"out_b": 355,
+"out_c": 355,
+"cites_b": [
+{
+"doc_number": "382/QĐ-CHQ",
+"article": "Điều 3",
+"path": "",
+"clause": ""
+}
+],
+"cites_c": [
+{
+"doc_number": "382/QĐ-CHQ",
+"article": "Điều 3",
+"path": "",
+"clause": ""
+}
+],
+"ans_b": "“Hàng thủy sản” có mã số thống kê 2101, đơn vị tính USD; gồm Chương 03, các nhóm 0301–0309; Chương 16, nhóm 1604 và 1605; và Chương 21, phân nhóm 21039012.",
+"ans_c": "“Hàng thủy sản” có mã số thống kê 2101, đơn vị tính USD; gồm Chương 03, các nhóm 0301–0309; Chương 16, nhóm 1604 và 1605; và Chương 21, phân nhóm 21039012.",
+"sel_b": [
+"382/QĐ-CHQ"
+],
+"sel_c": [
+"382/QĐ-CHQ"
+]
+},
+{
+"id": "h4_ta_06",
+"cat": "table_appendix",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 32805,
+"in_c": 38538,
+"out_b": 469,
+"out_c": 469,
+"cites_b": [
+{
+"doc_number": "331/QĐ-BXD",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục",
+"appendix": "Phụ lục",
+"row": "STT 1"
+},
+{
+"doc_number": "331/QĐ-BXD",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục",
+"appendix": "Phụ lục",
+"row": "STT 2"
+}
+],
+"cites_c": [
+{
+"doc_number": "331/QĐ-BXD",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục",
+"appendix": "Phụ lục",
+"row": "STT 1"
+},
+{
+"doc_number": "331/QĐ-BXD",
+"article": "Điều 1",
+"clause": "",
+"path": "Phụ lục",
+"appendix": "Phụ lục",
+"row": "STT 2"
+}
+],
+"ans_b": "Luồng hàng hải Sông Tiền: từ cặp phao P17–P18 đến phao P31; thực hiện đến năm 2028; cơ quan có thẩm quyền là UBND tỉnh Đồng Tháp. Luồng Trần Đề: từ phao P0 đến phao P16; thực hiện đến năm 2028; cơ quan có thẩm quyền là UBND thành phố Cần Thơ.",
+"ans_c": "Luồng hàng hải Sông Tiền: từ cặp phao P17–P18 đến phao P31; thực hiện đến năm 2028; cơ quan có thẩm quyền là UBND tỉnh Đồng Tháp. Luồng Trần Đề: từ phao P0 đến phao P16; thực hiện đến năm 2028; cơ quan có thẩm quyền là UBND thành phố Cần Thơ.",
+"sel_b": [
+"331/QĐ-BXD",
+"74/2026/NĐ-CP"
+],
+"sel_c": [
+"331/QĐ-BXD",
+"74/2026/NĐ-CP"
+]
+},
+{
+"id": "h4_vr_01",
+"cat": "validity_reasoning",
+"kind": "a",
+"base": 7.917,
+"cand": 7.917,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 28465,
+"in_c": 31512,
+"out_b": 511,
+"out_c": 483,
+"cites_b": [
+{
+"doc_number": "13/VBHN-BXD",
+"article": "Điều 78",
+"clause": "Khoản 14",
+"path": "Điều 78"
+},
+{
+"doc_number": "13/VBHN-BXD",
+"article": "Điều 48",
+"clause": "Khoản 4",
+"path": "Điều 48"
+}
+],
+"cites_c": [
+{
+"doc_number": "13/VBHN-BXD",
+"article": "Điều 78",
+"clause": "Khoản 14",
+"path": "Điều 78"
+},
+{
+"doc_number": "13/VBHN-BXD",
+"article": "Điều 48",
+"clause": "Khoản 4",
+"path": "Điều 48"
+}
+],
+"ans_b": "Khoản vay ký năm 2022 theo Nghị định 100/2015/NĐ-CP thuộc diện chuyển tiếp: áp dụng lãi suất tại khoản 4 Điều 48 của nghị định mới cho dư nợ gốc thực tế và dư nợ quá hạn (nếu có). Mức hiện được nêu là 5,4%/năm; lãi suất nợ quá hạn bằng 130% lãi suất cho vay.",
+"ans_c": "Khoản vay đã ký năm 2022 thuộc diện chuyển tiếp: áp dụng lãi suất tại khoản 4 Điều 48 cho dư nợ gốc thực tế và dư nợ quá hạn (nếu có). Mức lãi suất cho vay hiện được nêu là 5,4%/năm; nợ quá hạn bằng 130% lãi suất cho vay.",
+"sel_b": [
+"13/VBHN-BXD"
+],
+"sel_c": [
+"13/VBHN-BXD"
+]
+},
+{
+"id": "h4_vr_02",
+"cat": "validity_reasoning",
+"kind": "a",
+"base": 8.5,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 37481,
+"in_c": 43883,
+"out_b": 716,
+"out_c": 676,
+"cites_b": [
+{
+"doc_number": "33/VBHN-VPQH",
+"article": "Điều 59",
+"clause": "Khoản 9",
+"path": "Điều 59"
+},
+{
+"doc_number": "33/VBHN-VPQH",
+"article": "Điều 4",
+"clause": "Khoản 1",
+"path": " › Điều 4"
+},
+{
+"doc_number": "33/VBHN-VPQH",
+"article": "Điều 58",
+"clause": "Khoản 1",
+"path": "Điều 58"
+}
+],
+"cites_c": [
+{
+"doc_number": "33/VBHN-VPQH",
+"article": "Điều 58",
+"clause": "Khoản 1",
+"path": "Điều 58"
+},
+{
+"doc_number": "33/VBHN-VPQH",
+"article": "Điều 59",
+"clause": "Khoản 9",
+"path": "Điều 59"
+},
+{
+"doc_number": "33/VBHN-VPQH",
+"article": "Điều 59",
+"clause": "Khoản 1",
+"path": "Điều 59"
+}
+],
+"ans_b": "Chứng chỉ cấp năm 2023 tiếp tục có hiệu lực đến hết hạn nếu tại ngày Luật có hiệu lực (01/07/2025) vẫn còn hiệu lực. Đồ án đã được phê duyệt năm 2024 tiếp tục có hiệu lực đến hết thời hạn quy hoạch; không phải lập lại chỉ vì Luật mới có hiệu lực.",
+"ans_c": "Chứng chỉ được tiếp tục dùng đến hết thời hạn ghi trên chứng chỉ, nếu tại thời điểm luật có hiệu lực (1/7/2025) chứng chỉ còn hiệu lực. Đồ án đô thị đã được phê duyệt năm 2024 không phải lập lại chỉ vì luật mới có hiệu lực; quy hoạch được tiếp tục có hiệu lực đến hết thời hạn quy hoạch.",
+"sel_b": [
+"33/VBHN-VPQH",
+"423/QĐ-TTg"
+],
+"sel_c": [
+"33/VBHN-VPQH",
+"423/QĐ-TTg"
+]
+},
+{
+"id": "h4_vr_03",
+"cat": "validity_reasoning",
+"kind": "a",
+"base": 7.125,
+"cand": 7.125,
+"Jb": 1,
+"Jc": 1,
+"abs_b": false,
+"abs_c": false,
+"in_b": 32298,
+"in_c": 38285,
+"out_b": 661,
+"out_c": 584,
+"cites_b": [
+{
+"doc_number": "49/VBHN-VPQH",
+"article": "Điều 86",
+"clause": "Khoản 1",
+"path": "Điều 86"
+},
+{
+"doc_number": "49/VBHN-VPQH",
+"article": "Điều 85",
+"clause": "Khoản 3",
+"path": "Điều 85"
+},
+{
+"doc_number": "49/VBHN-VPQH",
+"article": "Điều 85",
+"clause": "Khoản 1",
+"path": "Điều 85"
+}
+],
+"cites_c": [
+{
+"doc_number": "49/VBHN-VPQH",
+"article": "Điều 86",
+"clause": "Khoản 1",
+"path": "Điều 86"
+},
+{
+"doc_number": "49/VBHN-VPQH",
+"article": "Điều 85",
+"clause": "Khoản 3",
+"path": "Điều 85"
+},
+{
+"doc_number": "49/VBHN-VPQH",
+"article": "Điều 85",
+"clause": "Khoản 1",
+"path": "Điều 85"
+}
+],
+"ans_b": "Dự án không phải dừng: nếu chủ trương đầu tư được quyết định trước khi Luật Đường bộ có hiệu lực và dự án chưa đáp ứng đủ yêu cầu, vẫn được tiếp tục theo quyết định đã phê duyệt. Luật Giao thông đường bộ năm 2008 hết hiệu lực từ ngày 01/01/2025, trừ trường hợp chuyển tiếp tại Điều 86.",
+"ans_c": "Dự án không phải dừng: được tiếp tục đầu tư theo quyết định chủ trương đầu tư đã được cấp có thẩm quyền phê duyệt. Luật Giao thông đường bộ năm 2008 đã hết hiệu lực từ ngày 1/1/2025, trừ trường hợp chuyển tiếp tại Điều 86.",
+"sel_b": [
+"49/VBHN-VPQH",
+"42/NQ-CP"
+],
+"sel_c": [
+"49/VBHN-VPQH",
+"42/NQ-CP"
+]
+},
+{
+"id": "h4_vr_04",
+"cat": "validity_reasoning",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 17082,
+"in_c": 29554,
+"out_b": 670,
+"out_c": 593,
+"cites_b": [
+{
+"doc_number": "69/2026/NĐ-CP",
+"article": "Điều 23",
+"clause": "Khoản 1",
+"path": "Điều 23"
+},
+{
+"doc_number": "69/2026/NĐ-CP",
+"article": "Điều 24",
+"clause": "Khoản 1",
+"path": "Điều 24"
+}
+],
+"cites_c": [
+{
+"doc_number": "69/2026/NĐ-CP",
+"article": "Điều 24",
+"clause": "Khoản 1",
+"path": "Điều 24"
+},
+{
+"doc_number": "69/2026/NĐ-CP",
+"article": "Điều 23",
+"clause": "Khoản 1",
+"path": "Điều 23"
+}
+],
+"ans_b": "Vì hành vi xảy ra và kết thúc trước khi Nghị định 69/2026/NĐ-CP có hiệu lực, áp dụng nghị định xử phạt có hiệu lực lúc thực hiện hành vi, dù mới bị phát hiện tháng 5/2026 (và còn thời hiệu xử phạt). Nếu hành vi vẫn tiếp diễn sau ngày 20/4/2026, áp dụng Nghị định 69/2026/NĐ-CP.",
+"ans_c": "Áp dụng Nghị định 106/2025/NĐ-CP theo quy định có hiệu lực khi hành vi xảy ra và kết thúc vào tháng 2/2026. Nếu hành vi vẫn tiếp diễn sau ngày 20/4/2026, áp dụng Nghị định 69/2026/NĐ-CP.",
+"sel_b": [
+"69/2026/NĐ-CP",
+"76/2026/NĐ-CP"
+],
+"sel_c": [
+"69/2026/NĐ-CP",
+"76/2026/NĐ-CP",
+"71/2026/NĐ-CP"
+]
+},
+{
+"id": "h4_vr_05",
+"cat": "validity_reasoning",
+"kind": "a",
+"base": 9.25,
+"cand": 9.25,
+"Jb": 2,
+"Jc": 2,
+"abs_b": false,
+"abs_c": false,
+"in_b": 10206,
+"in_c": 26592,
+"out_b": 331,
+"out_c": 482,
+"cites_b": [
+{
+"doc_number": "18/2026/QĐ-UBND",
+"article": "Điều 1",
+"clause": "Khoản 13",
+"path": "Điều 1"
+},
+{
+"doc_number": "18/2026/QĐ-UBND",
+"article": "Điều 2",
+"clause": "Khoản 1",
+"path": "Điều 2"
+}
+],
+"cites_c": [
+{
+"doc_number": "18/2026/QĐ-UBND",
+"article": "Điều 1",
+"clause": "Khoản 13",
+"path": "Điều 1"
+},
+{
+"doc_number": "18/2026/QĐ-UBND",
+"article": "Điều 2",
+"clause": "Khoản 1",
+"path": "Điều 2"
+}
+],
+"ans_b": "Không. Quyết định số 18/2026/QĐ-UBND bãi bỏ toàn bộ Quyết định số 12/2024/QĐ-UBND; việc bãi bỏ có hiệu lực từ ngày 13/3/2026.",
+"ans_c": "Không. Quyết định số 18/2026/QĐ-UBND bãi bỏ toàn bộ Quyết định số 12/2024/QĐ-UBND; việc bãi bỏ có hiệu lực từ ngày 13/3/2026.",
+"sel_b": [
+"18/2026/QĐ-UBND",
+"10/2026/NQ-CP"
+],
+"sel_c": [
+"18/2026/QĐ-UBND",
+"10/2026/NQ-CP",
+"75/2026/NĐ-CP"
+]
+},
+{
+"id": "h4_vr_06",
+"cat": "validity_reasoning",
+"kind": "a",
+"base": 7.5,
+"cand": 7.5,
+"Jb": 1,
+"Jc": 1,
+"abs_b": false,
+"abs_c": false,
+"in_b": 12020,
+"in_c": 32467,
+"out_b": 431,
+"out_c": 444,
+"cites_b": [
+{
+"doc_number": "789/QĐ-UBND",
+"article": "Điều 1",
+"clause": "Khoản 3",
+"path": "Điều 1"
+},
+{
+"doc_number": "789/QĐ-UBND",
+"article": "Điều 2",
+"clause": "",
+"path": "Điều 2"
+}
+],
+"cites_c": [
+{
+"doc_number": "789/QĐ-UBND",
+"article": "Điều 1",
+"clause": "Khoản 3",
+"path": "Điều 1"
+},
+{
+"doc_number": "789/QĐ-UBND",
+"article": "Điều 2",
+"clause": "",
+"path": "Điều 2"
+}
+],
+"ans_b": "Không. Quyết định số 20/2011/QĐ-UBND đã bị bãi bỏ theo Quyết định số 789/QĐ-UBND, có hiệu lực kể từ ngày ký 09/03/2025.",
+"ans_c": "Không. Quyết định số 20/2011/QĐ-UBND đã bị bãi bỏ theo Quyết định số 789/QĐ-UBND; quyết định bãi bỏ có hiệu lực từ ngày ký ban hành.",
+"sel_b": [
+"789/QĐ-UBND",
+"779/QĐ-UBND",
+"780/QĐ-UBND"
+],
+"sel_c": [
+"789/QĐ-UBND",
+"779/QĐ-UBND",
+"780/QĐ-UBND",
+"17/2026/TT-BQP"
+]
+},
+{
+"id": "h4_un_01",
+"cat": "unanswerable",
+"kind": "u",
+"base": 0.75,
+"cand": 0.75,
+"Jb": null,
+"Jc": null,
+"abs_b": true,
+"abs_c": true,
+"in_b": 19885,
+"in_c": 19980,
+"out_b": 135,
+"out_c": 186,
+"cites_b": [],
+"cites_c": [],
+"ans_b": "Ngữ cảnh chỉ nêu giá tại Bệnh viện Quân y 110, không có thông tin về Bệnh viện Quân y 103.",
+"ans_c": "Ngữ cảnh chỉ nêu giá tại Bệnh viện Quân y 110, không phải Bệnh viện Quân y 103; vì vậy chưa đủ thông tin để xác định mức giá ở Bệnh viện 103.",
+"sel_b": [
+"563/QĐ-BYT",
+"586/QĐ-BYT"
+],
+"sel_c": [
+"563/QĐ-BYT",
+"586/QĐ-BYT"
+]
+},
+{
+"id": "h4_un_02",
+"cat": "unanswerable",
+"kind": "u",
+"base": 0.75,
+"cand": 0.75,
+"Jb": null,
+"Jc": null,
+"abs_b": true,
+"abs_c": true,
+"in_b": 16514,
+"in_c": 18535,
+"out_b": 45,
+"out_c": 45,
+"cites_b": [],
+"cites_c": [],
+"ans_b": "",
+"ans_c": "",
+"sel_b": [
+"26/2026/QĐ-UBND",
+"97/TB-VPCP"
+],
+"sel_c": [
+"26/2026/QĐ-UBND",
+"97/TB-VPCP"
+]
+},
+{
+"id": "h4_un_03",
+"cat": "unanswerable",
+"kind": "u",
+"base": 0.75,
+"cand": 0.75,
+"Jb": null,
+"Jc": null,
+"abs_b": true,
+"abs_c": true,
+"in_b": 38387,
+"in_c": 48510,
+"out_b": 170,
+"out_c": 168,
+"cites_b": [],
+"cites_c": [],
+"ans_b": "Ngữ cảnh chỉ nêu mức của Thành phố Hồ Chí Minh, không phải Hà Nội. Vì vậy không đủ căn cứ xác định mức bồi thường tại Hà Nội.",
+"ans_c": "Ngữ cảnh không đủ để xác định mức bồi thường tại Hà Nội: mức được nêu áp dụng cho Thành phố Hồ Chí Minh, không phải Hà Nội.",
+"sel_b": [
+"11/2026/QĐ-UBND",
+"74/2026/NĐ-CP"
+],
+"sel_c": [
+"11/2026/QĐ-UBND",
+"74/2026/NĐ-CP"
+]
+},
+{
+"id": "h4_un_05",
+"cat": "unanswerable",
+"kind": "u",
+"base": 0.75,
+"cand": 0.75,
+"Jb": null,
+"Jc": null,
+"abs_b": true,
+"abs_c": true,
+"in_b": 20441,
+"in_c": 23816,
+"out_b": 171,
+"out_c": 178,
+"cites_b": [],
+"cites_c": [],
+"ans_b": "Ngữ cảnh chỉ quy định chế độ cho sĩ quan Quân đội nghỉ hưu, không đủ căn cứ xác định chế độ dành cho sĩ quan Công an nhân dân.",
+"ans_c": "Tối đa 4 thân nhân đi cùng.",
+"sel_b": [
+"17/2026/TT-BQP"
+],
+"sel_c": [
+"17/2026/TT-BQP"
+]
+},
+{
+"id": "h4_un_06",
+"cat": "unanswerable",
+"kind": "u",
+"base": 0.75,
+"cand": 0.75,
+"Jb": null,
+"Jc": null,
+"abs_b": true,
+"abs_c": true,
+"in_b": 26342,
+"in_c": 26435,
+"out_b": 162,
+"out_c": 162,
+"cites_b": [],
+"cites_c": [],
+"ans_b": "Ngữ cảnh cung cấp kế hoạch của tỉnh Quảng Trị, không phải Quảng Ngãi, nên chưa xác định được chỉ tiêu của Quảng Ngãi.",
+"ans_c": "Ngữ cảnh cung cấp kế hoạch của tỉnh Quảng Trị, không phải Quảng Ngãi, nên chưa xác định được chỉ tiêu của Quảng Ngãi.",
+"sel_b": [
+"795/QĐ-UBND",
+"41/NQ-CP"
+],
+"sel_c": [
+"795/QĐ-UBND",
+"41/NQ-CP"
+]
+}
+],
+"in_tok_mean": [
+7580.46875,
+9588.255208333332
+],
+"t_det_p50": [
+49.2,
+57.0
+]
+}
+]
+}

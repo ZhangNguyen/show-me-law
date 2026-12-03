@@ -1,0 +1,402 @@
+[
+ {
+  "i": 0,
+  "doc": "21/TT-BTC",
+  "rule": "R2",
+  "type": "replaces",
+  "subj": "21/TT-BTC",
+  "obj": "80/TT-BTC",
+  "node": "Điều 1",
+  "src": "a) Thay thế Mẫu số 02/TNDN ban hành kèm theo Thông tư số 80/2021/TT-BTC bằng Mẫu số 02/TNDN ban hành kèm theo Thông tư này."
+ },
+ {
+  "i": 1,
+  "doc": "18/QD-UBND",
+  "rule": "R2",
+  "type": "repeals",
+  "subj": "18/QD-UBND",
+  "obj": "25/QD-UBND",
+  "node": "Điều 1",
+  "src": "10. Quyết định số 25/2021/QĐ-UBND ngày 23 tháng 7 năm 2021 của UBND tỉnh Ban hành Quy định một số nội dung về quản lý đầu tư và xây dựng trên địa bàn tỉnh Lai Châu."
+ },
+ {
+  "i": 2,
+  "doc": "33/VBHN-VPQH",
+  "rule": "R5",
+  "type": "repealed_by",
+  "subj": "33/VBHN-VPQH#Điều 41",
+  "obj": "144/QH15",
+  "node": "Điều 41",
+  "src": "[103] Điểm này được bãi bỏ theo quy định tại khoản 37 Điều 1 của Luật số 144/2025/QH15 sửa đổi, bổ sung một số điều của Luật Quy hoạch đô thị và nông thôn, có hiệu lực kể từ ngày 01 tháng 01 năm 2026."
+ },
+ {
+  "i": 3,
+  "doc": "21/TT-BTC",
+  "rule": "R4",
+  "type": "amends",
+  "subj": "21/TT-BTC",
+  "obj": "126/ND-CP",
+  "node": "",
+  "src": "BỘ TÀI CHÍNH------- SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA THÔNG TƯ SỐ 80/2021/TT-BTC NGÀY 29 THÁNG 9 NĂM 2021 CỦA BỘ TRƯỞNG BỘ TÀI CHÍNH HƯỚNG DẪN THI HÀNH MỘT SỐ ĐIỀU CỦA LUẬT QUẢN LÝ THUẾ VÀ NGHỊ ĐỊNH SỐ 126/2020/NĐ-CP NGÀY 19 THÁNG 10 NĂM 2020 CỦA CHÍNH PHỦ QUY "
+ },
+ {
+  "i": 4,
+  "doc": "49/VBHN-VPQH",
+  "rule": "R5",
+  "type": "amended_by",
+  "subj": "49/VBHN-VPQH#Điều 21",
+  "obj": "118/QH15",
+  "node": "Điều 21",
+  "src": "[10] Cụm từ “Bộ Giao thông vận tải” được thay thế bằng cụm từ “Bộ Xây dựng” theo quy định tại khoản 8 Điều 8 của Luật số 118/2025/QH15 sửa đổi, bổ sung một số điều của 10 luật có liên quan đến an ninh, trật tự, có hiệu lực kể từ ngày 01 tháng 7 năm 2026."
+ },
+ {
+  "i": 5,
+  "doc": "20/TT-BTC",
+  "rule": "R2",
+  "type": "replaces",
+  "subj": "20/TT-BTC",
+  "obj": "128/TT-BTC",
+  "node": "Điều 10",
+  "src": "h) Điều 4 Thông tư số 128/2011/TT-BTC ngày 12 tháng 9 năm 2011 của Bộ Tài chính hướng dẫn về thuế giá trị gia tăng và thuế thu nhập doanh nghiệp đối với cơ sở y tế công lập./."
+ },
+ {
+  "i": 6,
+  "doc": "28/VBHN-VPQH",
+  "rule": "R5",
+  "type": "amended_by",
+  "subj": "28/VBHN-VPQH#Điều 24",
+  "obj": "136/QH15",
+  "node": "Điều 24",
+  "src": "[20] Khoản này được sửa đổi, bổ sung theo quy định tại khoản 9 Điều 2 của Luật số 136/2025/QH15 sửa đổi, bổ sung một số điều của Luật Tiếp công dân, Luật Khiếu nại, Luật Tố cáo, có hiệu lực kể từ ngày 01 tháng 7 năm 2026."
+ },
+ {
+  "i": 7,
+  "doc": "732/QD-UBND",
+  "rule": "R3",
+  "type": "repeals",
+  "subj": "732/QD-UBND",
+  "obj": "13/QD-UBND",
+  "node": "Điều 1",
+  "src": "1. Bãi bỏ khoản 3 Điều 4 của Quy định chi tiết về quản lý chất thải rắn sinh hoạt của hộ gia đình, cá nhân trên địa bàn tỉnh Thanh Hoá ban hành kèm theo Quyết định số 13/2022/QĐ-UBND ngày 02/3/2022 của UBND tỉnh."
+ },
+ {
+  "i": 8,
+  "doc": "440/QD-BTC",
+  "rule": "R3",
+  "type": "repeals",
+  "subj": "440/QD-BTC",
+  "obj": "1734/QD-BTC",
+  "node": "Điều 2",
+  "src": "- Bãi bỏ Danh mục và nội dung thủ tục hành chính số thứ tự 1, 2, 3 và 4 tại Quyết định số 1734/QĐ-BTC ngày 02 tháng 10 năm 2018 của Bộ Tài chính về việc ban hành thủ tục hành chính mới, thủ tục hành chính được sửa đổi, bổ sung, bãi bỏ trong lĩnh vực Quản lý nợ"
+ },
+ {
+  "i": 9,
+  "doc": "18/QD-UBND",
+  "rule": "R2",
+  "type": "repeals",
+  "subj": "18/QD-UBND",
+  "obj": "41/QD-UBND",
+  "node": "Điều 1",
+  "src": "15. Quyết định số 41/2025/QĐ-UBND ngày 11 tháng 8 năm 2025 của UBND tỉnh Lai Châu quy định chức năng, nhiệm vụ, quyền hạn và tổ chức của Sở Y tế."
+ },
+ {
+  "i": 10,
+  "doc": "10/VBHN-BXD",
+  "rule": "R5",
+  "type": "amended_by",
+  "subj": "10/VBHN-BXD#Điều 8",
+  "obj": "89/ND-CP",
+  "node": "Điều 8",
+  "src": "[7] Điều này được sửa đổi, bổ sung theo quy định tại khoản 5 Điều 1 của Nghị định số 89/2019/NĐ-CP ngày 15 tháng 11 năm 2019 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 92/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định về các ngành,"
+ },
+ {
+  "i": 11,
+  "doc": "10/QD-TTG",
+  "rule": "R4",
+  "type": "amends",
+  "subj": "10/QD-TTG",
+  "obj": "15/QD-TTG",
+  "node": "",
+  "src": "THỦ TƯỚNG CHÍNH PHỦ------- QUYẾT ĐỊNH SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA QUYẾT ĐỊNH SỐ 15/2025/QĐ-TTG NGÀY 14 THÁNG 6 NĂM 2025 CỦA THỦ TƯỚNG CHÍNH PHỦ QUY ĐỊNH TIÊU CHUẨN, ĐỊNH MỨC SỬ DỤNG MÁY MÓC, THIẾT BỊ"
+ },
+ {
+  "i": 12,
+  "doc": "779/QD-UBND",
+  "rule": "R2",
+  "type": "replaces",
+  "subj": "779/QD-UBND",
+  "obj": "1417/QD-UBND",
+  "node": "Điều 2",
+  "src": "Quyết định này có hiệu lực kể từ ngày ký và thay thế Quyết định số 1036/QĐ-UBND ngày 26/5/2015 của Ủy ban nhân dân tỉnh Quảng Trị (cũ) về xếp loại đường để tính cước vận tải và Quyết định số 1417/QĐ-UBND ngày 27/4/2017 của Ủy ban nhân dân tỉnh Quảng Bình (cũ) "
+ },
+ {
+  "i": 13,
+  "doc": "11/QD-UBND",
+  "rule": "R2",
+  "type": "replaces",
+  "subj": "11/QD-UBND",
+  "obj": "42/QD-UBND",
+  "node": "Điều 2",
+  "src": "c) Quyết định số 42/2024/QĐ-UBND ngày 18 tháng 10 năm 2024 của Ủy ban nhân dân tỉnh Bình Dương quy định về bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất trên địa bàn tỉnh Bình Dương;"
+ },
+ {
+  "i": 14,
+  "doc": "789/QD-UBND",
+  "rule": "R3",
+  "type": "repeals",
+  "subj": "789/QD-UBND",
+  "obj": "26/QD-UB",
+  "node": "Điều 1",
+  "src": "1. Quyết định số 26/2002/QĐ-UB ngày 25/3/2002 của UBND tỉnh Quảng Bình về Thành lập Công ty lâm công nghiệp Bắc Quảng Bình;"
+ },
+ {
+  "i": 15,
+  "doc": "33/VBHN-VPQH",
+  "rule": "R2",
+  "type": "repeals",
+  "subj": "33/VBHN-VPQH",
+  "obj": "40/QH14",
+  "node": "Điều 57",
+  "src": "Sửa đổi, bổ sung, bãi bỏ một số điều, khoản của Luật Xây dựng số 50/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 03/2016/QH14, Luật số 35/2018/QH14, Luật số 40/2019/QH14 và Luật số 62/2020/QH14 như sau:"
+ },
+ {
+  "i": 16,
+  "doc": "10/VBHN-BXD",
+  "rule": "R2",
+  "type": "repeals",
+  "subj": "10/VBHN-BXD",
+  "obj": "07/ND-CP",
+  "node": "Điều 4",
+  "src": "Bãi bỏ Nghị định số 07/2019/NĐ-CP ngày 23 tháng 01 năm 2019 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 68/2015/NĐ-CP ngày 18 tháng 8 năm 2015 của Chính phủ quy định đăng ký quốc tịch và đăng ký các quyền đối với tàu bay (sau đây gọi là Nghị đị"
+ },
+ {
+  "i": 17,
+  "doc": "75/ND-CP",
+  "rule": "R2",
+  "type": "repeals",
+  "subj": "75/ND-CP",
+  "obj": "130/ND-CP",
+  "node": "Điều 15",
+  "src": "a) Nghị định số 130/2005/NĐ-CP ngày 17 tháng 10 năm 2005 của Chính phủ quy định chế độ tự chủ, tự chịu trách nhiệm về sử dụng biên chế và kinh phí quản lý hành chính đối với các cơ quan nhà nước."
+ },
+ {
+  "i": 18,
+  "doc": "33/VBHN-VPQH",
+  "rule": "R5",
+  "type": "amended_by",
+  "subj": "33/VBHN-VPQH#Điều 22",
+  "obj": "144/QH15",
+  "node": "Điều 22",
+  "src": "[47] Cụm từ “thành phố trực thuộc trung ương” được thay thế bằng từ “thành phố” theo quy định tại khoản 36 Điều 1 của Luật số 144/2025/QH15 sửa đổi, bổ sung một số điều của Luật Quy hoạch đô thị và nông thôn, có hiệu lực kể từ ngày 01 tháng 01 năm 2026."
+ },
+ {
+  "i": 19,
+  "doc": "1552/QD-UBND",
+  "rule": "R2",
+  "type": "repeals",
+  "subj": "1552/QD-UBND",
+  "obj": "2403/QD-UBND",
+  "node": "Điều 1",
+  "src": "Công bố kèm theo Quyết định này 04 (bốn) thủ tục hành chính cấp tỉnh bị bãi bỏ trong lĩnh vực Mỹ phẩm thuộc phạm vi chức năng quản lý của Sở Y tế tỉnh Vĩnh Long đã được Chủ tịch Ủy ban nhân dân tỉnh công bố tại Quyết định số 1507/QĐ-UBND ngày 17 tháng 6 năm 20"
+ },
+ {
+  "i": 20,
+  "doc": "440/QD-BTC",
+  "rule": "R3",
+  "type": "repeals",
+  "subj": "440/QD-BTC",
+  "obj": "2059/QD-BTC",
+  "node": "Điều 2",
+  "src": "- Bãi bỏ Danh mục và nội dung thủ tục hành chính số thứ tự 10 tại Quyết định số 2059/QĐ-BTC ngày 26 tháng 9 năm 2016 của Bộ Tài chính về việc công bố thủ tục hành chính chuẩn hóa trong lĩnh vực Quản lý nợ và Tài chính đối ngoại thuộc thẩm quyền giải quyết của "
+ },
+ {
+  "i": 21,
+  "doc": "12/TT-BCT",
+  "rule": "R3",
+  "type": "repeals",
+  "subj": "12/TT-BCT",
+  "obj": "16/TT-BCT",
+  "node": "Điều 1",
+  "src": "17. Thông tư số 16/2023/TT-BCT ngày 31 tháng 8 năm 2023 của Bộ trưởng Bộ Công Thương hướng dẫn về hợp đồng mua bán điện phục vụ mục đích sinh hoạt."
+ },
+ {
+  "i": 22,
+  "doc": "569/QD-BYT",
+  "rule": "R2",
+  "type": "repeals",
+  "subj": "569/QD-BYT",
+  "obj": "3614/QD-BYT",
+  "node": "Điều 2",
+  "src": "Bãi bỏ Quyết định số 3614/QĐ-BYT ngày 30 tháng 11 năm 2024 của Bộ trưởng Bộ Y tế về công bố thủ tục hành chính được sửa đổi, bổ sung trong lĩnh vực Y tế dự phòng quy định tại Thông tư số 20/2024/TT-BYT ngày 14 tháng 10 năm 2024 của Bộ trưởng Bộ Y tế thuộc lĩnh"
+ },
+ {
+  "i": 23,
+  "doc": "658/QD-BYT",
+  "rule": "R2",
+  "type": "repeals",
+  "subj": "658/QD-BYT",
+  "obj": "3740/QD-BYT",
+  "node": "Điều 3",
+  "src": "Bãi bỏ phần danh mục và nội dung của thủ tục hành chính “Điều chỉnh giấy phép hoạt động đối với cơ sở khám bệnh, chữa bệnh” (mã 1.012280) tại Quyết định số 3740/QĐ-BYT ngày 05/12/2025 của Bộ trưởng Bộ Y tế về việc công bố thủ tục hành chính mới ban hành, được "
+ },
+ {
+  "i": 24,
+  "doc": "48/VBHN-VPQH",
+  "rule": "R5",
+  "type": "amended_by",
+  "subj": "48/VBHN-VPQH#Điều 26",
+  "obj": "98/QH15",
+  "node": "Điều 26",
+  "src": "[5] Khoản này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 11 của Luật số 98/2025/QH15 sửa đổi, bổ sung một số điều của 11 luật về quân sự, quốc phòng, có hiệu lực kể từ ngày 01 tháng 7 năm 2025."
+ },
+ {
+  "i": 25,
+  "doc": "33/VBHN-VPQH",
+  "rule": "R5",
+  "type": "amended_by",
+  "subj": "33/VBHN-VPQH#Điều 37",
+  "obj": "144/QH15",
+  "node": "Điều 37",
+  "src": "[92] Điểm này được sửa đổi, bổ sung theo quy định tại điểm a khoản 25 Điều 1 của Luật số 144/2025/QH15 sửa đổi, bổ sung một số điều của Luật Quy hoạch đô thị và nông thôn, có hiệu lực kể từ ngày 01 tháng 01 năm 2026."
+ },
+ {
+  "i": 26,
+  "doc": "12/TT-BCT",
+  "rule": "R3",
+  "type": "repeals",
+  "subj": "12/TT-BCT",
+  "obj": "29/TT-BCT",
+  "node": "Điều 2",
+  "src": "2. Bãi bỏ khoản 2 Điều 9 Thông tư số 29/2024/TT-BCT ngày 25 tháng 12 năm 2024 của Bộ trưởng Bộ Công Thương quy định định mức sử dụng năng lượng trong ngành công nghiệp sản xuất nhựa."
+ },
+ {
+  "i": 27,
+  "doc": "20/TT-BTC",
+  "rule": "R2",
+  "type": "replaces",
+  "subj": "20/TT-BTC",
+  "obj": "78/TT-BTC",
+  "node": "Điều 10",
+  "src": "a) Thông tư số 78/2014/TT-BTC ngày 18 tháng 6 năm 2014 của Bộ trưởng Bộ Tài chính hướng dẫn thi hành Nghị định số 218/2013/NĐ-CP ngày 26 tháng 12 năm 2013 của Chính phủ quy định và hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp;"
+ },
+ {
+  "i": 28,
+  "doc": "33/VBHN-VPQH",
+  "rule": "R5",
+  "type": "amended_by",
+  "subj": "33/VBHN-VPQH#Điều 26",
+  "obj": "144/QH15",
+  "node": "Điều 26",
+  "src": "[64] Khoản này được sửa đổi, bổ sung theo quy định tại khoản 15 Điều 1 của Luật số 144/2025/QH15 sửa đổi, bổ sung một số điều của Luật Quy hoạch đô thị và nông thôn, có hiệu lực kể từ ngày 01 tháng 01 năm 2026."
+ },
+ {
+  "i": 29,
+  "doc": "10/VBHN-BXD",
+  "rule": "R5",
+  "type": "amended_by",
+  "subj": "10/VBHN-BXD#Điều 5",
+  "obj": "89/ND-CP",
+  "node": "Điều 5",
+  "src": "[4] Điều này được sửa đổi, bổ sung theo quy định tại khoản 2 Điều 1 của Nghị định số 89/2019/NĐ-CP ngày 15 tháng 11 năm 2019 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 92/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định về các ngành,"
+ },
+ {
+  "i": 30,
+  "doc": "789/QD-UBND",
+  "rule": "R2",
+  "type": "repeals",
+  "subj": "789/QD-UBND",
+  "obj": "60/QD-UB",
+  "node": "Điều 1",
+  "src": "2. Quyết định số 60/2002/QĐ-UB ngày 05/9/2002 của UBND tỉnh Quảng Bình về việc thành lập Trung tâm Dịch vụ bán đấu giá tài sản;"
+ },
+ {
+  "i": 31,
+  "doc": "19/TT-BTC",
+  "rule": "R3",
+  "type": "repeals",
+  "subj": "19/TT-BTC",
+  "obj": "338/TT-BTC",
+  "node": "Điều 1",
+  "src": "1. Thông tư số 338/2016/TT-BTC ngày 28 tháng 12 năm 2016 của Bộ trưởng Bộ Tài chính quy định lập dự toán, quản lý, sử dụng và quyết toán kinh phí ngân sách nhà nước bảo đảm cho công tác xây dựng văn bản quy phạm pháp luật và hoàn thiện hệ thống pháp luật."
+ },
+ {
+  "i": 32,
+  "doc": "29/VBHN-VPQH",
+  "rule": "R5",
+  "type": "amended_by",
+  "subj": "29/VBHN-VPQH#Điều 15",
+  "obj": "136/QH15",
+  "node": "Điều 15",
+  "src": "[9] Điều này được sửa đổi, bổ sung theo quy định tại khoản 3 Điều 3 của Luật số 136/2025/QH15 sửa đổi, bổ sung một số điều của Luật Tiếp công dân, Luật Khiếu nại, Luật Tố cáo, có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2026."
+ },
+ {
+  "i": 33,
+  "doc": "20/TT-BTC",
+  "rule": "R2",
+  "type": "replaces",
+  "subj": "20/TT-BTC",
+  "obj": "83/TT-BTC",
+  "node": "Điều 10",
+  "src": "g) Điều 4 Thông tư số 83/2016/TT-BTC ngày 17 tháng 6 năm 2016 của Bộ trưởng Bộ Tài chính hướng dẫn thực hiện ưu đãi đầu tư theo quy định của Luật Đầu tư và Nghị định số 118/2015/NĐ-CP ngày 12 tháng 11 năm 2015 của Chính phủ quy định chi tiết và hướng dẫn thi h"
+ },
+ {
+  "i": 34,
+  "doc": "12/TT-BCT",
+  "rule": "R3",
+  "type": "repeals",
+  "subj": "12/TT-BCT",
+  "obj": "69/QD-BCN",
+  "node": "Điều 1",
+  "src": "1. Quyết định số 69/2003/QĐ-BCN ngày 25 tháng 4 năm 2003 của Bộ trưởng Bộ Công nghiệp về việc ban hành quy định kiểm kê than tồn kho."
+ },
+ {
+  "i": 35,
+  "doc": "10/VBHN-BXD",
+  "rule": "R2",
+  "type": "repeals",
+  "subj": "10/VBHN-BXD",
+  "obj": "102/ND-CP",
+  "node": "Điều 31",
+  "src": "b) Điều 36, Điều 37, khoản 1 Điều 38, khoản 1, 2 Điều 39 Nghị định số 102/2015/NĐ-CP ngày 20 tháng 10 năm 2015 của Chính phủ về quản lý, khai thác cảng hàng không, sân bay."
+ },
+ {
+  "i": 36,
+  "doc": "382/QD-CHQ",
+  "rule": "R2",
+  "type": "replaces",
+  "subj": "382/QD-CHQ",
+  "obj": "3014/QD-TCHQ",
+  "node": "Điều 2",
+  "src": "Quyết định này có hiệu lực từ ngày ký và thay thế Quyết định số 3014/QĐ-TCHQ ngày 06 tháng 12 năm 2023 của Tổng cục Hải quan."
+ },
+ {
+  "i": 37,
+  "doc": "590/QD-BYT",
+  "rule": "R2",
+  "type": "repeals",
+  "subj": "590/QD-BYT",
+  "obj": "03/TT-BYT",
+  "node": "Điều 1",
+  "src": "Công bố kèm theo Quyết định này 04 (bốn) thủ tục hành chính bị bãi bỏ lĩnh vực Mỹ phẩm thuộc phạm vi quản lý của Bộ Y tế quy định tại Thông tư số 03/2026/TT-BYT ngày 12 tháng 02 năm 2026 của Bộ trưởng Bộ Y tế bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưở"
+ },
+ {
+  "i": 38,
+  "doc": "33/VBHN-VPQH",
+  "rule": "R5",
+  "type": "amended_by",
+  "subj": "33/VBHN-VPQH#Điều 52",
+  "obj": "144/QH15",
+  "node": "Điều 52",
+  "src": "[115] Khoản này được sửa đổi, bổ sung theo quy định tại khoản 33 Điều 1 của Luật số 144/2025/QH15 sửa đổi, bổ sung một số điều của Luật Quy hoạch đô thị và nông thôn, có hiệu lực kể từ ngày 01 tháng 01 năm 2026."
+ },
+ {
+  "i": 39,
+  "doc": "1552/QD-UBND",
+  "rule": "R3",
+  "type": "repeals",
+  "subj": "1552/QD-UBND",
+  "obj": "2411/QD-UBND",
+  "node": "Điều 2",
+  "src": "- 04 thủ tục hành chính cấp tỉnh có số thứ tự 1797, 1798, 1799, 1801 Phụ lục kèm theo Quyết định số 2411/QĐ-UBND ngày 04 tháng 11 năm 2025 của Chủ tịch Ủy ban nhân dân tỉnh về việc phê duyệt 100% thủ tục hành chính thực hiện không phụ thuộc vào địa giới hành c"
+ }
+]

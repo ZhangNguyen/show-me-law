@@ -1,0 +1,66 @@
+{
+"base_s0_dev4": [
+173,
+173
+],
+"base_s1_dev4": [
+173,
+173
+],
+"K1_s0_dev4": [
+173,
+173
+],
+"K1_s1_dev4": [
+173,
+173
+],
+"base_s0_holdout3": [
+48,
+48
+],
+"base_s1_holdout3": [
+48,
+48
+],
+"K1_s0_holdout3": [
+48,
+48
+],
+"K1_s1_holdout3": [
+48,
+48
+],
+"base_s0_holdout4": [
+80,
+80
+],
+"base_s1_holdout4": [
+80,
+80
+],
+"K1_s0_holdout4": [
+80,
+80
+],
+"K1_s1_holdout4": [
+80,
+80
+],
+"base_s0_holdout5": [
+100,
+100
+],
+"base_s1_holdout5": [
+100,
+100
+],
+"K1_s0_holdout5": [
+100,
+100
+],
+"K1_s1_holdout5": [
+100,
+100
+]
+}

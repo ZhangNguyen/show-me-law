@@ -1,0 +1,130 @@
+{
+ "note": "debate 4 round 2 (A). Frozen before round-2 LLM runs and before holdout3 is opened. Context built by H/h_core.py (method M2); 0-LLM yardstick = H2/ctxsuff.py --code H, set dev4.",
+ "configs": {
+  "M2-A-final": {
+   "tag": "e06final",
+   "cfg": {
+    "EMB": "06b",
+    "S1_HARD": 0.4,
+    "S1_LOW": 0.57,
+    "VERIFY": "v3",
+    "PARSE": "v2",
+    "QUOTE": "v2",
+    "UNITS": "dense",
+    "HEADER_CAP": 800,
+    "SPECIAL_CAP": 1500,
+    "SL_NB": 0,
+    "SLICE_CAP": 1500,
+    "TOPN": 1,
+    "PICK_SL": 2,
+    "PROMPT": "v2"
+   },
+   "cfg_sha256": "f47ed03ddbd663d8d5d62b84bb4f8576e2a8aa308c1082706ea7b43db353c24d",
+   "measured_0llm": {
+    "suff_dev4": "145/161",
+    "in_tok_mean": 6014,
+    "in_tok_p90": 10214,
+    "ctx_file": "experiments/H/runs/d4r2/ctx_final.json",
+    "ctx_sha256": "59e2dd44afee336d5c97e3e9f55da21ec9aaa347b731d325ab156b2dc7d6fbde"
+   }
+  },
+  "M4f": {
+   "tag": "e06m4f",
+   "cfg": {
+    "EMB": "06b",
+    "S1_HARD": 0.4,
+    "S1_LOW": 0.57,
+    "VERIFY": "v3",
+    "PARSE": "v2",
+    "QUOTE": "v2",
+    "UNITS": "dense",
+    "HEADER_CAP": 800,
+    "SPECIAL_CAP": 1500,
+    "SL_NB": 0,
+    "SLICE_CAP": 1500,
+    "TOPN": 1,
+    "PICK_SL": 2,
+    "PROMPT": "v2",
+    "EFFECT2": true,
+    "XREF2": true,
+    "XREF_MAX": 2,
+    "XREF_CAP": 1500,
+    "EXP_BUDGET": 4500,
+    "XREF_RANK": true,
+    "XREF_FULL": true,
+    "WHOLE_LOW": true
+   },
+   "cfg_sha256": "232f1e0839dd52daf18fc45c0c7cd03786c9ca21cd47d45b7a805b7ef4572f34",
+   "measured_0llm": {
+    "suff_dev4": "153/161",
+    "in_tok_mean": 6687,
+    "in_tok_p90": 12241,
+    "ctx_file": "experiments/H/runs/d4r2/ctx_m4f.json",
+    "ctx_sha256": "5ad97616cb6fe8db2333105c38160b90fe823d995b9bd80e5fa77982be842fe7"
+   }
+  },
+  "M4g": {
+   "tag": "e06m4g",
+   "cfg": {
+    "EMB": "06b",
+    "S1_HARD": 0.4,
+    "S1_LOW": 0.57,
+    "VERIFY": "v3",
+    "PARSE": "v2",
+    "QUOTE": "v2",
+    "UNITS": "dense",
+    "HEADER_CAP": 800,
+    "SPECIAL_CAP": 1500,
+    "SL_NB": 0,
+    "SLICE_CAP": 1500,
+    "TOPN": 1,
+    "PICK_SL": 2,
+    "PROMPT": "v2",
+    "EFFECT2": true,
+    "XREF2": true,
+    "XREF_MAX": 2,
+    "XREF_CAP": 1500,
+    "EXP_BUDGET": 4500,
+    "XREF_RANK": true,
+    "XREF_FULL": true,
+    "WHOLE_LOW": true,
+    "SUBQ": true,
+    "SUBQ_CAP": 9000,
+    "SUBQ_MAXDOCS": 5
+   },
+   "cfg_sha256": "8f0194067490050e27deabaf8d9f5389551ffcf362027c049018c33fc105033d",
+   "measured_0llm": {
+    "suff_dev4": "155/161",
+    "in_tok_mean": 7178,
+    "in_tok_p90": 12455,
+    "ctx_file": "experiments/H/runs/d4r2/ctx_m4g.json",
+    "ctx_sha256": "0b089f1e91eba6258a7a0a6457c85aada70b019f83eac01b3b3beddfb77acd84"
+   }
+  }
+ },
+ "sha256": {
+  "H/h_core.py": "31c8ea2d1709cdc99a6baf9faa6ff74962b37c3dfd6fb0858897fa1ddfb0757b",
+  "H/llm.py": "888a567b43e14391cbd6dac4547bb7d8f18bda26bd331abd22beaf62daa83d45",
+  "H/judge.py": "9dfedf944023615249ef5fe5626cb0463ed9e4ea481be68d78a8c4c94596a969",
+  "H/rubric.py": "ef52f7ba0c8165f655f8b3cc5c1d5b707323a947a335f53cdbfabd1f99c12de8",
+  "H/protocol.py": "adae59dcc6225a94b83dc1a00538689cf71f8c8af05aa962f915c5880c184b21",
+  "H/suff.py": "d216a4dd8a1ebf0a45caf1c1d3755ab24e4f4eca92e84d8fe277a44ddf38a653",
+  "H/vendor/exp1_bm25.py": "4b8c479705843795422aefd85d57229fa64e029b72553e878e9de199db24f979",
+  "H/vendor/exp2_hybrid.py": "c91e7bc138b6c65228700b551232cc3f726fcca9762e5970b8f6616c4c7f4ae3",
+  "H/vendor/exp3_v2.py": "b431063ff4b4b0838f723df5f7be6609097c72bdc6cba84258ddb43681f91e44",
+  "H/vendor/exp9_context.py": "2210363048ea7940b1feddf9c380ad028b8269efb55d273162e2d7412b35c2c3",
+  "H/vendor/f_tree.py": "152d20fff3bb775ce6fa1e885dd670edb9a27e1b58589025d069cee7042b7228",
+  "H/vendor/g_pipeline.py": "71ff3739b6353acf91a2a0742b1fa010754673ce144bb9f76c4bd2d4cf23d37a",
+  "H/d4_suff.py": "ca6fc45b22d5c21dc134612451b53b8b4c405c52e05d828bf690abdcc9fc35e3",
+  "H/d4_paired.py": "417bb798ebca46d81f0806e9487722b82d584b2192127dba490ea40d875339f6",
+  "H/freeze_d4.py": "a5b1f2e4ae8cc72ae3b76c0bf4aa720b42aae6c35b8bbfaf28f8ffc9581635b5",
+  "H2/ctxsuff.py": "605fdb3a6975968f69d6306dbd9bacae6f8c88fc641401735875e973921e490b",
+  "H2/protocol.py": "aae36e47dee58895e3a891d2e3e450ae87f5fcfdff876bd436a02468d68a7de7",
+  "C:\\LegalRAG\\scripts\\eval\\score.py": "d2d0001af23a533e8dd95e59d84a40d893670c1bb000dc448b580e04657f0aaa"
+ },
+ "cmd": {
+  "ctx": "python experiments/H2/ctxsuff.py --set <set> --code C:\\LegalRAG\\experiments\\H --cfg '<cfg json>' --out <out>",
+  "llm": "python experiments/H/h_core.py --method M2 --set <set> --tag <tag> --cfg '<cfg json>'; judge.py; rubric.py",
+  "check": "python experiments/H/freeze_d4.py --check"
+ }
+}

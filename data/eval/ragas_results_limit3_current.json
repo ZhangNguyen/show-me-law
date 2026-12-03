@@ -1,0 +1,86 @@
+{
+  "summary": {
+    "num_samples": 3,
+    "metrics": {
+      "faithfulness": 0.625,
+      "answer_relevancy": 0.6580391309160212,
+      "context_precision": 0.9999999999166667,
+      "context_recall": 1.0,
+      "answer_correctness": 0.4639566933531361
+    }
+  },
+  "samples": [
+    {
+      "id": "basic_001",
+      "question": "Nghị quyết 10/2026/NQ-CP quy định về việc tiếp tục áp dụng những loại văn bản nào?",
+      "answer": "Nghị quyết 10/2026/NQ-CP quy định về việc tiếp tục áp dụng các loại văn bản sau:\n1. Các nghị định của Chính phủ.\n2. Các quyết định của Thủ tướng Chính phủ.\nCác văn bản này quy định chi tiết, quy định biện pháp cụ thể để tổ chức, hướng dẫn thi hành một số luật đã được sửa đổi, bổ sung hoặc thay thế từ ngày 01 tháng 01 năm 2026 và từ ngày 01 tháng 3 năm 2026 cho đến khi có văn bản của cơ quan nhà nước có thẩm quyền thay thế hoặc bãi bỏ. (Căn cứ: Điều 1, Khoản 1).\nNgoài ra, Nghị quyết này cũng ban hành kèm theo Danh mục nghị định của Chính phủ, quyết định của Thủ tướng Chính phủ được tiếp tục áp dụng toàn bộ hoặc một phần. (Căn cứ: Điều 1, Khoản 2).",
+      "ground_truth": "Nghị quyết 10/2026/NQ-CP quy định việc tiếp tục áp dụng các nghị định của Chính phủ và quyết định của Thủ tướng Chính phủ quy định chi tiết, quy định biện pháp cụ thể để tổ chức, hướng dẫn thi hành một số luật đã được sửa đổi, bổ sung hoặc thay thế.",
+      "latency_ms": 200593.77,
+      "metrics": {
+        "faithfulness": {
+          "score": 0.875
+        },
+        "answer_relevancy": {
+          "score": 0.6472315812802468
+        },
+        "context_precision": {
+          "score": 0.99999999995
+        },
+        "context_recall": {
+          "score": 1.0
+        },
+        "answer_correctness": {
+          "score": 0.527185420391689
+        }
+      }
+    },
+    {
+      "id": "basic_002",
+      "question": "Theo Nghị quyết 10/2026/NQ-CP, Bộ Tài chính và Bộ Giáo dục và Đào tạo phải trình văn bản sửa đổi, thay thế hoặc bãi bỏ trước thời hạn nào?",
+      "answer": "Theo Nghị quyết 10/2026/NQ-CP, Bộ Tài chính và Bộ Giáo dục và Đào tạo phải trình văn bản sửa đổi, thay thế hoặc bãi bỏ trước ngày 01 tháng 4 năm\n2026. Căn cứ theo Điều 3, Khoản 2 của Nghị quyết này.",
+      "ground_truth": "Bộ Tài chính và Bộ Giáo dục và Đào tạo phải xây dựng, trình Chính phủ, Thủ tướng Chính phủ ban hành văn bản để sửa đổi, bổ sung, thay thế hoặc bãi bỏ các văn bản trong Danh mục trước ngày 01 tháng 4 năm 2026.",
+      "latency_ms": 187252.04,
+      "metrics": {
+        "faithfulness": {
+          "score": 0.5
+        },
+        "answer_relevancy": {
+          "score": 0.542256274908098
+        },
+        "context_precision": {
+          "score": 0.9999999999
+        },
+        "context_recall": {
+          "score": 1.0
+        },
+        "answer_correctness": {
+          "score": 0.41501489937736435
+        }
+      }
+    },
+    {
+      "id": "basic_003",
+      "question": "Quyết định 11/2026/QĐ-UBND của Thành phố Hồ Chí Minh ban hành quy định về nội dung gì?",
+      "answer": "Quyết định 11/2026/QĐ-UBND của Thành phố Hồ Chí Minh ban hành quy định về bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất trên địa bàn Thành phố Hồ Chí Minh. Căn cứ theo Điều 1 của văn bản.",
+      "ground_truth": "Quyết định 11/2026/QĐ-UBND ban hành Quy định về bồi thường, hỗ trợ, tái định cư khi Nhà nước thu hồi đất trên địa bàn Thành phố Hồ Chí Minh.",
+      "latency_ms": 189527.21,
+      "metrics": {
+        "faithfulness": {
+          "score": 0.5
+        },
+        "answer_relevancy": {
+          "score": 0.7846295365597187
+        },
+        "context_precision": {
+          "score": 0.9999999999
+        },
+        "context_recall": {
+          "score": 1.0
+        },
+        "answer_correctness": {
+          "score": 0.44966976029035494
+        }
+      }
+    }
+  ]
+}

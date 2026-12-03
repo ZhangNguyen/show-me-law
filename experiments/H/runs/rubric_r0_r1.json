@@ -1,0 +1,318 @@
+[
+ {
+  "tag": "r0",
+  "emb": "8b",
+  "method": "M1",
+  "set": "dev",
+  "n": 99,
+  "errors": 0,
+  "A": 0.699,
+  "B": 0.692,
+  "R": 0.981,
+  "U_unans": 1.0,
+  "false_abs": 0.063,
+  "U": 0.968,
+  "J": NaN,
+  "Perf": NaN,
+  "usd_q": 0.00148,
+  "Cost": 8.88,
+  "T_p50": 6.53,
+  "T_p90": 12.16,
+  "TTFT_p50": 5.55,
+  "Time": 2.66,
+  "in_tok_p50": 4695,
+  "t_det_ms_p50": 9.3,
+  "Total": NaN,
+  "by_cat": {
+   "no_doc_number": {
+    "n": 41,
+    "cite_doc_art_cov": 0.805,
+    "cite_doc_art_cl_cov": 0.797,
+    "recall@10_doc_art": 1.0
+   },
+   "ALL": {
+    "n": 95,
+    "cite_doc_art_cov": 0.699,
+    "cite_doc_art_cl_cov": 0.692,
+    "recall@10_doc_art": 0.981
+   },
+   "validity": {
+    "n": 27,
+    "cite_doc_art_cov": 0.611,
+    "cite_doc_art_cl_cov": 0.611,
+    "recall@10_doc_art": 1.0
+   },
+   "multi_doc": {
+    "n": 6,
+    "cite_doc_art_cov": 0.208,
+    "cite_doc_art_cl_cov": 0.208,
+    "recall@10_doc_art": 0.917
+   },
+   "multi_hop": {
+    "n": 6,
+    "cite_doc_art_cov": 1.0,
+    "cite_doc_art_cl_cov": 0.944,
+    "recall@10_doc_art": 1.0
+   },
+   "table_appendix": {
+    "n": 5,
+    "cite_doc_art_cov": 0.4,
+    "cite_doc_art_cl_cov": 0.4,
+    "recall@10_doc_art": 0.8
+   },
+   "paraphrase": {
+    "n": 5,
+    "cite_doc_art_cov": 1.0,
+    "cite_doc_art_cl_cov": 1.0,
+    "recall@10_doc_art": 1.0
+   },
+   "validity_reasoning": {
+    "n": 5,
+    "cite_doc_art_cov": 0.533,
+    "cite_doc_art_cl_cov": 0.533,
+    "recall@10_doc_art": 0.933
+   },
+   "unanswerable": {
+    "n": 4,
+    "abstain_no_cite": 1.0
+   }
+  }
+ },
+ {
+  "tag": "r0",
+  "emb": "8b",
+  "method": "M2",
+  "set": "dev",
+  "n": 99,
+  "errors": 0,
+  "A": 0.638,
+  "B": 0.625,
+  "R": 0.963,
+  "U_unans": 1.0,
+  "false_abs": 0.053,
+  "U": 0.974,
+  "J": NaN,
+  "Perf": NaN,
+  "usd_q": 0.0022,
+  "Cost": 7.73,
+  "T_p50": 6.8,
+  "T_p90": 12.56,
+  "TTFT_p50": 5.74,
+  "Time": 2.32,
+  "in_tok_p50": 6720,
+  "t_det_ms_p50": 30.1,
+  "Total": NaN,
+  "by_cat": {
+   "no_doc_number": {
+    "n": 41,
+    "cite_doc_art_cov": 0.707,
+    "cite_doc_art_cl_cov": 0.699,
+    "recall@10_doc_art": 0.976
+   },
+   "ALL": {
+    "n": 95,
+    "cite_doc_art_cov": 0.638,
+    "cite_doc_art_cl_cov": 0.625,
+    "recall@10_doc_art": 0.963
+   },
+   "validity": {
+    "n": 27,
+    "cite_doc_art_cov": 0.556,
+    "cite_doc_art_cl_cov": 0.556,
+    "recall@10_doc_art": 1.0
+   },
+   "multi_doc": {
+    "n": 6,
+    "cite_doc_art_cov": 0.208,
+    "cite_doc_art_cl_cov": 0.208,
+    "recall@10_doc_art": 0.833
+   },
+   "multi_hop": {
+    "n": 6,
+    "cite_doc_art_cov": 1.0,
+    "cite_doc_art_cl_cov": 0.944,
+    "recall@10_doc_art": 1.0
+   },
+   "table_appendix": {
+    "n": 5,
+    "cite_doc_art_cov": 0.4,
+    "cite_doc_art_cl_cov": 0.4,
+    "recall@10_doc_art": 0.8
+   },
+   "paraphrase": {
+    "n": 5,
+    "cite_doc_art_cov": 1.0,
+    "cite_doc_art_cl_cov": 0.9,
+    "recall@10_doc_art": 1.0
+   },
+   "validity_reasoning": {
+    "n": 5,
+    "cite_doc_art_cov": 0.467,
+    "cite_doc_art_cl_cov": 0.467,
+    "recall@10_doc_art": 0.9
+   },
+   "unanswerable": {
+    "n": 4,
+    "abstain_no_cite": 1.0
+   }
+  }
+ },
+ {
+  "tag": "r1",
+  "emb": "8b",
+  "method": "M1",
+  "set": "dev",
+  "n": 99,
+  "errors": 0,
+  "A": 0.945,
+  "B": 0.911,
+  "R": 0.981,
+  "U_unans": 1.0,
+  "false_abs": 0.032,
+  "U": 0.984,
+  "J": NaN,
+  "Perf": NaN,
+  "usd_q": 0.00148,
+  "Cost": 8.88,
+  "T_p50": 6.57,
+  "T_p90": 12.23,
+  "TTFT_p50": 5.62,
+  "Time": 2.6,
+  "in_tok_p50": 4695,
+  "t_det_ms_p50": 67.1,
+  "Total": NaN,
+  "by_cat": {
+   "no_doc_number": {
+    "n": 41,
+    "cite_doc_art_cov": 0.951,
+    "cite_doc_art_cl_cov": 0.919,
+    "recall@10_doc_art": 1.0
+   },
+   "ALL": {
+    "n": 95,
+    "cite_doc_art_cov": 0.945,
+    "cite_doc_art_cl_cov": 0.911,
+    "recall@10_doc_art": 0.981
+   },
+   "validity": {
+    "n": 27,
+    "cite_doc_art_cov": 0.963,
+    "cite_doc_art_cl_cov": 0.963,
+    "recall@10_doc_art": 1.0
+   },
+   "multi_doc": {
+    "n": 6,
+    "cite_doc_art_cov": 0.625,
+    "cite_doc_art_cl_cov": 0.625,
+    "recall@10_doc_art": 0.917
+   },
+   "multi_hop": {
+    "n": 6,
+    "cite_doc_art_cov": 1.0,
+    "cite_doc_art_cl_cov": 0.944,
+    "recall@10_doc_art": 1.0
+   },
+   "table_appendix": {
+    "n": 5,
+    "cite_doc_art_cov": 1.0,
+    "cite_doc_art_cl_cov": 1.0,
+    "recall@10_doc_art": 0.8
+   },
+   "paraphrase": {
+    "n": 5,
+    "cite_doc_art_cov": 1.0,
+    "cite_doc_art_cl_cov": 0.9,
+    "recall@10_doc_art": 1.0
+   },
+   "validity_reasoning": {
+    "n": 5,
+    "cite_doc_art_cov": 1.0,
+    "cite_doc_art_cl_cov": 0.8,
+    "recall@10_doc_art": 0.933
+   },
+   "unanswerable": {
+    "n": 4,
+    "abstain_no_cite": 1.0
+   }
+  }
+ },
+ {
+  "tag": "r1",
+  "emb": "8b",
+  "method": "M2",
+  "set": "dev",
+  "n": 99,
+  "errors": 0,
+  "A": 0.908,
+  "B": 0.871,
+  "R": 0.963,
+  "U_unans": 1.0,
+  "false_abs": 0.042,
+  "U": 0.979,
+  "J": NaN,
+  "Perf": NaN,
+  "usd_q": 0.0022,
+  "Cost": 7.73,
+  "T_p50": 6.92,
+  "T_p90": 12.8,
+  "TTFT_p50": 5.9,
+  "Time": 2.14,
+  "in_tok_p50": 6720,
+  "t_det_ms_p50": 179.0,
+  "Total": NaN,
+  "by_cat": {
+   "no_doc_number": {
+    "n": 41,
+    "cite_doc_art_cov": 0.878,
+    "cite_doc_art_cl_cov": 0.846,
+    "recall@10_doc_art": 0.976
+   },
+   "ALL": {
+    "n": 95,
+    "cite_doc_art_cov": 0.908,
+    "cite_doc_art_cl_cov": 0.871,
+    "recall@10_doc_art": 0.963
+   },
+   "validity": {
+    "n": 27,
+    "cite_doc_art_cov": 0.907,
+    "cite_doc_art_cl_cov": 0.907,
+    "recall@10_doc_art": 1.0
+   },
+   "multi_doc": {
+    "n": 6,
+    "cite_doc_art_cov": 0.792,
+    "cite_doc_art_cl_cov": 0.792,
+    "recall@10_doc_art": 0.833
+   },
+   "multi_hop": {
+    "n": 6,
+    "cite_doc_art_cov": 1.0,
+    "cite_doc_art_cl_cov": 0.889,
+    "recall@10_doc_art": 1.0
+   },
+   "table_appendix": {
+    "n": 5,
+    "cite_doc_art_cov": 1.0,
+    "cite_doc_art_cl_cov": 1.0,
+    "recall@10_doc_art": 0.8
+   },
+   "paraphrase": {
+    "n": 5,
+    "cite_doc_art_cov": 1.0,
+    "cite_doc_art_cl_cov": 0.9,
+    "recall@10_doc_art": 1.0
+   },
+   "validity_reasoning": {
+    "n": 5,
+    "cite_doc_art_cov": 1.0,
+    "cite_doc_art_cl_cov": 0.8,
+    "recall@10_doc_art": 0.9
+   },
+   "unanswerable": {
+    "n": 4,
+    "abstain_no_cite": 1.0
+   }
+  }
+ }
+]

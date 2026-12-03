@@ -1,0 +1,18 @@
+{
+ "per_sample": [
+  {
+   "sample": 0,
+   "triggered_answerable": 13,
+   "J_part_dPerf_old": 0.095,
+   "J_part_dPerf_rejudged": 0.101,
+   "J_flips": 1
+  },
+  {
+   "sample": 1,
+   "triggered_answerable": 13,
+   "J_part_dPerf_old": 0.114,
+   "J_part_dPerf_rejudged": 0.114,
+   "J_flips": 2
+  }
+ ]
+}

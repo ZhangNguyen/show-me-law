@@ -1,0 +1,290 @@
+{
+"nodoc_010": {
+"_lat": 1.083,
+"_tok": 1246,
+"_cached": false,
+"miss_en": 0.15,
+"suff_en": 0.65,
+"cov_en": 1.87
+},
+"nodoc_012": {
+"_lat": 1.051,
+"_tok": 1415,
+"_cached": false,
+"miss_en": 0.36,
+"suff_en": 0.14,
+"cov_en": 1.01
+},
+"nodoc_022": {
+"_lat": 1.044,
+"_tok": 1398,
+"_cached": false,
+"miss_en": 0.33,
+"suff_en": 0.19,
+"cov_en": 1
+},
+"nodoc_028": {
+"_lat": 1.026,
+"_tok": 1478,
+"_cached": false,
+"miss_en": 0.61,
+"suff_en": 0.17,
+"cov_en": 1.01
+},
+"nodoc_033": {
+"_lat": 0.864,
+"_tok": 1070,
+"_cached": false,
+"miss_en": 0.74,
+"suff_en": 0.14,
+"cov_en": 0.9
+},
+"nodoc_035": {
+"_lat": 0.852,
+"_tok": 1229,
+"_cached": false,
+"miss_en": 0.28,
+"suff_en": 0.15,
+"cov_en": 0.89
+},
+"valid_003": {
+"_lat": 0.853,
+"_tok": 553,
+"_cached": false,
+"miss_en": 0.78,
+"suff_en": 0.17,
+"cov_en": 0.95
+},
+"valid_008": {
+"_lat": 0.865,
+"_tok": 774,
+"_cached": false,
+"miss_en": 0.81,
+"suff_en": 0.12,
+"cov_en": 0.94
+},
+"valid_009": {
+"_lat": 0.86,
+"_tok": 718,
+"_cached": false,
+"miss_en": 0.56,
+"suff_en": 0.1,
+"cov_en": 0.79
+},
+"valid_017": {
+"_lat": 0.877,
+"_tok": 1466,
+"_cached": false,
+"miss_en": 0.14,
+"suff_en": 0.52,
+"cov_en": 1.71
+},
+"valid_027": {
+"_lat": 0.808,
+"_tok": 864,
+"_cached": false,
+"miss_en": 0.87,
+"suff_en": 0.1,
+"cov_en": 0.7
+},
+"cx_mh_01": {
+"_lat": 0.862,
+"_tok": 1515,
+"_cached": false,
+"miss_en": 0.54,
+"suff_en": 0.09,
+"cov_en": 0.92
+},
+"cx_mh_04": {
+"_lat": 0.8,
+"_tok": 1181,
+"_cached": false,
+"miss_en": 0.11,
+"suff_en": 0.5,
+"cov_en": 1.28
+},
+"cx_mh_06": {
+"_lat": 0.924,
+"_tok": 1370,
+"_cached": false,
+"miss_en": 0.54,
+"suff_en": 0.12,
+"cov_en": 0.83
+},
+"cx_ta_05": {
+"_lat": 1.166,
+"_tok": 973,
+"_cached": false,
+"miss_en": 0.27,
+"suff_en": 0.17,
+"cov_en": 0.94
+},
+"cx_un_04": {
+"_lat": 0.835,
+"_tok": 1493,
+"_cached": false,
+"miss_en": 0.95,
+"suff_en": 0.03,
+"cov_en": 0.22
+},
+"ho_ta_04": {
+"_lat": 0.852,
+"_tok": 1145,
+"_cached": false,
+"miss_en": 0.32,
+"suff_en": 0.2,
+"cov_en": 1.06
+},
+"ho_ta_05": {
+"_lat": 0.831,
+"_tok": 1178,
+"_cached": false,
+"miss_en": 0.29,
+"suff_en": 0.16,
+"cov_en": 1
+},
+"ho_pp_02": {
+"_lat": 0.824,
+"_tok": 1279,
+"_cached": false,
+"miss_en": 0.63,
+"suff_en": 0.15,
+"cov_en": 0.9
+},
+"ho_pp_04": {
+"_lat": 0.894,
+"_tok": 1098,
+"_cached": false,
+"miss_en": 0.94,
+"suff_en": 0.04,
+"cov_en": 0.23
+},
+"ho_vr_02": {
+"_lat": 0.992,
+"_tok": 727,
+"_cached": false,
+"miss_en": 0.74,
+"suff_en": 0.08,
+"cov_en": 0.95
+},
+"ho_vr_05": {
+"_lat": 0.87,
+"_tok": 662,
+"_cached": false,
+"miss_en": 0.6,
+"suff_en": 0.12,
+"cov_en": 0.66
+},
+"ho_un_02": {
+"_lat": 0.892,
+"_tok": 1497,
+"_cached": false,
+"miss_en": 0.97,
+"suff_en": 0.02,
+"cov_en": 0.04
+},
+"h2_pa_03": {
+"_lat": 0.907,
+"_tok": 1471,
+"_cached": false,
+"miss_en": 0.49,
+"suff_en": 0.17,
+"cov_en": 0.99
+},
+"h2_pa_08": {
+"_lat": 0.856,
+"_tok": 1314,
+"_cached": false,
+"miss_en": 0.23,
+"suff_en": 0.2,
+"cov_en": 1.09
+},
+"h2_pa_09": {
+"_lat": 0.856,
+"_tok": 1425,
+"_cached": false,
+"miss_en": 0.33,
+"suff_en": 0.18,
+"cov_en": 1.01
+},
+"h2_un_02": {
+"_lat": 0.838,
+"_tok": 1404,
+"_cached": false,
+"miss_en": 0.95,
+"suff_en": 0.03,
+"cov_en": 0.24
+},
+"h2_un_03": {
+"_lat": 0.886,
+"_tok": 1412,
+"_cached": false,
+"miss_en": 0.96,
+"suff_en": 0.02,
+"cov_en": 0.16
+},
+"h2_un_04": {
+"_lat": 0.862,
+"_tok": 1362,
+"_cached": false,
+"miss_en": 0.97,
+"suff_en": 0.02,
+"cov_en": 0.11
+},
+"h3_mh_04": {
+"_lat": 0.843,
+"_tok": 1446,
+"_cached": false,
+"miss_en": 0.39,
+"suff_en": 0.28,
+"cov_en": 1.11
+},
+"h3_mh_05": {
+"_lat": 0.842,
+"_tok": 1371,
+"_cached": false,
+"miss_en": 0.14,
+"suff_en": 0.34,
+"cov_en": 1.08
+},
+"h3_mh_12": {
+"_lat": 0.928,
+"_tok": 1431,
+"_cached": false,
+"miss_en": 0.38,
+"suff_en": 0.32,
+"cov_en": 1.47
+},
+"h3_md_05": {
+"_lat": 0.948,
+"_tok": 761,
+"_cached": false,
+"miss_en": 0.32,
+"suff_en": 0.39,
+"cov_en": 1.07
+},
+"h3_pa_03": {
+"_lat": 0.836,
+"_tok": 1270,
+"_cached": false,
+"miss_en": 0.31,
+"suff_en": 0.18,
+"cov_en": 0.96
+},
+"h3_pa_05": {
+"_lat": 0.831,
+"_tok": 1181,
+"_cached": false,
+"miss_en": 0.54,
+"suff_en": 0.11,
+"cov_en": 1
+},
+"h3_un_01": {
+"_lat": 0.881,
+"_tok": 1226,
+"_cached": false,
+"miss_en": 0.96,
+"suff_en": 0.02,
+"cov_en": 0.08
+}
+}
