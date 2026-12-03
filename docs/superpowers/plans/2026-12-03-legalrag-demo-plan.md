@@ -32,6 +32,8 @@ spike/      giữ để tham khảo, không phát triển tiếp
 
 **Kiểm:** chọn phương án không mất câu đủ ngữ cảnh nào so với (c). Nếu cả hai đều mất, báo người dùng kèm số.
 
+**Kết quả (2026-12-03):** chọn (b): FTS5 một cột chứa âm tiết + cặp âm tiết, `tokenize="unicode61 remove_diacritics 0 tokenchars '_'"`. Đủ ngữ cảnh lượt 1 482/553 so với mốc 485 (FTS5 mặc định 472). Đo bằng `experiments/M2/fts_eval.py` trên 601 câu; chưa chạy trên D1 thật. M3: Worker phải tách câu hỏi giống `ingest/chunking.toks`.
+
 ## M3. Port truy hồi sang TypeScript
 1. Sinh test vector từ Python: `{question, qv, s1, sel, blocks[(ref, sha1(text))], gate}` cho bộ dev.
 2. Port theo thứ tự, mỗi bước có test: số hiệu, RRF + chọn văn bản (kể cả văn bản liên kết), ghép ngữ cảnh, slice, cổng từ chối.
