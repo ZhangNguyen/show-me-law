@@ -1,0 +1,12 @@
+{
+  "name": "legalrag",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-01",
+  "ai": { "binding": "AI" },
+  "d1_databases": [{ "binding": "DB", "database_name": "legalrag", "database_id": "78026109-970c-4b68-8837-c22a2affe53d" }],
+  "vectorize": [{ "binding": "VEC", "index_name": "legalrag" }],
+  // DEBUG=1 mở đường /check để so với bản Python; tắt trước khi công bố demo
+  // DAILY_USD_CAP: trần chi OpenRouter mỗi ngày (USD). Khóa API đặt bằng `wrangler secret put OPENROUTER_API_KEY`, KHÔNG ghi ở đây.
+  "vars": { "DEBUG": "1", "GEN_MODEL": "openai/gpt-6-luna", "GEN_EFFORT": "low", "DAILY_USD_CAP": "0.5" },
+  "observability": { "enabled": true }
+}

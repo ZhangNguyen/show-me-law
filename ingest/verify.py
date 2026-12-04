@@ -62,7 +62,7 @@ def main():
         bad["footnote"] += dict(db.execute("SELECT num, line FROM footnotes WHERE doc_id=?", (k,))) != fn
         head = GP["fold"](" ".join(t["nodes"][0]["lines"][:3])); want_pv = None
         if re.search(r"UBND|SGDDT|UY BAN NHAN DAN", GP["fold"](d["so_hieu"] + " " + head).upper()):
-            want_pv = next((x for x in GP["PROVINCES"] + list(GP["OLD_TO_NEW"]) if GP["fold"](x) in head), None)
+            want_pv = next((x for x in GP["PROVINCES"] + list(GP["OLD_TO_NEW"]) if GP["fold"](x) in head), "")
         bad["province"] += pv != want_pv
         fts_c += [(" ".join(E.toks(c["text"])), k) for c in d["chunks"]]
         fts_s += [(" ".join(E.toks(n["lines"][0][:200] + "\n" + s)), k) for n in t["nodes"] if n["kind"] not in ("preamble", "tail", "subsec") and n["text"] for s in make_slices(n)]

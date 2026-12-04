@@ -13,7 +13,7 @@ sys.path.insert(0, HERE)
 import chunking as C, tree as T
 from extract import extract
 
-VERSION = "2"  # đổi khi logic parse đổi -> mọi văn bản được nạp lại
+VERSION = "3"  # đổi khi logic parse đổi -> mọi văn bản được nạp lại
 PIECE = 10000  # D1 giới hạn 100 KB mỗi câu SQL; chuỗi dài được nối dần
 
 def terms(s):  # nội dung chỉ mục từ khóa: âm tiết + cặp âm tiết (đo ở experiments/M2)
@@ -41,6 +41,7 @@ SCHEMA = [
     "CREATE TABLE IF NOT EXISTS footnotes(doc_id TEXT, num TEXT, line TEXT)",
     "CREATE INDEX IF NOT EXISTS footnotes_doc ON footnotes(doc_id, num)",
     "CREATE TABLE IF NOT EXISTS vocab(word TEXT PRIMARY KEY) WITHOUT ROWID",  # chỉ thêm, không xóa
+    "CREATE TABLE IF NOT EXISTS spend_daily(day TEXT PRIMARY KEY, usd REAL)",  # Worker ghi chi phí LLM theo ngày
 ]
 
 def lit(v):
@@ -61,10 +62,10 @@ class Writer:
             for i in range(PIECE, len(v), PIECE):
                 s.run(f"UPDATE {table} SET {k} = {k} || {lit(v[i:i + PIECE])} WHERE {key} = {lit(row[key])}")
 
-def province(so_hieu, nodes):  # tỉnh của văn bản địa phương (g_pipeline.World)
+def province(so_hieu, nodes):  # None = văn bản trung ương; '' = địa phương nhưng không rõ tỉnh (g_pipeline.World)
     head = C.fold(" ".join(nodes[0]["lines"][:3]))
     if not re.search(r"UBND|SGDDT|UY BAN NHAN DAN", C.fold(so_hieu + " " + head).upper()): return None
-    return next((p for p in C.PROVINCES + list(C.OLD_TO_NEW) if C.fold(p) in head), None)
+    return next((p for p in C.PROVINCES + list(C.OLD_TO_NEW) if C.fold(p) in head), "")
 
 def special(nodes):  # chỉ số node Điều ban hành và Điều hiệu lực (g_pipeline.World.special)
     main = [(i, n) for i, n in enumerate(nodes) if n["kind"] == "dieu" and n["sub"] is None]

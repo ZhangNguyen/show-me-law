@@ -50,6 +50,10 @@ Cần người dùng: nạp OpenRouter; tự chạy `npx wrangler secret put OPE
 
 **Kiểm:** 100% quote hiển thị khớp nguyên văn; Perf chênh codex không quá 2SE; p95 đầu-cuối ≤ 10 s; CPU trong hạn. Vượt CPU thì tắt bớt hoặc trả gói Paid.
 
+**Ghi chú 2026-12-03:** người dùng đổi model sinh sang DeepSeek cho rẻ: mặc định `deepseek/deepseek-v4-flash-0731` (biến `GEN_MODEL`; V4.1 Flash không rẻ hơn Luna). Chất lượng DeepSeek trên pipeline này CHƯA đo; `worker/measure.mjs` đo cạnh Luna trên 40 câu dev. Chưa làm: embed quá 1 s thì chỉ dùng FTS (spec §5).
+
+**Kết quả đo 2026-12-04:** DeepSeek đắt và chậm hơn Luna trên pipeline này (xem RESULTS_LOG) nên mặc định quay về `openai/gpt-6-luna`. Gói Free cắt 3/40 câu do quá CPU.
+
 ## M5. Hiệu lực và quan hệ (spec GĐ4)
 1. Regex R1–R5 lúc ingest; cạnh chưa chắc chỉ hiện dạng cảnh báo.
 2. `as_of` gắn cờ hiệu lực.
