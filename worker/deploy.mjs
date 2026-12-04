@@ -43,7 +43,8 @@ fs.writeFileSync("wrangler.jsonc", `{
   "vectorize": [{ "binding": "VEC", "index_name": "${NAME}" }],
   // DEBUG=1 mở đường /check để so với bản Python; tắt trước khi công bố demo
   // DAILY_USD_CAP: trần chi OpenRouter mỗi ngày (USD). Khóa API đặt bằng `wrangler secret put OPENROUTER_API_KEY`, KHÔNG ghi ở đây.
-  "vars": { "DEBUG": "1", "GEN_MODEL": "openai/gpt-6-luna", "GEN_EFFORT": "low", "DAILY_USD_CAP": "0.5" },
+  "vars": { "DEBUG": "0", "GEN_MODEL": "openai/gpt-6-luna", "GEN_EFFORT": "low", "DAILY_USD_CAP": "0.5", "DAILY_IP_LIMIT": "30" },
+  "assets": { "directory": "./public" },
   "observability": { "enabled": true }
 }
 `);

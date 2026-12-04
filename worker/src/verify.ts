@@ -7,6 +7,7 @@ import { IN } from "./retrieve.ts";
 export interface Claim { block?: unknown; quote?: unknown; clause?: unknown }
 export interface LlmJson { answer?: string; claims?: Claim[]; insufficient?: unknown }
 export type Cite = Partial<Ref> & { row?: string };
+export interface Quote { quote: string; ref: Cite } // đoạn đã khớp nguyên văn, kèm nhãn lấy từ cây
 
 const ELLIPSIS = /\s*(?:\[\s*(?:\.\.\.|…)\s*\]|\.\.\.|…|;\s+)\s*/;
 const quoteSegs = (q: string): string[] => q.split(ELLIPSIS).map((p) => flat(p).replace(/^[ ;.,]+|[ ;.,]+$/g, "")).filter((s) => s.length >= 8);
@@ -39,7 +40,7 @@ const origCase = (s: string, text: string) => {
 };
 
 /** json của LLM -> trích dẫn đã kiểm. docs: các văn bản đã đọc (để biết số hiệu -> doc_id). */
-export async function verify(env: Env, js: LlmJson, blocks: Block[]): Promise<{ cites: Cite[]; bad: number; quotes: { doc_number: string; quote: string }[] }> {
+export async function verify(env: Env, js: LlmJson, blocks: Block[]): Promise<{ cites: Cite[]; bad: number; quotes: Quote[] }> {
   let bad = 0;
   const ok: { r: Ref; text: string; segs: string[]; claim: Claim }[] = [];
   for (const c of Array.isArray(js.claims) ? js.claims : []) {
@@ -51,8 +52,7 @@ export async function verify(env: Env, js: LlmJson, blocks: Block[]): Promise<{ 
     if (!segs.length || !(inOrder(segs, bf) || inOrder(segs.map((s) => s.toLowerCase()), bf.toLowerCase()))) { bad++; continue; }
     ok.push({ r, text: bf, segs, claim: c });
   }
-  const quotes = ok.map((x) => ({ doc_number: x.r.doc_number, quote: String(x.claim.quote) })); // chỉ các trích đã khớp nguyên văn
-  if (!ok.length) return { cites: [], bad, quotes };
+  if (!ok.length) return { cites: [], bad, quotes: [] };
 
   // node chứa đoạn đầu của quote (SQL lọc sơ, JS kiểm thứ tự các đoạn)
   const want = ok.map((x) => [normNum(x.r.doc_number), x.segs[0].toLowerCase()]);
@@ -77,6 +77,7 @@ export async function verify(env: Env, js: LlmJson, blocks: Block[]): Promise<{ 
   }
 
   const cites = new Map<string, Cite>();
+  const quotes: Quote[] = [];
   ok.forEach((x, i) => {
     const n = picked[i];
     let cr: Cite;
@@ -94,6 +95,7 @@ export async function verify(env: Env, js: LlmJson, blocks: Block[]): Promise<{ 
       cr = { ...rest, clause: /^Khoản \d+$/.test(lc) ? lc : "" };
     }
     cites.set(JSON.stringify(Object.keys(cr).sort().map((k) => [k, (cr as any)[k]])), cr);
+    quotes.push({ quote: String(x.claim.quote), ref: cr });
   });
   return { cites: [...cites.values()], bad, quotes };
 }

@@ -5,7 +5,8 @@ export interface VectorIndex {
   query(v: number[], o: { topK: number; filter?: Record<string, unknown>; returnValues?: boolean; returnMetadata?: "none" }): Promise<{ matches: { id: string; score: number }[] }>;
 }
 export interface Env { DB: DB; VEC: VectorIndex; AI: { run(model: string, input: { text: string[] }): Promise<{ data: number[][] }> }; DEBUG?: string;
-  OPENROUTER_API_KEY?: string; OPENROUTER_URL?: string; GEN_MODEL?: string; GEN_EFFORT?: string; JEV_MODEL?: string; DAILY_USD_CAP?: string }
+  OPENROUTER_API_KEY?: string; OPENROUTER_URL?: string; GEN_MODEL?: string; GEN_EFFORT?: string; JEV_MODEL?: string; DAILY_USD_CAP?: string;
+  TURNSTILE_SECRET?: string; TURNSTILE_SITEKEY?: string; DAILY_IP_LIMIT?: string }
 
 export interface Ref { doc_number: string; article: string; clause?: string; path: string; appendix?: string; section?: string }
 export type Block = [Ref, string];

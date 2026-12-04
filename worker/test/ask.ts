@@ -13,6 +13,7 @@ const { env } = await import("./fake.ts?rw");
 const { default: worker } = await import("../src/index.ts");
 const { answerStream } = await import("../src/llm.ts");
 await env.DB.prepare("CREATE TABLE IF NOT EXISTS spend_daily(day TEXT PRIMARY KEY, usd REAL)").all();
+await env.DB.prepare("CREATE TABLE IF NOT EXISTS ip_daily(day TEXT, ip TEXT, n INTEGER, PRIMARY KEY(day, ip))").all();
 
 // answerStream: cắt JSON ở mọi vị trí vẫn ra đúng chữ
 const sample = JSON.stringify({ answer: 'Dòng 1\n"trích" \\ é', claims: [] }).replace("é", "\\u00e9");
@@ -25,7 +26,7 @@ for (let n = 1; n < sample.length; n++) {
 
 const qvec: Record<string, number[]> = JSON.parse(read("experiments/M3/out/qvec.json"));
 env.AI = { run: async (_m, i) => ({ data: i.text.map((t) => qvec[t]) }) };
-env.OPENROUTER_API_KEY = "test"; env.OPENROUTER_URL = "http://fake"; env.DAILY_USD_CAP = "100"; env.DEBUG = "1";
+env.OPENROUTER_API_KEY = "test"; env.OPENROUTER_URL = "http://fake"; env.DAILY_USD_CAP = "100"; env.DEBUG = "1"; env.DAILY_IP_LIMIT = "1000";
 
 let script: { miss: number; gens: ((prompt: string) => object)[] };
 let genCalls = 0;
@@ -91,6 +92,12 @@ if (gated) {
   assert.equal(genCalls, 0); assert.equal(r.final.abstain, true);
   console.log("ĐẠT cổng từ chối: không gọi LLM");
 }
+
+env.DAILY_IP_LIMIT = "6"; // 5-6 lượt ở trên đã tính vào cùng một IP
+await ask(q, 0.1, [good()]);
+assert.equal((await ask(q, 0.1, [])).status, 429);
+env.DAILY_IP_LIMIT = "1000";
+console.log("ĐẠT giới hạn số câu mỗi IP mỗi ngày");
 
 const total = await spent();
 assert.ok(total > 0.05);

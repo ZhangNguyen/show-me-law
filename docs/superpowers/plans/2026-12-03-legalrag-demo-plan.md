@@ -67,6 +67,8 @@ Cần người dùng: nạp OpenRouter; tự chạy `npx wrangler secret put OPE
 
 **Kiểm:** bấm trích dẫn ra đúng đoạn; vượt rate-limit trả 429; chạm trần chi tiêu thì không gọi LLM.
 
+**Ghi chú 2026-12-04:** người dùng đổi thứ tự, làm M6 trước M5. Giao diện HTML/JS thuần trong `worker/public`. Chưa có: chọn ngày `as_of`, cảnh báo hiệu lực, quan hệ văn bản (chờ M5), URL Công báo, trang "Văn bản mới".
+
 ## M7. Đánh giá và chốt demo
 1. Chạy bộ dev trên bản deploy, so với S-J60 Python.
 2. holdout8 (≥ 150 câu) và mốc RAG thường theo spec GĐ7. **Đề xuất của tôi:** làm sau khi demo chạy; chưa chạy thì không công bố số chất lượng của bản deploy.

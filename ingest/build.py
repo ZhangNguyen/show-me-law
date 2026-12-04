@@ -42,6 +42,7 @@ SCHEMA = [
     "CREATE INDEX IF NOT EXISTS footnotes_doc ON footnotes(doc_id, num)",
     "CREATE TABLE IF NOT EXISTS vocab(word TEXT PRIMARY KEY) WITHOUT ROWID",  # chỉ thêm, không xóa
     "CREATE TABLE IF NOT EXISTS spend_daily(day TEXT PRIMARY KEY, usd REAL)",  # Worker ghi chi phí LLM theo ngày
+    "CREATE TABLE IF NOT EXISTS ip_daily(day TEXT, ip TEXT, n INTEGER, PRIMARY KEY(day, ip))",  # số câu mỗi IP (đã băm)
 ]
 
 def lit(v):

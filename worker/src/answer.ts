@@ -4,13 +4,13 @@ import { retrieve, type Embed } from "./pipeline.ts";
 import { loadDocs } from "./context.ts";
 import { genPrompt } from "./prompt.ts";
 import { generate, jev, answerStream, type Gen, type Jev } from "./llm.ts";
-import { verify, parseJson, supportRefs, type Cite, type LlmJson } from "./verify.ts";
+import { verify, parseJson, supportRefs, type Cite, type LlmJson, type Quote } from "./verify.ts";
 import { addSpend } from "./budget.ts";
 
 const JEV_START_MS = 200;
 export type Send = (event: string, data: unknown) => void;
 
-interface Pass { blocks: Block[]; gen: Gen; js: LlmJson; parsed: boolean; cites: Cite[]; bad: number; quotes: { doc_number: string; quote: string }[] }
+interface Pass { blocks: Block[]; gen: Gen; js: LlmJson; parsed: boolean; cites: Cite[]; bad: number; quotes: Quote[] }
 
 // P2: câu trả lời bị gắn insufficient chỉ giữ khi có >= 2 trích dẫn đã kiểm
 export const keep = (p: { js: LlmJson; cites: Cite[] }) => p.cites.length > 0 && (!p.js.insufficient || p.cites.length >= 2);
