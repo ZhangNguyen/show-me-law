@@ -5,3 +5,5 @@ tail.json
 deploy-log.txt
 measure-log.txt
 test/m4.json
+m7-log.txt
+test/m7.json
