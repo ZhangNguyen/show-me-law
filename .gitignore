@@ -14,3 +14,8 @@ node_modules/
 .dev.vars
 *.pem
 *.key
+
+# ghi chu rieng, khong dua len git
+docs/PHONG_VAN.md
+docs/NEXT_SESSION_PROMPT.md
+CLAUDE.md
