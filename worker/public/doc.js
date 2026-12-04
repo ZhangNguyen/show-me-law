@@ -172,6 +172,15 @@ async function main() {
     box.append(t);
   }
   $("source-note").hidden = false;
+  if (doc.repeals?.length) { // thu gọn sẵn để không đẩy văn bản xuống
+    $("repeals").hidden = false;
+    $("repeals-sum").textContent = `Dòng nhắc việc bãi bỏ, thay thế văn bản khác (${doc.repeals.length}, tự dò, có thể sai)`;
+    $("repeals-list").replaceChildren(...doc.repeals.map((r) => {
+      const li = el("li");
+      li.append(el("strong", r.target), el("p", r.source, "notice-src"));
+      return li;
+    }));
+  }
   $("doc-bar").hidden = false;
   // số hiệu trên thanh dính chỉ hiện khi phần đầu trang đã cuộn khỏi màn hình
   headObserver = new IntersectionObserver(([e]) => $("doc-bar").classList.toggle("stuck", !e.isIntersecting));

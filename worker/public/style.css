@@ -425,3 +425,15 @@ dialog.sheet::backdrop { background: rgb(15 23 42 / .45); }
     radial-gradient(farthest-side at 0 50%, rgb(0 0 0 / .2), transparent) left / 10px 100% no-repeat scroll,
     radial-gradient(farthest-side at 100% 50%, rgb(0 0 0 / .2), transparent) right / 10px 100% no-repeat scroll;
 }
+
+/* cảnh báo hiệu lực (M5) */
+.notices { list-style: none; padding: 0; margin: 0; }
+.notices:empty { display: none; }
+.notice-body { min-width: 0; flex: 1; overflow-wrap: anywhere; }
+.notice-head { font-weight: 600; }
+.notice-body summary, .repeals summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; gap: .4rem; font-size: .88rem; }
+.notice-body summary::before, .repeals summary::before { content: "▸"; }
+details[open] > summary::before { content: "▾"; }
+.notice-src { margin: .25rem 0 .4rem; font-size: .85rem; line-height: 1.55; color: var(--text-2); overflow-wrap: anywhere; }
+.repeals { margin-top: .6rem; }
+.repeals ul { margin: 0; padding-left: 1.1rem; max-height: 16rem; overflow: auto; font-size: .9rem; }

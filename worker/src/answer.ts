@@ -6,6 +6,7 @@ import { genPrompt } from "./prompt.ts";
 import { generate, jev, answerStream, type Gen, type Jev } from "./llm.ts";
 import { verify, parseJson, supportRefs, type Cite, type LlmJson, type Quote } from "./verify.ts";
 import { addSpend } from "./budget.ts";
+import { notices } from "./validity.ts";
 
 const JEV_START_MS = 200;
 export type Send = (event: string, data: unknown) => void;
@@ -27,7 +28,7 @@ export async function answer(env: Env, embed: Embed, model: string, q: string, s
   let docs: Map<string, Doc> | undefined;
   const nearest = async () => { docs ??= await loadDocs(env, r.sel); return r.sel.map((k) => docs!.get(k)!.so_hieu); };
   if (r.gate) {
-    send("final", { model, abstain: true, reason: r.gate, answer: "", cited_refs: [], quotes: [], support_refs: [], nearest: await nearest(), retrieved_refs: refsOf(r.blocks), pass2: false, jev: null, timing: { retrieve_ms: retrieveMs, total_ms: Date.now() - t0 } });
+    send("final", { model, abstain: true, reason: r.gate, answer: "", cited_refs: [], quotes: [], support_refs: [], nearest: await nearest(), notices: await notices(env, q, []), retrieved_refs: refsOf(r.blocks), pass2: false, jev: null, timing: { retrieve_ms: retrieveMs, total_ms: Date.now() - t0 } });
     send("cost", { usd: 0, calls: [] });
     return;
   }
@@ -95,6 +96,7 @@ export async function answer(env: Env, embed: Embed, model: string, q: string, s
       quotes: ok ? best.quotes : [],
       support_refs: ok ? await supportRefs(env, r.sel, docs) : [],
       nearest: ok ? [] : await nearest(),
+      notices: await notices(env, q, ok ? best.cites : []),
       retrieved_refs: refsOf(best.blocks),
       bad_claims: best.bad,
       pass2: usedPass2,

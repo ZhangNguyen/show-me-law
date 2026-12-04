@@ -85,6 +85,7 @@ function buildCard() {
     skeleton: el("div", "", "skeleton"),
     verdict: el("p", "", "verdict"),
     verdictText: el("span"),
+    notices: el("ul", "", "notices"),
     answer: el("div", "", "qa-answer"),
     partial: el("p", "", "callout warn"),
     error: el("div", "", "callout bad"),
@@ -135,7 +136,7 @@ function buildCard() {
     return s;
   });
   p.foot.append(p.note, p.meta, p.again);
-  p.root.append(head, p.status, p.skeleton, p.verdict, p.answer, p.partial, p.error, ...sections, p.foot);
+  p.root.append(head, p.status, p.skeleton, p.verdict, p.notices, p.answer, p.partial, p.error, ...sections, p.foot);
   p.root.hidden = true;
   return p;
 }
@@ -151,6 +152,24 @@ function citeItem(ref, quotes) {
     a.append(el("span", q, "quote-text"), el("span", "Mở tại đoạn này", "quote-go"), el("span", "Đang được tô trong văn bản", "quote-now"));
     li.append(a);
   }
+  return li;
+}
+
+// cảnh báo hiệu lực. Luật trích quan hệ đo được 55/60 (chưa đạt 95%) nên chỉ nói "có dòng nhắc", không khẳng định,
+// và luôn mở sẵn dòng nguyên văn để người đọc tự kiểm
+function noticeItem(n) {
+  const li = el("li", "", "callout warn"), body = el("div", "", "notice-body"), link = el("a", n.by);
+  link.href = refLink({ doc_number: n.by, article: n.kind === "amended" ? n.article : "" });
+  const head = el("p", "", "notice-head");
+  if (n.kind === "amended") head.append(link, ` ${n.article} có chú thích sửa đổi, bãi bỏ liên quan đến ${n.target}.`);
+  else head.append("Có thể cần chú ý: ", link, ` có dòng nhắc việc bãi bỏ hoặc thay thế liên quan đến số ${n.target}.`);
+  const more = el("details"), sum = el("summary", "Dòng nguyên văn");
+  more.open = n.kind === "repealed";
+  more.append(sum, el("blockquote", n.source, "notice-src"));
+  body.append(head, more, el("p", n.kind === "repealed"
+    ? "Hệ thống tự dò, có thể sai. Hãy đọc dòng nguyên văn; số hiệu có thể trùng giữa các cơ quan, địa phương."
+    : "Hệ thống tự dò, hãy đối chiếu trong văn bản.", "qa-hint"));
+  li.append(icon("alert"), body);
   return li;
 }
 
@@ -199,6 +218,7 @@ export function asker(form, out, { onCite, onFinal, onState, prefill = "" } = {}
     setStatus("");
     p.answer.textContent = "";
     p.meta.textContent = "";
+    p.notices.replaceChildren();
     p.skeleton.hidden = true;
     p.partial.hidden = p.error.hidden = p.foot.hidden = true;
     verdict("");
@@ -228,6 +248,7 @@ export function asker(form, out, { onCite, onFinal, onState, prefill = "" } = {}
       ? "Chưa tìm thấy căn cứ đủ chắc chắn trong kho văn bản hiện có để trả lời câu hỏi này. Bạn có thể hỏi cụ thể hơn, ghi rõ số hiệu văn bản trong câu hỏi, hoặc tự đọc các văn bản gần nhất bên dưới."
       : f.answer;
     p.partial.hidden = !f.partial;
+    p.notices.replaceChildren(...(f.notices || []).map(noticeItem));
     const groups = new Map();
     for (const { ref, quote } of f.quotes || []) {
       const key = JSON.stringify(ref);

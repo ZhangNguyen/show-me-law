@@ -60,6 +60,8 @@ Cần người dùng: nạp OpenRouter; tự chạy `npx wrangler secret put OPE
 
 **Kiểm:** precision cạnh `verified` ≥ 95% trên ≥ 50 cạnh (2 agent gán nhãn độc lập) trước khi hiện "hết hiệu lực".
 
+**Kết quả (2026-12-04):** kho không có cạnh nào trỏ tới văn bản trong kho, làm phương án thu gọn (người dùng chọn). Precision 55/60, chưa đạt 95%: chỉ cảnh báo, không ghi "hết hiệu lực". Chưa làm: `as_of`, ngày hiệu lực, LLM xác nhận.
+
 ## M6. Giao diện (spec GĐ6)
 1. Trang hỏi đáp: stream, thẻ trích dẫn, căn cứ phụ, cảnh báo, từ chối kèm văn bản gần nhất.
 2. Trang văn bản: mục lục, nguyên văn, tô đoạn quote.

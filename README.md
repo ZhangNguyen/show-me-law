@@ -52,7 +52,8 @@ Nhật ký thí nghiệm đầy đủ: [`docs/research/RESULTS_LOG.md`](docs/res
 
 ## Giới hạn đã biết
 
-- Hiệu lực và quan hệ sửa đổi, bãi bỏ giữa các văn bản chưa xử lý đầy đủ.
+- Hiệu lực chưa xử lý đầy đủ. Cảnh báo chỉ dựa trên điều 108 văn bản trong kho viết ra: dòng nhắc bãi bỏ, thay thế văn bản khác và chú thích sửa đổi trong văn bản hợp nhất. Không văn bản nào trong kho bị văn bản khác trong kho bãi bỏ, nên hệ thống không nói được chúng còn hiệu lực hay không.
+- Luật trích dòng bãi bỏ, thay thế đúng 55/60 trên mẫu do hai agent gán nhãn (chưa có người rà), nên giao diện chỉ ghi "có dòng nhắc" kèm nguyên văn.
 - Đoạn trích đúng nguyên văn chưa bảo đảm suy luận đúng.
 - CPU vượt xa hạn gói Free; cần Workers Paid để chạy ổn định.
 - 75/2026/NĐ-CP thiếu chữ ở một ô bảng trên trang đọc; 13/VBHN-BXD hiện thêm chú thích cuối trang.
@@ -76,6 +77,7 @@ Cần Python 3 (`numpy`), Node 22, tài khoản Cloudflare và khoá OpenRouter.
 
 ```bash
 python ingest/build.py          # sinh ingest/out/ (dùng lại vector trong data/index/)
+python ingest/relations.py      # bảng quan hệ cho cảnh báo hiệu lực
 
 cd worker
 npx wrangler d1 create legalrag # chép database_id vào wrangler.jsonc

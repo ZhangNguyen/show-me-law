@@ -1,0 +1,562 @@
+[
+ {
+  "i": 0,
+  "rel": false,
+  "type_ok": false,
+  "scope_ok": false,
+  "note": "56/2024/QH15 only appears inside the title of NĐ 149/2025 (whose subject is Điều 4 of that law); the repealed documents are 163/2016, 45/2017 and 149/2025."
+ },
+ {
+  "i": 1,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": "Text replaces the code of conduct issued by 874/QĐ-BTTTT; treated as the whole decision."
+ },
+ {
+  "i": 2,
+  "rel": false,
+  "type_ok": false,
+  "scope_ok": false,
+  "note": "No replacement: 'thay thế' refers to dossier components replaced by database data under Điều 4 of NQ 66.7/2025/NQ-CP; the number is also truncated to 7/2025/NQ-CP."
+ },
+ {
+  "i": 3,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 4,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 5,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 6,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 7,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 8,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 9,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 10,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 11,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 12,
+  "rel": false,
+  "type_ok": false,
+  "scope_ok": false,
+  "note": "26/2023/NĐ-CP is not repealed; its rates apply again after this decree expires."
+ },
+ {
+  "i": 13,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 14,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 15,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 16,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 17,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 18,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 19,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 20,
+  "rel": false,
+  "type_ok": false,
+  "scope_ok": false,
+  "note": "Quoted Điều 4 of NĐ 64/2022 repeals NĐ 07/2019; 68/2015 is only in the title of 07/2019 and in a transitional clause, and 92/2016 is not the repealer."
+ },
+ {
+  "i": 21,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 22,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 23,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 24,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 25,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 26,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 27,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 28,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 29,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 30,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 31,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 32,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 33,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 34,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 35,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 36,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 37,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 38,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 39,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 40,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 41,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 42,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 43,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 44,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 45,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 46,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 47,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 48,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 49,
+  "rel": false,
+  "type_ok": false,
+  "scope_ok": false,
+  "note": "Quoted Điều 63 of Luật Thanh tra 84/2025 (footnote/transitional material) repeals 11/2022/QH15; Luật Tố cáo does not, and it is not its Điều 218."
+ },
+ {
+  "i": 50,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 51,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 52,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 53,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 54,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 55,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 56,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 57,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 58,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 59,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 60,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 61,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 62,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 63,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 64,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 65,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 66,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 67,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 68,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 69,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 70,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 71,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 72,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 73,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 74,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 75,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 76,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 77,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 78,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ },
+ {
+  "i": 79,
+  "rel": true,
+  "type_ok": true,
+  "scope_ok": true,
+  "note": ""
+ }
+]
