@@ -414,7 +414,8 @@ dialog.sheet::backdrop { background: rgb(15 23 42 / .45); }
 .word table { border-collapse: collapse; max-width: 100%; }
 .word td, .word th { vertical-align: top; }
 .word img { max-width: 100%; height: auto; }
-.word mark { background: #ffe35c; color: #000; box-shadow: 0 0 0 2px #ffe35c; border-radius: 1px; }
+/* multiply: nền tô của dòng dưới không che đuôi chữ (g, y, Q) của dòng trên */
+.word mark { background: #ffe35c; color: #000; mix-blend-mode: multiply; border-radius: 1px; }
 .word p, .word h4 { scroll-margin-top: 5rem; }
 .table-box { overflow-x: auto; }
 /* bóng mờ ở mép bảng rộng để biết còn nội dung khi cuộn ngang (chỉ là nền, không thêm chữ vào văn bản) */

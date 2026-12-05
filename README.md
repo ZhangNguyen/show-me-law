@@ -42,6 +42,17 @@ Chi phí LLM có trần theo ngày, mỗi IP tối đa 30 câu mỗi ngày, Turn
 
 Giới hạn khi đọc số này: bộ dev đã được dùng để chỉnh hệ thống, mẫu nhỏ, và **nội dung câu trả lời chưa được chấm độc lập**. Chưa có số đo chất lượng của bản deploy trên bộ câu hỏi mới.
 
+**Đo lại sau khi thêm cảnh báo hiệu lực** (2026-12-05, 10 câu lấy từ 40 câu trên, mẫu rất nhỏ):
+
+| Chỉ số | Kết quả |
+|---|---|
+| Trả lời xong | 10/10 |
+| Thời gian có kết quả, p50 / chậm nhất | 2,6 s / 7,3 s |
+| Câu trả lời bắt đầu hiện (9 câu trả lời được), p50 / chậm nhất | 2,3 s / 6,7 s |
+| Trích đúng văn bản | 9/9 câu có đáp án |
+| Độ phủ đúng Điều (trung bình 9 câu) | 0,91 |
+| Chi phí LLM mỗi câu | khoảng 0,0013 USD |
+
 **Các phép kiểm khác** (chạy trên máy):
 
 - Tìm từ khoá: đủ ngữ cảnh 482/553 câu khi thêm cặp âm tiết, 472 khi chỉ dùng âm tiết, mốc BM25 bằng Python là 485.
