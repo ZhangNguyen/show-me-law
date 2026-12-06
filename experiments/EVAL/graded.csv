@@ -1,0 +1,66 @@
+﻿bo,id,loai,ket_qua_cham_tay,ghi_chu
+dev40,holdout2_blind/h2_vr_04,validity_reasoning,đúng và đủ,
+dev40,holdout2_blind/h2_vr_08,validity_reasoning,đúng và đủ,
+dev40,holdout2_blind/h2_pa_07,paraphrase,đúng và đủ,"có thêm ý về hồ sơ giấy ngoài đáp án mẫu, chưa kiểm"
+dev40,holdout3_blind/h3_un_05,unanswerable,từ chối đúng,
+dev40,holdout3_blind/h3_pa_04,paraphrase,đúng và đủ,
+dev40,holdout3_blind/h3_ta_01,table_appendix,đúng và đủ,
+dev40,holdout4_blind/h4_pa_06,paraphrase,đúng và đủ,
+dev40,holdout4_blind/h4_sg_12,single,đúng và đủ,
+dev40,holdout4_blind/h4_sg_09,single,đúng và đủ,
+dev40,holdout4_blind/h4_sg_03,single,đúng và đủ,
+dev40,holdout4_blind/h4_md_06,multi_doc,đúng và đủ,
+dev40,holdout5_blind/h5_md_07,multi_doc,đúng và đủ,"liệt kê điều khoản dài, khớp đáp án mẫu"
+dev40,holdout5_blind/h5_sg_15,single,đúng và đủ,
+dev40,holdout5_blind/h5_un_06,unanswerable,từ chối đúng,
+dev40,holdout5_blind/h5_mh_03,multi_hop,đúng và đủ,
+dev40,holdout5_blind/h5_vr_03,validity_reasoning,đúng và đủ,"có thêm một câu ngoài đáp án mẫu, chưa kiểm"
+dev40,holdout5_blind/h5_md_03,multi_doc,đúng và đủ,số hiệu 590/QĐ-BYT và 1552/QĐ-UBND ngoài đáp án mẫu: có trong kho
+dev40,holdout5_blind/h5_md_05,multi_doc,đúng và đủ,
+dev40,holdout6_blind/h6_pa_14,paraphrase,đúng và đủ,
+dev40,holdout6_blind/h6_pa_10,paraphrase,đúng và đủ,
+dev40,holdout6_blind/h6_un_08,unanswerable,từ chối đúng,
+dev40,holdout6_blind/h6_sg_06,single,đúng và đủ,
+dev40,holdout6_blind/h6_mh_04,multi_hop,đúng và đủ,"trả lời đúng, nói rõ ngữ cảnh không nêu thêm điều kiện"
+dev40,holdout6_blind/h6_mh_10,multi_hop,đúng và đủ,
+dev40,holdout6_blind/h6_mh_08,multi_hop,đúng và đủ,
+dev40,holdout7_blind/h7_mh_02,multi_hop,đúng và đủ,
+dev40,holdout7_blind/h7_md_18,multi_doc,đúng và đủ,"chạy lại cục bộ; thêm dòng thủ tục cấp xã (mã 1.014943.H56) ngoài đáp án mẫu, chưa kiểm"
+dev40,holdout7_blind/h7_pa_11,paraphrase,đúng và đủ,
+dev40,holdout7_blind/h7_sg_13,single,đúng và đủ,
+dev40,holdout7_blind/h7_sg_08,single,đúng và đủ,
+dev40,holdout7_blind/h7_pa_07,paraphrase,đúng và đủ,
+dev40,holdout7_blind/h7_sg_15,single,đúng và đủ,chạy lại cục bộ
+dev40,holdout_blind/ho_pp_03,paraphrase,đúng và đủ,
+dev40,holdout_blind/ho_vr_03,validity_reasoning,đúng và đủ,
+dev40,legal_benchmark_complex/cx_md_03,multi_doc,thiếu ý,chạy lại cục bộ; thiếu trường hợp Sở Tài chính kiểm tra (10 ngày + gia hạn 5) và không nói Vĩnh Long ngắn hơn
+dev40,legal_benchmark_complex/cx_un_01,unanswerable,từ chối đúng,
+dev40,legal_benchmark_v2/valid_003,validity,đúng và đủ,
+dev40,legal_benchmark_v2/valid_009,validity,đúng và đủ,
+dev40,legal_benchmark_v2/valid_024,validity,đúng và đủ,thêm Điều 9 TT 103/2025/TT-BQP: có trong kho
+dev40,legal_benchmark_v2/nodoc_032,no_doc_number,đúng và đủ,
+b25,basic_001,basic,đúng và đủ,
+b25,basic_002,basic,đúng và đủ,
+b25,basic_003,basic,đúng và đủ,
+b25,basic_004,basic,đúng và đủ,
+b25,basic_005,basic,đúng và đủ,"22 văn bản (3+15+4) khớp văn bản; ""5 thông tư bãi bỏ một phần"" chưa kiểm"
+b25,basic_006,basic,đúng và đủ,
+b25,basic_007,basic,đúng và đủ,
+b25,basic_008,basic,đúng và đủ,
+b25,basic_009,basic,đúng và đủ,
+b25,basic_010,basic,đúng và đủ,
+b25,basic_011,basic,đúng và đủ,
+b25,basic_012,basic,đúng và đủ,
+b25,basic_013,basic,đúng và đủ,
+b25,basic_014,basic,đúng và đủ,
+b25,basic_015,basic,đúng và đủ,
+b25,medium_016,medium,đúng và đủ,
+b25,medium_017,medium,đúng và đủ,
+b25,medium_018,medium,đúng và đủ,
+b25,medium_019,medium,đúng và đủ,
+b25,medium_020,medium,đúng và đủ,
+b25,medium_021,medium,đúng và đủ,
+b25,medium_022,medium,đúng và đủ,
+b25,medium_023,medium,đúng và đủ,
+b25,medium_024,medium,đúng và đủ,
+b25,medium_025,medium,thiếu ý,"thiếu vế nguyên tắc ""kịp thời, chính xác, khách quan, đúng thẩm quyền"""
