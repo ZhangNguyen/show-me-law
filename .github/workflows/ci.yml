@@ -1,0 +1,50 @@
+# CI: kiểm tra kiểu TypeScript của Worker và biên dịch thử mã Python mỗi lần push/PR.
+# CD: khi push lên main và CI đạt, deploy mã Worker lên Cloudflare (cần 2 secret, xem README).
+# Không chạy test tích hợp (worker/test/*.ts) vì chúng cần cơ sở dữ liệu ingest/out/legalrag.sqlite, file này không nằm trong git.
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Kiểm tra kiểu TypeScript (worker/src)
+        run: npx --yes -p typescript@5 tsc -p worker/tsconfig.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Biên dịch thử mã Python (ingest, scripts, experiments)
+        run: python -m compileall -q ingest scripts experiments
+
+  deploy:
+    needs: check
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+      - name: Deploy Worker (chỉ mã; dữ liệu D1/Vectorize nạp tay bằng worker/release.mjs)
+        uses: cloudflare/wrangler-action@v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          workingDirectory: worker
+          command: deploy

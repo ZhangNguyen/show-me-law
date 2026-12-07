@@ -2,7 +2,7 @@
 
 Hỏi đáp văn bản pháp luật Việt Nam bằng tiếng Việt. Câu trả lời kèm đoạn trích nguyên văn tới từng Điều, Khoản; bấm vào đoạn trích sẽ mở văn bản gốc và tô đúng chỗ. Không tìm được căn cứ thì từ chối.
 
-Demo: https://legalrag.khang-nguyenminh2k4.workers.dev
+Demo: https://show-me-law.khang-nguyenminh2k4.workers.dev
 
 > Bản thử nghiệm trên 108 văn bản năm 2026. Không phải tư vấn pháp lý. **Chưa kiểm tra đầy đủ hiệu lực văn bản.**
 
@@ -102,3 +102,10 @@ node release.mjs
 ```
 
 Các bài test trong `worker/test/` cần dữ liệu chuẩn sinh từ bản Python (`experiments/*/out/`). Dữ liệu này không nằm trong repo, nên test chưa chạy được ngay sau khi clone.
+
+## CI/CD
+
+`.github/workflows/ci.yml`:
+- **CI** (mỗi push và pull request): kiểm tra kiểu TypeScript của `worker/src` và biên dịch thử mã Python. Chưa chạy test tích hợp (`worker/test/*.ts`) vì chúng cần cơ sở dữ liệu `ingest/out/legalrag.sqlite`, file này không nằm trong git.
+- **CD** (push lên `main`, sau khi CI đạt): `wrangler deploy` chỉ đưa **mã** Worker lên Cloudflare. Dữ liệu D1/Vectorize vẫn nạp tay bằng `node worker/release.mjs`.
+- Cần hai secret trong GitHub (Settings, Secrets and variables, Actions): `CLOUDFLARE_API_TOKEN` (token tạo từ mẫu "Edit Cloudflare Workers") và `CLOUDFLARE_ACCOUNT_ID`. Khóa OpenRouter vẫn đặt trong Cloudflare bằng `wrangler secret put`, không đặt trên GitHub.
