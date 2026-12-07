@@ -399,6 +399,8 @@ dialog.sheet::backdrop { background: rgb(15 23 42 / .45); }
   .toc-rail { display: block; background: var(--surface); border-right: 1px solid var(--line); }
   .toc-rail[hidden] { display: none !important; }
   .toc-rail ~ .doc-col #toc-open { display: none; }
+  /* văn bản không có mục lục (không có đề mục Điều): chỉ còn 2 cột, nếu không văn bản rơi vào cột 16,5 rem */
+  .reader:has(.toc-rail[hidden]) { grid-template-columns: minmax(0, 1fr) 25rem; }
   .page-doc.no-doc .reader { grid-template-columns: minmax(0, 1fr); }
   .page-doc.no-doc .toc-rail { display: none; }
 }
