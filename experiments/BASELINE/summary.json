@@ -1,0 +1,244 @@
+{
+ "config": {
+  "baseline": "B1: cửa sổ trượt ký tự 1000/gối 200, cắt lùi về khoảng trắng trong 100 ký tự cuối; không tách Điều",
+  "chunk_size": 1000,
+  "chunk_overlap": 200,
+  "chunk_backoff": 100,
+  "embedding_model": "baai/bge-m3",
+  "embed_batch": 64,
+  "normalize": "L2",
+  "retrieval": "dot product, không BM25/chọn văn bản/mở rộng/lượt hai",
+  "k": 12,
+  "k_note": "mặc định 12; chỉ được chỉnh MỘT lần trong 8-16 dựa trên median in_tok của smoke test 3 câu, KHÔNG dựa điểm; ghi lý do vào k_reason",
+  "k_reason": "",
+  "gen_model": "openai/gpt-6-luna",
+  "reasoning": {
+   "effort": "low"
+  },
+  "max_tokens": 8000,
+  "stream": false,
+  "judge_model_preferred": "openai/gpt-6.1-sol",
+  "judge_effort": "low",
+  "judge_temperature": 0,
+  "judge_shuffle_seed": 14,
+  "caps_usd": {
+   "total": 3.0,
+   "embed": 0.3,
+   "gen": 0.5,
+   "judge": 1.5
+  },
+  "judge_model": "claude-opus-5-5 (subagent, chấm mù)",
+  "judge_model_reason": "OpenRouter trả 402 (hết credit) khi chạy gpt-6.1-sol; thay bằng Claude Opus 5.5 chấm mù trên judge_blind.jsonl (chỉ item, question, ground_truth, answer), cùng prompt nhãn"
+ },
+ "metrics": {
+  "system": {
+   "dev40": {
+    "doc": {
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0,
+     "F1_per_q": 1.0,
+     "n": 36
+    },
+    "doc_art": {
+     "P": 0.9166666666666666,
+     "R": 0.949074074074074,
+     "F1": 0.9325889164598842,
+     "F1_per_q": 0.9194444444444447,
+     "n": 36
+    }
+   },
+   "b25": {
+    "doc": {
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0,
+     "F1_per_q": 1.0,
+     "n": 25
+    },
+    "doc_art": {
+     "P": 0.96,
+     "R": 1.0,
+     "F1": 0.9795918367346939,
+     "F1_per_q": 0.9733333333333334,
+     "n": 25
+    }
+   },
+   "pooled": {
+    "doc": {
+     "P": 1.0,
+     "R": 1.0,
+     "F1": 1.0,
+     "F1_per_q": 1.0,
+     "n": 61
+    },
+    "doc_art": {
+     "P": 0.9344262295081968,
+     "R": 0.9699453551912568,
+     "F1": 0.9518545522967283,
+     "F1_per_q": 0.9415300546448088,
+     "n": 61
+    }
+   }
+  },
+  "system_retrieval": {
+   "recall@1_doc": 0.9480874316939891,
+   "recall@3_doc": 0.9617486338797814,
+   "recall@12_doc": 1.0,
+   "recall@1_doc_art": 0.07103825136612021,
+   "recall@3_doc_art": 0.5614754098360656,
+   "recall@12_doc_art": 0.912568306010929
+  },
+  "system_abstain": {
+   "oos_refused": 4,
+   "oos_total": 4,
+   "false_refusals": 0
+  },
+  "baseline": {
+   "dev40": {
+    "doc": {
+     "P": 0.9166666666666666,
+     "R": 0.9212962962962963,
+     "F1": 0.918975650713686,
+     "F1_per_q": 0.9157407407407407,
+     "n": 36
+    },
+    "doc_art": {
+     "P": 0.6296296296296295,
+     "R": 0.6574074074074074,
+     "F1": 0.643218758326672,
+     "F1_per_q": 0.6370370370370371,
+     "n": 36
+    }
+   },
+   "b25": {
+    "doc": {
+     "P": 0.88,
+     "R": 0.88,
+     "F1": 0.88,
+     "F1_per_q": 0.88,
+     "n": 25
+    },
+    "doc_art": {
+     "P": 0.58,
+     "R": 0.6,
+     "F1": 0.5898305084745763,
+     "F1_per_q": 0.5866666666666667,
+     "n": 25
+    }
+   },
+   "pooled": {
+    "doc": {
+     "P": 0.9016393442622951,
+     "R": 0.9043715846994536,
+     "F1": 0.9030033977331913,
+     "F1_per_q": 0.9010928961748634,
+     "n": 61
+    },
+    "doc_art": {
+     "P": 0.6092896174863388,
+     "R": 0.6338797814207651,
+     "F1": 0.6213415000300246,
+     "F1_per_q": 0.6163934426229508,
+     "n": 61
+    }
+   }
+  },
+  "baseline_parse_fail": [
+   "h3_un_05",
+   "h5_un_06",
+   "h5_mh_03",
+   "h6_mh_04",
+   "basic_005",
+   "basic_006"
+  ],
+  "baseline_no_citation": [
+   "h3_un_05",
+   "h5_un_06",
+   "h5_mh_03",
+   "h6_mh_04",
+   "basic_005",
+   "basic_006",
+   "basic_007"
+  ],
+  "baseline_oos_answered_with_cites": 2,
+  "baseline_oos_refused": 0,
+  "pairwise_f1_doc_art": {
+   "baseline_better": 2,
+   "system_better": 25,
+   "tie": 34
+  },
+  "baseline_retrieval": {
+   "recall@1_doc": 0.8989071038251366,
+   "recall@3_doc": 0.9699453551912568,
+   "recall@12_doc": 0.9781420765027322,
+   "recall@1_doc_art": 0.07103825136612021,
+   "recall@3_doc_art": 0.08196721311475409,
+   "recall@12_doc_art": 0.08196721311475409
+  }
+ },
+ "judge_labels": {
+  "system": {
+   "dung_du": 60,
+   "thieu_y": 1,
+   "tu_choi_dung": 4
+  },
+  "baseline": {
+   "thieu_y": 8,
+   "dung_du": 51,
+   "tra_loi_bia": 2,
+   "tu_choi_dung": 2,
+   "sai": 1,
+   "tu_choi_nham": 1
+  }
+ },
+ "judge_oos": {
+  "system": {
+   "tu_choi_dung": 4
+  },
+  "baseline": {
+   "tra_loi_bia": 2,
+   "tu_choi_dung": 2
+  }
+ },
+ "judge_vs_manual": {
+  "agree": 64,
+  "n": 65,
+  "disagreements": [
+   {
+    "key": "legal_benchmark_complex/cx_md_03",
+    "judge": "dung_du",
+    "manual": "thiếu ý",
+    "ly_do": "Đúng thời hạn, số lần ở TP.HCM và Vĩnh Long, có so sánh."
+   }
+  ]
+ },
+ "baseline_cost": {
+  "mean_usd_per_q": 0.0006140281538461537,
+  "total_usd": 0.03991182999999999,
+  "n": 65
+ },
+ "baseline_latency_ms": {
+  "p50": 2618,
+  "p95": 4528
+ },
+ "baseline_in_tok": {
+  "median": 4055,
+  "max": 5237
+ },
+ "system_cost": {
+  "mean_usd_per_q": 0.0012611326615384617,
+  "n": 65
+ },
+ "system_in_tok_per_call": {
+  "median": 5467.5,
+  "max": 22811,
+  "n_calls": 72
+ },
+ "ledger_usd": {
+  "embed": 0.012852600000000002,
+  "gen": 0.039883749999999996,
+  "judge": 0.0,
+  "total": 0.05273634999999998
+ }
+}

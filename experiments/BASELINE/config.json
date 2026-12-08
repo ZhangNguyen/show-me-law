@@ -1,0 +1,31 @@
+{
+ "baseline": "B1: cửa sổ trượt ký tự 1000/gối 200, cắt lùi về khoảng trắng trong 100 ký tự cuối; không tách Điều",
+ "chunk_size": 1000,
+ "chunk_overlap": 200,
+ "chunk_backoff": 100,
+ "embedding_model": "baai/bge-m3",
+ "embed_batch": 64,
+ "normalize": "L2",
+ "retrieval": "dot product, không BM25/chọn văn bản/mở rộng/lượt hai",
+ "k": 12,
+ "k_note": "mặc định 12; chỉ được chỉnh MỘT lần trong 8-16 dựa trên median in_tok của smoke test 3 câu, KHÔNG dựa điểm; ghi lý do vào k_reason",
+ "k_reason": "",
+ "gen_model": "openai/gpt-6-luna",
+ "reasoning": {
+  "effort": "low"
+ },
+ "max_tokens": 8000,
+ "stream": false,
+ "judge_model_preferred": "openai/gpt-6.1-sol",
+ "judge_effort": "low",
+ "judge_temperature": 0,
+ "judge_shuffle_seed": 14,
+ "caps_usd": {
+  "total": 3.0,
+  "embed": 0.3,
+  "gen": 0.5,
+  "judge": 1.5
+ },
+ "judge_model": "claude-opus-5-5 (subagent, chấm mù)",
+ "judge_model_reason": "OpenRouter trả 402 (hết credit) khi chạy gpt-6.1-sol; thay bằng Claude Opus 5.5 chấm mù trên judge_blind.jsonl (chỉ item, question, ground_truth, answer), cùng prompt nhãn"
+}

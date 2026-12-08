@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1270" height="705" viewBox="0 0 1270 705" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#52525b"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e9e5b"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d97706"/></marker>
+    <marker id="ap" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#a1a1aa"/></marker>
+    <style>
+      .t{font-size:15px;font-weight:600;fill:#18181b;text-anchor:middle}
+      .s{font-size:12.5px;fill:#52525b;text-anchor:middle}
+      .tag{font-size:11.5px;font-weight:600;fill:#3b6fd8;text-anchor:middle}
+      .n{font-size:11px;font-weight:700;fill:#fff;text-anchor:middle}
+      .lbl{font-size:12.5px;fill:#52525b}
+      .sec{font-size:13px;font-weight:700;fill:#71717a;letter-spacing:1px}
+      .stage{fill:#eef4ff;stroke:#3b6fd8;stroke-width:1.5}
+      .store{fill:#f4f4f5;stroke:#a1a1aa;stroke-width:1.2}
+      .ext{fill:#fff7ed;stroke:#d97706;stroke-width:1.5}
+      .graph{fill:#f5edff;stroke:#9333ea;stroke-width:1.3}
+      .chip{fill:#ffffff;stroke:#a1a1aa;stroke-width:1}
+      .line{stroke:#52525b;stroke-width:1.5;fill:none}
+    </style>
+  </defs>
+
+  <rect width="1270" height="705" rx="14" fill="#ffffff"/>
+
+  <!-- ================= QUERY PATH ================= -->
+  <text x="20" y="20" class="sec">QUERY PATH · ONE CLOUDFLARE WORKER, PER QUESTION</text>
+
+  <!-- answer back to user -->
+  <path d="M1175,110 V48 H95 V108" style="stroke:#2e9e5b;stroke-width:1.6;fill:none" marker-end="url(#ag)"/>
+  <text x="635" y="40" class="lbl" text-anchor="middle" style="fill:#2e9e5b;font-weight:600">answer + verified quotes + validity notes, streamed live · click a quote to open the source, highlighted</text>
+
+  <!-- pass 2 loop -->
+  <path d="M995,110 V88 H275 V108" style="stroke:#d97706;stroke-width:1.6;fill:none;stroke-dasharray:6 4" marker-end="url(#ao)"/>
+  <text x="630" y="80" class="lbl" text-anchor="middle" style="fill:#b45309;font-weight:600">PASS 2 · wider search · started early by Jev, or by Verify when no quote survives</text>
+
+  <!-- User -->
+  <rect x="20" y="110" width="150" height="100" rx="10" fill="#fafafa" stroke="#52525b" stroke-width="1.5"/>
+  <text x="95" y="152" class="t">User</text>
+  <text x="95" y="172" class="s">asks in plain Vietnamese</text>
+
+  <!-- stages -->
+  <rect x="200" y="110" width="150" height="100" rx="10" class="stage"/>
+  <circle cx="218" cy="126" r="9" fill="#3b6fd8"/><text x="218" y="130" class="n">1</text>
+  <text x="280" y="140" class="t">Hybrid retrieval</text>
+  <text x="275" y="160" class="s">meaning (vectors) +</text>
+  <text x="275" y="175" class="s">exact words, merged</text>
+  <text x="275" y="198" class="tag">Vectorize + D1</text>
+
+  <rect x="380" y="110" width="150" height="100" rx="10" class="stage"/>
+  <circle cx="398" cy="126" r="9" fill="#3b6fd8"/><text x="398" y="130" class="n">2</text>
+  <text x="460" y="140" class="t">Build context</text>
+  <text x="455" y="160" class="s">whole Articles +</text>
+  <text x="455" y="175" class="s">the Articles they cite</text>
+  <text x="455" y="198" class="tag" style="fill:#9333ea">tree + cross-ref graph</text>
+
+  <rect x="560" y="110" width="150" height="100" rx="10" class="stage"/>
+  <circle cx="578" cy="126" r="9" fill="#3b6fd8"/><text x="578" y="130" class="n">3</text>
+  <text x="640" y="140" class="t">Refusal gate</text>
+  <text x="635" y="160" class="s">fixed rules, no LLM:</text>
+  <text x="635" y="175" class="s">no evidence → decline</text>
+  <text x="635" y="198" class="tag">plain code</text>
+
+  <rect x="740" y="110" width="150" height="100" rx="10" class="stage"/>
+  <circle cx="758" cy="126" r="9" fill="#3b6fd8"/><text x="758" y="130" class="n">4</text>
+  <text x="820" y="140" class="t">Generate</text>
+  <text x="815" y="160" class="s">answer + the quotes</text>
+  <text x="815" y="175" class="s">it relies on (JSON)</text>
+  <text x="815" y="198" class="tag" style="fill:#c2410c">LLM: GPT-6 Luna</text>
+
+  <rect x="920" y="110" width="150" height="100" rx="10" fill="#eaf7ee" stroke="#2e9e5b" stroke-width="1.8"/>
+  <circle cx="938" cy="126" r="9" fill="#2e9e5b"/><text x="938" y="130" class="n">5</text>
+  <text x="1000" y="140" class="t">Verify quotes</text>
+  <text x="995" y="160" class="s">keep only quotes</text>
+  <text x="995" y="175" class="s">found word for word</text>
+  <text x="995" y="198" class="tag" style="fill:#2e9e5b">label from tree, not LLM</text>
+
+  <rect x="1100" y="110" width="150" height="100" rx="10" class="stage"/>
+  <circle cx="1118" cy="126" r="9" fill="#3b6fd8"/><text x="1118" y="130" class="n">6</text>
+  <text x="1180" y="140" class="t">Validity notes</text>
+  <text x="1175" y="160" class="s">flag cited documents</text>
+  <text x="1175" y="175" class="s">repealed or amended</text>
+  <text x="1175" y="198" class="tag" style="fill:#9333ea">relations graph</text>
+
+  <path d="M170,160 H198" class="line" marker-end="url(#a)"/>
+  <path d="M350,160 H378" class="line" marker-end="url(#a)"/>
+  <path d="M530,160 H558" class="line" marker-end="url(#a)"/>
+  <path d="M710,160 H738" class="line" marker-end="url(#a)"/>
+  <path d="M890,160 H918" class="line" marker-end="url(#a)"/>
+  <path d="M1070,160 H1098" class="line" marker-end="url(#a)"/>
+
+  <!-- Jev, in parallel with Generate -->
+  <path d="M724,160 V282 H738" style="stroke:#d97706;stroke-width:1.5;fill:none" marker-end="url(#ao)"/>
+  <text x="716" y="262" class="lbl" text-anchor="end" style="fill:#b45309">runs in parallel</text>
+  <text x="716" y="277" class="lbl" text-anchor="end" style="fill:#b45309">with Generate</text>
+  <rect x="740" y="242" width="150" height="82" rx="10" class="ext"/>
+  <text x="815" y="264" class="t">Jev classifier</text>
+  <text x="815" y="283" class="s">needs a document</text>
+  <text x="815" y="298" class="s">we didn't find?</text>
+  <text x="815" y="316" class="tag" style="fill:#c2410c">yes → start pass 2 now</text>
+  <path d="M890,282 H905 V88" style="stroke:#d97706;stroke-width:1.6;fill:none;stroke-dasharray:6 4"/>
+
+  <!-- ================= SERVICES ================= -->
+  <text x="20" y="352" class="sec">CLOUDFLARE SERVICES</text>
+  <text x="1100" y="352" class="sec">EXTERNAL</text>
+
+  <rect x="20" y="365" width="170" height="70" rx="10" class="store"/>
+  <text x="105" y="395" class="t">Workers AI</text>
+  <text x="105" y="415" class="s">bge-m3 query embedding</text>
+
+  <rect x="210" y="365" width="180" height="70" rx="10" class="store"/>
+  <text x="300" y="395" class="t">Vectorize</text>
+  <text x="300" y="415" class="s">1024-d vectors, cosine</text>
+
+  <rect x="410" y="360" width="490" height="120" rx="10" class="store"/>
+  <text x="655" y="381" class="t">D1 · SQLite</text>
+  <rect x="422" y="392" width="228" height="36" rx="7" class="chip"/>
+  <text x="536" y="414" class="s" style="fill:#18181b">keyword index (FTS5)</text>
+  <rect x="660" y="392" width="228" height="36" rx="7" fill="#eaf7ee" stroke="#2e9e5b" stroke-width="1.5"/>
+  <text x="774" y="407" class="s" style="fill:#166534;font-weight:700">Document tree</text>
+  <text x="774" y="422" class="s" style="fill:#166534">passage → document + Article</text>
+  <rect x="422" y="436" width="228" height="36" rx="7" class="graph"/>
+  <text x="536" y="451" class="s" style="fill:#6b21a8;font-weight:600">Cross-reference graph</text>
+  <text x="536" y="466" class="s" style="fill:#6b21a8">Article → Article it cites</text>
+  <rect x="660" y="436" width="228" height="36" rx="7" class="graph"/>
+  <text x="774" y="451" class="s" style="fill:#6b21a8;font-weight:600">Relations graph</text>
+  <text x="774" y="466" class="s" style="fill:#6b21a8">repeals · replaces · amends</text>
+
+  <rect x="1100" y="365" width="150" height="70" rx="10" class="ext"/>
+  <text x="1175" y="395" class="t">OpenRouter</text>
+  <text x="1175" y="415" class="s">GPT-6 Luna · Jev</text>
+
+  <rect x="920" y="365" width="160" height="70" rx="10" class="store"/>
+  <text x="1000" y="395" class="t">Web files</text>
+  <text x="1000" y="415" class="s">chat UI + source pages</text>
+
+  <!-- ================= INGEST ================= -->
+  <rect x="20" y="505" width="1230" height="185" rx="12" fill="#fafafa" stroke="#d4d4d8" stroke-dasharray="6 4"/>
+  <text x="36" y="528" class="sec">OFFLINE INGEST · PYTHON, RUN LOCALLY</text>
+  <text x="1234" y="528" class="lbl" text-anchor="end" style="font-size:11px">results uploaded with wrangler ↑</text>
+
+  <rect x="36" y="550" width="120" height="60" rx="10" fill="#ffffff" stroke="#52525b" stroke-width="1.2"/>
+  <text x="96" y="576" class="t">108 .docx</text>
+  <text x="96" y="595" class="s">legal documents</text>
+
+  <rect x="176" y="550" width="160" height="60" rx="10" fill="#eaf7ee" stroke="#2e9e5b" stroke-width="1.5"/>
+  <text x="256" y="576" class="t">Build document tree</text>
+  <text x="256" y="595" class="s">split into Articles</text>
+  <path d="M156,580 H174" class="line" marker-end="url(#a)"/>
+
+  <rect x="360" y="550" width="130" height="60" rx="10" fill="#ffffff" stroke="#a1a1aa"/>
+  <text x="425" y="576" class="t">Embeddings</text>
+  <text x="425" y="595" class="s">bge-m3</text>
+
+  <rect x="510" y="550" width="150" height="60" rx="10" fill="#ffffff" stroke="#a1a1aa"/>
+  <text x="585" y="576" class="t">SQL + FTS5</text>
+  <text x="585" y="595" class="s">tree + keyword index</text>
+
+  <rect x="690" y="550" width="170" height="60" rx="10" fill="#ffffff" stroke="#9333ea"/>
+  <text x="775" y="576" class="t">Extract links</text>
+  <text x="775" y="595" class="s">"see Article X", "repeals"</text>
+
+  <rect x="935" y="550" width="130" height="60" rx="10" fill="#ffffff" stroke="#a1a1aa"/>
+  <text x="1000" y="576" class="t">Source pages</text>
+  <text x="1000" y="595" class="s">.docx → HTML</text>
+
+  <path d="M256,610 V660 H1000 V612" class="line" marker-end="url(#a)"/>
+  <path d="M425,660 V612" class="line" marker-end="url(#a)"/>
+  <path d="M585,660 V612" class="line" marker-end="url(#a)"/>
+  <path d="M775,660 V612" class="line" marker-end="url(#a)"/>
+
+  <path d="M425,550 L310,437" style="stroke:#a1a1aa;stroke-width:1.4;fill:none;stroke-dasharray:5 4" marker-end="url(#ap)"/>
+  <path d="M585,550 V482" style="stroke:#a1a1aa;stroke-width:1.4;fill:none;stroke-dasharray:5 4" marker-end="url(#ap)"/>
+  <path d="M775,550 V482" style="stroke:#9333ea;stroke-width:1.4;fill:none;stroke-dasharray:5 4" marker-end="url(#ap)"/>
+  <path d="M1000,550 V437" style="stroke:#a1a1aa;stroke-width:1.4;fill:none;stroke-dasharray:5 4" marker-end="url(#ap)"/>
+</svg>
